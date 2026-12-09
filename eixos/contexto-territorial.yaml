@@ -85,6 +85,22 @@ relacoes:
     evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.48 (fonte externa)
     confianca: media
 
+  - id: ctx-apa-sobreposta-sao-roque
+    sujeito: apa-itupararanga
+    predicado: sobreposto-a
+    objeto: sao-roque-municipio
+    base: a APA Itupararanga é parcialmente sobreposta ao território de São Roque — o PM oficial a define como compreendida pelos municípios de Alumínio, Cotia, Ibiúna, Mairinque, Piedade, São Roque, Vargem Grande Paulista e Votorantim; sobreposição PARTIAL (o sul do município), enquanto o PNMSR fica inteiramente fora
+    evidencia: fontes_externas/referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf, p.4 (fonte externa)
+    confianca: alta
+
+  - id: ctx-apa-significa-para-sao-roque
+    sujeito: apa-itupararanga
+    predicado: significa-para
+    objeto: sao-roque-municipio
+    base: para o município, a bacia formadora da APA é fonte parcial de abastecimento — 32% do consumo de água de São Roque é capturado no sistema da APA (contra 74% de Sorocaba, 92% de Votorantim e 100% de Ibiúna); a conservação da APA é, portanto, infraestrutura hídrica do município — complementar ao papel do PNMSR (Boa Vista → Aracaí)
+    evidencia: fontes_externas/referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf, p.7 (fonte externa)
+    confianca: alta
+
   - id: ctx-estrutura-verde-envolve-pnmsr
     sujeito: estrutura-verde-municipal-proposta
     predicado: exerce-papel-de

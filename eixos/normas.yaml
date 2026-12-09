@@ -265,10 +265,11 @@ normas:
     citacoes: []
     eixos: [ambiental, juridico-territorial]
     base: o PNMSR é remanescente de Mata Atlântica; o regime do bioma é restrição "fora do mapa" que alcança o parque mesmo fora da APA (ver eixos/contexto-territorial.yaml)
-    fonte_externa: >-
-      hub pd2 base_conhecimento_ia.json (cruzamentos_legislacao: grau
-      "Proteção Absoluta" sobre a vegetação) — texto integral NÃO arquivado
-      (lac-06)
+    fonte_externa: fontes_externas/legislacao/lei-federal-11428-2006-mata-atlantica.pdf (11 p., espelho CETESB-SP do texto oficial)
+    observacoes: >-
+      mapa oficial da área de aplicação da lei arquivado em
+      fontes_externas/legislacao/mapa-ibge-area-lei-11428-mata-atlantica.pdf
+      (IBGE, geoftp)
 
   - id: lei-complementar-103-2020-pda
     tipo: lei
@@ -418,6 +419,142 @@ normas:
       - {slug: relatorio-tecnico, p: 12}
     eixos: [juridico-territorial, gestao]
     base: instrumento municipal de planejamento ambiental que qualifica o território do parque
+
+  # --- abastecimento externo de 09/12/2026 (lac-06, lac-08, lac-13) ---
+
+  - id: lei-federal-12651-2012-codigo-florestal
+    tipo: lei
+    esfera: federal
+    numero: "12.651"
+    data: "25/05/2012"
+    assunto: >-
+      Código Florestal — APP, Reserva Legal e regime de proteção da vegetação
+      nativa (texto compilado do Planalto até 2024)
+    citacoes: []
+    eixos: [ambiental, juridico-territorial]
+    base: >-
+      regime geral da vegetação nativa sob o qual o parque é lido; com a ADPF
+      747/749 (STF, 2021) as Resoluções CONAMA 284/2001, 302/2002 e 303/2002
+      foram RESTAURADAS e convivem com este código — o acervo não cita o código
+      (varredura integral), por isso entra só por fonte externa
+    fonte_externa: fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf (30 p., texto compilado do Planalto, espelho Adema/SE)
+
+  - id: resolucao-conama-303-2002
+    tipo: resolucao
+    esfera: federal
+    numero: "303"
+    data: "20/03/2002"
+    assunto: >-
+      parâmetros, definições e limites das Áreas de Preservação Permanente
+      (APP) de reservatórios artificiais e regime de uso do entorno
+    citacoes: []
+    eixos: [ambiental, juridico-territorial]
+    base: >-
+      define as APP que o acervo usa (córregos, nascentes, reservatórios);
+      restaurada pela ADPF 747/749 (STF, 2021) — vigente; o acervo não a cita
+    fonte_externa: fontes_externas/legislacao/resolucao-conama-303-2002.pdf (3 p., conama.mma.gov.br)
+
+  - id: resolucao-conama-428-2010
+    tipo: resolucao
+    esfera: federal
+    numero: "428"
+    data: "17/12/2010"
+    assunto: >-
+      licenciamento ambiental — autorização do órgão da Unidade de Conservação
+      afetada e sua zona de amortecimento
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: >-
+      pertinente a qualquer empreendimento que afete o PNMSR ou seu entorno;
+      garante à gestão da UC ser ouvida no licenciamento; o acervo não a cita
+    fonte_externa: fontes_externas/legislacao/resolucao-conama-428-2010.pdf (9 p., espelho SIAM-MG)
+
+  - id: lei-estadual-9866-1997-apm-mananciais
+    tipo: lei
+    esfera: estadual
+    numero: "9.866"
+    data: "28/11/1997"
+    assunto: >-
+      diretrizes e normas para proteção e recuperação das bacias hidrográficas
+      dos mananciais de interesse regional (regime geral das APM)
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: >-
+      regime jurídico das APM apontado como lacuna na verificação da APA
+      (lac-08); a abrangência efetiva do território de São Roque pelo regime
+      de mananciais está em verificação (lac-14)
+    fonte_externa: fontes_externas/legislacao/lei-estadual-9866-1997-apm-mananciais.pdf (10 p., espelho CETESB-SP)
+
+  - id: plano-de-manejo-apa-itupararanga
+    tipo: plano
+    esfera: estadual
+    numero: "s/n (Fundação Florestal/SMA, aprovado pela Deliberação CONSEMA 16/2010)"
+    data: "21/07/2010"
+    assunto: >-
+      Plano de Manejo oficial da APA Itupararanga — perímetro, zoneamento e
+      diretrizes; a APA compreende 8 municípios, inclusive São Roque
+    citacoes: []
+    eixos: [gestao, ambiental, juridico-territorial]
+    base: >-
+      documento oficial que consolida a delimitação e o zoneamento da APA —
+      fonte para validar a camada vetorial da APA no portal (lac-04) e para o
+      contexto territorial (São Roque tem território na APA; o PNMSR, não)
+    fonte_externa: fontes_externas/referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf (103 p., Fundação Florestal/SMA)
+
+  - id: deliberacao-consema-16-2010
+    tipo: deliberacao
+    esfera: estadual
+    numero: "16"
+    data: "21/07/2010"
+    assunto: aprova o Plano de Manejo da APA Itupararanga (273ª Reunião Ordinária do CONSEMA)
+    citacoes: []
+    eixos: [gestao, juridico-territorial]
+    base: ato colegiado que confere validade ao PM da APA — emenda da cadeia de legitimidade do zoneamento da APA
+    fonte_externa: fontes_externas/legislacao/deliberacao-consema-apa-itupararanga.pdf (18 p., sma.sp.gov.br)
+
+  - id: roteiro-metodologico-sp-2022
+    tipo: referencial
+    esfera: estadual
+    numero: "s/n (SMA-SP, Roteiro Metodológico para Planos de Manejo das UC do Estado de SP)"
+    data: "2022"
+    assunto: >-
+      roteiro metodológico oficial estadual para planos de manejo — uniformiza
+      conceitos e estrutura dos planos das UC paulistas
+    citacoes: []
+    eixos: [gestao, social]
+    base: >-
+      referencial metodológico mais próximo do caso (UC municipal paulista) —
+      lac-13 fechada; usar para conferir o sumário e a estrutura do
+      relatorio-tecnico contra o roteiro
+    fonte_externa: fontes_externas/referenciais/roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf (94 p., sma.sp.gov.br)
+
+  - id: roteiro-metodologico-icmbio-2018
+    tipo: referencial
+    esfera: federal
+    numero: "s/n (ICMBio, Roteiro Metodológico para Elaboração e Revisão de Planos de Manejo das UC Federais)"
+    data: "2018"
+    assunto: >-
+      roteiro metodológico federal (gestão adaptativa, estruturação mínima e
+      participação efetiva) para planos de manejo federais
+    citacoes: []
+    eixos: [gestao, social]
+    base: referência federal da corrente metodológica — lac-13; termo de comparação com o roteiro estadual
+    fonte_externa: fontes_externas/referenciais/roteiro-metodologico-icmbio-2018-planos-de-manejo-ucs-federais.pdf (212 p., gov.br/icmbio)
+
+  - id: roteiro-mma-giz-criacao-ucs-municipais
+    tipo: referencial
+    esfera: federal
+    numero: "s/n (MMA/GIZ, Roteiro para Criação de Unidades de Conservação Municipais, 2ª ed.)"
+    data: "s/d (2ª edição)"
+    assunto: >-
+      roteiro para criação e governança de UCs municipais (SNUC na escala
+      municipal, conselho, financiamento)
+    citacoes: []
+    eixos: [gestao, juridico-territorial]
+    base: >-
+      complementar ao plano do PNMSR (UC municipal): fundamenta o Conselho
+      Gestor (Lei 5.053/2019) e a governança municipal — lac-13
+    fonte_externa: fontes_externas/referenciais/roteiro-mma-giz-criacao-ucs-municipais.pdf (88 p., imasul.ms.gov.br — espelho MMA/GIZ)
     observacoes: >-
       IDENTIFICADO (09/12/2026): a lei é a LC 103/2020 (ver id
       lei-complementar-103-2020-pda); o estudo que a fundamentou — Relatório

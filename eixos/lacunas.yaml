@@ -47,14 +47,31 @@ lacunas:
     descricao: textos das alterações ainda não trazidas da LC 39/2006 (LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019) e da LC 40/2006 (LC 82/2015)
     origem: cabeçalho dos textos vigentes arquivados; docs/fontes-externas.md
     status: aberta
-    como_fechar: arquivar os textos em fontes_externas/legislacao/ com hash (LC 65/2008, LC 66/2012, LC 102/2020 e Lei 5.496/2022 JÁ foram arquivadas em 09/12/2026)
+    como_fechar: >-
+      textos LOCALIZADOS (09/12/2026) — Câmara Municipal via saoroque.siscam.com.br
+      (LC 40/2006 = Documento 84242; LC 66/2012 = 84268) e legislacaodigital.com.br
+      (São Roque-SP, export PDF exige sessão/botão) — os sites exigem sessão
+      interativa e o fetch automatizado não alcança; baixar manualmente e
+      arquivar em fontes_externas/legislacao/ com hash
 
   - id: lac-06-codigo-florestal-conama-mata-atlantica
     eixo: ambiental
-    descricao: textos de referência ambiental que o acervo NÃO traz — Código Florestal (Lei 12.651/2012), CONAMA (303/2002; 428/2010), Lei da Mata Atlântica (Lei 11.428/2006) e ADPF 747/2021
+    descricao: >-
+      RESTA a ADPF 747/749 (STF, mérito julgado em 2021) — inteiro teor do
+      acórdão do mérito não arquivado; os textos de referência JÁ arquivados em
+      09/12/2026: Código Florestal (Lei 12.651/2012, compilado), Lei da Mata
+      Atlântica (Lei 11.428/2006) + mapa oficial IBGE da área de aplicação,
+      CONAMA 303/2002 e CONAMA 428/2010
     origem: eixos/normas.yaml (observacoes) e eixos/contexto-territorial.yaml (ctx-pnmsr-integra-bioma-mata-atlantica)
     status: aberta
-    como_fechar: arquivar os textos e registrar as citações no caderno; o regime do bioma vale para o parque INDEPENDENTE da APA (contexto fora do mapa)
+    como_fechar: >-
+      baixar o inteiro teor/acórdão do mérito da ADPF 747 (portal STF bloqueia
+      fetch automatizado — 403 mesmo com User-Agent; URL padrão
+      stf.jus.br/portal/inteiroTeor/obterInteiroTeor.asp?numero=747&classe=ADPF,
+      download manual) e o Informativo STF 1041 (17/12/2021, que registra o
+      julgamento); registrar no caderno (id stf-adpf-747-749-2021) aí sim; nota:
+      o efeito prático (CONAMA 284/302/303 restauradas, CONAMA 500/2020
+      inconstitucional) já está documentado nas entradas das CONAMAs
 
   - id: lac-07-comparativo-500m-vigente-proposto
     eixo: juridico-territorial
@@ -67,8 +84,15 @@ lacunas:
     eixo: juridico-territorial
     descricao: decreto/delimitação oficial da APA Itupararanga e da APM (Lei Estadual 9.866/1997) — o polígono em uso é integração do hub pd2, não ato oficial arquivado
     origem: fechamento de lac-02 (resposta negativa limitada pela ausência do ato oficial)
-    status: aberta
-    como_fechar: arquivar o ato oficial de delimitação (Decreto 54.298/2009 e regulamentação da APM, se aplicável) e re-executar o teste espacial
+    status: fechada
+    fechada_em: 2026-12-09
+    fechada_com: >-
+      Plano de Manejo OFICIAL da APA arquivado (Fundação Florestal/SMA, 103 p.,
+      sma.sp.gov.br — consolida perímetro e zoneamento oficiais; PM p.4 define a
+      APA como compreendida por 8 municípios, São Roque incluído) + Deliberação
+      CONSEMA 16/2010 (ato que aprova o plano, 18 p.) + Lei Estadual 9.866/1997
+      (regime geral das APM, 10 p.) — todos com hash no MANIFESTO; o PM passa a
+      ser a fonte para validar a camada vetorial da APA (lac-04)
 
   - id: lac-09-contexto-hidrologico-parque
     eixo: fisico
@@ -90,7 +114,13 @@ lacunas:
     descricao: o acervo traz climatologia estática (Köppen Cfb, normal CLIMATE-DATA.ORG, pluviometria UGRHI 10 de 2016 — [[p.29]]-[[p.33]]), não séries históricas recentes nem eventos extremos (estiagens, chuvas intensas) — sem série, o julgamento de risco (incêndio [[p.178]]-[[p.180]], [[p.234]]; solos e sua suscetibilidade [[p.43]]-[[p.45]]) fica sem insumo atual
     origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
     status: aberta
-    como_fechar: arquivar série pluviométrica/termométrica recente de estação oficial (CDA/CETESB, INMET ou IAG-USP) cobrindo ~10 anos, com hash no MANIFESTO, e registrar o regime por estação em análise do eixo físico
+    como_fechar: >-
+      tentativa INMET API (apitempo.inmet.gov.br) em 09/12/2026: rotas
+      /estacao/mensal, /estacao/diaria e /estacao/dados respondem 404/500 (API
+      mudou ou exige token); caminhos restantes — CDA/CETESB (cda.sp.gov.br
+      responde; série de postos pluviométricos), download manual no BDMEP/INMET
+      para a estação de Sorocaba 83726, ou IAG-USP; arquivar o arquivo bruto
+      (CSV/JSON) com hash e registrar o regime por estação em análise do eixo físico
 
   - id: lac-12-visitação-em-serie
     eixo: social
@@ -103,5 +133,26 @@ lacunas:
     eixo: gestao
     descricao: o plano segue SNUC e Decreto 6.101/2015 por fundamento, mas os REFERENCIAIS METODOLÓGICOS oficiais para planos de manejo não estão arquivados — Roteiro Metodológico do MMA/IBAMA, Manual de Plano de Manejo da Fundação Florestal SP (recomendações oficiais externas a que o usuário se referiu)
     origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
+    status: fechada
+    fechada_em: 2026-12-09
+    fechada_com: >-
+      três referenciais arquivados com hash — Roteiro Metodológico SP 2022
+      (SMA-SP, 94 p., o mais próximo do caso: UC municipal paulista), Roteiro
+      ICMBio 2018 (federal, 212 p.) e Roteiro MMA/GIZ para Criação de UCs
+      Municipais (2ª ed., 88 p.) — todos registrados no caderno como tipo
+      "referencial"; passo seguinte: conferir o sumário do relatorio-tecnico
+      contra o Roteiro SP 2022 (análise de gestão)
+
+  - id: lac-14-apm-sao-roque-e-decreto-apa
+    eixo: juridico-territorial
+    descricao: >-
+      verificar se o território de São Roque (e em qual proporção) integra APM
+      de mananciais (Lei Estadual 9.866/1997 — lei arquivada, abrangência não) e
+      arquivar eventual ato específico de delimitação da APA (Decreto) além do
+      PM consolidado
+    origem: fechamento de lac-08 (o PM oficial consolida o perímetro; o regime APM permanece por verificar)
     status: aberta
-    como_fechar: arquivar os referenciais oficiais (MMA, Fundação Florestal SP) em fontes_externas/referenciais/ com hash, registrar no caderno como normas de procedimento e conferir o sumário do relatorio-tecnico contra os roteiros
+    como_fechar: >-
+      obter mapa/ato da APM (SEMIL/portal mananciais ou DAEE) e confrontar com
+      a poligonal municipal; arquivar o ato com hash e registrar a resposta
+      (positiva/negativa) no contexto territorial

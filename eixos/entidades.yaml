@@ -54,8 +54,8 @@ entidades:
   - id: apa-itupararanga
     tipo: area-protegida-estadual
     nome: APA da Represa de Itupararanga
-    base: APA estadual da bacia formadora da represa (Lei 10.100/1998 alterada pela 11.579/2003) — cobre o sul do município; o PNMSR fica FORA
-    evidencia: fontes_externas/legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf, p.1; eixos/contexto-territorial.yaml (ctx-pnmsr-fora-apa-itupararanga)
+    base: APA estadual da bacia formadora da represa (Lei 10.100/1998 alterada pela 11.579/2003) — compreende 8 municípios, inclusive São Roque (PM APA p.4); o PNMSR fica FORA, mas parte do município está dentro
+    evidencia: fontes_externas/legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf, p.1; fontes_externas/referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf, p.4; eixos/contexto-territorial.yaml (ctx-pnmsr-fora-apa-itupararanga)
 
   - id: rbcv-unesco
     tipo: reserva-biosfera

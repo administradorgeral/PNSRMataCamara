@@ -89,6 +89,39 @@ Arquivos grandes (>17 MB) ou derivados de análise própria do pd2:
   indexa o que existe.
 - ZIPs consolidados (258/257 MB) e banco `eprocleg` (50 MB).
 
+## Abastecimento de 09/12/2026 (tarde) — referenciais, normas ambientais e PM da APA
+
+Baixados de fontes oficiais e arquivados com hash (MANIFESTO: 77 arquivos,
+120,4 MB):
+
+| Arquivo | Conteúdo | Fonte da cópia |
+|---|---|---|
+| `referenciais/roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf` | Roteiro Metodológico para Planos de Manejo das UC do Estado de SP (94 p.) — o mais próximo do caso (UC municipal paulista) | smastr20.blob.core.windows.net (SMA-SP) |
+| `referenciais/roteiro-metodologico-icmbio-2018-planos-de-manejo-ucs-federais.pdf` | Roteiro Metodológico ICMBio (212 p.) — corrente federal | gov.br/icmbio |
+| `referenciais/roteiro-mma-giz-criacao-ucs-municipais.pdf` | Roteiro para Criação de UCs Municipais, MMA/GIZ 2ª ed. (88 p.) | imasul.ms.gov.br (espelho MMA/GIZ) |
+| `referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf` | PM OFICIAL da APA Itupararanga (103 p.) — perímetro e zoneamento oficiais; APA compreende 8 municípios incl. São Roque (p.4); 32% do consumo municipal capturado na bacia (p.7) | smastr16.blob.core.windows.net (SMA-SP/Fundação Florestal) |
+| `legislacao/lei-federal-12651-2012-codigo-florestal.pdf` | Código Florestal, texto compilado do Planalto (30 p.) | adema.se.gov.br |
+| `legislacao/lei-federal-11428-2006-mata-atlantica.pdf` | Lei da Mata Atlântica (11 p.) | licenciamento.cetesb.sp.gov.br |
+| `legislacao/mapa-ibge-area-lei-11428-mata-atlantica.pdf` | Mapa oficial da área de aplicação da Lei 11.428 (1 p.) | geoftp.ibge.gov.br |
+| `legislacao/resolucao-conama-303-2002.pdf` | CONAMA 303 — definições/limites de APP (3 p.) | conama.mma.gov.br |
+| `legislacao/resolucao-conama-428-2010.pdf` | CONAMA 428 — autorização do órgão da UC no licenciamento (9 p.) | siam.mg.gov.br |
+| `legislacao/lei-estadual-9866-1997-apm-mananciais.pdf` | Lei das APM (10 p.) | licenciamento.cetesb.sp.gov.br |
+| `legislacao/deliberacao-consema-apa-itupararanga.pdf` | Deliberação CONSEMA 16/2010 — aprova o PM da APA (18 p.) | smastr16.blob.core.windows.net (SMA-SP) |
+
+Todas registradas no caderno (`eixos/normas.yaml`), tipos novos `referencial`
+e `deliberacao` acrescentados ao vocabulário fechado do validador. Efeitos
+diretos: **lac-13 fechada** (referenciais), **lac-08 fechada** (PM oficial +
+CONSEMA + Lei 9.866), **lac-06 reduzida** (resta ADPF 747 — portal STF bloqueia
+fetch automatizado), **lac-05 com caminho anotado** (siscam/legislacaodigital
+exigem sessão interativa). Novas relações de contexto: APA parcialmente
+sobreposta a São Roque e APA como fonte de 32% do abastecimento municipal
+(`ctx-apa-sobreposta-sao-roque`, `ctx-apa-significa-para-sao-roque`).
+
+Tentativa documentada: série climática INMET (apitempo.inmet.gov.br) — rotas
+`/estacao/mensal|diaria|dados` respondem 404/500 (API mudou/exige token);
+lac-11 segue aberta com os caminhos restantes anotados (CDA/CETESB, BDMEP
+manual, IAG-USP).
+
 ## Lacunas que este material COBRE
 
 1. **Texto integral da LC 40/2006** — a norma mais citada pelo acervo agora
@@ -109,19 +142,19 @@ Arquivos grandes (>17 MB) ou derivados de análise própria do pd2:
 
 ## Lacunas que este material ABRE (registro formal em `eixos/lacunas.yaml`)
 
-1. **APM Itupararanga** (Lei Estadual 9.866/1997) — a **APA foi fechada
-   NEGATIVA** (teste espacial: parque fora; lac-02), mas a delimitação oficial
-   da APA/APM não está arquivada (lac-08).
-2. **Validação das reconstruções** PDA/RBCV contra os mapas oficiais agora
-   arquivados (lac-04).
-3. **Código Florestal e CONAMA** — seguem ausentes (lac-06; agora com a Lei
-   da Mata Atlântica 11.428/2006 e a ADPF 747/2021).
-4. **LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019** — alterações da LC
-   39/2006 citadas no cabeçalho, não trazidas (lac-05).
+1. **ADPF 747/749 (STF, 2021)** — único item restante da lac-06 (inteiro teor
+   do mérito; portal STF bloqueia fetch; download manual).
+2. **APM e São Roque** (Lei Estadual 9.866/1997 arquivada; abrangência por
+   verificar + eventual decreto específico da APA) — lac-14.
+3. **Validação das reconstruções** PDA/RBCV — agora com o PM oficial da APA
+   como fonte (lac-04).
+4. **LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019** — textos localizados em
+   siscam/legislacaodigital (exigem sessão; baixar manualmente) (lac-05).
 5. **Texto da LC 103/2020** (o arquivado é o estudo de 2019) (lac-10).
 6. **Comparativo espacial vigente × proposto no entorno de 500 m** (lac-07).
-7. **Contexto hidrológico do parque** — bacia receptora da drenagem não
-   nomeada no acervo nem na camada municipal (lac-09).
+7. **Clima em série** — INMET API inacessível por rotas atuais; CDA/BDMEP
+   manual (lac-11).
+8. **Visitação em série** — protocolo de contagem (lac-12).
 
 ## Regras de uso (D11/D12)
 

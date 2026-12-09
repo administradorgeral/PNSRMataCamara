@@ -117,12 +117,19 @@
         "lei-federal-6902-1981",
         "decreto-federal-6101-2007",
         "plano-diretor-ambiental-2019",
+        "lei-federal-12651-2012-codigo-florestal",
+        "resolucao-conama-303-2002",
+        "resolucao-conama-428-2010",
+        "lei-estadual-9866-1997-apm-mananciais",
+        "plano-de-manejo-apa-itupararanga",
+        "deliberacao-consema-16-2010",
+        "roteiro-mma-giz-criacao-ucs-municipais",
         "plano-diretor-municipal-2005"
       ],
       "lacunas_abertas": [
         "lac-05-alteracoes-lc-39-40",
         "lac-07-comparativo-500m-vigente-proposto",
-        "lac-08-delimitacao-oficial-apa"
+        "lac-14-apm-sao-roque-e-decreto-apa"
       ]
     },
     "fisico": {
@@ -195,7 +202,10 @@
         "portaria-mma-444-2018",
         "mma-2014-fauna",
         "decreto-estadual-63853-2018",
-        "decreto-estadual-60133-2014"
+        "decreto-estadual-60133-2014",
+        "lei-federal-12651-2012-codigo-florestal",
+        "resolucao-conama-303-2002",
+        "plano-de-manejo-apa-itupararanga"
       ],
       "lacunas_abertas": [
         "lac-06-codigo-florestal-conama-mata-atlantica"
@@ -241,7 +251,9 @@
         }
       ],
       "normas": [
-        "lei-estadual-12780-2007"
+        "lei-estadual-12780-2007",
+        "roteiro-metodologico-sp-2022",
+        "roteiro-metodologico-icmbio-2018"
       ],
       "lacunas_abertas": [
         "lac-12-visitação-em-serie"
@@ -287,12 +299,18 @@
         "lei-federal-9985-2000",
         "decreto-federal-6101-2007",
         "lei-estadual-12780-2007",
-        "plano-diretor-ambiental-2019"
+        "plano-diretor-ambiental-2019",
+        "resolucao-conama-428-2010",
+        "lei-estadual-9866-1997-apm-mananciais",
+        "plano-de-manejo-apa-itupararanga",
+        "deliberacao-consema-16-2010",
+        "roteiro-metodologico-sp-2022",
+        "roteiro-metodologico-icmbio-2018",
+        "roteiro-mma-giz-criacao-ucs-municipais"
       ],
       "lacunas_abertas": [
         "lac-04-validar-reconstrucoes-pda-rbcv",
-        "lac-10-texto-lc-103-2020",
-        "lac-13-referenciais-metodologicos-oficiais"
+        "lac-10-texto-lc-103-2020"
       ]
     }
   },
@@ -349,6 +367,18 @@
           "p": 171
         }
       ],
+      "eixos": [
+        "gestao",
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "deliberacao-consema-16-2010",
+      "tipo": "deliberacao",
+      "esfera": "estadual",
+      "data": "21/07/2010",
+      "assunto": "aprova o Plano de Manejo da APA Itupararanga (273ª Reunião Ordinária do CONSEMA)",
+      "citacoes": [],
       "eixos": [
         "gestao",
         "juridico-territorial"
@@ -484,11 +514,35 @@
       ]
     },
     {
+      "id": "lei-estadual-9866-1997-apm-mananciais",
+      "tipo": "lei",
+      "esfera": "estadual",
+      "data": "28/11/1997",
+      "assunto": "diretrizes e normas para proteção e recuperação das bacias hidrográficas dos mananciais de interesse regional (regime geral das APM)",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
       "id": "lei-federal-11428-2006-mata-atlantica",
       "tipo": "lei",
       "esfera": "federal",
       "data": "14/12/2006",
       "assunto": "dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica — vale por bioma, independe de recorte municipal ou APA",
+      "citacoes": [],
+      "eixos": [
+        "ambiental",
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-federal-12651-2012-codigo-florestal",
+      "tipo": "lei",
+      "esfera": "federal",
+      "data": "25/05/2012",
+      "assunto": "Código Florestal — APP, Reserva Legal e regime de proteção da vegetação nativa (texto compilado do Planalto até 2024)",
       "citacoes": [],
       "eixos": [
         "ambiental",
@@ -690,6 +744,19 @@
       ]
     },
     {
+      "id": "plano-de-manejo-apa-itupararanga",
+      "tipo": "plano",
+      "esfera": "estadual",
+      "data": "21/07/2010",
+      "assunto": "Plano de Manejo oficial da APA Itupararanga — perímetro, zoneamento e diretrizes; a APA compreende 8 municípios, inclusive São Roque",
+      "citacoes": [],
+      "eixos": [
+        "gestao",
+        "ambiental",
+        "juridico-territorial"
+      ]
+    },
+    {
       "id": "plano-diretor-ambiental-2019",
       "tipo": "plano",
       "esfera": "municipal",
@@ -757,6 +824,66 @@
       "assunto": "PROPOSTA (rejeitada): alterava a Lei Complementar nº 40/2006 (uso, ocupação e parcelamento do solo) — REJEITADA pela Câmara em 08/12/2026",
       "citacoes": [],
       "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "resolucao-conama-303-2002",
+      "tipo": "resolucao",
+      "esfera": "federal",
+      "data": "20/03/2002",
+      "assunto": "parâmetros, definições e limites das Áreas de Preservação Permanente (APP) de reservatórios artificiais e regime de uso do entorno",
+      "citacoes": [],
+      "eixos": [
+        "ambiental",
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "resolucao-conama-428-2010",
+      "tipo": "resolucao",
+      "esfera": "federal",
+      "data": "17/12/2010",
+      "assunto": "licenciamento ambiental — autorização do órgão da Unidade de Conservação afetada e sua zona de amortecimento",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "roteiro-metodologico-icmbio-2018",
+      "tipo": "referencial",
+      "esfera": "federal",
+      "data": "2018",
+      "assunto": "roteiro metodológico federal (gestão adaptativa, estruturação mínima e participação efetiva) para planos de manejo federais",
+      "citacoes": [],
+      "eixos": [
+        "gestao",
+        "social"
+      ]
+    },
+    {
+      "id": "roteiro-metodologico-sp-2022",
+      "tipo": "referencial",
+      "esfera": "estadual",
+      "data": "2022",
+      "assunto": "roteiro metodológico oficial estadual para planos de manejo — uniformiza conceitos e estrutura dos planos das UC paulistas",
+      "citacoes": [],
+      "eixos": [
+        "gestao",
+        "social"
+      ]
+    },
+    {
+      "id": "roteiro-mma-giz-criacao-ucs-municipais",
+      "tipo": "referencial",
+      "esfera": "federal",
+      "data": "s/d (2ª edição)",
+      "assunto": "roteiro para criação e governança de UCs municipais (SNUC na escala municipal, conselho, financiamento)",
+      "citacoes": [],
+      "eixos": [
+        "gestao",
         "juridico-territorial"
       ]
     },
@@ -879,6 +1006,22 @@
   },
   "contexto": [
     {
+      "id": "ctx-apa-significa-para-sao-roque",
+      "sujeito": "apa-itupararanga",
+      "predicado": "significa-para",
+      "objeto": "sao-roque-municipio",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-apa-sobreposta-sao-roque",
+      "sujeito": "apa-itupararanga",
+      "predicado": "sobreposto-a",
+      "objeto": "sao-roque-municipio",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
       "id": "ctx-estrutura-verde-envolve-pnmsr",
       "sujeito": "estrutura-verde-municipal-proposta",
       "predicado": "exerce-papel-de",
@@ -965,17 +1108,18 @@
       "lac-05-alteracoes-lc-39-40",
       "lac-06-codigo-florestal-conama-mata-atlantica",
       "lac-07-comparativo-500m-vigente-proposto",
-      "lac-08-delimitacao-oficial-apa",
       "lac-10-texto-lc-103-2020",
       "lac-11-clima-em-serie",
       "lac-12-visitação-em-serie",
-      "lac-13-referenciais-metodologicos-oficiais"
+      "lac-14-apm-sao-roque-e-decreto-apa"
     ],
     "fechadas": [
       "lac-01-ata-votacao-pls-2026",
       "lac-02-apa-itupararanga",
       "lac-03-anexo-8311-oficial-pda",
-      "lac-09-contexto-hidrologico-parque"
+      "lac-08-delimitacao-oficial-apa",
+      "lac-09-contexto-hidrologico-parque",
+      "lac-13-referenciais-metodologicos-oficiais"
     ]
   },
   "pendentes": [],

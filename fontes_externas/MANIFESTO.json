@@ -283,6 +283,14 @@
    "nota": "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
   },
   {
+   "arquivo": "legislacao/deliberacao-consema-apa-itupararanga.pdf",
+   "bytes": 175473,
+   "sha256_12": "d8a70f17b67c",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 18,
+   "abertura": "GOVERNO DO ESTADO DE SÃO PAULO Secretaria de Estado do Meio Ambiente Conselho Estadual do Meio Ambiente – CONSEMA 1 Av. Prof. Frederico Hermann Jr., 345 – Prédio 6, 1ºAndar CEP 05459-010 São Paulo – S"
+  },
+  {
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-01.pdf",
    "bytes": 341283,
    "sha256_12": "74ebb7b790f1",
@@ -467,6 +475,38 @@
    "abertura": "A Ficha informativa LEI Nº 11.579, DE 02 DE DEZEMBRO DE 2003 (PL 381/2001 - Hamilton Pereira) Altera a Lei n. 10.100, de 1.º de dezembro de 1998. O GOVERNADOR DO ESTADO DE SÃO PAULO: Faço saber que a "
   },
   {
+   "arquivo": "legislacao/lei-estadual-9866-1997-apm-mananciais.pdf",
+   "bytes": 62217,
+   "sha256_12": "d1f74a459fbe",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 10,
+   "abertura": "LEI ESTADUAL Nº 9.866, DE 28 DE NOVEMBRO DE 1997 Dispõe sobre diretrizes e normas para a proteção e recuperação das bacias hidrográficas dos mananciais de interesse regional do Estado de São Paulo e d"
+  },
+  {
+   "arquivo": "legislacao/lei-federal-11428-2006-mata-atlantica.pdf",
+   "bytes": 43180,
+   "sha256_12": "add32fd66ae0",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 11,
+   "abertura": "LEI No- 11.428, DE 22 DE DEZEMBRO DE 2006 Dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências. O P R E S I D E N T E D A R E P Ú B L I C A Faço s"
+  },
+  {
+   "arquivo": "legislacao/lei-federal-12651-2012-codigo-florestal.pdf",
+   "bytes": 837463,
+   "sha256_12": "b70392920b27",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 30,
+   "abertura": "21/03/2024, 11:37 L12651compilado https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/L12651compilado.htm 1/30 Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI Nº 12."
+  },
+  {
+   "arquivo": "legislacao/mapa-ibge-area-lei-11428-mata-atlantica.pdf",
+   "bytes": 4215856,
+   "sha256_12": "b298e7647edc",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 1,
+   "abertura": "F F M D D F C C C E C P C E C F C A r F F F S P C F SO C F D S C F E r NM F r C F P C F F F F F E F P C M C F F E F E F A C OM F F A A F EM E A P S TN P F C C F F D r P F C S P SN S OM C F C F F E SM "
+  },
+  {
    "arquivo": "legislacao/pl-complementar-03-2026-altera-lc-39-rejeitado.pdf",
    "bytes": 373063,
    "sha256_12": "3781cf46f663",
@@ -497,6 +537,22 @@
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "CÂMARA MUNICIPAL DE RUA SÃO PAULO - DE 251/252 AO FIM, 355 - 18135-125 Relatório de Votação SÃO ROQUE 50.804.079/0001-81 - (11) 4784-8444 Voto Data/Hora Parlamentar Partido SESSÃO ORDINÁRIA - Nº 42 do"
+  },
+  {
+   "arquivo": "legislacao/resolucao-conama-303-2002.pdf",
+   "bytes": 111492,
+   "sha256_12": "4862f3c6538b",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 3,
+   "abertura": "RESOLUÇÃO CONAMA nº 303, de 20 de março de 2002 Dispõe sobre parâmetros, definições e limites de Áreas de Preservação Permanente. O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências q"
+  },
+  {
+   "arquivo": "legislacao/resolucao-conama-428-2010.pdf",
+   "bytes": 62708,
+   "sha256_12": "a181b8616088",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 9,
+   "abertura": "Resolução CONAMA nº 428, de 17 de Dezembro de 2010. Dispõe, no âmbito do licenciamento ambiental, sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que tra"
   },
   {
    "arquivo": "legislacao/tabela-historica-indices-lc-40-2006-ate-2020.pdf",
@@ -537,6 +593,38 @@
    "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
    "paginas": 144,
    "abertura": "Plano Diretor Ambiental e Sistema WebGis de Gestão Ambiental do Município de São Roque, SP. RELATÓRIO FINAL No SINFEHIDRO: 2013 – SMT_COB-64 CONTRATO FEHIDRO NO: 255/2014 São Roque, junho de 2019."
+  },
+  {
+   "arquivo": "referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf",
+   "bytes": 2970092,
+   "sha256_12": "ac928662f5e6",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 103,
+   "abertura": "Plano de Manejo da APA Itupararanga 1 1. INTRODUÇÃO 1.1. Unidades de Conservação e Importância para a Conservação da Biodiversidade As Unidades de Conservação (UCs) são áreas geográficas destinadas à "
+  },
+  {
+   "arquivo": "referenciais/roteiro-metodologico-icmbio-2018-planos-de-manejo-ucs-federais.pdf",
+   "bytes": 12599989,
+   "sha256_12": "b2db1949aec9",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 212,
+   "abertura": "PARA ELABORAÇÃO E REVISÃO DE PLANOS DE MANEJO DAS UNIDADES DE CONSERVAÇÃO FEDERAIS ROTEIRO METODOLÓGICO Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio"
+  },
+  {
+   "arquivo": "referenciais/roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf",
+   "bytes": 10703027,
+   "sha256_12": "dc340536ed47",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 94,
+   "abertura": "ROTEIRO METODOLÓGICO PARA PLANOS DE MANEJO DAS UNIDADES DE CONSERVAÇÃO DO ESTADO DE SÃO PAULO"
+  },
+  {
+   "arquivo": "referenciais/roteiro-mma-giz-criacao-ucs-municipais.pdf",
+   "bytes": 6969306,
+   "sha256_12": "619d617cfb85",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 88,
+   "abertura": "MINISTÉRIO DO MEIO AMBIENTE SECRETARIA DE BIODIVERSIDADE DEPARTAMENTO DE ÁREAS PROTEGIDAS 2ª edição Roteiro para Criação de Unidades de Conservação Municipais"
   }
  ]
 }
