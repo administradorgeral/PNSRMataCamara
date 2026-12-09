@@ -11,6 +11,7 @@
     "Repo: https://github.com/administradorgeral/PNSRMataCamara",
     "documentos_iniciais/ fica só no local (dados pessoais; ver .gitignore)",
     "Para atualizar o portal: 05_gis.py (e 09_qa.py se o acervo/eixos mudaram) → commit → push (workflow publica)",
+    "Deploy Pages: se deploy-pages falhar com 'Found 0 artifacts'/'Multiple artifacts', apagar os artefatos github-pages do run via API e re-dispatch por workflow_dispatch — NUNCA rerun-failed-jobs (duplica artefato); workflow já tem sleep 20 de propagação",
     "Pergunte ao mapa: NUNCA editar publico/dados/qa/pack.json à mão — derivado de 09_qa.py; ao alterar app.js/qa.js/estilo.css, subir o ?v= no index.html (cache do celular)",
     "Nomes de camada: curadoria em NOMES_CURADOS (05_gis.py) com fallback heurístico; quirk do catálogo: anexo-iii tem codigo_anexo='relatorio-tecnico'",
     "Quirk do relatorio-tecnico: [[p.N]] aparece no índice E no corpo — extrair conteúdo pela ÚLTIMA ocorrência do marcador",
