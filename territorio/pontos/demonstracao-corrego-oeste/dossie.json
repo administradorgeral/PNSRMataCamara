@@ -1,0 +1,280 @@
+{
+ "ponto": {
+  "lat": -23.5315,
+  "lon": -47.11,
+  "utm_23s": {
+   "E": 284586,
+   "N": 7396057
+  },
+  "datum": "SIRGAS2000 (aprox. WGS84 p/ leitura em campo)",
+  "rotulo": "demonstracao-corrego-oeste"
+ },
+ "gerado_em": "2026-12-09",
+ "janela_m": 500.0,
+ "camadas": [
+  {
+   "nome": "Planialtimétrico + drenagem",
+   "id": "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    2500,
+    2520
+   ],
+   "cor_centro_rgb": [
+    255,
+    255,
+    255
+   ],
+   "escala_m_px": 0.63,
+   "csv": [],
+   "origem_md": "fontes/markdown/anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem.md"
+  },
+  {
+   "nome": "APP",
+   "id": "anexo-3-3-5-2area-de-preservacao-permanente",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    2500,
+    2446
+   ],
+   "cor_centro_rgb": [
+    163,
+    255,
+    114
+   ],
+   "escala_m_px": 0.63,
+   "csv": [],
+   "origem_md": "fontes/markdown/anexo-3-3-5-2area-de-preservacao-permanente.md"
+  },
+  {
+   "nome": "Altimétrico",
+   "id": "anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    2462,
+    2454
+   ],
+   "cor_centro_rgb": [
+    250,
+    250,
+    100
+   ],
+   "escala_m_px": 0.63,
+   "csv": [],
+   "origem_md": "fontes/markdown/anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque.md"
+  },
+  {
+   "nome": "Declividade",
+   "id": "anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    2463,
+    2286
+   ],
+   "cor_centro_rgb": [
+    206,
+    237,
+    0
+   ],
+   "escala_m_px": 0.63,
+   "csv": [],
+   "origem_md": "fontes/markdown/anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque.md"
+  },
+  {
+   "nome": "Pedológico",
+   "id": "anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    2474,
+    2355
+   ],
+   "cor_centro_rgb": [
+    255,
+    166,
+    127
+   ],
+   "escala_m_px": 0.63,
+   "csv": [],
+   "origem_md": "fontes/markdown/anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque.md"
+  },
+  {
+   "nome": "Parcelas fitossociológicas",
+   "id": "anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas",
+   "dentro_do_quadro": true,
+   "metodo": "geopdf-gpts",
+   "confianca": "baixa",
+   "csv": [
+    "fontes/tabelas/anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas__p1__t1.csv"
+   ],
+   "origem_md": "fontes/markdown/anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas.md"
+  },
+  {
+   "nome": "Uso do solo · interior",
+   "id": "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    1639,
+    1136
+   ],
+   "cor_centro_rgb": [
+    0,
+    96,
+    0
+   ],
+   "escala_m_px": 1.02,
+   "csv": [
+    "fontes/tabelas/anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr__p1__t2.csv"
+   ],
+   "origem_md": "fontes/markdown/anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr.md"
+  },
+  {
+   "nome": "Uso do solo · APP",
+   "id": "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    1639,
+    1136
+   ],
+   "cor_centro_rgb": [
+    38,
+    114,
+    0
+   ],
+   "escala_m_px": 1.02,
+   "csv": [
+    "fontes/tabelas/anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr__p1__t2.csv",
+    "fontes/tabelas/anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr__p1__t3.csv"
+   ],
+   "origem_md": "fontes/markdown/anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr.md"
+  },
+  {
+   "nome": "Uso do solo · entorno 500 m",
+   "id": "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    1715,
+    1147
+   ],
+   "cor_centro_rgb": [
+    255,
+    255,
+    255
+   ],
+   "escala_m_px": 1.28,
+   "csv": [
+    "fontes/tabelas/anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021__p1__t1.csv"
+   ],
+   "origem_md": "fontes/markdown/anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021.md"
+  },
+  {
+   "nome": "Propriedades vizinhas",
+   "id": "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr",
+   "dentro_do_quadro": true,
+   "metodo": "grade-utm-impressa",
+   "confianca": "alta",
+   "pixel": [
+    1731,
+    1193
+   ],
+   "cor_centro_rgb": [
+    255,
+    255,
+    255
+   ],
+   "escala_m_px": 1.02,
+   "csv": [
+    "fontes/tabelas/anexo-6-5-1-propriedades-vizinhas-ao-pnmsr__p1__t1.csv"
+   ],
+   "origem_md": "fontes/markdown/anexo-6-5-1-propriedades-vizinhas-ao-pnmsr.md"
+  }
+ ],
+ "sem_georef": [
+  {
+   "titulo": "Zoneamento do parque",
+   "motivo": "GPTS embutido inconsistente (abrangência de centenas de km; provável erro de exportação no software de origem)"
+  },
+  {
+   "titulo": "Zoneamento do parque (B)",
+   "motivo": "GPTS embutido inconsistente (abrangência de centenas de km; provável erro de exportação no software de origem)"
+  },
+  {
+   "titulo": "Pranchas · zona de amortecimento",
+   "motivo": "mapas escaneados da zona de amortecimento; PDF sem extensão geoespacial"
+  }
+ ],
+ "eixos": {
+  "juridico-territorial": [
+   "anexo-3-3-5-2area-de-preservacao-permanente",
+   "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+   "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+   "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+   "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr",
+   "anexo-6-5-2-diagnostico-de-vizinhanca-plano-manejo-do-pnmsr",
+   "anexo-i",
+   "relatorio-tecnico"
+  ],
+  "fisico": [
+   "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem",
+   "anexo-3-3-5-2area-de-preservacao-permanente",
+   "anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque",
+   "anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque",
+   "anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque",
+   "anexo-3-3-7-3-1-analises-quimicas-dos-pontos-de-coleta",
+   "anexo-3-3-7-3-2-analises-fisicas-dos-pontos-de-coleta",
+   "anexo-3-3-7-3-3-analises-morfologicas-dos-pontos-de-coleta-e-observacoes",
+   "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+   "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+   "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+   "anexo-iii",
+   "relatorio-tecnico",
+   "zoneamento-do-pnmsr",
+   "zoneamento-do-pnmsr-b"
+  ],
+  "ambiental": [
+   "anexo-3-3-5-2area-de-preservacao-permanente",
+   "anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas",
+   "anexo-4-1-4-3-1-especies-identificadas-no-levatamento-fitossociologico-do-pnmsr",
+   "anexo-4-2-2-3-1-1-lista-das-especies-de-aves-registradas-durante-as-quatro-campanhas",
+   "anexo-4-2-2-3-1-2-frequencia-de-ocorrencia-das-especies-de-aves-registradas-nas-trilhas",
+   "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+   "anexo-iv",
+   "relatorio-tecnico"
+  ],
+  "social": [
+   "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+   "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr",
+   "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr",
+   "anexo-6-5-2-diagnostico-de-vizinhanca-plano-manejo-do-pnmsr",
+   "anexo-6-5-3-questionario-com-as-instituicoes-e-atores-sociais",
+   "anexo-ii",
+   "anexo-v",
+   "anexo-vi",
+   "relatorio-tecnico"
+  ],
+  "gestao": [
+   "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+   "anexo-i",
+   "anexo-iii",
+   "anexo-iv",
+   "relatorio-tecnico",
+   "zoneamento-do-pnmsr",
+   "zoneamento-do-pnmsr-b"
+  ]
+ }
+}

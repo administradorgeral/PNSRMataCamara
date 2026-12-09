@@ -3,8 +3,8 @@
   "atualizado_em": "2026-12-09T05:10:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "Bug do painel corrigido e publicado (77b7295): guarda [hidden]{display:none !important} — o display:flex do #painel anulava o atributo hidden e o painel nunca fechava",
-  "proxima_acao": "Testar em celular real (fecho do painel por ×/scrim/gesto, divisor A/B, legendas)",
+  "tarefa_atual": "Georreferência corrigida (grade impressa, D10) + dossiê por ponto implementado e demonstrado (06_ponto.py); julgamento-demo escrito",
+  "proxima_acao": "Paleta cor→classe curada (territorio/paletas.yaml) para nomear classes no ponto; georref do zoneamento na origem (SIG); toque longo no portal mostrando coordenada",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",

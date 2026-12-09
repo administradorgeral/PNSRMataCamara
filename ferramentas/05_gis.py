@@ -14,10 +14,12 @@ Saída: publico/mapas/*.webp e publico/dados/camadas.json
 import json
 import re
 from datetime import date
+from itertools import combinations
 from pathlib import Path
 
 import pymupdf
 from PIL import Image
+from pyproj import Transformer
 
 RAIZ = Path(__file__).resolve().parent.parent
 PROC = RAIZ / "documentos_processados"
@@ -32,6 +34,72 @@ PREFIXO_DOC = "fontes/"
 
 MAX_LADO = 2048
 GPTS_RE = re.compile(rb"/GPTS\s*\[([^\]]+)\]")
+
+# UTM 23S SIRGAS2000 (datum impresso nas cartas) -> geográfico
+T23S = Transformer.from_crs("EPSG:31983", "EPSG:4326", always_xy=True)
+TOL_GRADE_M = 30.0  # consenso do ajuste da grade impressa
+
+
+def linha_consenso(pontos, tol=TOL_GRADE_M):
+    """Reta v = a*x + b pelo par de maior consenso (separa rótulos do quadro
+    dos rótulos de mapas-insert), depois mínimos quadrados nos inliers."""
+    melhor = None
+    for (x1, v1), (x2, v2) in combinations(pontos, 2):
+        if abs(x2 - x1) < 1e-6:
+            continue
+        a = (v2 - v1) / (x2 - x1)
+        b = v1 - a * x1
+        inliers = [(x, v) for x, v in pontos if abs(a * x + b - v) <= tol]
+        if melhor is None or len(inliers) > len(melhor[2]):
+            melhor = (a, b, inliers)
+    a, b, inliers = melhor
+    n = len(inliers)
+    sx = sum(p[0] for p in inliers); sv = sum(p[1] for p in inliers)
+    sxx = sum(p[0] ** 2 for p in inliers); sxv = sum(p[0] * p[1] for p in inliers)
+    den = n * sxx - sx * sx
+    a = (n * sxv - sx * sv) / den
+    b = (sv - a * sx) / n
+    res = max(abs(a * x + b - v) for x, v in inliers)
+    return a, b, inliers, res
+
+
+def georef_grade(pdf: Path):
+    """Georreferência pelos RÓTULOS da grade UTM impressa na própria carta
+    (texto da página 1 com posição). Muito mais confiável que o GPTS, que
+    nestas exportações é carimbo do gabarito e não o extent real.
+    Retorna {latlon, ajuste, px_para_utm} ou None."""
+    doc = pymupdf.open(pdf)
+    page = doc[0]
+    escala = 200 / 72.0
+    larg_px = page.rect.width * escala
+    alt_px = page.rect.height * escala
+    words = page.get_text("words")
+    doc.close()
+    cand_e, cand_n = [], []
+    for x0, y0, x1, y1, w, *_ in words:
+        xc, yc = (x0 + x1) / 2 * escala, (y0 + y1) / 2 * escala
+        if re.fullmatch(r"28[3-6]\d{3}", w):
+            cand_e.append((xc, int(w)))
+        elif re.fullmatch(r"739[3-8]\d{3}", w):
+            cand_n.append((yc, int(w)))
+    if len(cand_e) < 2 or len(cand_n) < 2:
+        return None
+    ae, be, in_e, res_e = linha_consenso(cand_e)
+    an, bn, in_n, res_n = linha_consenso(cand_n)
+    cantos = [(be, bn), (ae * larg_px + be, bn), (be, an * alt_px + bn),
+              (ae * larg_px + be, an * alt_px + bn)]
+    lats, lons = [], []
+    for e, n in cantos:
+        lon, lat = T23S.transform(e, n)
+        lats.append(lat); lons.append(lon)
+    return {
+        "latlon": {"sul": round(min(lats), 6), "norte": round(max(lats), 6),
+                   "oeste": round(min(lons), 6), "leste": round(max(lons), 6)},
+        "ajuste": {"rotulos_E": f"{len(in_e)}/{len(cand_e)}", "rotulos_N": f"{len(in_n)}/{len(cand_n)}",
+                   "residuo_E_m": round(res_e, 2), "residuo_N_m": round(res_n, 2)},
+        "px_para_utm": {"aE": ae, "bE": be, "aN": an, "bN": bn,
+                        "dpi": 200, "pag_px": [round(larg_px), round(alt_px)]},
+    }
 
 # nomes curatos de exibição (curtos e específicos); fallback heurístico abaixo
 NOMES_CURADOS = {
@@ -167,10 +235,18 @@ def main():
         entrada["origem_md"] = PREFIXO_DOC + entrada["origem_md"]
         entrada["csv"] = [PREFIXO_DOC + s for s in csvs]
         if isinstance(gpts, dict):
-            entrada["georef"] = {
-                "metodo": "geopdf-gpts",
-                "latlon": {k: round(gpts[k], 6) for k in ("sul", "norte", "oeste", "leste")},
-            }
+            grade = georef_grade(pdf)
+            if grade:
+                entrada["georef"] = {"metodo": "grade-utm-impressa", **grade,
+                                     "gpts_bruto": {k: round(gpts[k], 6) for k in ("sul", "norte", "oeste", "leste")},
+                                     "confianca": "alta"}
+            else:
+                entrada["georef"] = {
+                    "metodo": "geopdf-gpts",
+                    "latlon": {k: round(gpts[k], 6) for k in ("sul", "norte", "oeste", "leste")},
+                    "confianca": "baixa",
+                    "nota": "sem grade impressa legível; GPTS destas exportações é carimbo do gabarito",
+                }
             png = PROC / pngs[0]
             entrada["bytes_webp"] = webp_de(png, D_MAPAS / f"{slug}.webp")
             camadas.append(entrada)

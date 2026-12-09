@@ -47,13 +47,37 @@
     "desenho_tecnico": "Anderson A. C. Sartori"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.544205,
+     "norte": -23.516846,
+     "oeste": -47.12574,
+     "leste": -47.084148
+    },
+    "ajuste": {
+     "rotulos_E": "8/10",
+     "rotulos_N": "4/4",
+     "residuo_E_m": 0.3,
+     "residuo_N_m": 0.4
+    },
+    "px_para_utm": {
+     "aE": 0.6348935076678905,
+     "bE": 282998.9729077887,
+     "aN": -0.6348452623368603,
+     "bN": 7397657.264060175,
+     "dpi": 200,
+     "pag_px": [
+      6623,
+      4677
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.54213,
      "norte": -23.51881,
      "oeste": -47.12357,
      "leste": -47.09574
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 126298
   },
@@ -101,13 +125,37 @@
     "desenho_tecnico": "Anderson A. C. Sartori"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.544629,
+     "norte": -23.51727,
+     "oeste": -47.125742,
+     "leste": -47.084156
+    },
+    "ajuste": {
+     "rotulos_E": "8/10",
+     "rotulos_N": "5/5",
+     "residuo_E_m": 0.43,
+     "residuo_N_m": 0.37
+    },
+    "px_para_utm": {
+     "aE": 0.6348025405266394,
+     "bE": 282999.4382719758,
+     "aN": -0.634850656982779,
+     "bN": 7397610.309636687,
+     "dpi": 200,
+     "pag_px": [
+      6623,
+      4677
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.54254,
      "norte": -23.51922,
      "oeste": -47.12357,
      "leste": -47.09574
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 115358
   },
@@ -150,13 +198,37 @@
     "desenho_tecnico": "Anderson A. C. Sartori"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.54459,
+     "norte": -23.517232,
+     "oeste": -47.125509,
+     "leste": -47.083917
+    },
+    "ajuste": {
+     "rotulos_E": "8/10",
+     "rotulos_N": "5/5",
+     "residuo_E_m": 0.3,
+     "residuo_N_m": 0.53
+    },
+    "px_para_utm": {
+     "aE": 0.6348935462291257,
+     "bE": 283023.2421721646,
+     "aN": -0.634814074804529,
+     "bN": 7397614.851218529,
+     "dpi": 200,
+     "pag_px": [
+      6623,
+      4677
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.5425,
      "norte": -23.51918,
      "oeste": -47.12334,
      "leste": -47.09551
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 89742
   },
@@ -199,13 +271,37 @@
     "desenho_tecnico": "Anderson A. C. Sartori"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.545549,
+     "norte": -23.51819,
+     "oeste": -47.12553,
+     "leste": -47.083938
+    },
+    "ajuste": {
+     "rotulos_E": "8/10",
+     "rotulos_N": "5/5",
+     "residuo_E_m": 0.3,
+     "residuo_N_m": 0.37
+    },
+    "px_para_utm": {
+     "aE": 0.6348935616597515,
+     "bE": 283022.60725050885,
+     "aN": -0.6348506043492474,
+     "bN": 7397508.729851859,
+     "dpi": 200,
+     "pag_px": [
+      6623,
+      4677
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.54346,
      "norte": -23.52014,
      "oeste": -47.12336,
      "leste": -47.09553
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 113680
   },
@@ -257,13 +353,37 @@
     "desenho_tecnico": "Anderson A. C. Sartori"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.545155,
+     "norte": -23.517796,
+     "oeste": -47.125589,
+     "leste": -47.083997
+    },
+    "ajuste": {
+     "rotulos_E": "8/10",
+     "rotulos_N": "5/5",
+     "residuo_E_m": 0.3,
+     "residuo_N_m": 0.4
+    },
+    "px_para_utm": {
+     "aE": 0.6348935616598381,
+     "bE": 283015.9410317258,
+     "aN": -0.6348506406234031,
+     "bN": 7397552.2821920095,
+     "dpi": 200,
+     "pag_px": [
+      6623,
+      4677
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.54304,
      "norte": -23.51971,
      "oeste": -47.12347,
      "leste": -47.09564
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 99372
   },
@@ -312,7 +432,9 @@
      "norte": -23.5181,
      "oeste": -47.12246,
      "leste": -47.09521
-    }
+    },
+    "confianca": "baixa",
+    "nota": "sem grade impressa legível; GPTS destas exportações é carimbo do gabarito"
    },
    "bytes_webp": 170526
   },
@@ -380,13 +502,37 @@
     "fuso": "23S"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.542761,
+     "norte": -23.520856,
+     "oeste": -47.126487,
+     "leste": -47.093251
+    },
+    "ajuste": {
+     "rotulos_E": "6/6",
+     "rotulos_N": "7/8",
+     "residuo_E_m": 0.09,
+     "residuo_N_m": 0.11
+    },
+    "px_para_utm": {
+     "aE": 1.0162594977978978,
+     "bE": 282920.4854606887,
+     "aN": -1.0161100995256027,
+     "bN": 7397211.807747486,
+     "dpi": 200,
+     "pag_px": [
+      3306,
+      2340
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.53841,
      "norte": -23.5216,
      "oeste": -47.12563,
      "leste": -47.09404
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 109892
   },
@@ -451,13 +597,37 @@
     "fuso": "23S"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.542761,
+     "norte": -23.520856,
+     "oeste": -47.126487,
+     "leste": -47.093251
+    },
+    "ajuste": {
+     "rotulos_E": "6/6",
+     "rotulos_N": "7/8",
+     "residuo_E_m": 0.09,
+     "residuo_N_m": 0.11
+    },
+    "px_para_utm": {
+     "aE": 1.0162594977978978,
+     "bE": 282920.4854606887,
+     "aN": -1.0161100995256027,
+     "bN": 7397211.807747486,
+     "dpi": 200,
+     "pag_px": [
+      3306,
+      2340
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.53841,
      "norte": -23.5216,
      "oeste": -47.12563,
      "leste": -47.09404
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 125556
   },
@@ -523,13 +693,37 @@
     "fuso": "23S"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.545592,
+     "norte": -23.517904,
+     "oeste": -47.131788,
+     "leste": -47.089779
+    },
+    "ajuste": {
+     "rotulos_E": "6/6",
+     "rotulos_N": "9/10",
+     "residuo_E_m": 0.17,
+     "residuo_N_m": 0.16
+    },
+    "px_para_utm": {
+     "aE": 1.284500558286485,
+     "bE": 282383.6452990951,
+     "aN": -1.2843540816293786,
+     "bN": 7397530.951610727,
+     "dpi": 200,
+     "pag_px": [
+      3306,
+      2340
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.54009,
      "norte": -23.51884,
      "oeste": -47.13071,
      "leste": -47.09078
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 214848
   },
@@ -605,13 +799,37 @@
     "fuso": "23S"
    },
    "georef": {
-    "metodo": "geopdf-gpts",
+    "metodo": "grade-utm-impressa",
     "latlon": {
+     "sul": -23.542224,
+     "norte": -23.520319,
+     "oeste": -47.127391,
+     "leste": -47.094159
+    },
+    "ajuste": {
+     "rotulos_E": "5/5",
+     "rotulos_N": "7/8",
+     "residuo_E_m": 0.11,
+     "residuo_N_m": 0.11
+    },
+    "px_para_utm": {
+     "aE": 1.016143463621795,
+     "bE": 282827.2747362667,
+     "aN": -1.016110081545502,
+     "bN": 7397269.955198527,
+     "dpi": 200,
+     "pag_px": [
+      3306,
+      2340
+     ]
+    },
+    "gpts_bruto": {
      "sul": -23.53788,
      "norte": -23.52106,
      "oeste": -47.12654,
      "leste": -47.09495
-    }
+    },
+    "confianca": "alta"
    },
    "bytes_webp": 150592
   }

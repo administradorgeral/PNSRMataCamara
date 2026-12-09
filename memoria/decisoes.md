@@ -52,3 +52,14 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   (fontes citadas copiadas para publico/fontes) para funcionar no GitHub
   Pages e em qualquer espelho; Leaflet vendido (sem CDN); WebP ≤2048px para
   leveza em celular. Estudo: docs/portal-gis.md.
+- **D10 [2026-12-09] Georreferência pelos rótulos da grade UTM impressa; GPTS
+  rebaixado a registro.** Motivo: a checagem cruzada mostrou que o /GPTS destas
+  exportações é carimbo do gabarito da página (cartas diferentes, GPTS idêntico;
+  quadro impresso diverge dos cantos declarados) — o portal sobrepunha com
+  distorção de até ~40% N–S. A grade impressa (leste/norte exatos no texto da
+  página, ajuste por consenso, resíduo ≤ 0,5 m, pyproj UTM 23S SIRGAS2000) é
+  evidência primária da própria carta. Zoneamentos e mapa de parcelas não têm
+  grade legível: sem georref confiável, com `confianca` explícita. Corolário:
+  consulta espacial exata possível (`06_ponto.py`, dossiê por ponto; estudo em
+  docs/consulta-ponto.md). Corrige na prática a D9 (GPTS só quando não houver
+  grade e sempre com confianca: baixa).
