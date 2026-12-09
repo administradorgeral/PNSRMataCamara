@@ -1,16 +1,17 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T06:37:00-03:00",
+  "atualizado_em": "2026-12-09T06:52:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "D13 (conhecimento multidimensional): contexto territorial + registro de lacunas + checador de citações; caderno +10 normas do pd2; PNMSR FORA da APA Itupararanga (pendente nº 1 fechada negativa); análise social do PDM 2026; julgamento jurídico refocado no vigente; portal sem a camada rejeitada e com a APA",
-  "proxima_acao": "lac-04 validar reconstruções PDA/RBCV contra mapas oficiais arquivados; lac-07 comparativo vigente×proposto no anel 500 m; lac-05/06 trazer LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019, Código Florestal, CONAMA, Lei 11.428/2006, ADPF 747; portal: paletas.yaml e georref do zoneamento na origem",
+  "tarefa_atual": "D14 (modelo relacional de arquivos): eixos/entidades.yaml (11 entidades, chave primária, tipo fechado), contexto-territorial.yaml v2 com FKs validadas + predicado significa-para (reciprocidade parque↔cidade); lac-09 FECHADA (Córrego Boa Vista → Aracaí, [[p.37]]-[[p.38]] — o parque é montante do sistema produtor); lacunas novas clima-em-série, visitação-em-série, referenciais-oficiais (lac-11/12/13); docs/gama-conhecimento.md (gama completa classe a classe)",
+  "proxima_acao": "lac-04 validar reconstruções PDA/RBCV contra mapas oficiais; lac-07 comparativo vigente×proposto no anel 500 m; lac-05/06 trazer textos (LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019, Código Florestal, CONAMA, Lei 11.428/2006, ADPF 747); lac-13 arquivar referenciais metodológicos (MMA/ICMBio, Fundação Florestal SP); portal: paletas.yaml e georref do zoneamento na origem",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",
     "Repo: https://github.com/administradorgeral/PNSRMataCamara",
     "documentos_iniciais/ fica só no local (dados pessoais; ver .gitignore)",
     "Para atualizar o portal: 05_gis.py → commit → push (workflow publica)",
-    "Nomes de camada: curadoria em NOMES_CURADOS (05_gis.py) com fallback heurístico; quirk do catálogo: anexo-iii tem codigo_anexo='relatorio-tecnico'"
+    "Nomes de camada: curadoria em NOMES_CURADOS (05_gis.py) com fallback heurístico; quirk do catálogo: anexo-iii tem codigo_anexo='relatorio-tecnico'",
+    "Quirk do relatorio-tecnico: [[p.N]] aparece no índice E no corpo — extrair conteúdo pela ÚLTIMA ocorrência do marcador"
   ]
 }

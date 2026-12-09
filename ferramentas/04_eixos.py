@@ -11,8 +11,10 @@ Checagens:
   - nenhum slug vinculado duas vezes ao mesmo eixo
   - normas: id único, tipo/esfera válidos, assunto e base obrigatórios, eixo
     definido, citação com slug existente e página dentro do documento
-  - contexto: id único, predicado do vocabulário fechado, base/evidência e
-    confiança obrigatórias, eixo definido
+  - entidades: id único, tipo do vocabulário fechado, nome/base/evidência
+  - contexto: id único, predicado do vocabulário fechado, sujeito/objeto como
+    FKs de entidades.yaml (exceção: `exerce-papel-de` com objeto `papel:`),
+    base/evidência e confiança obrigatórias, eixo definido
   - lacunas: id único, eixo definido, status válido; fechada exige data e
     evidência de fechamento
 Saída: eixos/indice.json (por eixo -> docs/seções/normas/lacunas; por doc ->
@@ -31,12 +33,15 @@ RAIZ = Path(__file__).resolve().parent.parent
 EIXOS_YAML = RAIZ / "eixos" / "eixos.yaml"
 VINCULOS_YAML = RAIZ / "eixos" / "vinculos.yaml"
 NORMAS_YAML = RAIZ / "eixos" / "normas.yaml"
+ENTIDADES_YAML = RAIZ / "eixos" / "entidades.yaml"
 CONTEXTO_YAML = RAIZ / "eixos" / "contexto-territorial.yaml"
 LACUNAS_YAML = RAIZ / "eixos" / "lacunas.yaml"
 CATALOGO = RAIZ / "documentos_processados" / "catalogo.json"
 TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista", "projeto-de-lei", "decisao-judicial"}
 ESFERAS = {"federal", "estadual", "municipal"}
-PREDICADOS_CONTEXTO = {"contido-em", "fora-de", "adjacente-a", "sobreposto-a", "montante-de", "jusante-de", "integra-sistema", "exerce-papel-de"}
+PREDICADOS_CONTEXTO = {"contido-em", "fora-de", "adjacente-a", "sobreposto-a", "montante-de", "jusante-de", "integra-sistema", "exerce-papel-de", "significa-para"}
+TIPOS_ENTIDADE = {"unidade-conservacao", "area-protegida-estadual", "bacia-hidrografica", "curso-dagua", "sistema-hidrico", "territorio-municipal", "bioma", "reserva-biosfera", "macrozona", "sistema-verde-proposto"}
+PREFIJO_PAPEL = "papel:"
 CONFIANCAS = {"alta", "media", "baixa"}
 STATUS_LACUNA = {"aberta", "fechada"}
 SECOES_OBRIGATORIAS = [
@@ -171,7 +176,35 @@ def main():
                 if not (isinstance(p, int) and 1 <= p <= paginas):
                     erros.append(f"norma {nid}: página inválida em {slug}: p={p} (paginas={paginas})")
 
+    # entidades.yaml — tabela canônica de entidades territoriais (chaves primárias)
+    ids_entidades = set()
+    entidades = []
+    if not ENTIDADES_YAML.exists():
+        erros.append("eixos/entidades.yaml ausente (o contexto-territorial referencia ids desta tabela)")
+    else:
+        ent_yaml = yaml.safe_load(ENTIDADES_YAML.read_text(encoding="utf-8")) or {}
+        entidades = ent_yaml.get("entidades", []) or []
+        ids_lista = [e.get("id", "") for e in entidades]
+        if len(ids_lista) != len(set(ids_lista)):
+            erros.append("ids de entidade duplicados em entidades.yaml")
+        ids_entidades = set(ids_lista)
+        for e in entidades:
+            eid = str(e.get("id", "")).strip() or "(sem id)"
+            if not str(e.get("id", "")).strip():
+                erros.append("entidade sem id")
+                continue
+            if e.get("tipo") not in TIPOS_ENTIDADE:
+                erros.append(f"entidade {eid}: tipo inválido: {e.get('tipo')} (vocabulário fechado)")
+            if not str(e.get("nome", "")).strip():
+                erros.append(f"entidade {eid}: sem nome")
+            if not str(e.get("base", "")).strip():
+                erros.append(f"entidade {eid}: sem 'base' (justificativa obrigatória)")
+            if not str(e.get("evidencia", "")).strip():
+                erros.append(f"entidade {eid}: sem 'evidencia'")
+
     # contexto-territorial.yaml — relações de contexto (o que não está no mapa)
+    # Modelo relacional: sujeito e objeto são FKs para entidades.yaml; exceção
+    # única é `exerce-papel-de` com objeto `papel:<texto>` (papel não é entidade).
     contexto = []
     if CONTEXTO_YAML.exists():
         ctx_yaml = yaml.safe_load(CONTEXTO_YAML.read_text(encoding="utf-8")) or {}
@@ -185,6 +218,15 @@ def main():
                 erros.append(f"contexto {rid}: predicado inválido: {r.get('predicado')} (vocabulário fechado)")
             if not str(r.get("sujeito", "")).strip() or not str(r.get("objeto", "")).strip():
                 erros.append(f"contexto {rid}: sujeito e objeto obrigatórios")
+                continue
+            if r.get("sujeito") not in ids_entidades:
+                erros.append(f"contexto {rid}: sujeito não é id de entidade (entidades.yaml): {r.get('sujeito')}")
+            obj = r.get("objeto")
+            if r.get("predicado") == "exerce-papel-de":
+                if not str(obj).startswith(PREFIJO_PAPEL):
+                    erros.append(f"contexto {rid}: 'exerce-papel-de' exige objeto 'papel:<texto>', recebeu: {obj}")
+            elif obj not in ids_entidades:
+                erros.append(f"contexto {rid}: objeto não é id de entidade (entidades.yaml): {obj}")
             if not str(r.get("base", "")).strip():
                 erros.append(f"contexto {rid}: sem 'base' (justificativa obrigatória)")
             if not str(r.get("evidencia", "")).strip():
@@ -240,9 +282,14 @@ def main():
             "eixos/eixos.yaml",
             "eixos/vinculos.yaml",
             "eixos/normas.yaml",
+            "eixos/entidades.yaml",
             "eixos/contexto-territorial.yaml",
             "eixos/lacunas.yaml",
             "documentos_processados/catalogo.json",
+        ],
+        "entidades": [
+            {"id": e.get("id"), "tipo": e.get("tipo"), "nome": e.get("nome")}
+            for e in sorted(entidades, key=lambda x: x.get("id", ""))
         ],
         "eixos": {
             e["id"]: {
@@ -301,7 +348,7 @@ def main():
         n_norm = len(norm_por_eixo[e])
         n_lac = sum(1 for l in lacunas_abertas if e in eixos_da(l))
         print(f"  {e:<22} docs={n_docs:>2} secoes={n_sec:>2} normas={n_norm:>2} lacunas_abertas={n_lac}")
-    print(f"contexto territorial: {len(contexto)} relações | lacunas: {len(lacunas_abertas)} abertas, {len(lacunas) - len(lacunas_abertas)} fechadas")
+    print(f"contexto territorial: {len(contexto)} relações (FKs em {len(entidades)} entidades) | lacunas: {len(lacunas_abertas)} abertas, {len(lacunas) - len(lacunas_abertas)} fechadas")
     if pendentes:
         print("pendentes (sem vínculo):")
         for p in pendentes:

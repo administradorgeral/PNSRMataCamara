@@ -1,6 +1,10 @@
 # Eixos de conhecimento — estudo e especificação
 
-Versão: 1.0 — implementado em `eixos/` com validação em `ferramentas/04_eixos.py`.
+Versão: 1.1 — 2026-12-09: modelo relacional (D14) — `entidades.yaml` como tabela
+canônica de entidades territoriais (chaves primárias) e
+`contexto-territorial.yaml` v2 com sujeito/objeto como chaves estrangeiras
+validadas por `04_eixos.py`; predicado `significa-para` (reciprocidade
+territorial). Implementado em `eixos/` com validação em `ferramentas/04_eixos.py`.
 
 ## O problema
 
@@ -38,9 +42,10 @@ eixos/
   eixos.yaml                 FONTE — definição dos eixos (id, escopo, perguntas, sinais)
   vinculos.yaml              FONTE — documento(s) ↔ eixo(s), com justificativa e seções
   normas.yaml                FONTE — caderno de normas (citação no acervo ou fonte_externa; D11)
-  contexto-territorial.yaml  FONTE — relações de contexto além do mapa, predicados fechados (D13)
+  entidades.yaml             FONTE — tabela canônica de entidades territoriais, chave primária id, tipo fechado (D14)
+  contexto-territorial.yaml  FONTE — relações de contexto além do mapa, predicados fechados, FKs para entidades.yaml (D13/D14)
   lacunas.yaml               FONTE — registro de lacunas, com ciclo aberta→fechada evidenciado (D13)
-  indice.json                GERADO — visão mesclada: por eixo → docs/seções/normas/lacunas; contexto; pendentes
+  indice.json                GERADO — visão mesclada: por eixo → docs/seções/normas/lacunas; entidades; contexto; pendentes
   analises/                  julgamentos escritos pela IA (1 md por eixo×escopo), a partir de _MODELO.md
 ```
 

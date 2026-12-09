@@ -1,86 +1,94 @@
-# FONTE — registro de contexto territorial (o que NÃO está no mapa do parque
-# mas qualifica o território). Validado por ferramentas/04_eixos.py.
-# Motivação (turno de 09/12/2026): saber que o PNMSR está FORA da APA
-# Itupararanga não basta — o parque participa de sistemas contextuais
-# (reserva da biosfera, bioma, papel de amortecimento, estrutura verde)
-# que nenhum mapa do parque mostra. O contexto é uma RELAÇÃO curada e
-# justificada, nunca inferida silenciosamente.
-# Regras:
-#   - predicados são um vocabulário FECHADO (comparabilidade, como nas
-#     relações entre eixos): contido-em, fora-de, adjacente-a, sobreposto-a,
-#     montante-de, jusante-de, integra-sistema, exerce-papel-de.
-#   - toda relação tem `base` (justificativa) e `evidencia` (citação do acervo
-#     `slug [[p.N]]` OU referência externa declarada `arquivo, p.N`/integração).
-#   - `confianca` é obrigatória: alta (acervo ou fonte primária), media
-#     (integração de terceiros), baixa (inferência não confirmada).
-#   - entidades são nomes curtos estáveis (sem registro separado; o id da
-#     relação é a unidade de governo deste arquivo).
-versao: 1
+# FONTE — contexto territorial do PNMSR em relações curadas.
+# Modelo relacional: `sujeito` e `objeto` são CHAVES ESTRANGEIRAS para
+# eixos/entidades.yaml (validadas por 04_eixos.py — id inexistente é erro).
+# Exceção única: `exerce-papel-de` recebe `objeto: papel:<texto>`, pois papel
+# não é entidade, é função. Predicado em vocabulário fechado; toda relação
+# com base e evidencia. Novas entidades entram primeiro em entidades.yaml.
+
+versao: 2
 
 relacoes:
-  - id: ctx-pnmsr-contido-rbcv
+
+  # --- contenção e pertencimento territorial ---
+
+  - id: ctx-pnmsr-contido-microbacia-boa-vista
     sujeito: pnmsr-mata-da-camara
     predicado: contido-em
+    objeto: microbacia-corrego-boa-vista
+    base: o parque é o corpo central da microbacia do Córrego Boa Vista — 102,05 ha dos 209,95 ha da microbacia (48,6%), com 16 nascentes mapeadas a campo e 6,98 km de drenagem; o relevo e a drenagem do parque organizam-se por essa microbacia, não por recorte administrativo
+    evidencia: relatorio-tecnico [[p.37]]
+    confianca: alta
+
+  - id: ctx-pnmsr-contido-bioma-mata-atlantica
+    sujeito: pnmsr-mata-da-camara
+    predicado: contido-em
+    objeto: bioma-mata-atlantica
+    base: o parque é remanescente do bioma Mata Atlântica; o regime jurídico do bioma (Lei 11.428/2006; ADPF 747 STF) aplica-se por bioma, não por recorte de mapas municipais ou estaduais — o parque está no bioma mesmo fora da APA
+    evidencia: relatorio-tecnico [[p.101]]; eixos/normas.yaml (lei-federal-11428-2006-mata-atlantica)
+    confianca: alta
+
+  - id: ctx-pnmsr-integra-rbcv
+    sujeito: pnmsr-mata-da-camara
+    predicado: integra-sistema
     objeto: rbcv-unesco
-    eixos: [juridico-territorial, ambiental, gestao]
-    base: o parque integra a Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO/MaB) — reconhecimento internacional que não aparece nas cartas do parque nem no zoneamento municipal
-    evidencia: relatorio-tecnico [[p.11]] e [[p.173]]; camada rbcv-cinturao-verde no portal
+    base: o território do parque integra a Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO) — qualificação internacional do território
+    evidencia: relatorio-tecnico [[p.11]]
     confianca: alta
 
   - id: ctx-pnmsr-fora-apa-itupararanga
     sujeito: pnmsr-mata-da-camara
     predicado: fora-de
     objeto: apa-itupararanga
-    eixos: [juridico-territorial]
-    base: >-
-      teste espacial (09/12/2026, malha ~5 m) — 0 de 6.542 pontos do perímetro
-      público do parque caem no polígono da APA; o parque (lat -23,524 a
-      -23,535) fica ~2,9 km ao norte do limite setentrional da APA (-23,562),
-      e nem a Zona de Amortecimento de 500 m alcança o polígono
-    evidencia: fontes_externas/geodados/geojson/apa-itupararanga-sao-roque.geojson (integração do hub pd2) × perímetro público da UC (div_mata_camara, 120,04 ha); lei-estadual-11579-2003-apa-itupararanga (fontes_externas/legislacao/)
+    base: o PNMSR não está contido na APA Itupararanga; teste espacial sobre 6.542 amostras (~5 m) da poligonal contra o limite da APA deu 0 interseções, com o parque ~2,9 km ao norte do limite — a proteção deve ler-se pelo bioma e pelo SNUC municipal, não pela APA
+    evidencia: eixos/contexto-territorial.yaml (teste espacial, validador 07); fontes_externas/legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf, p.1
     confianca: alta
-    observacoes: a ausência do decreto de delimitação oficial da APA no repositório limita a verificação independente — ver lacuna lac-08
 
-  - id: ctx-apa-sul-sao-roque
-    sujeito: apa-itupararanga
+  - id: ctx-microbacia-boa-vista-contida-bacia-aracai
+    sujeito: microbacia-corrego-boa-vista
     predicado: contido-em
-    objeto: sao-roque-municipio
-    eixos: [juridico-territorial, ambiental]
-    base: a APA da Represa de Itupararanga cobre o SUL do município (bacia formadora da represa) — 10.805,84 ha, 35,19% do território, com regime próprio de mananciais (Lei Estadual 9.866/1997; plano de manejo Decreto Estadual 52.879/2008); o regime existe no município sem alcançar o parque
-    evidencia: lei-estadual-11579-2003-apa-itupararanga (fontes_externas/legislacao/, p.1 — municípios da bacia); camada apa-itupararanga-sao-roque.geojson (propriedades da feição — 35,19% e 10.805,84 ha)
-    confianca: media
-    observacoes: polígono é integração do hub pd2; delimitação oficial não arquivada
+    objeto: bacia-corrego-aracai
+    base: o Córrego Boa Vista é tributário do Córrego Aracaí (ou Córrego do Guaçu, formado pela junção dos córregos Aracaí e Carambeí) — a microbacia do parque é subunidade da bacia do Aracaí
+    evidencia: relatorio-tecnico [[p.37]]
+    confianca: alta
 
-  - id: ctx-pnmsr-integra-bioma-mata-atlantica
+  - id: ctx-pnmsr-montante-captacao-aracai
     sujeito: pnmsr-mata-da-camara
-    predicado: integra-sistema
-    objeto: bioma-mata-atlantica
-    eixos: [ambiental, juridico-territorial]
-    base: >-
-      o parque é remanescente de Mata Atlântica; o regime jurídico do bioma
-      (Lei Federal 11.428/2006, Decreto 6.660/2008, ADPF 747 STF) vale por
-      BIOMA, não por recorte municipal — é o exemplo central de restrição
-      "fora do mapa", pois mesmo fora da APA o parque segue sob regime
-      estadual/federal de proteção do bioma
-    evidencia: relatorio-tecnico [[p.101]] (vegetação classificada no bioma); hub pd2 base_conhecimento_ia.json — cruzamentos_legislacao com Lei 11.428/2006 (grau "Proteção Absoluta" sobre a vegetação) e ADPF 747/2021
+    predicado: montante-de
+    objeto: sistema-produtor-aracai
+    base: as águas do parque correm pelo Boa Vista até o Aracaí, um dos quatro pontos de captação (~80% do abastecimento público municipal, com Sorocamirim, Canguera e Junqueira) — o parque conserva nascentes e qualidade de água a montante do sistema produtor; a posição exata da captação no Aracaí não está arquivada
+    evidencia: relatorio-tecnico [[p.37]]; fontes_externas/estudos-pdm-2026/ata-audiencia-quilombo.pdf, p.3 (fonte externa)
     confianca: media
-    observacoes: textos da Lei 11.428/2006 e da ADPF 747 não arquivados — ver lacuna lac-06
+
+  # --- papel no território municipal ---
+
+  - id: ctx-pnmsr-significa-para-sao-roque
+    sujeito: pnmsr-mata-da-camara
+    predicado: significa-para
+    objeto: sao-roque-municipio
+    base: para o município, o parque é a maior área verde conservada da região central, conserva as nascentes e a qualidade da água do Boa Vista — que já abasteceu a cidade no passado e segue a montante da captação do Aracaí — e dá suporte ao turismo da Estância (trilhas, educação ambiental); é também o elemento existente mais maduro da estrutura verde demandada nas audiências do PDM
+    evidencia: relatorio-tecnico [[p.11]] (maior área verde conservada), [[p.37]] (abastecimento passado), [[p.38]] (qualidade da água), [[p.38]] (uso público); fontes_externas/estudos-pdm-2026/ata-audiencia-centro.pdf, p.4 (fonte externa)
+    confianca: alta
+
+  - id: ctx-sao-roque-significa-para-pnmsr
+    sujeito: sao-roque-municipio
+    predicado: significa-para
+    objeto: pnmsr-mata-da-camara
+    base: para o parque, o município é fonte de visitantes e de demanda de uso (oficinas, trilhas, educação ambiental), fonte histórica de pressão de borda e fragmentação do entorno, e ex-usuário do recurso hídrico do parque para abastecimento público; a macrossetorização da LC 40/2006 define o regime do entorno imediato
+    evidencia: relatorio-tecnico [[p.38]] (uso público), [[p.37]] (abastecimento passado), [[p.161]]-[[p.162]] (entorno); eixos/normas.yaml (lei-complementar-40-2006)
+    confianca: media
 
   - id: ctx-macrozona-ue-papel-amortecimento
     sujeito: macrozona-urbanizacao-especifica
     predicado: exerce-papel-de
-    objeto: amortecimento-do-pnmsr
-    eixos: [gestao, juridico-territorial, social]
-    base: na resposta oficial à consulta pública do PDM 2026, a equipe municipal atribuiu à Macrozona de Urbanização Específica (50% do território municipal) o papel de amortecimento das áreas protegidas, "especialmente o Parque Natural Municipal da Mata da Câmara", registrando que estudos da zona de amortecimento do parque estavam em andamento — o papel de amortecimento do parque foi, assim, assumido pelo planejamento MUNICIPAL, um contexto que não aparece em nenhuma carta do parque
-    evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.48 (resposta da equipe à demanda "Garantia de zonas de amortecimento… especialmente o Parque Natural Municipal da Mata da Câmara")
+    objeto: papel:amortecimento-do-pnmsr
+    base: a equipe do PDM 2026 atribuiu à Macrozona de Urbanização Específica o papel de amortecimento das áreas protegidas e a associação ao PNMSR como critério de sequenciamento de urbanização — proposta rejeitada com os PL-C, permanece como leitura técnica registrada, não como norma vigente
+    evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.48 (fonte externa)
     confianca: media
-    observacoes: resposta no processo do PDM REJEITADO — expressa entendimento técnico da época, não norma vigente
 
-  - id: ctx-pnmsr-integra-estrutura-verde-municipal
-    sujeito: pnmsr-mata-da-camara
-    predicado: integra-sistema
-    objeto: estrutura-verde-municipal-proposta
-    eixos: [social, ambiental]
-    base: nas audiências do PDM 2026 o parque foi tratado como âncora da estrutura verde municipal junto a parques propostos (Pedreira, Morro do Saboó, Alagados do Carmo) e corredores ambientais — a demanda social projeta uma REDE, da qual o PNMSR é o elemento existente mais maduro; a proximidade contextual (mesmos problemas de parcelamento no entorno, ver Saboó p.5) qualifica o PNMSR como referência de método, não caso isolado
-    evidencia: fontes_externas/estudos-pdm-2026/ata-audiencia-centro.pdf, p.4 e p.6; ata-audiencia-saboo.pdf, p.3 e p.5; consolidacao-da-proposta.pdf, p.32-37 (sugestões 88-94, Alagados do Carmo como parque natural); relatorio-de-demandas.pdf, p.2 (demanda nº 77 "Proteção da Mata da Câmara e da UPD")
+  - id: ctx-estrutura-verde-envolve-pnmsr
+    sujeito: estrutura-verde-municipal-proposta
+    predicado: exerce-papel-de
+    objeto: papel:ampliacao-da-conectividade-do-pnmsr
+    base: a estrutura verde demandada nas audiências (Pedreira, Morro do Saboó, Alagados do Carmo, corredores) teria o PNMSR como âncora de conectividade; proposta rejeitada com os PL-C — permanece como demanda social registrada e lacuna de planejamento
+    evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.32-37; ata-audiencia-centro.pdf, p.4 (fontes externas)
     confianca: media

@@ -106,3 +106,23 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   (triagem sugerida, nunca fonte — D8), SQLite como fonte (ok como ÍNDICE
   DERIVADO acima de ~200 docs/500 relações), ontologia RDF/OWL. Estudo:
   docs/conhecimento-multidimensional.md.
+- **D14 [2026-12-09] Modelo relacional de arquivos: entidades como tabela de
+  dimensão, contexto como tabela de fatos com chaves estrangeiras.** Motivo:
+  nas relações de contexto (D13), sujeito e objeto viviam como strings soltas
+  — relação sem registro de entidade é linha órfã (o parque "significa-para"
+  algo que nenhuma tabela define). Concretiza-se em `eixos/entidades.yaml`
+  (tabela canônica: id = chave primária estável; tipo em vocabulário fechado;
+  toda entidade com base+evidencia) e `eixos/contexto-territorial.yaml` v2
+  (sujeito/objeto referenciam ids de entidades; exceção única:
+  `exerce-papel-de` recebe `papel:<texto>`, pois papel é função, não entidade;
+  novo predicado `significa-para` para reciprocidade territorial). O validador
+  (`04_eixos.py`) checa FK: id inexistente em entidades.yaml é ERRO, não aviso;
+  `indice.json` ganhou a tabela de entidades (view materializada). Gama de
+  conhecimento mapeada em `docs/gama-conhecimento.md` (classe a classe: o que
+  o acervo cobre, o que falta, qual lacuna cobre o buraco) — clima, visitação
+  em série e referenciais metodológicos oficiais entraram como lacunas novas
+  (lac-11/12/13); lac-09 (hidrografia) FECHADA por evidência do acervo
+  (Córrego Boa Vista → Aracaí, [[p.37]]-[[p.38]]). Por que NÃO SQLite/grafo
+  agora: 28 documentos e 10 relações não justificam migração; YAML validado é
+  auditável por diff e legível por qualquer IA; gatilhos condicionais da D13
+  permanecem (~200 docs / ~500 relações). Estudo: docs/gama-conhecimento.md.

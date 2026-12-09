@@ -72,10 +72,11 @@ lacunas:
 
   - id: lac-09-contexto-hidrologico-parque
     eixo: fisico
-    descricao: bacia receptora da drenagem do parque — a camada municipal de hidrografia do hub não mostra rio nomeado dentro/adjacente ao perímetro; o acervo não nomeia a bacia
+    descricao: bacia receptora da drenagem do parque — a camada municipal de hidrografia do hub não mostra rio nomeado dentro/adjacente ao perímetro; o acervo não nomeava a bacia
     origem: estudo de contexto de 09/12/2026 (teste espacial hidrografia × perímetro do parque)
-    status: aberta
-    como_fechar: extrair a rede de drenagem do mapa anexo-3-3-5-1 (raster) ou obter mapa de bacias oficial e registrar a conexão rio→represa→sistema produtor
+    status: fechada
+    fechada_em: 2026-12-09
+    fechada_com: leitura do acervo respondeu com evidência primária — curso principal é o Córrego Boa Vista, tributário do Córrego Aracaí (junção Aracaí+Carambeí), microbacia de 209,95 ha (102,05 ha no parque), 16 nascentes mapeadas a campo, 6,98 km de drenagem, e o recurso hídrico já abasteceu a cidade no passado (relatorio-tecnico [[p.37]], [[p.38]]) — registrado em eixos/entidades.yaml e eixos/contexto-territorial.yaml (ctx-pnmsr-contido-microbacia-boa-vista, ctx-microbacia-boa-vista-contida-bacia-aracai, ctx-pnmsr-montante-captacao-aracai)
 
   - id: lac-10-texto-lc-103-2020
     eixo: gestao
@@ -83,3 +84,24 @@ lacunas:
     origem: identificação do PDA como LC 103/2020 (fontes_externas/estudos-pdm-2026/criterios.pdf, p.2) no caderno de normas
     status: aberta
     como_fechar: arquivar o texto da LC 103/2020 e completar o caderno (eixos/normas.yaml, id lei-complementar-103-2020-pda) com citação página a página
+
+  - id: lac-11-clima-em-serie
+    eixo: fisico
+    descricao: o acervo traz climatologia estática (Köppen Cfb, normal CLIMATE-DATA.ORG, pluviometria UGRHI 10 de 2016 — [[p.29]]-[[p.33]]), não séries históricas recentes nem eventos extremos (estiagens, chuvas intensas) — sem série, o julgamento de risco (incêndio [[p.178]]-[[p.180]], [[p.234]]; solos e sua suscetibilidade [[p.43]]-[[p.45]]) fica sem insumo atual
+    origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
+    status: aberta
+    como_fechar: arquivar série pluviométrica/termométrica recente de estação oficial (CDA/CETESB, INMET ou IAG-USP) cobrindo ~10 anos, com hash no MANIFESTO, e registrar o regime por estação em análise do eixo físico
+
+  - id: lac-12-visitação-em-serie
+    eixo: social
+    descricao: o acervo traz percepção e expectativa de visitantes ([[p.134]]-[[p.137]], [[p.178]]-[[p.185]]) e avaliação de trilhas ([[p.196]]-[[p.203]]), mas nenhuma série de fluxo — contagens de visitação, sinal de entrada, origem dos visitantes — que dimensione a pressão de uso
+    origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
+    status: aberta
+    como_fechar: estabelecer protocolo de contagem (registro de entrada e/ou amostragem em trilhas) e arquivar a primeira série; sem ela, zoneamento de uso público [[p.178]]-[[p.185]] julga capacidade sem demanda medida
+
+  - id: lac-13-referenciais-metodologicos-oficiais
+    eixo: gestao
+    descricao: o plano segue SNUC e Decreto 6.101/2015 por fundamento, mas os REFERENCIAIS METODOLÓGICOS oficiais para planos de manejo não estão arquivados — Roteiro Metodológico do MMA/IBAMA, Manual de Plano de Manejo da Fundação Florestal SP (recomendações oficiais externas a que o usuário se referiu)
+    origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
+    status: aberta
+    como_fechar: arquivar os referenciais oficiais (MMA, Fundação Florestal SP) em fontes_externas/referenciais/ com hash, registrar no caderno como normas de procedimento e conferir o sumário do relatorio-tecnico contra os roteiros

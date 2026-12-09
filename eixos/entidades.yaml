@@ -1,0 +1,82 @@
+# FONTE — tabela canônica de entidades territoriais (chaves primárias).
+# Pensa-se aqui como o MODELO RELACIONAL ensina: entidades = tabela de
+# dimensão; `contexto-territorial.yaml` = tabela de relações cujo sujeito e
+# objeto referenciam ids desta tabela (chaves estrangeiras, checadas por
+# 04_eixos.py); `indice.json` = visão materializada. Antes desta tabela, as
+# entidades viviam como strings soltas — relação sem registro é linha órfã.
+# Regras:
+#   - id é a chave primária: estável, minúsculas, hifenizado, nunca reaproveitado
+#     para outra entidade.
+#   - tipo é vocabulário fechado: unidade-conservacao, area-protegida-estadual,
+#     bacia-hidrografica, curso-dagua, sistema-hidrico, territorio-municipal,
+#     bioma, reserva-biosfera, macrozona, sistema-verde-proposto.
+#   - toda entidade tem `base` e `evidencia` (acervo `slug [[p.N]]` ou externa
+#     `arquivo.pdf, p.N`).
+versao: 1
+
+entidades:
+  - id: pnmsr-mata-da-camara
+    tipo: unidade-conservacao
+    nome: Parque Natural Municipal de São Roque "Mata da Câmara"
+    base: a UC objeto deste plano de manejo — proteção integral (SNUC), criada da Estação Ecológica de 1982
+    evidencia: relatorio-tecnico [[p.11]] (120,05 ha, maior área verde conservada da região central do município); eixos/normas.yaml (lei-municipal-2499-1999)
+
+  - id: sao-roque-municipio
+    tipo: territorio-municipal
+    nome: Estância Turística de São Roque (SP)
+    base: território-sede das normas municipais aplicáveis e da demanda social mapeada
+    evidencia: eixos/normas.yaml (lei-complementar-39-2006, lei-complementar-40-2006)
+
+  - id: microbacia-corrego-boa-vista
+    tipo: bacia-hidrografica
+    nome: Microbacia do Córrego Boa Vista
+    base: a microbacia que contém o parque — 209,95 ha, dos quais 102,05 ha no PNMSR; 16 nascentes mapeadas a campo (GPS), 6,98 km de drenagem
+    evidencia: relatorio-tecnico [[p.37]]
+
+  - id: bacia-corrego-aracai
+    tipo: bacia-hidrografica
+    nome: Bacia do Córrego Aracaí (ou Córrego do Guaçu — junção dos córregos Aracaí e Carambeí)
+    base: receptora das águas do Boa Vista — o Córrego Boa Vista é tributário do Córrego Aracaí
+    evidencia: relatorio-tecnico [[p.37]]
+
+  - id: sistema-produtor-aracai
+    tipo: sistema-hidrico
+    nome: Captação municipal no sistema do Aracaí
+    base: um dos quatro pontos de captação que respondem por ~80% do abastecimento público municipal (com Sorocamirim, Canguera e Junqueira); ponto exato de captação não arquivado
+    evidencia: fontes_externas/estudos-pdm-2026/ata-audiencia-quilombo.pdf, p.3 (fonte externa)
+
+  - id: ugrhi-10
+    tipo: sistema-hidrico
+    nome: UGRHI 10 (Médio Tietê-Sorocaba)
+    base: unidade de gerenciamento de recursos hídricos do Estado à qual pertence o município (denominação completa externa ao acervo); a pluviometria do relatório é reportada por UGRHI 10
+    evidencia: relatorio-tecnico [[p.31]]
+
+  - id: apa-itupararanga
+    tipo: area-protegida-estadual
+    nome: APA da Represa de Itupararanga
+    base: APA estadual da bacia formadora da represa (Lei 10.100/1998 alterada pela 11.579/2003) — cobre o sul do município; o PNMSR fica FORA
+    evidencia: fontes_externas/legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf, p.1; eixos/contexto-territorial.yaml (ctx-pnmsr-fora-apa-itupararanga)
+
+  - id: rbcv-unesco
+    tipo: reserva-biosfera
+    nome: Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO/MaB)
+    base: reconhecimento internacional que qualifica o território do parque
+    evidencia: relatorio-tecnico [[p.11]]
+
+  - id: bioma-mata-atlantica
+    tipo: bioma
+    nome: Bioma Mata Atlântica
+    base: o parque é remanescente do bioma — o regime legal (Lei 11.428/2006, ADPF 747 STF) vale por bioma, independente de recorte municipal ou APA
+    evidencia: relatorio-tecnico [[p.101]]; eixos/normas.yaml (lei-federal-11428-2006-mata-atlantica)
+
+  - id: macrozona-urbanizacao-especifica
+    tipo: macrozona
+    nome: Macrozona de Urbanização Específica (LC 39/2006)
+    base: macrozona municipal à qual a equipe do PDM 2026 atribuiu papel de amortecimento das áreas protegidas (50% do território municipal)
+    evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.48 (fonte externa)
+
+  - id: estrutura-verde-municipal-proposta
+    tipo: sistema-verde-proposto
+    nome: Estrutura verde municipal proposta (PDM 2026 — Pedreira, Morro do Saboó, Alagados do Carmo, corredores)
+    base: rede de áreas verdes demandada nas audiências, da qual o PNMSR é o elemento existente mais maduro; morreu com a rejeição dos PL-C, permanece como demanda social registrada
+    evidencia: fontes_externas/estudos-pdm-2026/ata-audiencia-centro.pdf, p.4; consolidacao-da-proposta.pdf, p.32-37 (fontes externas)

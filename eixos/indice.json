@@ -4,9 +4,67 @@
     "eixos/eixos.yaml",
     "eixos/vinculos.yaml",
     "eixos/normas.yaml",
+    "eixos/entidades.yaml",
     "eixos/contexto-territorial.yaml",
     "eixos/lacunas.yaml",
     "documentos_processados/catalogo.json"
+  ],
+  "entidades": [
+    {
+      "id": "apa-itupararanga",
+      "tipo": "area-protegida-estadual",
+      "nome": "APA da Represa de Itupararanga"
+    },
+    {
+      "id": "bacia-corrego-aracai",
+      "tipo": "bacia-hidrografica",
+      "nome": "Bacia do Córrego Aracaí (ou Córrego do Guaçu — junção dos córregos Aracaí e Carambeí)"
+    },
+    {
+      "id": "bioma-mata-atlantica",
+      "tipo": "bioma",
+      "nome": "Bioma Mata Atlântica"
+    },
+    {
+      "id": "estrutura-verde-municipal-proposta",
+      "tipo": "sistema-verde-proposto",
+      "nome": "Estrutura verde municipal proposta (PDM 2026 — Pedreira, Morro do Saboó, Alagados do Carmo, corredores)"
+    },
+    {
+      "id": "macrozona-urbanizacao-especifica",
+      "tipo": "macrozona",
+      "nome": "Macrozona de Urbanização Específica (LC 39/2006)"
+    },
+    {
+      "id": "microbacia-corrego-boa-vista",
+      "tipo": "bacia-hidrografica",
+      "nome": "Microbacia do Córrego Boa Vista"
+    },
+    {
+      "id": "pnmsr-mata-da-camara",
+      "tipo": "unidade-conservacao",
+      "nome": "Parque Natural Municipal de São Roque \"Mata da Câmara\""
+    },
+    {
+      "id": "rbcv-unesco",
+      "tipo": "reserva-biosfera",
+      "nome": "Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO/MaB)"
+    },
+    {
+      "id": "sao-roque-municipio",
+      "tipo": "territorio-municipal",
+      "nome": "Estância Turística de São Roque (SP)"
+    },
+    {
+      "id": "sistema-produtor-aracai",
+      "tipo": "sistema-hidrico",
+      "nome": "Captação municipal no sistema do Aracaí"
+    },
+    {
+      "id": "ugrhi-10",
+      "tipo": "sistema-hidrico",
+      "nome": "UGRHI 10 (Médio Tietê-Sorocaba)"
+    }
   ],
   "eixos": {
     "juridico-territorial": {
@@ -102,7 +160,7 @@
       ],
       "normas": [],
       "lacunas_abertas": [
-        "lac-09-contexto-hidrologico-parque"
+        "lac-11-clima-em-serie"
       ]
     },
     "ambiental": {
@@ -185,7 +243,9 @@
       "normas": [
         "lei-estadual-12780-2007"
       ],
-      "lacunas_abertas": []
+      "lacunas_abertas": [
+        "lac-12-visitação-em-serie"
+      ]
     },
     "gestao": {
       "nome": "Gestão e planejamento da UC",
@@ -231,7 +291,8 @@
       ],
       "lacunas_abertas": [
         "lac-04-validar-reconstrucoes-pda-rbcv",
-        "lac-10-texto-lc-103-2020"
+        "lac-10-texto-lc-103-2020",
+        "lac-13-referenciais-metodologicos-oficiais"
       ]
     }
   },
@@ -818,38 +879,43 @@
   },
   "contexto": [
     {
-      "id": "ctx-apa-sul-sao-roque",
-      "sujeito": "apa-itupararanga",
-      "predicado": "contido-em",
-      "objeto": "sao-roque-municipio",
-      "eixos": [
-        "juridico-territorial",
-        "ambiental"
-      ],
+      "id": "ctx-estrutura-verde-envolve-pnmsr",
+      "sujeito": "estrutura-verde-municipal-proposta",
+      "predicado": "exerce-papel-de",
+      "objeto": "papel:ampliacao-da-conectividade-do-pnmsr",
+      "eixos": null,
       "confianca": "media"
     },
     {
       "id": "ctx-macrozona-ue-papel-amortecimento",
       "sujeito": "macrozona-urbanizacao-especifica",
       "predicado": "exerce-papel-de",
-      "objeto": "amortecimento-do-pnmsr",
-      "eixos": [
-        "gestao",
-        "juridico-territorial",
-        "social"
-      ],
+      "objeto": "papel:amortecimento-do-pnmsr",
+      "eixos": null,
       "confianca": "media"
     },
     {
-      "id": "ctx-pnmsr-contido-rbcv",
+      "id": "ctx-microbacia-boa-vista-contida-bacia-aracai",
+      "sujeito": "microbacia-corrego-boa-vista",
+      "predicado": "contido-em",
+      "objeto": "bacia-corrego-aracai",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-contido-bioma-mata-atlantica",
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "contido-em",
-      "objeto": "rbcv-unesco",
-      "eixos": [
-        "juridico-territorial",
-        "ambiental",
-        "gestao"
-      ],
+      "objeto": "bioma-mata-atlantica",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-contido-microbacia-boa-vista",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "contido-em",
+      "objeto": "microbacia-corrego-boa-vista",
+      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -857,31 +923,39 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "fora-de",
       "objeto": "apa-itupararanga",
-      "eixos": [
-        "juridico-territorial"
-      ],
+      "eixos": null,
       "confianca": "alta"
     },
     {
-      "id": "ctx-pnmsr-integra-bioma-mata-atlantica",
+      "id": "ctx-pnmsr-integra-rbcv",
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "integra-sistema",
-      "objeto": "bioma-mata-atlantica",
-      "eixos": [
-        "ambiental",
-        "juridico-territorial"
-      ],
+      "objeto": "rbcv-unesco",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-montante-captacao-aracai",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "montante-de",
+      "objeto": "sistema-produtor-aracai",
+      "eixos": null,
       "confianca": "media"
     },
     {
-      "id": "ctx-pnmsr-integra-estrutura-verde-municipal",
+      "id": "ctx-pnmsr-significa-para-sao-roque",
       "sujeito": "pnmsr-mata-da-camara",
-      "predicado": "integra-sistema",
-      "objeto": "estrutura-verde-municipal-proposta",
-      "eixos": [
-        "social",
-        "ambiental"
-      ],
+      "predicado": "significa-para",
+      "objeto": "sao-roque-municipio",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-sao-roque-significa-para-pnmsr",
+      "sujeito": "sao-roque-municipio",
+      "predicado": "significa-para",
+      "objeto": "pnmsr-mata-da-camara",
+      "eixos": null,
       "confianca": "media"
     }
   ],
@@ -892,13 +966,16 @@
       "lac-06-codigo-florestal-conama-mata-atlantica",
       "lac-07-comparativo-500m-vigente-proposto",
       "lac-08-delimitacao-oficial-apa",
-      "lac-09-contexto-hidrologico-parque",
-      "lac-10-texto-lc-103-2020"
+      "lac-10-texto-lc-103-2020",
+      "lac-11-clima-em-serie",
+      "lac-12-visitação-em-serie",
+      "lac-13-referenciais-metodologicos-oficiais"
     ],
     "fechadas": [
       "lac-01-ata-votacao-pls-2026",
       "lac-02-apa-itupararanga",
-      "lac-03-anexo-8311-oficial-pda"
+      "lac-03-anexo-8311-oficial-pda",
+      "lac-09-contexto-hidrologico-parque"
     ]
   },
   "pendentes": [],
