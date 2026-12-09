@@ -32,7 +32,7 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 | `documentos_iniciais/` | PDFs de origem (28 arquivos) | **Imutável** — nunca editar/apagar |
 | `documentos_processados/` | Saída gerada: `markdown/`, `tabelas/`, `mapas/`, `placas/`, `catalogo.json`, `triagem.json` | Só regenerar via ferramentas; conteúdo verbatim |
 | `ferramentas/` | `01_triagem.py`, `02_converter.py`, `03_validar.py`, `04_eixos.py` | Editável; rodar com o `.venv` do projeto |
-| `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` (fontes), `indice.json` (gerado), `analises/` (julgamentos) | Fontes editáveis com justificativa; `indice.json` só via `04_eixos.py` |
+| `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` + `normas.yaml` (fontes), `indice.json` (gerado), `analises/` (julgamentos) | Fontes editáveis com justificativa; norma sem citação no acervo exige `fonte_externa`; `indice.json` só via `04_eixos.py` |
 | `publico/` | Portal GIS móvel (GitHub Pages): `index.html`, `app.js`, `estilo.css`, `leaflet/`, `mapas/`, `dados/`, `fontes/` | **Tudo gerado por `05_gis.py`** exceto index/app/estilo; site autossuficiente |
 | `.github/workflows/` | Deploy automático de `publico/` ao GitHub Pages | Não editar sem necessidade |
 | `docs/` | Estudos e especificações (`formato-de-conversao.md`, `memoria-de-projeto.md`) | Manter atualizado ao mudar regras |

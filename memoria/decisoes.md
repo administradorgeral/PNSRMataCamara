@@ -63,3 +63,14 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   consulta espacial exata possível (`06_ponto.py`, dossiê por ponto; estudo em
   docs/consulta-ponto.md). Corrige na prática a D9 (GPTS só quando não houver
   grade e sempre com confianca: baixa).
+- **D11 [2026-12-09] Eixos são abastecidos por correntes separadas; caderno de
+  normas é fonte (não derivado); relações entre eixos usam vocabulário fechado.**
+  Motivo: perguntar "qual norma se aplica a este fato?" exige caderno rastreável
+  (toda norma com citação [[p.N]] do acervo, ou `fonte_externa` declarada —
+  nunca citação inventada); o caderno não atesta vigência, só o que o acervo
+  mostra. Imprecisões do próprio acervo ficam em `observacoes` e guiam a
+  corrente externa (Código Florestal e CONAMA ausentes do acervo = lacuna
+  registrada). As relações entre eixos — o produto da leitura multidimensional —
+  são registradas com 4 termos fechados (harmonia/complementaridade/tensão/
+  conflito): fechado é o que torna comparável; o validador exige a seção e os
+  termos, nunca julga o mérito (D8 se aplica). Estudo: docs/eixos-abastecimento.md.

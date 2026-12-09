@@ -1,10 +1,10 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T05:10:00-03:00",
+  "atualizado_em": "2026-12-09T05:42:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "Georreferência corrigida (grade impressa, D10) + dossiê por ponto implementado e demonstrado (06_ponto.py); julgamento-demo escrito",
-  "proxima_acao": "Paleta cor→classe curada (territorio/paletas.yaml) para nomear classes no ponto; georref do zoneamento na origem (SIG); toque longo no portal mostrando coordenada",
+  "tarefa_atual": "Abastecimento dos eixos implementado: caderno de normas (16 normas citadas, validado), vocabulário de relações entre eixos, primeiro julgamento cruzado real (entorno, 40 citações verificadas)",
+  "proxima_acao": "07_citacoes.py (checar citações das análises contra o catálogo); corrente externa (Código Florestal, CONAMA); pendências do portal: paletas.yaml, georref do zoneamento na origem, toque longo",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",

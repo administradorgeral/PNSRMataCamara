@@ -1,8 +1,9 @@
 {
-  "gerado_em": "2026-12-08",
+  "gerado_em": "2026-12-09",
   "fontes": [
     "eixos/eixos.yaml",
     "eixos/vinculos.yaml",
+    "eixos/normas.yaml",
     "documentos_processados/catalogo.json"
   ],
   "eixos": {
@@ -31,6 +32,19 @@
           "ate": 156,
           "nota": "restrições de uso"
         }
+      ],
+      "normas": [
+        "lei-municipal-1300-1982",
+        "lei-municipal-2499-1999",
+        "lei-municipal-2178-1993",
+        "lei-municipal-2972-2006",
+        "lei-complementar-40-2006",
+        "lei-municipal-5053-2019",
+        "lei-federal-9985-2000",
+        "lei-federal-6902-1981",
+        "decreto-federal-6101-2007",
+        "plano-diretor-ambiental-2019",
+        "plano-diretor-municipal-2005"
       ]
     },
     "fisico": {
@@ -65,7 +79,8 @@
           "ate": 156,
           "nota": "uso e ocupação do solo"
         }
-      ]
+      ],
+      "normas": []
     },
     "ambiental": {
       "nome": "Ambiental (meio biótico e conservação)",
@@ -92,6 +107,12 @@
           "ate": 206,
           "nota": "atrativos naturais"
         }
+      ],
+      "normas": [
+        "portaria-mma-444-2018",
+        "mma-2014-fauna",
+        "decreto-estadual-63853-2018",
+        "decreto-estadual-60133-2014"
       ]
     },
     "social": {
@@ -132,6 +153,9 @@
           "ate": 230,
           "nota": "participação social"
         }
+      ],
+      "normas": [
+        "lei-estadual-12780-2007"
       ]
     },
     "gestao": {
@@ -164,9 +188,347 @@
           "ate": 247,
           "nota": "zoneamento interno"
         }
+      ],
+      "normas": [
+        "lei-municipal-2499-1999",
+        "lei-complementar-40-2006",
+        "lei-municipal-5053-2019",
+        "lei-federal-9985-2000",
+        "decreto-federal-6101-2007",
+        "lei-estadual-12780-2007",
+        "plano-diretor-ambiental-2019"
       ]
     }
   },
+  "normas": [
+    {
+      "id": "decreto-estadual-60133-2014",
+      "tipo": "decreto",
+      "esfera": "estadual",
+      "data": "07/02/2014",
+      "assunto": "Lista da Fauna Ameaçada e Provavelmente Ameaçada no Estado de São Paulo",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 247
+        }
+      ],
+      "eixos": [
+        "ambiental"
+      ]
+    },
+    {
+      "id": "decreto-estadual-63853-2018",
+      "tipo": "decreto",
+      "esfera": "estadual",
+      "data": "27/11/2018",
+      "assunto": "atualiza a lista de espécies ameaçadas de extinção do Estado de São Paulo (SMA)",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 104
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 123
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 127
+        }
+      ],
+      "eixos": [
+        "ambiental"
+      ]
+    },
+    {
+      "id": "decreto-federal-6101-2007",
+      "tipo": "decreto",
+      "esfera": "federal",
+      "data": "26/04/2007",
+      "assunto": "estabelece diretrizes para zoneamento ambiental (MMA)",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 171
+        }
+      ],
+      "eixos": [
+        "gestao",
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-complementar-40-2006",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2006",
+      "assunto": "zoneamento municipal; fixa os índices urbanísticos do entorno (ZUE - Zoneamento de Interesse Turístico: lote mínimo 1.000 m², coef. de aproveitamento 0,6 no lote / 0,3 na gleba, taxa de ocupação 30%, permeabilidade 70%, altura máxima 8 m, recuos)",
+      "citacoes": [
+        {
+          "slug": "anexo-i",
+          "p": 2
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 159
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "lei-estadual-12780-2007",
+      "tipo": "lei",
+      "esfera": "estadual",
+      "data": "30/11/2007",
+      "assunto": "institui a Política Estadual de Educação Ambiental",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 248
+        }
+      ],
+      "eixos": [
+        "gestao",
+        "social"
+      ]
+    },
+    {
+      "id": "lei-federal-6902-1981",
+      "tipo": "lei",
+      "esfera": "federal",
+      "data": "27/04/1981",
+      "assunto": "dispõe sobre a criação de Estações Ecológicas e Áreas de Proteção Ambiental",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 246
+        }
+      ],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-federal-9985-2000",
+      "tipo": "lei",
+      "esfera": "federal",
+      "data": "18/07/2000",
+      "assunto": "institui o SNUC; define Unidade de Conservação e Zona de Amortecimento (art. 2º, XVIII) e exige Plano de Manejo (art. 41 citado no anexo-vi)",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 16
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 18
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 19
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 149
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 233
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 235
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 246
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 248
+        },
+        {
+          "slug": "anexo-vi",
+          "p": 11
+        },
+        {
+          "slug": "anexo-vi",
+          "p": 12
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "lei-municipal-1300-1982",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "1982",
+      "assunto": "cria a Estação Ecológica de São Roque",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 22
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 25
+        }
+      ],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-municipal-2178-1993",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "29/10/1993",
+      "assunto": "denomina oficialmente a Rua Carlos Ghirardello (entorno)",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 159
+        }
+      ],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-municipal-2499-1999",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "19/03/1999",
+      "assunto": "transforma a Estação Ecológica em Parque Natural Municipal de São Roque",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 10
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 22
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 26
+        },
+        {
+          "slug": "relatorio-tecnico",
+          "p": 248
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "lei-municipal-2972-2006",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "14/06/2006",
+      "assunto": "institui a Rua Emiliano Di Cavalcanti (entorno)",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 159
+        }
+      ],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-municipal-5053-2019",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2019",
+      "assunto": "inicia o processo de criação do Conselho Gestor do PNMSR",
+      "citacoes": [
+        {
+          "slug": "anexo-vi",
+          "p": 12
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "mma-2014-fauna",
+      "tipo": "lista",
+      "esfera": "federal",
+      "data": "2014",
+      "assunto": "lista nacional da fauna brasileira ameaçada de extinção",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 127
+        }
+      ],
+      "eixos": [
+        "ambiental"
+      ]
+    },
+    {
+      "id": "plano-diretor-ambiental-2019",
+      "tipo": "plano",
+      "esfera": "municipal",
+      "data": "2019",
+      "assunto": "insere o PNMSR na Subzona Prioritária para Conservação da Biodiversidade",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 12
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "plano-diretor-municipal-2005",
+      "tipo": "plano",
+      "esfera": "municipal",
+      "data": "2005",
+      "assunto": "Plano Diretor Municipal de São Roque",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 248
+        }
+      ],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "portaria-mma-444-2018",
+      "tipo": "portaria",
+      "esfera": "federal",
+      "data": "17/12/2018",
+      "assunto": "lista nacional oficial de espécies da flora ameaçadas de extinção (MMA)",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 104
+        }
+      ],
+      "eixos": [
+        "ambiental"
+      ]
+    }
+  ],
   "documentos": {
     "relatorio-tecnico": [
       "ambiental",
