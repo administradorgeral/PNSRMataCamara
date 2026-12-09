@@ -9,6 +9,9 @@
 }
 
 * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+/* guarda obrigatória: sem ela, display:flex do #painel vence o atributo hidden
+   do user-agent e o painel nunca fecha (×, scrim e gesto ficariam inoperantes) */
+[hidden] { display: none !important; }
 html, body { margin: 0; height: 100%; overflow: hidden; }
 body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--tinta); background: var(--papel); }
 
