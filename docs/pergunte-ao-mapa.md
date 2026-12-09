@@ -200,3 +200,38 @@ Por que 0.6B e não 1.7B no primeiro ciclo: mobile-first — 1.7B (~1,1-1,3 GB)
 fica para desktop; o backend de evidências (D16) já faz o trabalho pesado de
 julgamento, o modelo só redige. BYOK (fase 4) permanece como próxima camada
 opcional, com o mesmo pacote e as mesmas validações.
+
+## D15 fase 3 REVISTA — IA local substituída por Gemini BYOK (decisão do usuário, 2026-12-09)
+
+O usuário forneceu chave própria e pediu a substituição da IA local (download
+de ~500 MB) pela API do Gemini, modelo **`gemini-3.6-flash`** (id fixado após
+sondagem da lista de modelos do projeto; existem 3.7/3.8 no catálogo — a
+escolha respeita o pedido). O que mudou em `publico/qa-ia.js`:
+
+| Aspecto | Antes (fase 3 local) | Agora (BYOK Gemini) |
+|---|---|---|
+| Motor | Qwen3-0.6B no aparelho (transformers.js 3.7.5, ~500 MB de download) | `gemini-3.6-flash` via REST `generateContent` (resposta em segundos, sem download) |
+| Chave | não havia | **BYOK**: o visitante cola a própria chave gratuita (AI Studio) no portal; fica só em `localStorage["pnmsr-gemini-key"]` do aparelho; botão "remover chave" |
+| A CHAVE NUNCA está no repositório | — | o site é estático e público (GitHub Pages): chave embutida seria raspada; o commit é auditado com grep anti-vazamento |
+| Pacote de evidências | `QA.ultimoPacote` (motor D16) | idêntico — mesmo pacote, mesma instrução fechada, mesmo validador |
+| Fluxo de dados | nada saía do aparelho | a pergunta e trechos do acervo PÚBLICO vão à API do Google; não há servidor nosso; aviso permanente junto à resposta |
+| Validação | `QAIA.validar` | idêntica (sem citação → aviso; citação fora do pacote → aviso "não verificada") |
+| Citações | link `ver.html?doc=<slug>&p=<N>` | idêntico — mapa página→slug agora montado dos dados ESTRUTURADOS do pack (`achados[].evidencias[].slug/paginas`, `normas[].citacoes[].slug/p`, `trechos[].s/p`), não do texto do rótulo (defeito encontrado pelo teste: título com acento/traço não casava com slug) |
+| Erros da API | falha de CDN/modelo | 400/401/403 → "chave recusada — confira no AI Studio" com detalhe da API; 429 → cota gratuita; bloqueio de conteúdo → aviso; sempre sem crash, busca com citação segue disponível |
+
+Partes `thought` (raciocínio do modelo, se houver) são filtradas da resposta;
+`temperature: 0` para reprodutibilidade; `maxOutputTokens: 2048` com folga.
+
+**Bloqueio externo conhecido (não é do código)**: com a chave do usuário, a
+listagem de modelos responde 200 mas qualquer `generateContent` retorna 403
+"Your billing account has a payment or verification issue" — em TODOS os
+modelos. É estado da conta Google do dono da chave; resolver em
+https://aistudio.google.com/billing . Com a conta regularizada, a chave passa
+a funcionar no portal sem nova publicação (a chave mora no aparelho do
+usuário). O aviso de 403 no portal mostra essa mesma mensagem da API.
+
+Testes: `teste-ia.cjs` reescrito para o caminho API com `fetch` mockado —
+29 asserções (diálogo BYOK, gravação/remoção da chave, chamada com
+modelo/cabeçalho/corpo corretos, chave no header e NUNCA na URL, filtragem de
+`thought`, citações linkadas, validador, 429/400 sem crash, reset por busca) +
+regressão 13/13 + 9/9 = **51 asserções verdes**.

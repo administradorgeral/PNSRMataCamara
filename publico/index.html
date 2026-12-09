@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=20261209c">
+<link rel="stylesheet" href="estilo.css?v=20261209d">
 </head>
 <body>
 <header id="barra">
@@ -74,12 +74,15 @@
     <div id="qa-chips"></div>
     <div id="qa-resultados"></div>
     <div id="qa-ia">
-      <button id="qa-ia-btn" class="acao" type="button">Responder com IA local (experimental)</button>
+      <button id="qa-ia-btn" class="acao" type="button">Responder com IA (Gemini — requer chave gratuita)</button>
       <div id="qa-ia-consent" hidden>
-        <p>A IA local baixa o modelo Qwen3-0.6B (<strong>aproximadamente 500&nbsp;MB, uma única vez</strong>) para o seu aparelho e responde <strong>somente</strong> com o pacote de evidências montado a partir do acervo, citando páginas. Nada é enviado a servidores; a resposta é validada contra as citações e marcada quando não verificável. Em aparelhos simples pode demorar.</p>
-        <div class="qa-ia-botoes">
-          <button id="qa-ia-ok" class="acao" type="button">Baixar e ativar</button>
-          <button id="qa-ia-cancel" class="acao" type="button">Agora não</button>
+        <p>A IA responde <strong>somente</strong> com o pacote de evidências montado a partir do acervo, citando páginas, e a resposta é validada contra as citações. Para usar, informe sua <strong>chave gratuita da API Gemini</strong> (obtenha em <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>): a chave fica <strong>apenas neste aparelho</strong> (localStorage) e nunca é publicada neste site. Sua pergunta e trechos do acervo público são enviados à API do Google para gerar a resposta; não há servidor nosso no caminho. <button id="qa-ia-remover" class="link" type="button">remover chave deste aparelho</button></p>
+        <div class="qa-ia-chave">
+          <input id="qa-ia-key" type="password" placeholder="cole aqui sua chave de API (AIza… ou AQ…)" autocomplete="off">
+          <div class="qa-ia-botoes">
+            <button id="qa-ia-salvar" class="acao" type="button">Salvar chave e responder</button>
+            <button id="qa-ia-cancel" class="acao" type="button">Agora não</button>
+          </div>
         </div>
       </div>
       <div id="qa-ia-status" hidden></div>
@@ -92,6 +95,6 @@
 <script src="leaflet/leaflet.js"></script>
 <script src="app.js?v=20261209c"></script>
 <script src="qa.js?v=20261209c"></script>
-<script src="qa-ia.js?v=20261209c"></script>
+<script src="qa-ia.js?v=20261209d"></script>
 </body>
 </html>

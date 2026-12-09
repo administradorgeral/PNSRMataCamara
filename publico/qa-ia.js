@@ -1,26 +1,43 @@
 "use strict";
 
-/* Fase 3 do D15 (sobre o motor D16): IA local OPT-IN, experimental.
-   - DESLIGADA por padrão: nada baixa, nada roda sem consentimento explícito;
-   - o modelo (Qwen3-0.6B, Apache-2.0, via transformers.js) roda NO APARELHO;
-     nenhuma pergunta, trecho ou resposta sai do navegador;
-   - recebe SOMENTE o pacote de evidências montado pelo motor (QA.ultimoPacote);
-   - instrução fechada: responder só com os blocos, citar [[p.N]] como aparecem
-     e declarar LACUNA quando os blocos não responderem;
-   - saída validada deterministicamente: citação fora do pacote é marcada como
-     não verificada; resposta sem citação é marcada como indevida;
-   - disclaimer permanente: a fonte citada prevalece. */
+/* IA do "Pergunte ao mapa" — Gemini via BYOK (substitui a fase 3 local, D15).
+   - A CHAVE NUNCA ESTÁ NESTE ARQUIVO nem em nenhum outro do repositório:
+     o portal é estático e público (GitHub Pages) — qualquer chave embutida
+     seria raspada. A chave vem do usuário (localStorage, no aparelho).
+   - Recebe SOMENTE o pacote de evidências montado pelo motor D16
+     (QA.ultimoPacote) com instrução fechada: responder só com os blocos,
+     citar [[p.N]] como aparecem e declarar LACUNA quando não houver evidência.
+   - Saída validada deterministicamente (D8): resposta sem citação e citação
+     fora do pacote ganham aviso visível; a fonte citada prevalece.
+   - Fluxo de dados honesto: a pergunta e trechos do acervo público são
+     enviados à API do Google; não há servidor nosso no caminho. */
 
 const QAIA = {
-  consent: false,
-  pronto: null,
+  MODELO: "gemini-3.6-flash",
+  API: "https://generativelanguage.googleapis.com/v1beta/models",
+  CHAVE_STORAGE: "pnmsr-gemini-key",
+  MAX_BLOCOS: 9,
+  MAX_TRECHO: 400,
   gerando: false,
 };
 
-QAIA.CDN = "https://cdn.jsdelivr.net/npm/@huggingface/transformers@3.7.5";
-QAIA.MODELO = "onnx-community/Qwen3-0.6B-ONNX";
-QAIA.MAX_BLOCOS = 9;
-QAIA.MAX_TRECHO = 400;
+QAIA.chaveDe = function () {
+  try {
+    return (localStorage.getItem(QAIA.CHAVE_STORAGE) || "").trim();
+  } catch (e) {
+    return "";
+  }
+};
+
+QAIA.salvarChave = function (valor) {
+  try {
+    localStorage.setItem(QAIA.CHAVE_STORAGE, String(valor || "").trim());
+  } catch (e) { /* modo privado: funciona só nesta sessão */ }
+};
+
+QAIA.removerChave = function () {
+  try { localStorage.removeItem(QAIA.CHAVE_STORAGE); } catch (e) { /* nada a fazer */ }
+};
 
 /* ---------- pacote D16 → blocos de evidência + prompt fechado ---------- */
 
@@ -53,29 +70,28 @@ QAIA.blocosDe = function (pac) {
 };
 
 QAIA.montarPrompt = function (consulta) {
-  const blocos = QAIA.blocosDe(QA.ultimoPacote || {});
+  const pac = QA.ultimoPacote || {};
+  const blocos = QAIA.blocosDe(pac);
   if (!blocos.length) return null;
   const corpo = blocos.join("\n");
   const mapaPaginas = {};
   const permitidas = new Set();
+  // mapa página→slug a partir dos dados ESTRUTURADOS do pacote (não do texto
+  // do rótulo, que pode diferir do slug por acento/traço)
+  const registra = (slug, paginas) => {
+    if (!slug) return;
+    (paginas || []).forEach((p) => {
+      if (!mapaPaginas[p]) mapaPaginas[p] = slug;
+      permitidas.add(Number(p));
+    });
+  };
+  (pac.achados || []).slice(0, 3).forEach((a) => (a.evidencias || []).forEach((e) => registra(e.slug, e.paginas)));
+  (pac.normas || []).slice(0, 3).forEach((n) => (n.citacoes || []).forEach((c) => registra(c.slug, [c.p])));
+  (pac.trechos || []).slice(0, 3).forEach(({ item }) => {
+    if (item.s.startsWith("analise:")) return;
+    registra(item.s, [item.p]);
+  });
   for (const m of corpo.matchAll(/\[\[p\.(\d+)\]\]/g)) permitidas.add(Number(m[1]));
-  for (const b of blocos) {
-    const slugM = b.match(/^\[[^\]]*\]\s/);
-    const paginaM = [...b.matchAll(/\[\[p\.(\d+)\]\]/g)];
-    if (!slugM) continue;
-    let slug = null;
-    const tagTrecho = b.match(/^\[([^\]]+)\s+\[\[p\.\d+\]\]\]/);
-    if (tagTrecho) {
-      const titulo = tagTrecho[1].toLowerCase();
-      const hit = Object.entries(QA.pack.documentos || {}).find(([s, d]) => (d.titulo || s).toLowerCase() === titulo || s.toLowerCase() === titulo);
-      slug = hit ? hit[0] : null;
-    }
-    if (!slug) {
-      const hit2 = Object.keys(QA.pack.documentos || {}).find((s) => b.includes(s));
-      slug = hit2 || null;
-    }
-    if (slug) paginaM.forEach((m) => { if (!mapaPaginas[m[1]]) mapaPaginas[m[1]] = slug; });
-  }
   return {
     sistema: [
       "Você é o assistente do Plano de Manejo do Parque Natural Municipal de São Roque \"Mata da Câmara\".",
@@ -111,7 +127,6 @@ QAIA.limpar = function (t) {
   return String(t)
     .replace(/<think>[\s\S]*?<\/think>/gi, "")
     .replace(/<think>[\s\S]*/i, "")
-    .replace(/<\|?(im_start|im_end|endoftext)\|?>/g, "")
     .trim();
 };
 
@@ -124,7 +139,7 @@ QAIA.renderTexto = function (texto, prompt) {
   return t;
 };
 
-/* ---------- carregamento do modelo (opt-in, com progresso) ---------- */
+/* ---------- chamada à API (generateContent, sem streaming — robustez) ---------- */
 
 QAIA.progresso = function (txt) {
   const s = el("qa-ia-status");
@@ -132,45 +147,56 @@ QAIA.progresso = function (txt) {
   s.textContent = txt;
 };
 
-QAIA.carregar = function () {
-  if (QAIA.pronto) return QAIA.pronto;
-  QAIA.pronto = (async () => {
-    let mod;
-    try {
-      mod = await import(/* webpackIgnore: true */ QAIA.CDN);
-    } catch (e) {
-      throw new Error("não foi possível carregar a biblioteca de IA (CDN) — verifique a conexão");
-    }
-    const tentativas = [["webgpu", "q4f16"], ["wasm", "q4"], ["wasm", "q4f16"]];
-    let ultimoErro = null;
-    for (const [device, dtype] of tentativas) {
-      try {
-        const gen = await mod.pipeline("text-generation", QAIA.MODELO, {
-          device,
-          dtype,
-          progress_callback: (p) => {
-            if (p && p.status === "progress" && p.progress != null && p.file) {
-              QAIA.progresso(`baixando modelo — ${String(p.file).split("/").pop()} ${Math.round(p.progress)}% (uma única vez; fica em cache)`);
-            }
-          },
-        });
-        return { gen, mod };
-      } catch (e) {
-        ultimoErro = e;
-      }
-    }
-    throw ultimoErro || new Error("este aparelho não suporta a IA local");
-  })().catch((e) => {
-    QAIA.pronto = null; // permite tentar de novo depois
-    throw e;
+QAIA.chamarGemini = async function (prompt, chave) {
+  const resp = await fetch(`${QAIA.API}/${QAIA.MODELO}:generateContent`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", "x-goog-api-key": chave },
+    body: JSON.stringify({
+      systemInstruction: { parts: [{ text: prompt.sistema }] },
+      contents: [{ role: "user", parts: [{ text: prompt.usuario }] }],
+      generationConfig: { temperature: 0, maxOutputTokens: 2048 },
+    }),
   });
-  return QAIA.pronto;
+  if (!resp.ok) {
+    let msg = `erro ${resp.status} da API`;
+    try {
+      const err = await resp.json();
+      if (err.error && err.error.message) msg = err.error.message;
+    } catch (e) { /* corpo não-JSON */ }
+    if (resp.status === 400 || resp.status === 401 || resp.status === 403) {
+      throw new Error(`chave recusada (${resp.status}) — confira a chave no AI Studio. Detalhe: ${msg}`);
+    }
+    if (resp.status === 429) {
+      throw new Error(`cota gratuita da API atingida (429) — aguarde um instante e tente de novo. Detalhe: ${msg}`);
+    }
+    throw new Error(msg);
+  }
+  const data = await resp.json();
+  if (data.promptFeedback && data.promptFeedback.blockReason) {
+    throw new Error(`pedido bloqueado pela API (${data.promptFeedback.blockReason})`);
+  }
+  const cand = data.candidates && data.candidates[0];
+  if (!cand || !cand.content || !Array.isArray(cand.content.parts)) {
+    throw new Error("resposta sem conteúdo (candidates vazio)");
+  }
+  // partes de raciocínio (thought) não são resposta; junta só o texto final
+  const texto = cand.content.parts.filter((p) => !p.thought).map((p) => p.text || "").join("");
+  if (cand.finishReason && cand.finishReason !== "STOP" && !texto) {
+    throw new Error(`geração interrompida (${cand.finishReason})`);
+  }
+  return texto;
 };
 
 /* ---------- pergunta → resposta com guarda em cada passo ---------- */
 
 QAIA.perguntar = async function () {
   if (QAIA.gerando) return;
+  const chave = QAIA.chaveDe();
+  if (!chave) {
+    el("qa-ia-consent").hidden = false;
+    el("qa-ia-key").focus();
+    return;
+  }
   const consulta = QA.ultimaConsulta;
   if (!consulta) {
     QAIA.progresso("Faça uma pergunta ao acervo primeiro — a IA só trabalha sobre o pacote já montado.");
@@ -183,46 +209,19 @@ QAIA.perguntar = async function () {
   }
   QAIA.gerando = true;
   el("qa-ia-btn").disabled = true;
-  QAIA.progresso("preparando modelo… (pode levar minutos em aparelhos simples)");
+  QAIA.progresso(`consultando ${QAIA.MODELO}…`);
   const saida = el("qa-ia-resposta");
   try {
-    const { gen, mod } = await QAIA.carregar();
-    QAIA.progresso("gerando resposta…");
-    saida.hidden = false;
-    saida.innerHTML = `<p class="qa-ia-aviso">IA local pode errar; a fonte citada prevalece. Roda no seu aparelho — nada é enviado a servidores. Validação: citações fora do pacote são marcadas.</p><div class="qa-ia-texto"></div><div class="qa-ia-avisos"></div>`;
-    const alvo = saida.querySelector(".qa-ia-texto");
-    const alvoAvisos = saida.querySelector(".qa-ia-avisos");
-    let acumulado = "";
-    const streamer = new mod.TextStreamer(gen.tokenizer, {
-      skip_prompt: true,
-      skip_special_tokens: true,
-      callback_function: (txt) => {
-        acumulado += txt;
-        alvo.textContent = acumulado;
-      },
-    });
-    const res = await gen(
-      [
-        { role: "system", content: prompt.sistema },
-        { role: "user", content: prompt.usuario },
-      ],
-      { max_new_tokens: 220, do_sample: false, streamer }
-    );
-    let texto = "";
-    try {
-      const ultima = res[0].generated_text;
-      texto = typeof ultima === "string" ? ultima : (ultima[ultima.length - 1] && ultima[ultima.length - 1].content) || "";
-    } catch (e) {
-      texto = acumulado;
-    }
-    texto = QAIA.limpar(texto) || QAIA.limpar(acumulado);
+    const texto = QAIA.limpar(await QAIA.chamarGemini(prompt, chave));
     if (!texto) throw new Error("resposta vazia do modelo");
-    alvo.innerHTML = QAIA.renderTexto(texto, prompt);
+    saida.hidden = false;
+    saida.innerHTML = `<p class="qa-ia-aviso">Resposta gerada por IA (Gemini) a partir do pacote de evidências; a fonte citada prevalece. Sua pergunta e trechos do acervo foram enviados à API do Google. Validação: citações fora do pacote são marcadas.</p><div class="qa-ia-texto"></div><div class="qa-ia-avisos"></div>`;
+    saida.querySelector(".qa-ia-texto").innerHTML = QAIA.renderTexto(texto, prompt);
     const avisos = QAIA.validar(texto, prompt.permitidas);
-    alvoAvisos.innerHTML = avisos.map((a) => `<p class="qa-ia-aviso">Atenção: ${esc(a)}.</p>`).join("");
+    saida.querySelector(".qa-ia-avisos").innerHTML = avisos.map((a) => `<p class="qa-ia-aviso">Atenção: ${esc(a)}.</p>`).join("");
     QAIA.progresso("");
   } catch (e) {
-    QAIA.progresso(`Falha na IA local: ${e.message || e} — a busca com citação continua disponível acima.`);
+    QAIA.progresso(`Falha na IA: ${e.message || e} — a busca com citação continua disponível acima.`);
   } finally {
     QAIA.gerando = false;
     el("qa-ia-btn").disabled = false;
@@ -236,25 +235,26 @@ QAIA.reset = function () {
   if (s) { s.hidden = true; s.textContent = ""; }
 };
 
-/* ---------- fiação da interface ---------- */
+/* ---------- fiação da interface (BYOK) ---------- */
 
-el("qa-ia-btn").onclick = () => {
-  if (!QAIA.consent) {
-    el("qa-ia-consent").hidden = false;
-    return;
-  }
-  QAIA.perguntar();
-};
-el("qa-ia-ok").onclick = () => {
-  QAIA.consent = true;
-  try { localStorage.setItem("pnmsr-ia-consent", "1"); } catch (e) { /* modo privado */ }
+el("qa-ia-btn").onclick = () => QAIA.perguntar();
+el("qa-ia-salvar").onclick = () => {
+  const v = el("qa-ia-key").value;
+  if (!v.trim()) return;
+  QAIA.salvarChave(v);
+  el("qa-ia-key").value = "";
   el("qa-ia-consent").hidden = true;
   QAIA.perguntar();
+};
+el("qa-ia-key").addEventListener("keydown", (ev) => {
+  if (ev.key === "Enter" && el("qa-ia-key").value.trim()) el("qa-ia-salvar").click();
+});
+el("qa-ia-remover").onclick = () => {
+  QAIA.removerChave();
+  el("qa-ia-consent").hidden = false;
 };
 el("qa-ia-cancel").onclick = () => {
   el("qa-ia-consent").hidden = true;
 };
-
-try { QAIA.consent = localStorage.getItem("pnmsr-ia-consent") === "1"; } catch (e) { QAIA.consent = false; }
 
 window.QAIA = QAIA; // exposto para testes e para o qa.js (reset a cada busca)

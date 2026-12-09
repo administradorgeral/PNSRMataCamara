@@ -211,3 +211,7 @@ details, details summary { cursor: pointer; }
 .qa-ia-texto { white-space: pre-wrap; font-size: 14px; line-height: 1.5; margin: 6px 0; }
 .qa-ia-aviso { font-size: 12px; color: #8a5a00; background: #fff7e0; border-radius: 8px; padding: 6px 9px; margin: 4px 0; }
 .qa-ia-avisos { margin-top: 2px; }
+/* IA Gemini BYOK (fase 3 substituída pela API, decisão do usuário) */
+.qa-ia-chave { display: flex; flex-direction: column; gap: 8px; }
+.qa-ia-chave input { width: 100%; box-sizing: border-box; padding: 9px 11px; border: 1px solid #c9cfba; border-radius: 9px; font-size: 14px; background: #fff; }
+button.link { background: none; border: none; color: #1a5632; text-decoration: underline; padding: 0; font-size: 12px; cursor: pointer; }
