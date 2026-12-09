@@ -275,6 +275,9 @@ function qaSecaoEvidencias(pac, consulta) {
 function qaRenderResultados(consulta) {
   const alvo = el("qa-resultados");
   const pac = qaPacote(consulta);
+  QA.ultimaConsulta = consulta; // consumido pela IA local (qa-ia.js)
+  QA.ultimoPacote = pac;
+  if (typeof QAIA !== "undefined" && QAIA.reset) QAIA.reset(); // resposta anterior não vale para a nova pergunta
   const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.contexto.length;
   if (!temAlgo) {
     alvo.innerHTML = `<p class="qa-vazio">Nada encontrado no acervo para “${esc(consulta)}”. Isso pode ser uma lacuna registrada — veja as lacunas no dossiê ou em <a href="${QA_REPO}blob/main/eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p>`;

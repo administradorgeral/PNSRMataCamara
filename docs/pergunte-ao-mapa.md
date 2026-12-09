@@ -173,3 +173,30 @@ cartão linka `[[p.N]]`, análise ou PDF externo; sem rota, responde que não
 encontrou e aponta as lacunas; a síntese é template + fatos curados (a máquina
 valida, nunca inventa — D8). É também o **pacote de RAG pronto** para a fase 3:
 o LLM opt-in receberá exatamente este pacote com instrução fechada.
+
+## D15 fase 3 — IA local opt-in (implementada em 2026-12-09)
+
+A fase 3 está no ar como **experimento opt-in**, alimentado exatamente pelo
+pacote do motor D16 (`QA.ultimoPacote`) — nenhum dado novo, nenhum índice
+paralelo:
+
+| Peça | Comportamento |
+|---|---|
+| `publico/qa-ia.js` (novo) | desligada por padrão; primeira ativação exige consentimento explícito (`localStorage["pnmsr-ia-consent"]`), com texto honesto sobre os ~500 MB do download |
+| Modelo | `onnx-community/Qwen3-0.6B-ONNX` (Apache-2.0) via transformers.js **3.7.5 pinned** (CDN jsDelivr); tentativas em ordem: WebGPU `q4f16` → WASM `q4` → WASM `q4f16`; progresso de download visível; falha limpa o cache de carregamento (permite retry) |
+| Prompt fechado | sistema: "responda SOMENTE com os blocos, cite [[p.N]] como aparecem, comece com LACUNA: se não houver evidência, sem conhecimento externo, ≤120 palavras"; usuário: `PERGUNTA` + ≤9 blocos de evidência (julgamento curado com citação → normas com citação → trechos verbatim ≤400 chars, pulando análises duplicadas → contexto territorial → lacunas abertas) |
+| Validação determinística (D8) | `QAIA.validar`: resposta sem citação (e sem LACUNA) é avisada como "sem citação verificável"; citação `[[p.N]]` fora do conjunto permitido do pacote é avisada como "não verificada" — o aviso fica junto à resposta |
+| Streaming | `TextStreamer` (`skip_prompt`) mostra os tokens enquanto geram; saída final limpa blocos `<think>` e tokens especiais |
+| Citações clicáveis | `[[p.N]]` da resposta viram link para `fontes/ver.html?doc=<slug>&p=<N>` via mapa página→slug montado na própria montagem do prompt |
+| Reset por pergunta | `qaRenderResultados` grava `QA.ultimaConsulta`/`QA.ultimoPacote` e chama `QAIA.reset()` — a resposta da IA anterior nunca é reapresentada para outra pergunta |
+| Guardas | sem consulta prévia → guarda honesta; pacote sem evidências → "a resposta honesta é a lacuna"; gerando → botão desabilitado; falha de CDN/modelo → mensagem sem crash e busca com citação segue disponível |
+
+Testes: `/tmp/qa-test/teste-ia.cjs` — 27 asserções (consentimento, falha de CDN
+sem crash, instrução fechada, blocos ≤9, conjunto de páginas permitidas,
+validador, strip de `<think>`, reset, atualização do pacote por busca) + regressão
+13/13 (UI) e 9/9 (D16) = **49 asserções verdes**.
+
+Por que 0.6B e não 1.7B no primeiro ciclo: mobile-first — 1.7B (~1,1-1,3 GB)
+fica para desktop; o backend de evidências (D16) já faz o trabalho pesado de
+julgamento, o modelo só redige. BYOK (fase 4) permanece como próxima camada
+opcional, com o mesmo pacote e as mesmas validações.

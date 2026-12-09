@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-<link rel="stylesheet" href="estilo.css?v=20261209b">
+<link rel="stylesheet" href="estilo.css?v=20261209c">
 </head>
 <body>
 <header id="barra">
@@ -73,12 +73,25 @@
     </div>
     <div id="qa-chips"></div>
     <div id="qa-resultados"></div>
+    <div id="qa-ia">
+      <button id="qa-ia-btn" class="acao" type="button">Responder com IA local (experimental)</button>
+      <div id="qa-ia-consent" hidden>
+        <p>A IA local baixa o modelo Qwen3-0.6B (<strong>aproximadamente 500&nbsp;MB, uma única vez</strong>) para o seu aparelho e responde <strong>somente</strong> com o pacote de evidências montado a partir do acervo, citando páginas. Nada é enviado a servidores; a resposta é validada contra as citações e marcada quando não verificável. Em aparelhos simples pode demorar.</p>
+        <div class="qa-ia-botoes">
+          <button id="qa-ia-ok" class="acao" type="button">Baixar e ativar</button>
+          <button id="qa-ia-cancel" class="acao" type="button">Agora não</button>
+        </div>
+      </div>
+      <div id="qa-ia-status" hidden></div>
+      <div id="qa-ia-resposta" hidden></div>
+    </div>
     <div id="qa-dossie"><p class="qa-vazio">Abra o mapa e toque em um ponto para ver o dossiê do lugar: zoneamento vigente, zoneamento ambiental, APA Itupararanga, cartas que cobrem o ponto, contexto territorial, normas aplicáveis e lacunas abertas.</p></div>
   </div>
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="app.js?v=20261209b"></script>
-<script src="qa.js?v=20261209b"></script>
+<script src="app.js?v=20261209c"></script>
+<script src="qa.js?v=20261209c"></script>
+<script src="qa-ia.js?v=20261209c"></script>
 </body>
 </html>

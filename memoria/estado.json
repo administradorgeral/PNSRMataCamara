@@ -1,10 +1,10 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T08:20:00-03:00",
+  "atualizado_em": "2026-12-09T21:40:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "D16 implementado: 'Pergunte ao mapa' refatorado de índice para motor de julgamento — pack v2 (09_qa.py: analises_estruturadas com achados/relações/lacunas parseados, eixos, vinculos, normas.citacoes) + qa.js v2 (qaInterpretar intenção+eixos → qaPacote com BM25 sob a lente e conhecimento curado ranqueado → cartão de resposta com cadeia de evidência, relações entre eixos em vocabulário fechado, lacunas, evidências verbatim); 22/22 testes jsdom",
-  "proxima_acao": "fase 3 do D15 (IA local opt-in: Qwen3-0.6B via transformers.js recebendo o pacote do motor D16 como RAG restrito, instrução fechada, desligada por padrão) e depois fase 4 (BYOK); pendências de acervo: lac-04 (validar camadas vs PM APA), lac-05 (textos municipais — sessão manual), lac-06 (ADPF 747 — download manual), lac-07 (comparativo 500 m), lac-10 (texto LC 103/2020), lac-11 (clima em série — CDA/BDMEP manual), lac-12 (visitação em série), lac-14 (abrangência APM)",
+  "tarefa_atual": "D15 fase 3 implementada: IA local opt-in (publico/qa-ia.js) — Qwen3-0.6B-ONNX via transformers.js 3.7.5, consentimento explícito, prompt fechado sobre o pacote do motor D16 (QA.ultimoPacote), validação determinística da saída (sem citação/citação fora do pacote = aviso), streaming, citações clicáveis, reset por busca; 49/49 testes jsdom (27 novos + regressão 13 + 9)",
+  "proxima_acao": "commit+push (mudanças em publico/** disparam deploy) e verificar qa-ia.js ao vivo (200); fase 4 opcional: BYOK (chave do usuário em localStorage, mesmo pacote e mesmas validações); pendências de acervo: lac-04 (validar camadas vs PM APA), lac-05 (textos municipais — sessão manual), lac-06 (ADPF 747 — download manual), lac-07 (comparativo 500 m), lac-10 (texto LC 103/2020), lac-11 (clima em série — CDA/BDMEP manual), lac-12 (visitação em série), lac-14 (abrangência APM)",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",
@@ -12,9 +12,11 @@
     "documentos_iniciais/ fica só no local (dados pessoais; ver .gitignore)",
     "Para atualizar o portal: 05_gis.py (e 09_qa.py se o acervo/eixos mudaram) → commit → push (workflow publica)",
     "Deploy Pages: se deploy-pages falhar com 'Found 0 artifacts'/'Multiple artifacts', apagar os artefatos github-pages do run via API e re-dispatch por workflow_dispatch — NUNCA rerun-failed-jobs (duplica artefato); workflow já tem sleep 20 de propagação",
-    "Pergunte ao mapa: NUNCA editar publico/dados/qa/pack.json à mão — derivado de 09_qa.py; ao alterar app.js/qa.js/estilo.css, subir o ?v= no index.html (cache do celular)",
     "Nomes de camada: curadoria em NOMES_CURADOS (05_gis.py) com fallback heurístico; quirk do catálogo: anexo-iii tem codigo_anexo='relatorio-tecnico'",
     "Quirk do relatorio-tecnico: [[p.N]] aparece no índice E no corpo — extrair conteúdo pela ÚLTIMA ocorrência do marcador",
-    "Quirks dos vetores: PDA 2019 e RBCV têm GeometryCollection; RBCV e APA têm feições de linha — teste espacial do QA desdobra geometrias e trata linha como limite, não como área"
+    "Quirks dos vetores: PDA 2019 e RBCV têm GeometryCollection; RBCV e APA têm feições de linha — teste espacial do QA desdobra geometrias e trata linha como limite, não como área",
+    "Pergunte ao mapa: NUNCA editar publico/dados/qa/pack.json à mão — derivado de 09_qa.py; ao alterar app.js/qa.js/qa-ia.js/estilo.css, subir o ?v= no index.html (cache do celular)",
+    "qa-ia.js: opt-in OBRIGATÓRIO (nunca ligar por padrão); recebe só QA.ultimoPacote; QAIA.validar marca resposta sem citação e citação fora do pacote; carregar depois de qa.js",
+    "Quirk de gravação: o literal da tag think do Qwen3 é mutilado ao escrever via heredoc/edit nesta cadeia — usar concatenação '<'+'think'+'>' em python"
   ]
 }
