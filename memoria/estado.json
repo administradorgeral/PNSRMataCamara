@@ -1,15 +1,16 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T04:52:26-03:00",
+  "atualizado_em": "2026-12-09T05:10:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "Concluída: repositório administradorgeral/PNSRMataCamara criado, push efetuado, Pages ativo e portal online",
-  "proxima_acao": "Testar o portal em celular real (toque, divisor A/B, legendas); se quiser, publicar também os eixos/primeiro julgamento por eixo",
+  "tarefa_atual": "Polimento do portal concluído (nomes de camada curados; fecho do painel por ×, scrim e gesto de arraste; A/B reaplica ao vivo) — aguardando push/publicação",
+  "proxima_acao": "Fazer commit+push do polimento e verificar publicação; depois testar em celular real (toque, divisor A/B, legendas, fecho do painel)",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",
     "Repo: https://github.com/administradorgeral/PNSRMataCamara",
     "documentos_iniciais/ fica só no local (dados pessoais; ver .gitignore)",
-    "Para atualizar o portal: 05_gis.py → commit → push (workflow publica)"
+    "Para atualizar o portal: 05_gis.py → commit → push (workflow publica)",
+    "Nomes de camada: curadoria em NOMES_CURADOS (05_gis.py) com fallback heurístico; quirk do catálogo: anexo-iii tem codigo_anexo='relatorio-tecnico'"
   ]
 }

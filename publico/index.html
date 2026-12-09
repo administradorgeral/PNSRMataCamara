@@ -14,7 +14,7 @@
     <strong>PNMSR</strong>
     <span>Mapas · Plano de Manejo</span>
   </div>
-  <button id="btn-camadas" aria-label="Abrir camadas">Camadas</button>
+  <button id="btn-camadas" aria-label="Abrir camadas" aria-expanded="false">Camadas</button>
 </header>
 
 <div id="area-mapa">
@@ -23,10 +23,12 @@
   <div id="dica-geo">Camadas georreferenciadas pelos metadados GeoPDF das próprias cartas</div>
 </div>
 
+<div id="scrim" hidden></div>
 <section id="painel" hidden aria-label="Camadas e legendas">
+  <div id="alca" aria-hidden="true"><span></span></div>
   <div id="painel-cabeca">
     <strong>Camadas</strong>
-    <button id="btn-fechar" aria-label="Fechar">Fechar</button>
+    <button id="btn-fechar" aria-label="Fechar painel">×</button>
   </div>
   <div id="painel-corpo">
     <div id="acoes-gerais">

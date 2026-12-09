@@ -4,7 +4,7 @@
  "camadas": [
   {
    "id": "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem",
-   "nome": "relatorio-tecnico",
+   "nome": "Planialtimétrico + drenagem",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem.webp",
    "origem_md": "fontes/markdown/anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem.md",
@@ -59,7 +59,7 @@
   },
   {
    "id": "anexo-3-3-5-2area-de-preservacao-permanente",
-   "nome": "relatorio-tecnico",
+   "nome": "APP",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-3-3-5-2area-de-preservacao-permanente.webp",
    "origem_md": "fontes/markdown/anexo-3-3-5-2area-de-preservacao-permanente.md",
@@ -113,7 +113,7 @@
   },
   {
    "id": "anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque",
-   "nome": "relatorio-tecnico",
+   "nome": "Altimétrico",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque.webp",
    "origem_md": "fontes/markdown/anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque.md",
@@ -162,7 +162,7 @@
   },
   {
    "id": "anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque",
-   "nome": "relatorio-tecnico",
+   "nome": "Declividade",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque.webp",
    "origem_md": "fontes/markdown/anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque.md",
@@ -211,7 +211,7 @@
   },
   {
    "id": "anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque",
-   "nome": "relatorio-tecnico",
+   "nome": "Pedológico",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque.webp",
    "origem_md": "fontes/markdown/anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque.md",
@@ -269,7 +269,7 @@
   },
   {
    "id": "anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas",
-   "nome": "relatorio-tecnico",
+   "nome": "Parcelas fitossociológicas",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas.webp",
    "origem_md": "fontes/markdown/anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas.md",
@@ -318,7 +318,7 @@
   },
   {
    "id": "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
-   "nome": "relatorio-tecnico",
+   "nome": "Uso do solo · interior",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr.webp",
    "origem_md": "fontes/markdown/anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr.md",
@@ -392,7 +392,7 @@
   },
   {
    "id": "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
-   "nome": "relatorio-tecnico",
+   "nome": "Uso do solo · APP",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr.webp",
    "origem_md": "fontes/markdown/anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr.md",
@@ -463,7 +463,7 @@
   },
   {
    "id": "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
-   "nome": "relatorio-tecnico",
+   "nome": "Uso do solo · entorno 500 m",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021.webp",
    "origem_md": "fontes/markdown/anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021.md",
@@ -535,7 +535,7 @@
   },
   {
    "id": "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr",
-   "nome": "relatorio-tecnico",
+   "nome": "Propriedades vizinhas",
    "titulo": "relatorio-tecnico",
    "imagem": "mapas/anexo-6-5-1-propriedades-vizinhas-ao-pnmsr.webp",
    "origem_md": "fontes/markdown/anexo-6-5-1-propriedades-vizinhas-ao-pnmsr.md",
@@ -619,19 +619,19 @@
  "sem_georef": [
   {
    "id": "zoneamento-do-pnmsr",
-   "titulo": "ZONEAMENTO DO PNMSR",
+   "titulo": "Zoneamento do parque",
    "origem_md": "fontes/markdown/zoneamento-do-pnmsr.md",
    "motivo": "GPTS embutido inconsistente (abrangência de centenas de km; provável erro de exportação no software de origem)"
   },
   {
    "id": "zoneamento-do-pnmsr-b",
-   "titulo": "ZONEAMENTO DO PNMSR B",
+   "titulo": "Zoneamento do parque (B)",
    "origem_md": "fontes/markdown/zoneamento-do-pnmsr-b.md",
    "motivo": "GPTS embutido inconsistente (abrangência de centenas de km; provável erro de exportação no software de origem)"
   },
   {
    "id": "anexo-iii",
-   "titulo": "relatorio-tecnico",
+   "titulo": "Pranchas · zona de amortecimento",
    "origem_md": "fontes/markdown/anexo-iii.md",
    "motivo": "mapas escaneados da zona de amortecimento; PDF sem extensão geoespacial",
    "imagens": [

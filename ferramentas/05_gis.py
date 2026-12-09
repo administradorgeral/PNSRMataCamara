@@ -33,6 +33,31 @@ PREFIXO_DOC = "fontes/"
 MAX_LADO = 2048
 GPTS_RE = re.compile(rb"/GPTS\s*\[([^\]]+)\]")
 
+# nomes curatos de exibição (curtos e específicos); fallback heurístico abaixo
+NOMES_CURADOS = {
+    "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem": "Planialtimétrico + drenagem",
+    "anexo-3-3-5-2area-de-preservacao-permanente": "APP",
+    "anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque": "Altimétrico",
+    "anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque": "Declividade",
+    "anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque": "Pedológico",
+    "anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas": "Parcelas fitossociológicas",
+    "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr": "Uso do solo · interior",
+    "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr": "Uso do solo · APP",
+    "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021": "Uso do solo · entorno 500 m",
+    "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr": "Propriedades vizinhas",
+    "anexo-iii": "Pranchas · zona de amortecimento",
+    "zoneamento-do-pnmsr": "Zoneamento do parque",
+    "zoneamento-do-pnmsr-b": "Zoneamento do parque (B)",
+}
+
+
+def nome_curto(slug: str, titulo: str) -> str:
+    if slug in NOMES_CURADOS:
+        return NOMES_CURADOS[slug]
+    t = re.sub(r"^(mapas?|anexo[\s\d.ivx.\-]*)\s*", "", titulo, flags=re.I).strip()
+    t = re.sub(r"\s+", " ", t)
+    return (t[:34].rsplit(" ", 1)[0] + "…") if len(t) > 34 else t
+
 
 def extrair_gpts(raw: bytes) -> dict | None:
     """Extrai o quadro do mapa do array /GPTS (qualquer nº par de pontos).
@@ -123,7 +148,7 @@ def main():
         csvs = sorted(saidas.get("tabelas", []))
         entrada = {
             "id": slug,
-            "nome": c.get("codigo_anexo") or slug,
+            "nome": nome_curto(slug, meta_titulo(c)),
             "titulo": meta_titulo(c),
             "imagem": f"mapas/{slug}.webp",
             "origem_md": f"{saidas.get('markdown','')}",
@@ -155,7 +180,8 @@ def main():
                       if gpts == "inconsistente"
                       else "sem extensão GeoPDF nem grade textual georreferenciável")
             sem_georef.append({
-                "id": slug, "titulo": meta_titulo(c), "origem_md": PREFIXO_DOC + saidas.get("markdown", ""),
+                "id": slug, "titulo": nome_curto(slug, meta_titulo(c)),
+                "origem_md": PREFIXO_DOC + saidas.get("markdown", ""),
                 "motivo": motivo,
             })
 
@@ -174,7 +200,8 @@ def main():
                 imagens.append(webp_rel)
                 webp_de(PROC / rel, PUBLICO / webp_rel)
             sem_georef.append({
-                "id": slug, "titulo": meta_titulo(c), "origem_md": PREFIXO_DOC + origem_md,
+                "id": slug, "titulo": nome_curto(slug, meta_titulo(c)),
+                "origem_md": PREFIXO_DOC + origem_md,
                 "motivo": motivo, "imagens": imagens,
             })
 

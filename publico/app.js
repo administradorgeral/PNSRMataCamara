@@ -149,6 +149,52 @@ divisor.addEventListener("pointermove", (ev) => {
   posDivisor(Math.min(100, Math.max(0, ((ev.clientX - r.left) / r.width) * 100)));
 });
 
+/* ---------- painel: abrir/fechar (botão, scrim, alça e gesto de arraste) ---------- */
+function abrirPainel() {
+  el("painel").hidden = false;
+  el("scrim").hidden = false;
+  el("btn-camadas").setAttribute("aria-expanded", "true");
+}
+function fecharPainel() {
+  el("painel").hidden = true;
+  el("scrim").hidden = true;
+  el("painel").style.transform = "";
+  el("btn-camadas").setAttribute("aria-expanded", "false");
+}
+el("btn-camadas").onclick = () => (el("painel").hidden ? abrirPainel() : fecharPainel());
+el("btn-fechar").onclick = fecharPainel;
+el("scrim").onclick = fecharPainel;
+
+function ligarArrasto(zona) {
+  let y0 = null;
+  zona.addEventListener("pointerdown", (ev) => {
+    if (ev.target.closest("#btn-fechar")) return;
+    y0 = ev.clientY;
+    zona.setPointerCapture(ev.pointerId);
+    el("painel").style.transition = "none";
+  });
+  zona.addEventListener("pointermove", (ev) => {
+    if (y0 === null) return;
+    el("painel").style.transform = `translateY(${Math.max(0, ev.clientY - y0)}px)`;
+  });
+  const soltar = (ev) => {
+    if (y0 === null) return;
+    const dy = ev.clientY - y0;
+    y0 = null;
+    el("painel").style.transition = "";
+    el("painel").style.transform = "";
+    if (dy > 90) fecharPainel();
+  };
+  zona.addEventListener("pointerup", soltar);
+  zona.addEventListener("pointercancel", () => {
+    y0 = null;
+    el("painel").style.transition = "";
+    el("painel").style.transform = "";
+  });
+}
+ligarArrasto(el("alca"));
+ligarArrasto(el("painel-cabeca"));
+
 /* ---------- montagem ---------- */
 fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
@@ -161,6 +207,9 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   });
   selA.value = camadas[0].cfg.id;
   selB.value = camadas[camadas.length - 1].cfg.id;
+  const reaplicarComparar = () => { if (modoComparar) { desativarComparar(); ativarComparar(); } };
+  selA.onchange = reaplicarComparar;
+  selB.onchange = reaplicarComparar;
 
   const semGeo = el("lista-sem-geo");
   (dados.sem_georef || []).forEach((s) => {
@@ -178,8 +227,6 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   camadas.forEach(atualizarCamada);
   enquadrarTudo();
 
-  el("btn-camadas").onclick = () => { el("painel").hidden = !el("painel").hidden; };
-  el("btn-fechar").onclick = () => { el("painel").hidden = true; };
   el("btn-enquadrar").onclick = enquadrarTudo;
   el("chk-osm").onchange = (ev) => {
     if (ev.target.checked && !baseOsm) {

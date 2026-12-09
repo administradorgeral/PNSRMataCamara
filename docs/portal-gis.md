@@ -75,8 +75,14 @@ metros em relação ao SAD69 — registrado na UI e no `camadas.json`.
   events — funciona em toque).
 - **Legendas**: texto integral extraído da carta + tabelas (CSV) + metadados
   (escala/projeção/datum/responsáveis) + link para o markdown-fonte.
+- **Nomes de camada curados**: rótulos curtos e específicos na exibição
+  (`Altimétrico`, `Uso do solo · APP`, `Zoneamento do parque`, …), definidos
+  por curadoria em `NOMES_CURADOS` no gerador, com fallback heurístico para
+  cartas futuras; o título integral permanece como subtítulo e nos selects A/B.
 - **Ergonomia**: alvos de toque ≥ 44 px, bottom-sheet com `safe-area-inset`
-  (notch), sem hover-dependência, uma mão só.
+  (notch), sem hover-dependência, uma mão só. Fecho por três vias: botão ×,
+  toque fora (scrim) e gesto de puxar a alça/cabeça para baixo (>90 px);
+  a comparação A/B reaplica-se ao vivo ao trocar as camadas nos selects.
 - **Honestidade**: grupo explícito "sem georreferência confiável" com o motivo.
 
 ## Publicação no GitHub Pages

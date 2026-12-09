@@ -58,13 +58,22 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   box-shadow: 0 -6px 24px rgba(0,0,0,.25);
   max-height: min(72vh, 520px); display: flex; flex-direction: column;
   padding-bottom: var(--inferior);
+  transition: transform .18s ease;
 }
+/* fecho: escurecer o fundo, alça de arraste e botão × */
+#scrim { position: fixed; inset: 0; z-index: 1250; background: rgba(15,20,15,.45); }
+#alca { padding: 9px 0 3px; display: flex; justify-content: center; touch-action: none; }
+#alca span { width: 44px; height: 5px; border-radius: 3px; background: #c9c6bd; }
 #painel-cabeca {
   display: flex; align-items: center; justify-content: space-between;
-  padding: 10px 14px; border-bottom: 1px solid var(--linha);
+  padding: 8px 14px 10px; border-bottom: 1px solid var(--linha);
   position: sticky; top: 0; background: var(--papel);
+  touch-action: none;
 }
-#btn-fechar { min-height: 38px; padding: 0 14px; }
+#btn-fechar {
+  width: 44px; height: 44px; padding: 0; flex: none;
+  font-size: 24px; line-height: 1; border-radius: 12px;
+}
 #painel-corpo { overflow-y: auto; padding: 12px 14px 18px; }
 
 #acoes-gerais, #comparar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
