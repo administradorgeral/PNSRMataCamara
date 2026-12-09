@@ -126,3 +126,24 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   agora: 28 documentos e 10 relações não justificam migração; YAML validado é
   auditável por diff e legível por qualquer IA; gatilhos condicionais da D13
   permanecem (~200 docs / ~500 relações). Estudo: docs/gama-conhecimento.md.
+- **D15 [2026-12-09] Pergunte ao mapa: determinístico e BM25 primeiro; LLM só
+  opt-in, restrito ao RAG, sobre UM pack derivado.** Motivo: o portal orienta
+  decisões públicas sobre um plano de manejo — alucinação é o pior erro (D8);
+  e o GitHub Pages é estático (sem backend, sem segredos, sem COOP/COEP →
+  WASM multithread inviável), com RAM móvel que não sustenta modelos ≥1B com
+  folga. A auditoria mediu o acervo: texto integral de 455 páginas = 0,6 MB —
+  cabe no navegador inteiro; POC BM25 (Node puro) indexou 1.062 chunks em
+  54 ms com índice de 0,12 MB e acertou as páginas-chave nas 4 buscas de
+  teste. Arquitetura em camadas sobre UM pack derivado
+  (`09_qa.py` → `publico/dados/qa/pack.json`: chunks citáveis + df BM25 +
+  normas/contexto/entidades/lacunas/análises): (1) dossiê determinístico por
+  toque no mapa + chips; (2) campo "Pergunte ao acervo" com resposta verbatim
+  e `[[p.N]]` linkado; (3) IA local OPT-IN (Qwen3-0.6B mobile / 1.7B desktop,
+  Apache-2.0, via transformers.js com fallback WASM; wllama como alternativa)
+  recebendo SOMENTE os trechos recuperados, com instrução fechada de citar e
+  declarar lacuna; (4) BYOK opcional (Mistral free tier / GitHub Models PAT)
+  em localStorage, nunca no repo. Descartados: backend próprio (fora do
+  escopo), modelo por padrão, chave embutida. Lacunas (clima/visitação em
+  série) são respostas de primeira classe — dizer "não há dado" com citação
+  do registro é o padrão do repositório. Estudo e especificação do pack:
+  docs/pergunte-ao-mapa.md.

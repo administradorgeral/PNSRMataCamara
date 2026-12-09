@@ -1,10 +1,10 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T07:20:00-03:00",
+  "atualizado_em": "2026-12-09T07:45:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "Abastecimento externo por lacunas: 11 PDFs oficiais arquivados (referenciais metodológicos SP 2022/ICMBio 2018/MMA-GIZ = lac-13 FECHADA; PM oficial da APA Itupararanga + Deliberação CONSEMA 16/2010 + Lei 9.866/1997 = lac-08 FECHADA; Código Florestal, Lei 11.428 + mapa IBGE, CONAMA 303/428 = lac-06 reduzida a ADPF 747); contexto novo (APA parcialmente sobreposta a São Roque; 32% do consumo municipal capturado na bacia da APA — PM APA p.4/p.7); caderno com 38 normas, tipos referencial/deliberacao",
-  "proxima_acao": "conferir sumário do relatorio-tecnico contra o Roteiro SP 2022 (análise de gestão); lac-04 validar camadas vetoriais contra o PM APA oficial; lac-14 abrangência APM em São Roque; baixar manualmente ADPF 747 e textos municipais LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019 (sites exigem sessão interativa); lac-11 clima via CDA/BDMEP manual",
+  "tarefa_atual": "D15 (Pergunte ao mapa): estudo de viabilidade concluído — acervo integral cabe no navegador (0,6 MB/455 p.); POC BM25 em Node puro (1.062 chunks, índice 0,12 MB, 54 ms, buscas de teste acertaram as páginas-chave); arquitetura em camadas sobre um pack derivado (09_qa.py → publico/dados/qa/pack.json): (1) dossiê determinístico por toque, (2) busca verbatim com citação, (3) LLM opt-in Qwen3-0.6B/1.7B restrito ao RAG, (4) BYOK em localStorage; nenhum LLM por padrão",
+  "proxima_acao": "implementar 09_qa.py + copiar markdowns para publico/fontes/markdown + painel mobile-first (chips de dossiê + campo de busca com [[p.N]] linkado) no portal; ciclo seguinte: fase 3 (Qwen3-0.6B opt-in via transformers.js); pendências: lac-04 (validar camadas vs PM APA), lac-07 (comparativo 500 m), lac-14 (APM), ADPF 747 e textos municipais (baixar manualmente), lac-11 (clima via CDA/BDMEP manual)",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",

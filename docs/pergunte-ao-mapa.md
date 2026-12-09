@@ -1,0 +1,129 @@
+# Pergunte ao mapa — estudo de viabilidade e decisão (D15)
+
+Versão: 1.0 — 2026-12-09. Pergunta do usuário: "conseguimos colocar um campo
+para fazer perguntas ao mapa, com um modelo que responda de forma embasada, no
+nosso repositório/GitHub Pages — modelo, dados e tecnologia harmoniosamente
+alinhados para que as pessoas tenham informações corretas para tomar decisões
+informadas?"
+
+## O que a auditoria dos dados mostrou (09/12/2026)
+
+| Item | Medida | Consequência |
+|---|---|---|
+| Texto integral do acervo (28/28 docs validados) | **0,6 MB** (455 páginas) | **o acervo inteiro cabe no navegador** — não é preciso servidor nem RAG remoto |
+| POC de chunking + BM25 em Node puro (sem dependências) | **1.062 chunks** de ~700 chars; vocabulário 7.886 termos; índice DF **0,12 MB**; indexação em **54 ms** | busca lexical client-side é viável e leve |
+| Qualidade da busca (4 perguntas de teste) | trilhas→p.196 ✓, córrego/nascentes→p.37 ✓, zona de amortecimento→p.235-236 ✓, clima→p.29-31 ✓ | BM25 basta para achar a evidência certa com citação `[[p.N]]` |
+| Vetores no portal (zoneamento LC40, PDA, APA, RBCV) | 1,4 MB, já lazy | point-in-polygon no cliente (toque no mapa) é viável |
+| Dossiê por ponto | existe como ferramenta local (`06_ponto.py`: camadas, cor amostrada, contexto por eixo, lacunas) | a lógica do dossiê já está desenhada — falta portá-la ao cliente |
+| `documentos_processados/` | fora do repo (regenerável) | o pack de QA precisa ser **derivado** por `09_qa.py` → `publico/dados/qa/` (padrão fonte→derivado) |
+| `publico/fontes/markdown/` | só 72 KB hoje (parcial) | copiar os markdowns completos (~0,6 MB) para que toda citação tenha link clicável |
+
+## Restrições duras da plataforma
+
+1. **GitHub Pages é estático**: sem backend, sem segredos no repo (chave
+   embutida seria raspada), e **sem cabeçalhos COOP/COEP** — o que inviabiliza
+   WASM multithread (wllama). WebGPU não exige COI, mas…
+2. **Mobile-first é requisito**: RAM de telefones comuns (2-4 GB) não sustenta
+   modelos ≥1B com folga — benchmarks in-browser relatam crash de aba em
+   iPhone com modelos 1B via WebGPU. Qualquer modelo é **opt-in**, nunca por
+   padrão.
+3. **Correção é requisito ético, não preferência**: portal público que orienta
+   decisões sobre um plano de manejo — alucinação é o pior tipo de erro (D8:
+   a máquina valida, nunca julga; lacuna explícita, não invenção).
+
+## Opções comparadas
+
+| Opção | Correção da resposta | Custo/peso | Mobile | Veredito |
+|---|---|---|---|---|
+| **Dossiê determinístico** (toque no mapa + chips: zoneamento, água, normas, contexto) | total — só fatos de camadas e do índice curado, com citação | ~0 | perfeito | **ADOTAR (fase 1)** |
+| **Busca BM25 no acervo** (campo de texto → trechos com `[[p.N]]` + link) | total — o trecho é o próprio acervo, verbatim | pack <1 MB (0,3 MB transferido com gzip) | perfeito | **ADOTAR (fase 2)** |
+| **LLM no navegador** — transformers.js (ONNX; WebGPU + fallback WASM; zoo com Qwen3) / WebLLM (WebGPU-only; 163 builds; API OpenAI-shaped) / wllama (GGUF em CPU; sem threads no Pages) | risco de alucinação — só aceitável em RAG RESTRITO ao pack, com citação e disclaimer | Qwen3-0.6B Q4 ≈ 400-500 MB (download opt-in); 1.7B ≈ 1,1-1,3 GB | 0.6B plausível em telefones recentes; ≥1.7B só desktop | **OPT-IN (fase 3)**, desligado por padrão |
+| **BYOK** (chave do usuário: Mistral API free tier, ou GitHub Models com PAT `models:read`, 8K in/4K out, ToS de prototipagem) | melhor qualidade de síntese, mesmo risco — RAG restrito | ~0 | bom | opcional (fase 4) |
+| Backend próprio (Vercel/CF Workers etc.) | alto | custo+operação | — | **descartado** (o usuário definiu GitHub Pages) |
+
+Modelos avaliados para a fase 3: **Qwen3-0.6B/1.7B-Instruct** (Apache-2.0,
+multilíngue forte — 0.6B supera Gemma-3-1B em benchmarks multilíngues),
+Gemma 3 (licença Gemma, mais restritiva), Llama 3.2 1B (licença Llama). Escolha
+indicada: **Qwen3-0.6B (mobile) / 1.7B (desktop)** via **transformers.js**
+(WebGPU quando houver, fallback WASM single-thread), com **wllama** como
+runtime alternativo se o ONNX falhar em algum aparelho.
+
+## Decisão (D15): arquitetura em camadas sobre UM pack de conhecimento
+
+**Um único derivado alimenta todas as camadas** — `publico/dados/qa/pack.json`,
+gerado por `ferramentas/09_qa.py` a partir das fontes (markdowns + `indice.json`
++ `normas.yaml` + `entidades.yaml` + `contexto-territorial.yaml` +
+`lacunas.yaml` + `eixos/analises/`), regenerável, nunca editado à mão:
+
+```
+pack.json = {
+  gerado_em, paginas_totais,
+  chunks:  [{slug, p, t}...]      // texto integral em fatias citáveis (~0,55 MB)
+  df:      [[termo, n]...]        // estatística BM25 (~0,12 MB)
+  normas, contexto, entidades, lacunas, analises  // camadas curadas
+}
+```
+
+1. **Fase 1 — dossiê determinístico**: toque no mapa → interseção com os 4
+   vetores → zona LC40, subzona PDA, APA (dentro/fora + distância), RBCV,
+   bioma, hidrografia (microbacia do Boa Vista), normas aplicáveis (caderno por
+   eixo), contexto que toca as entidades encontradas, lacunas abertas do tema.
+   Chips de pergunta prontos; zero modelo; zero risco.
+2. **Fase 2 — campo "Pergunte ao acervo"**: BM25 client-side sobre os chunks;
+   responde com os 3-5 trechos mais relevantes, cada um com `[[p.N]]` e link
+   para `publico/fontes/markdown/<slug>.md`. Se nada encontrado → resposta é a
+   lacuna, com link para `eixos/lacunas.yaml` (a lacuna é resposta legítima).
+3. **Fase 3 — IA local opt-in** (experimental, desligada por padrão): botão
+   "ativar IA local" → download do Qwen3-0.6B → o modelo recebe APENAS o
+   dossiê/chunks recuperados com a instrução fechada: "responda somente com o
+   texto fornecido, cite `[[p.N]]`, se não houver evidência declare lacuna".
+   Disclaimer permanente: "IA local pode errar; a fonte citada prevalece".
+4. **Fase 4 — BYOK opcional**: chave do usuário (Mistral free tier ou PAT
+   GitHub Models) em `localStorage`, nunca no repo, mesmo RAG restrito.
+
+Nenhum LLM por padrão; nenhum texto gerado entra no repositório; toda resposta
+mostra de onde veio. As fases 1-2 respondem a maioria real das perguntas com
+correção total e ~0 peso — a IA é incremento, não fundação.
+
+## Adequação dos dados por classe de pergunta
+
+| Pergunta típica | Estado dos dados | Resposta |
+|---|---|---|
+| "Que zoneamento/incidente legal vale neste ponto?" | vetores + caderno (38 normas) | determinística, com citação |
+| "Este ponto está na APA/RBCV? qual bioma?" | vetores + entidades + contexto (12 relações FK) | determinística |
+| "Onde nasce a água daqui? para onde vai?" | acervo [[p.37]]-[[p.38]] + contexto (Boa Vista→Aracaí→captação) | busca + dossiê |
+| "O que a população espera do parque?" | atas PDM + análise social curada | busca + análise |
+| "O que o plano diz sobre X?" (qualquer tema) | acervo integral 0,6 MB | busca com `[[p.N]]` |
+| "Como deveria ser o plano?" | 3 análises curadas + referenciais (Roteiro SP 2022) | busca aponta o julgamento existente |
+| "Qual o clima/visitação em série?" | **lac-11 / lac-12** | resposta honesta: lacuna registrada, sem invenção |
+| "Comparar vigente × proposto por zona" | **lac-07** (comparativo não feito) | idem |
+
+**Veredito de adequação: os dados SÃO adequados** para a maioria real das
+perguntas, com uma condição de arquitetura: o pack precisa ser derivado dos
+markdowns + eixos (ferramenta nova `09_qa.py`) e as lacunas devem ser
+respostas de primeira classe — dizer "não há dado" com citação do registro de
+lacuna é exatamente o padrão de rigor do repositório.
+
+## Riscos e salvaguardas
+
+- **Alucinação**: fases 1-2 não geram texto; fase 3 é RAG restrito, com
+  citação obrigatória e disclaimer; nada de histórico de respostas como fonte.
+- **RAM móvel**: fase 3 desligada por padrão; detecção de WebGPU/memória e
+  mensagem honesta de fallback; pack <1 MB não afeta quem não usa o painel.
+- **Licenças**: Qwen3 Apache-2.0 (uso livre, inclusive comercial);
+  transformers.js Apache-2.0; BM25 é algoritmo público.
+- **Credenciais**: BYOK apenas em `localStorage`, com aviso; o repo nunca
+  contém chave.
+- **Dados pessoais**: o pack contém só o acervo público e camadas curadas —
+  `documentos_iniciais/` segue fora do repo.
+
+## Próximos passos (implementação)
+
+1. `ferramentas/09_qa.py` — gerador do pack + teste de integridade (todo chunk
+   cita slug+página válidos; contagens batem com o catálogo).
+2. Copiar markdowns completos para `publico/fontes/markdown/` (+ tabelas se
+   couber).
+3. `publico/qa.js` + painel mobile-first no portal: chips de dossiê + campo
+   de busca + resultados com citação/link (fase 1+2 juntas).
+4. Ciclo seguinte: fase 3 (opt-in Qwen3-0.6B via transformers.js) e depois
+   fase 4 (BYOK).
