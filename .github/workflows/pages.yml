@@ -27,5 +27,8 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: publico
+      # o deploy-pages às vezes não vê o artefato recém-finalizado (propagação
+      # da API) — espera curta antes do deploy (falha observada em 09/12/2026)
+      - run: sleep 20
       - id: deployment
         uses: actions/deploy-pages@v4
