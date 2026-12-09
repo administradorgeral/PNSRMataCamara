@@ -109,7 +109,9 @@ normas:
     base: registro do processo legislativo; NÃO constitui norma vigente — o Plano Diretor segue a LC 39/2006
     fonte_externa: fontes_externas/legislacao/pl-complementar-03-2026-altera-lc-39-rejeitado.pdf
     observacoes: >-
-      rejeição: informação do usuário em 09/12/2026 (fonte externa ao acervo);
+      rejeição documentada: Relatório de Votação, Sessão Ordinária nº 42 de
+      08/12/2026 — 9 contrários × 5 favoráveis, votação nominal
+      (fontes_externas/legislacao/pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf);
       9 emendas do processo em fontes_externas/legislacao/emendas/; mapas da
       proposta em fontes_externas/geodados/kmz/zoneamentos-pl-2026-rejeitado.kmz
 
@@ -126,7 +128,9 @@ normas:
     base: registro do processo legislativo; NÃO constitui norma vigente — o permissivo do solo segue a LC 40/2006
     fonte_externa: fontes_externas/legislacao/pl-complementar-04-2026-altera-lc-40-rejeitado.pdf
     observacoes: >-
-      rejeição: informação do usuário em 09/12/2026 (fonte externa ao acervo);
+      rejeição documentada: Relatório de Votação, Sessão Ordinária nº 42 de
+      08/12/2026 — 9 contrários × 5 favoráveis, votação nominal
+      (fontes_externas/legislacao/pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf);
       5 emendas do processo em fontes_externas/legislacao/emendas/
 
   - id: lei-municipal-5053-2019

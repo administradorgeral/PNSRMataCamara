@@ -4,8 +4,9 @@ Versão: 1.0 — material trazido do repositório de apoio `pd2`
 (`C:/Users/admin/Desktop/pd2`), que sustentava os estudos de revisão do Plano
 Diretor (LC 39/2006) e da Lei de Uso e Ocupação do Solo (LC 40/2006) de São
 Roque. **Ambos os projetos de alteração (PL-C 03/2026 e PL-C 04/2026) foram
-rejeitados pela Câmara em 08/12/2026** (informação do usuário em 09/12/2026;
-processo legislativo preservado aqui). Consequência prática para o parque:
+rejeitados pela Câmara em 08/12/2026** — Sessão Ordinária nº 42, 9 contrários ×
+5 favoráveis, votação nominal (Relatórios de Votação arquivados aqui,
+09/12/2026). Consequência prática para o parque:
 **o permissivo vigente segue sendo o de 2006** — a rejeição congela o desenho
 jurídico do entorno.
 
@@ -19,6 +20,8 @@ jurídico do entorno.
 | `pl-complementar-03-2026-altera-lc-39-rejeitado.pdf` (52 p.) | Mensagem + texto da proposta de revisão do PDM | **REJEITADO** |
 | `pl-complementar-04-2026-altera-lc-40-rejeitado.pdf` (66 p.) | Mensagem + texto da proposta de revisão do uso do solo | **REJEITADO** |
 | `emendas/pl-03-2026-emenda-01..09.pdf` e `pl-04-2026-emenda-01..05.pdf` | 14 emendas do processo (03–08/12/2026) | processo morto com a rejeição |
+| `pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf` (1 p.) | Relatório de Votação — Sessão Ordinária nº 42, 08/12/2026: **Rejeitado, 9 × 5**, nominal | fonte primária da rejeição |
+| `pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf` (1 p.) | Relatório de Votação — Sessão Ordinária nº 42, 08/12/2026: **Rejeitado, 9 × 5**, nominal | fonte primária da rejeição |
 
 ### 2. Estudos oficiais da consulta pública (`estudos-pdm-2026/`) — 19 PDFs
 Os dois mais distilados, trazidos integralmente:
@@ -86,8 +89,10 @@ Arquivos grandes (>17 MB) ou derivados de análise própria do pd2:
    como "aguardando inclusão"; **verificar se o PNMSR está dentro da APM** —
    se estiver, é a restrição jurídica mais forte de todas e hoje não está no
    acervo nem aqui.
-3. **Ata da votação de 08/12/2026** — a rejeição dos PLs é informação do
-   usuário; obter a ata da Câmara (fonte externa primária) para fechar o fato.
+3. ~~**Ata da votação de 08/12/2026**~~ **FECHADA em 09/12/2026** — os
+   Relatórios de Votação (Sessão Ordinária nº 42, 9 × 5, nominal) foram
+   arquivados em `legislacao/`; a rejeição é hoje fato documentado por fonte
+   primária.
 4. **Código Florestal e CONAMA** — seguem ausentes (lacuna já registrada em
    `eixos/analises/juridico-territorial/entorno-ocupacao-e-conservacao.md`).
 5. **LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019** — alterações da LC

@@ -36,7 +36,7 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 | `publico/` | Portal GIS móvel (GitHub Pages): `index.html`, `app.js`, `estilo.css`, `leaflet/`, `mapas/`, `dados/`, `fontes/` | **Tudo gerado por `05_gis.py`** exceto index/app/estilo; site autossuficiente |
 | `.github/workflows/` | Deploy automático de `publico/` ao GitHub Pages | Não editar sem necessidade |
 | `docs/` | Estudos e especificações (`formato-de-conversao.md`, `memoria-de-projeto.md`) | Manter atualizado ao mudar regras |
-| `fontes_externas/` | Material externo trazido com procedência: legislação (LCs 39/40 de 2006 vigentes; PLs 03/04-2026 REJEITADOS + emendas), estudos do PDM 2026, geodados (KMZ originais + GeoJSON) | **Nunca editar o conteúdo**; qualquer arquivo novo exige regenerar `MANIFESTO.json` (`07_fontes_externas.py`); normas externas citam-se pelo id em `eixos/normas.yaml`, leis rejeitadas nunca são norma vigente |
+| `fontes_externas/` | Material externo trazido com procedência: legislação (LCs 39/40 de 2006 vigentes; PLs 03/04-2026 REJEITADOS + emendas + relatórios de votação), estudos do PDM 2026, geodados (KMZ originais + GeoJSON) | **Nunca editar o conteúdo**; qualquer arquivo novo exige regenerar `MANIFESTO.json` (`07_fontes_externas.py`); normas externas citam-se pelo id em `eixos/normas.yaml`, leis rejeitadas nunca são norma vigente |
 | `memoria/` | `estado.json`, `registro.md`, `decisoes.md` | Protocolo acima é obrigatório |
 | `.venv/` | Python 3.12 — pymupdf, pymupdf4llm, pdfplumber, pyyaml, pillow | Recriável: `python -m venv .venv` + `pip install ...` |
 

@@ -189,8 +189,8 @@ def main():
 
     entradas = []
     for arquivo in sorted(FONTE.rglob("*")):
-        if not arquivo.is_file():
-            continue
+        if not arquivo.is_file() or arquivo.name == MANIFESTO.name:
+            continue  # o manifesto não se descreve (hash de si mesmo seria sempre defasado)
         rel = str(arquivo.relative_to(FONTE)).replace("\\", "/")
         item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": sha256_de(arquivo)[:12]}
         sub = rel.split("/")[0] if "/" in rel else ""
