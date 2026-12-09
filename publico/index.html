@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2b22">
+<title>PNMSR — Mapas do Plano de Manejo</title>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header id="barra">
+  <div id="titulo">
+    <strong>PNMSR</strong>
+    <span>Mapas · Plano de Manejo</span>
+  </div>
+  <button id="btn-camadas" aria-label="Abrir camadas">Camadas</button>
+</header>
+
+<div id="area-mapa">
+  <div id="mapa"></div>
+  <div id="divisor" hidden><span></span></div>
+  <div id="dica-geo">Camadas georreferenciadas pelos metadados GeoPDF das próprias cartas</div>
+</div>
+
+<section id="painel" hidden aria-label="Camadas e legendas">
+  <div id="painel-cabeca">
+    <strong>Camadas</strong>
+    <button id="btn-fechar" aria-label="Fechar">Fechar</button>
+  </div>
+  <div id="painel-corpo">
+    <div id="acoes-gerais">
+      <button id="btn-enquadrar" class="acao">Enquadrar tudo</button>
+      <label class="acao toggle"><input type="checkbox" id="chk-osm"> Base OSM <small>(datum aproximado)</small></label>
+    </div>
+
+    <div id="comparar">
+      <strong>Comparar A/B</strong>
+      <div class="linha-comparar">
+        <select id="sel-a" aria-label="Camada A"></select>
+        <select id="sel-b" aria-label="Camada B"></select>
+        <button id="btn-comparar" class="acao">Ativar</button>
+      </div>
+      <small id="nota-comparar" hidden>Arraste o divisor sobre o mapa.</small>
+    </div>
+
+    <ul id="lista-camadas"></ul>
+
+    <details id="bloco-sem-geo">
+      <summary>Cartas sem georreferência confiável</summary>
+      <ul id="lista-sem-geo"></ul>
+    </details>
+  </div>
+</section>
+
+<script src="leaflet/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+"use strict";
+
+/* Portal de mapas do PNMSR — leve, sem build, mobile-first.
+   Camadas georreferenciadas pelos metadados GeoPDF (GPTS) das próprias cartas. */
+
+const PREFIXO_DOC = "fontes/";
+const mapa = L.map("mapa", { zoomControl: false, attributionControl: false });
+L.control.zoom({ position: "topright" }).addTo(mapa);
+L.control.attribution({ position: "bottomleft", prefix: false })
+  .addAttribution("Cartas: Plano de Manejo PNMSR · Base © OpenStreetMap").addTo(mapa);
+
+let camadas = [];          // {cfg, overlay, visivel, opacidade}
+let baseOsm = null;
+let modoComparar = null;   // {a, b} ids
+
+const el = (id) => document.getElementById(id);
+const lista = el("lista-camadas");
+
+function boundsDe(cfg) {
+  const ll = cfg.georef.latlon;
+  return [[ll.sul, ll.oeste], [ll.norte, ll.leste]];
+}
+
+function criarOverlay(c) {
+  if (c.overlay) return c.overlay;
+  c.overlay = L.imageOverlay(c.cfg.imagem, boundsDe(c.cfg), {
+    opacity: c.opacidade, interactive: false, alt: c.cfg.titulo,
+  });
+  return c.overlay;
+}
+
+function aplicarZIndex() {
+  camadas.forEach((c, i) => {
+    if (c.overlay && c.overlay.getElement()) c.overlay.getElement().style.zIndex = 10 + i;
+  });
+}
+
+function atualizarCamada(c) {
+  if (c.visivel) {
+    criarOverlay(c);
+    if (!mapa.hasLayer(c.overlay)) c.overlay.addTo(mapa);
+    c.overlay.setOpacity(c.opacidade);
+  } else if (c.overlay && mapa.hasLayer(c.overlay)) {
+    mapa.removeLayer(c.overlay);
+  }
+  aplicarZIndex();
+}
+
+function enquadrarTudo() {
+  const b = L.latLngBounds(camadas.map((c) => boundsDe(c.cfg)));
+  mapa.fitBounds(b, { padding: [16, 16] });
+}
+
+/* ---------- legenda ---------- */
+const SEM_META = /^(Escala|Proje|Datum|Fuso|Respons|Desenho|Analista|Metros|Meters)/i;
+function legendaHtml(cfg) {
+  const vistos = new Set();
+  const linhas = cfg.legenda.filter((l) => {
+    if (SEM_META.test(l)) return false;
+    const k = l.toLowerCase();
+    if (vistos.has(k)) return false;
+    vistos.add(k);
+    return true;
+  });
+  const p = linhas.map((l) => `<p>${esc(l)}</p>`).join("");
+  const meta = Object.entries(cfg.metadados)
+    .map(([k, v]) => `<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join("");
+  const links = [cfg.origem_md ? `<a href="${PREFIXO_DOC}${cfg.origem_md}">markdown fonte</a>` : ""]
+    .concat((cfg.csv || []).map((c) => `<a href="${PREFIXO_DOC}${c}">CSV ${esc(c.split("__p")[1] || "")}</a>`))
+    .filter(Boolean).join("");
+  return `<div class="legenda">${p || "<p><em>(legenda não textualizada na carta)</em></p>"}</div>
+    ${meta ? `<table class="meta-tabela">${meta}</table>` : ""}
+    <div class="links-doc">${links}</div>`;
+}
+const esc = (s) => s.replace(/[&<>"]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+
+/* ---------- lista de camadas ---------- */
+function renderLista() {
+  lista.innerHTML = "";
+  camadas.forEach((c, i) => {
+    const li = document.createElement("li");
+    li.className = "camada";
+    li.innerHTML = `
+      <div class="camada-topo">
+        <button class="btn-icone bt-vis" aria-pressed="${c.visivel}" title="mostrar/ocultar">${c.visivel ? "●" : "○"}</button>
+        <div class="camada-nome"><strong>${esc(c.cfg.nome)}</strong><small>${esc(c.cfg.titulo)}</small></div>
+        <button class="btn-icone bt-cima" title="subir" ${i === 0 ? "disabled" : ""}>↑</button>
+        <button class="btn-icone bt-baixo" title="descer" ${i === camadas.length - 1 ? "disabled" : ""}>↓</button>
+      </div>
+      <div class="linha-controles">
+        <input type="range" min="0" max="100" value="${Math.round(c.opacidade * 100)}" aria-label="transparência">
+        <span class="pct">${Math.round(c.opacidade * 100)}%</span>
+        <button class="btn-icone bt-fit" title="enquadrar">⛶</button>
+      </div>
+      <details><summary>Legenda e metadados</summary>${legendaHtml(c.cfg)}</details>`;
+    li.querySelector(".bt-vis").onclick = () => { c.visivel = !c.visivel; renderLista(); atualizarCamada(c); };
+    li.querySelector(".bt-cima").onclick = () => { [camadas[i - 1], camadas[i]] = [camadas[i], camadas[i - 1]]; renderLista(); camadas.forEach(atualizarCamada); };
+    li.querySelector(".bt-baixo").onclick = () => { [camadas[i + 1], camadas[i]] = [camadas[i], camadas[i + 1]]; renderLista(); camadas.forEach(atualizarCamada); };
+    li.querySelector(".bt-fit").onclick = () => mapa.fitBounds(boundsDe(c.cfg), { padding: [10, 10] });
+    const range = li.querySelector("input[type=range]");
+    range.oninput = () => {
+      c.opacidade = range.value / 100;
+      li.querySelector(".pct").textContent = `${range.value}%`;
+      atualizarCamada(c);
+    };
+    lista.appendChild(li);
+  });
+}
+
+/* ---------- comparação A/B ---------- */
+const divisor = el("divisor");
+function porId(id) { return camadas.find((c) => c.cfg.id === id); }
+
+function ativarComparar() {
+  const a = porId(el("sel-a").value), b = porId(el("sel-b").value);
+  if (!a || !b || a === b) return;
+  modoComparar = { a: a.cfg.id, b: b.cfg.id, estados: camadas.map((c) => c.visivel) };
+  camadas.forEach((c) => { c.visivel = c === a || c === b; atualizarCamada(c); });
+  divisor.hidden = false;
+  posDivisor(50);
+  el("nota-comparar").hidden = false;
+  el("btn-comparar").textContent = "Desativar";
+  mapa.fitBounds(boundsDe(a.cfg).concat(boundsDe(b.cfg)), { padding: [12, 12] });
+  renderLista();
+}
+
+function desativarComparar() {
+  if (!modoComparar) return;
+  camadas.forEach((c, i) => { c.visivel = modoComparar.estados[i]; if (c.overlay) c.overlay.getElement().style.clipPath = ""; atualizarCamada(c); });
+  modoComparar = null;
+  divisor.hidden = true;
+  el("nota-comparar").hidden = true;
+  el("btn-comparar").textContent = "Ativar";
+  renderLista();
+}
+
+function posDivisor(pct) {
+  const r = el("area-mapa").getBoundingClientRect();
+  divisor.style.left = `${(pct / 100) * r.width}px`;
+  const b = porId(modoComparar.b);
+  if (b && b.overlay && b.overlay.getElement()) {
+    b.overlay.getElement().style.clipPath = `inset(0 0 0 ${pct}%)`;
+  }
+}
+divisor.addEventListener("pointerdown", (ev) => divisor.setPointerCapture(ev.pointerId));
+divisor.addEventListener("pointermove", (ev) => {
+  if (!modoComparar || !divisor.hasPointerCapture(ev.pointerId)) return;
+  const r = el("area-mapa").getBoundingClientRect();
+  posDivisor(Math.min(100, Math.max(0, ((ev.clientX - r.left) / r.width) * 100)));
+});
+
+/* ---------- montagem ---------- */
+fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
+  camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
+  el("dica-geo").textContent = `${camadas.length} cartas georreferenciadas pelos metadados GeoPDF`;
+
+  const selA = el("sel-a"), selB = el("sel-b");
+  camadas.forEach((c) => {
+    selA.add(new Option(c.cfg.nome, c.cfg.id));
+    selB.add(new Option(c.cfg.nome, c.cfg.id));
+  });
+  selA.value = camadas[0].cfg.id;
+  selB.value = camadas[camadas.length - 1].cfg.id;
+
+  const semGeo = el("lista-sem-geo");
+  (dados.sem_georef || []).forEach((s) => {
+    const li = document.createElement("li");
+    const imgs = (s.imagens || []).map((p) => `<a href="${PREFIXO_DOC}${p}">prancha ${esc(p.match(/p(\d+)/)?.[1] || "")}</a>`).join("");
+    li.innerHTML = `<strong>${esc(s.titulo)}</strong><small>${esc(s.motivo)}</small>
+      <div class="links-doc"><a href="${PREFIXO_DOC}${s.origem_md}">markdown fonte</a></div>
+      ${imgs ? `<div class="imagens">${imgs}</div>` : ""}`;
+    semGeo.appendChild(li);
+  });
+
+  const inicial = camadas.find((c) => c.cfg.id.includes("3-3-6-1")) || camadas[0];
+  inicial.visivel = true;
+  renderLista();
+  camadas.forEach(atualizarCamada);
+  enquadrarTudo();
+
+  el("btn-camadas").onclick = () => { el("painel").hidden = !el("painel").hidden; };
+  el("btn-fechar").onclick = () => { el("painel").hidden = true; };
+  el("btn-enquadrar").onclick = enquadrarTudo;
+  el("chk-osm").onchange = (ev) => {
+    if (ev.target.checked && !baseOsm) {
+      baseOsm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(mapa);
+      baseOsm.getElement().style.zIndex = 1;
+    } else if (baseOsm) {
+      ev.target.checked ? baseOsm.addTo(mapa) : mapa.removeLayer(baseOsm);
+    }
+  };
+  el("btn-comparar").onclick = () => (modoComparar ? desativarComparar() : ativarComparar());
+}).catch((e) => {
+  el("dica-geo").textContent = "Falha ao carregar dados/camadas.json — verifique a publicação";
+  console.error(e);
+});

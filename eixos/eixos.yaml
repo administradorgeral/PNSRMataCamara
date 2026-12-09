@@ -1,0 +1,66 @@
+# FONTE dos eixos de conhecimento — editável; validado por ferramentas/04_eixos.py
+# Estudo completo: docs/eixos-de-conhecimento.md
+# Criar/remover eixo: editar aqui, rodar 04_eixos.py, depois curar vinculos.yaml.
+versao: 1
+
+eixos:
+  - id: juridico-territorial
+    nome: Jurídico-territorial
+    escopo: >
+      Ordenamento jurídico do território: base legal da unidade de conservação
+      (SNUC, decretos, leis municipais), limites e domínio, restrições legais
+      (APP, reserva legal, zoneamento), índices urbanísticos, propriedades e
+      certidões.
+    perguntas_de_julgamento:
+      - Qual norma se aplica ao fato analisado e de que nível (federal/estadual/municipal)?
+      - Há conflito entre normas, ou entre norma e o uso atual do solo?
+      - O documento é evidência primária (lei, certidão) ou interpretação técnica?
+    sinais: [lei, decreto, SNUC, certidão, urbanístico, propriedade, limite, zoneamento, APP, licença, domínio]
+
+  - id: fisico
+    nome: Físico (meio abiótico)
+    escopo: >
+      Meio físico: geologia, geomorfologia, pedologia, clima, hidrografia,
+      altimetria, declividade, planialtimetria, drenagem, e as análises
+      laboratoriais de solo e água associadas.
+    perguntas_de_julgamento:
+      - Quais atributos físicos o documento caracteriza, com que método e precisão?
+      - Os dados são pontuais (amostra) ou cobrem todo o território?
+      - Há indicação de fragilidade ou risco físico (erosão, inundação, encosta)?
+    sinais: [geologia, solo, pedologia, clima, chuva, hidrografia, drenagem, declividade, altimetria, UTM]
+
+  - id: ambiental
+    nome: Ambiental (meio biótico e conservação)
+    escopo: >
+      Meio biótico e conservação: flora (fitossociologia), fauna (aves e outros
+      grupos), espécies e sua ocorrência, ecossistemas, conectividade e
+      atributos ambientais que justificam a proteção da área.
+    perguntas_de_julgamento:
+      - Quais espécies/grupos foram registrados, com que método e esforço amostral?
+      - Há espécies ameaçadas, endêmicas ou bioindicadoras? Com que grau de certeza?
+      - O que o acervo NÃO cobre em biodiversidade (lacuna de inventário)?
+    sinais: [espécie, flora, fauna, ave, fitossociologia, parcela, amostragem, conservação, bioma, mata]
+
+  - id: social
+    nome: Socioeconômico e participação
+    escopo: >
+      Dimensão humana: percepção da sociedade, visitantes, vizinhança e
+      entorno, questionários e oficinas participativas, comunicação pública,
+      contexto socioeconômico do município e dos atores.
+    perguntas_de_julgamento:
+      - Quem foi ouvido (perfil, amostra) e por qual método?
+      - Quais demandas e conflitos sociais emergem dos registros?
+      - A evidência é quantitativa (tabela) ou relato? Qual sua representatividade?
+    sinais: [percepção, visitante, morador, vizinho, oficina, questionário, participação, comunidade, entorno]
+
+  - id: gestao
+    nome: Gestão e planejamento da UC
+    escopo: >
+      Gestão do parque: zoneamento interno e zona de amortecimento,
+      infraestrutura, trilhas e uso público, programas de manejo, educação
+      ambiental, atrativos e normas internas de operação.
+    perguntas_de_julgamento:
+      - Qual zona/programa de manejo o conteúdo afeta e como?
+      - Há infraestrutura ou uso público previsto/consolidado? Em que condição?
+      - O conteúdo orienta decisão de gestão ou apenas descreve a situação?
+    sinais: [zoneamento, zona, amortecimento, trilha, infraestrutura, uso público, programa, manejo, gestão]

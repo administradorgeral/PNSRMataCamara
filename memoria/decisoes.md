@@ -1,0 +1,54 @@
+# Decisões técnicas — registro de escolhas fechadas
+
+Formato: `Dn [data] decisão — motivo — alternativas descartadas`.
+Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
+
+---
+
+- **D1 [2026-12-08] Base de extração: PyMuPDF + pymupdf4llm + pdfplumber.**
+  Motivo: 100% local/offline, rápido, texto nativo fiel, renderização de
+  páginas sem dependências externas (poppler/ghostscript), TOC e tabelas.
+  Descartadas: chamadas a MCPs (ambiente não expõe leitor de PDF),
+  serviços em nuvem (sigilo do documento + custo + reprodutibilidade).
+- **D2 [2026-12-08] OCR adiado e condicionado.** Motivo: nenhum documento de
+  *texto* está digitalizado; os rasters são mapas (ZONEAMENTO) e pranchas de
+  fotos (ANEXO II/III/V), onde exportar PNG em alta resolução é mais fiel que
+  OCR sem dicionário pt-BR correto (erro silencioso). Se OCR for necessário:
+  Tesseract + `por.traineddata`, `método: ocr` no frontmatter.
+- **D3 [2026-12-08] Formato-alvo: Markdown + frontmatter YAML + CSV + PNG.**
+  Motivo: Markdown é o formato que IAs leem com menos ruído; YAML carrega
+  proveniência (sha, origem, método); CSV preserva tabelas célula a célula;
+  PNG preserva mapas/pranchas. Marcadores `[[p.N]]` dão citação exata de
+  página. Especificação completa: docs/formato-de-conversao.md.
+- **D4 [2026-12-08] documentos_iniciais/ é imutável.** Motivo: fonte da
+  verdade; qualquer correção de extração deve ser reprocessável com --force.
+- **D5 [2026-12-08] Memória de projeto em arquivos texto (estado.json +
+  registro.md + decisoes.md sob contrato em AGENTS.md).** Motivo: leve,
+  versionável em git, legível por qualquer IA/CLI sem infraestrutura ou MCP
+  dedicado. Descartadas: banco de dados, servidor MCP de memória (dependência
+  extra para ganho nulo neste porte), memória só na sessão do agente (morre
+  com a sessão e não é portável).
+- **D6 [2026-12-08] Camada de texto corrompida → imagem, nunca texto.**
+  Motivo: páginas com códigos `(cid:...)`/U+FFFD (ex.: ANEXO V) têm camada de
+  texto irrecuperável; incluir esse lixo induziria a IA a erro. Regra: páginas
+  afetadas ficam só como PNG renderizado + aviso no frontmatter. Validador
+  reprova qualquer `(cid:` ou U+FFFD no markdown final.
+- **D7 [2026-12-08] Eixos de conhecimento como camada separada e multirrótulo
+  (`eixos/eixos.yaml` + `eixos/vinculos.yaml` fontes; `indice.json` derivado).**
+  Motivo: o mesmo documento serve a vários eixos (uso do solo = físico +
+  jurídico + gestão) e um eixo pode ficar vazio (lacuna detectável); separar
+  fonte de derivado mantém `catalogo.json` puro e reprocessável sem perder
+  curadoria. Refinamento opcional por seções (intervalos de páginas) para
+  documentos-síntese como o Relatório Técnico. Estudo: docs/eixos-de-conhecimento.md.
+- **D8 [2026-12-08] Vínculo documento↔eixo é curado e justificado; palavras-
+  chave (`sinais`) são só pista de triagem.** Motivo: classificação automática
+  por palavras-chave produz vínculo errado com aparência de certeza; a máquina
+  valida integridade (04_eixos.py, exit 1 em erro), nunca decide o mérito.
+- **D9 [2026-12-09] Georreferência do portal vem dos metadados GeoPDF (GPTS)
+  dos próprios PDFs; rejeição explícita do que é inconsistente.** Motivo: GPTS
+  dá os cantos exatos do quadro em lat/long sem interpolação; GPTS inválido
+  (ZONEAMENTOS, ~150 km) é rejeitado com motivo registrado — nunca aplicar
+  georref errada "por aproximação". Portal 100% estático e autossuficiente
+  (fontes citadas copiadas para publico/fontes) para funcionar no GitHub
+  Pages e em qualquer espelho; Leaflet vendido (sem CDN); WebP ≤2048px para
+  leveza em celular. Estudo: docs/portal-gis.md.

@@ -1,0 +1,79 @@
+# AGENTS.md — contrato de trabalho do projeto
+
+Projeto: **Diagnóstico Ambiental e Plano de Manejo do PNMSR** — Parque Natural
+Municipal de São Roque "Mata da Câmara". Objetivo atual: tornar o acervo de
+PDFs (`documentos_iniciais/`) 100% compreensível por IAs, sem erro de leitura,
+via conversão fiel + memória de projeto obrigatória.
+
+## LEIA PRIMEIRO — memória de projeto (obrigatória)
+
+Qualquer IA (ou pessoa) que trabalhe aqui **deve** seguir o protocolo:
+
+1. **Ao iniciar** uma sessão: leia `memoria/estado.json` (ponto exato de
+   retomada) e, se faltar contexto, `memoria/registro.md` (histórico) e
+   `memoria/decisoes.md` (decisões já fechadas — não reabra).
+2. **Durante** o trabalho: ao concluir cada passo relevante, acrescente uma
+   entrada (1–3 linhas) em `memoria/registro.md`. Histórico é *append-only*:
+   nunca apagar ou reescrever entradas antigas.
+3. **Ao pausar ou encerrar** o turno: atualize `memoria/estado.json` de forma
+   que uma IA nova, lendo só esse arquivo, saiba o que fazer em seguida
+   (`proxima_acao`) e quais `bloqueios` existem.
+4. **Para voltar atrás**: use `registro.md` para reconstruir o contexto e
+   `decisoes.md` para não refazer escolhas já encerradas. Atualize
+   `estado.json` para o ponto de retomada.
+
+Regras de higiene: `estado.json` é sempre JSON válido, curto (sem histórico —
+histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
+
+## Mapa do repositório
+
+| Caminho | O que é | Regra |
+|---|---|---|
+| `documentos_iniciais/` | PDFs de origem (28 arquivos) | **Imutável** — nunca editar/apagar |
+| `documentos_processados/` | Saída gerada: `markdown/`, `tabelas/`, `mapas/`, `placas/`, `catalogo.json`, `triagem.json` | Só regenerar via ferramentas; conteúdo verbatim |
+| `ferramentas/` | `01_triagem.py`, `02_converter.py`, `03_validar.py`, `04_eixos.py` | Editável; rodar com o `.venv` do projeto |
+| `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` (fontes), `indice.json` (gerado), `analises/` (julgamentos) | Fontes editáveis com justificativa; `indice.json` só via `04_eixos.py` |
+| `publico/` | Portal GIS móvel (GitHub Pages): `index.html`, `app.js`, `estilo.css`, `leaflet/`, `mapas/`, `dados/`, `fontes/` | **Tudo gerado por `05_gis.py`** exceto index/app/estilo; site autossuficiente |
+| `.github/workflows/` | Deploy automático de `publico/` ao GitHub Pages | Não editar sem necessidade |
+| `docs/` | Estudos e especificações (`formato-de-conversao.md`, `memoria-de-projeto.md`) | Manter atualizado ao mudar regras |
+| `memoria/` | `estado.json`, `registro.md`, `decisoes.md` | Protocolo acima é obrigatório |
+| `.venv/` | Python 3.12 — pymupdf, pymupdf4llm, pdfplumber, pyyaml, pillow | Recriável: `python -m venv .venv` + `pip install ...` |
+
+## Regras de fidelidade documental
+
+1. `documentos_iniciais/` é a fonte da verdade; nada a modifica.
+2. Conversão é **verbatim**: proibido resumir, corrigir, reordenar ou omitir
+   conteúdo. Interpretação é tarefa da IA leitora, nunca do conversor.
+3. Toda informação convertida conserva a página de origem via marcador
+   `[[p.N]]` (ver `docs/formato-de-conversao.md`).
+4. Mudanças no formato de saída passam por `docs/` (atualizar a especificação)
+   e por uma entrada em `memoria/decisoes.md`.
+
+## Comandos (Git Bash / Windows, a partir da raiz)
+
+```bash
+# triagem técnica dos PDFs
+./.venv/Scripts/python.exe ferramentas/01_triagem.py
+
+# conversão (ignora já convertidos; --force regenera; --apenas SUBSTR filtra)
+./.venv/Scripts/python.exe ferramentas/02_converter.py [--force] [--apenas ...]
+
+# validação de fidelidade
+./.venv/Scripts/python.exe ferramentas/03_validar.py
+
+# eixos de conhecimento: valida vínculos e regenera eixos/indice.json
+./.venv/Scripts/python.exe ferramentas/04_eixos.py
+
+# portal GIS: regenera publico/ (webp, georef GeoPDF, legendas, fontes)
+./.venv/Scripts/python.exe ferramentas/05_gis.py
+```
+
+## Julgamento por eixos de conhecimento
+
+Para analisar/julgar conteúdo sob uma dimensão (jurídico-territorial, físico,
+ambiental, social, gestão): leia `docs/eixos-de-conhecimento.md`, use as
+`perguntas_de_julgamento` de `eixos/eixos.yaml` e o modelo
+`eixos/analises/_MODELO.md`. Toda afirmação cita `[[p.N]]`; lacunas e conflitos
+entre eixos são registrados explicitamente. Vínculos documento↔eixo mudam
+somente editando `eixos/vinculos.yaml` (com justificativa) e validando com
+`04_eixos.py`.

@@ -1,0 +1,91 @@
+# Eixos de conhecimento — estudo e especificação
+
+Versão: 1.0 — implementado em `eixos/` com validação em `ferramentas/04_eixos.py`.
+
+## O problema
+
+A conversão fiel (ver `formato-de-conversao.md`) garante que a IA *leia sem
+erro*; não garante que ela *julgue com rigor*. Julgar exige enxergar o mesmo
+fato por dimensões independentes — o mesmo mapa de uso do solo é, ao mesmo
+tempo, um dado físico (cobertura), jurídico (restrições) e de gestão
+(zoneamento). Sem eixos explícitos, a IA mistura as dimensões em uma leitura
+única e plana, perde conflitos entre elas e não sabe quando o acervo **não**
+cobre uma dimensão.
+
+## Conceito
+
+Um **eixo** é uma lente de análise ortogonal às demais, com escopo declarado e
+perguntas de julgamento padronizadas. O acervo fica **multirrotulado**: um
+documento pode pertencer a vários eixos; um eixo pode ter zero documentos
+(vazio = lacuna detectável, não erro). Refinamento opcional por **seções**
+(intervalos de páginas), para documentos-síntese que atravessam todos os eixos
+(como o Relatório Técnico).
+
+Propriedades exigidas (e como o desenho as cumpre):
+
+| Requisito | Mecanismo |
+|---|---|
+| Leveza | 2 arquivos YAML pequenos + 1 JSON gerado; sem banco, sem serviço |
+| Precisão | vínculo sempre com `base` (justificativa) e, quando couber, `secoes` por página |
+| Simplicidade | qualquer IA/humano edita YAML à mão; um comando valida tudo |
+| Robustez | integridade referencial validada (slug inexistente, eixo órfão, página fora do range); nada silencioso |
+| Evolução | eixos e vínculos são acrescentados/removidos por procedimento documentado, nunca por edição implícita |
+
+## Arquivos
+
+```
+eixos/
+  eixos.yaml      FONTE — definição dos eixos (id, escopo, perguntas, sinais)
+  vinculos.yaml   FONTE — documento(s) ↔ eixo(s), com justificativa e seções
+  indice.json     GERADO — visão mesclada: por eixo → docs; por doc → eixos; pendentes
+  analises/       julgamentos escritos pela IA (1 md por eixo×escopo), a partir de _MODELO.md
+```
+
+Separação estrita entre **fonte** (YAML, editado por pessoas/IA com critério) e
+**derivado** (`indice.json`, sempre regenerável — igual a `catalogo.json`). O
+`catalogo.json` permanece puro (fatos de extração); eixos são camada separada,
+mescladas só no `indice.json`. Decisão D7.
+
+## Como a IA julga
+
+1. Escolher o eixo (ou eixos) pertinentes à pergunta.
+2. Ler em `eixos.yaml` as `perguntas_de_julgamento` do eixo.
+3. Percorrer os documentos do eixo (via `indice.json`, abrindo o `markdown/`
+   do documento e as seções indicadas).
+4. Produzir `eixos/analises/<eixo>/<escopo>.md` com o modelo `_MODELO.md`:
+   achados **com citação `[[p.N]]`**, lacunas (o que o acervo não responde),
+   conflitos (onde dois eixos divergem sobre o mesmo fato) e qualidade da
+   evidência (documento primário vs. interpretação).
+5. Registrar o passo em `memoria/registro.md`.
+
+Os conflitos entre eixos são o produto mais valioso do sistema: são eles que
+uma leitura plana não enxerga (ex.: uso do solo consolidado no entorno vs.
+APP legal vs. zona de amortecimento).
+
+## Procedimentos de evolução
+
+**Criar eixo**: acrescentar bloco em `eixos.yaml` → rodar `04_eixos.py`
+(reportará `ok` com o eixo vazio) → vincular documentos relevantes em
+`vinculos.yaml` com justificativa → rodar `04_eixos.py` de novo.
+
+**Remover eixo**: apagar o bloco em `eixos.yaml` → rodar `04_eixos.py`
+(reportará vínculos órfãos) → remover os vínculos em `vinculos.yaml` → mover
+análises do eixo para `eixos/analises/_arquivados/` (nada é apagado) → rodar
+`04_eixos.py` até `ok`.
+
+**Vincular/desvincular documento**: editar `vinculos.yaml` (sempre com
+`base`) → rodar `04_eixos.py`.
+
+**Novo documento no acervo**: soltar o PDF em `documentos_iniciais/` → rodar
+`02_converter.py` → `03_validar.py` → `04_eixos.py` listará o slug como
+**pendente** (sem vínculo) → curar vínculo(s) → rodar `04_eixos.py`.
+
+## Por que não classificação automática
+
+Palavras-chave (`sinais`) existem apenas como *pista de triagem* para a IA,
+não como classificador: atribuição automática por palavras-chave produz
+vínculo errado com aparência de certeza — o pior tipo de erro. O vínculo é
+curado e **justificado**; a máquina valida integridade, nunca decidirá o
+mérito. Se o acervo crescer a centenas de documentos, o caminho é IA
+sugerindo vínculo em lote com justificativa, sempre revisável por dif em git —
+a arquitetura já suporta isso sem mudança de formato.

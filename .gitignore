@@ -1,0 +1,11 @@
+# ambiente virtual (recriável: python -m venv .venv + pip install)
+.venv/
+__pycache__/
+*.pyc
+
+# regenerável integralmente pelas ferramentas/ (02_converter + 05_gis)
+documentos_processados/
+
+# PDFs-fonte permanecem apenas locais (140 MB; contêm dados pessoais de
+# certidões e questionários - não versionar sem decisão registrada)
+documentos_iniciais/

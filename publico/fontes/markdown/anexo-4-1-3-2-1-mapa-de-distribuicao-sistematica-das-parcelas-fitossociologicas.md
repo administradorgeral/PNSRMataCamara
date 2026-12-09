@@ -1,0 +1,238 @@
+---
+titulo: Anexo 4.1.3.2-1 - Mapa de Distribuição Sistemática Das Parcelas Fitossociológicas
+codigo_anexo: relatorio-tecnico
+arquivo_origem: documentos_iniciais/Diagnóstico Ambiental e Plano de Manejo do PNMSRMC
+  - Anexo 4.1.3.2-1 - Mapa de Distribuição Sistemática Das Parcelas Fitossociológicas.pdf
+sha256_12: 3119aee47fd0
+paginas: 1
+tipo: mapa
+metodo: imagem-raster
+extraido_em: '2026-12-08'
+ferramentas: pymupdf 2.2; pymupdf4llm 2.2; pdfplumber 0.11
+avisos:
+- 'ordem_do_texto segue a ordem interna do PDF: grades/coordenadas podem preceder
+  a legenda'
+---
+
+## Texto
+
+[[p.1]]
+
+"S
+3
+7
+6
+4
+2
+9
+1
+5
+8
+11
+40
+36
+35
+39
+25
+24
+22
+19
+18
+17
+21
+31
+20
+30
+12
+23
+33
+34
+32
+29
+16
+27
+10
+28
+13
+38
+14
+15
+26
+37
+283500,000000
+283500,000000
+284000,000000
+284000,000000
+284500,000000
+284500,000000
+285000,000000
+285000,000000
+285500,000000
+285500,000000
+286000,000000
+286000,000000
+7395200,000000
+7395200,000000
+7395600,000000
+7395600,000000
+7396000,000000
+7396000,000000
+7396400,000000
+7396400,000000
+7396800,000000
+7396800,000000
+7397200,000000
+7397200,000000
+0
+250
+500
+125
+M
+Parcela
+Coordenada X
+Coordenada Y
+1
+285712,521
+7395805,455
+2
+285750,136
+7395929,306
+3
+285731,2359
+7396083,127
+4
+285720,9949
+7396217,577
+5
+285525,1402
+7395801,936
+6
+285541,8496
+7395916,397
+7
+285519,2836
+7396090,216
+8
+285526,739
+7396208,862
+9
+285525,6111
+7396362,611
+10
+285525,1319
+7396492,994
+11
+285292,4557
+7395941,435
+12
+285326,5173
+7396084,511
+13
+285325,0179
+7396221,637
+14
+285316,2953
+7396356,774
+15
+285302,3001
+7396538,03
+16
+285123,3338
+7396224,883
+17
+285125,9942
+7396349,885
+18
+285116,5965
+7396503,07
+19
+285118,8954
+7396638,812
+20
+284925,4929
+7396355,915
+21
+284903,1765
+7396477,448
+22
+284874,0791
+7396594,672
+23
+284921,1596
+7396769,291
+24
+284702,855
+7396325,17
+25
+284729,9427
+7396504,593
+26
+284723,7131
+7396608,748
+27
+284522,5001
+7396218,493
+28
+284511,3854
+7396356,032
+29
+284535,4331
+7396512,811
+30
+284320,9114
+7396229,041
+31
+284305,5728
+7396375,824
+32
+284310,6296
+7396511,053
+33
+284098,8051
+7396176,248
+34
+284123,6949
+7396372,59
+35
+284124,6973
+7396540,22
+36
+283923,3241
+7396189,613
+37
+283921,0396
+7396316,758
+38
+283723,0122
+7396051,39
+39
+283730,1146
+7396192,965
+40
+283639,1817
+7396049,265
+Legenda
+"S
+Entrada do PNMSR
+Parcelas executadas
+Limite do PNMSR
+Parcelas propostas
+Hidrografia atualizada
+Curva de nível IGC
+Projeção: UTM (Universal Transverse de Mercator)
+Datum: SIRGAS 2000
+Fuso 23 S
+Município: São Roque   UF: São Paulo
+Fonte: GPS Garmin Etrex 35 e
+ Levantamento de campo realizado
+ ao longo dos meses Outubro, Novembro
+ e Dezembro de 2020.
+Escala: 1:10.000
+    _______________________________________
+     Responsável técnico: Maurício Scorsatto Sartori
+         Eng. Florestal, CREA: 5.060.532.187
+µ
+Anexo 4.1.3.2-1 - Mapa de Distribuição Sistemática Das Parcelas Fitossociológicas
+
+
+<!-- csv p.1 (legenda/tabela do mapa): tabelas/anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas__p1__t1.csv (39x3) -->

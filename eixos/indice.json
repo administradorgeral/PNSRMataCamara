@@ -1,0 +1,277 @@
+{
+  "gerado_em": "2026-12-08",
+  "fontes": [
+    "eixos/eixos.yaml",
+    "eixos/vinculos.yaml",
+    "documentos_processados/catalogo.json"
+  ],
+  "eixos": {
+    "juridico-territorial": {
+      "nome": "Jurídico-territorial",
+      "documentos": [
+        "anexo-3-3-5-2area-de-preservacao-permanente",
+        "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+        "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+        "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+        "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr",
+        "anexo-6-5-2-diagnostico-de-vizinhanca-plano-manejo-do-pnmsr",
+        "anexo-i",
+        "relatorio-tecnico"
+      ],
+      "secoes": [
+        {
+          "documento": "relatorio-tecnico",
+          "de": 16,
+          "ate": 26,
+          "nota": "SNUC e contexto legal"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 149,
+          "ate": 156,
+          "nota": "restrições de uso"
+        }
+      ]
+    },
+    "fisico": {
+      "nome": "Físico (meio abiótico)",
+      "documentos": [
+        "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem",
+        "anexo-3-3-5-2area-de-preservacao-permanente",
+        "anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque",
+        "anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque",
+        "anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque",
+        "anexo-3-3-7-3-1-analises-quimicas-dos-pontos-de-coleta",
+        "anexo-3-3-7-3-2-analises-fisicas-dos-pontos-de-coleta",
+        "anexo-3-3-7-3-3-analises-morfologicas-dos-pontos-de-coleta-e-observacoes",
+        "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+        "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+        "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+        "anexo-iii",
+        "relatorio-tecnico",
+        "zoneamento-do-pnmsr",
+        "zoneamento-do-pnmsr-b"
+      ],
+      "secoes": [
+        {
+          "documento": "relatorio-tecnico",
+          "de": 27,
+          "ate": 63,
+          "nota": "diagnóstico meio abiótico"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 149,
+          "ate": 156,
+          "nota": "uso e ocupação do solo"
+        }
+      ]
+    },
+    "ambiental": {
+      "nome": "Ambiental (meio biótico e conservação)",
+      "documentos": [
+        "anexo-3-3-5-2area-de-preservacao-permanente",
+        "anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas",
+        "anexo-4-1-4-3-1-especies-identificadas-no-levatamento-fitossociologico-do-pnmsr",
+        "anexo-4-2-2-3-1-1-lista-das-especies-de-aves-registradas-durante-as-quatro-campanhas",
+        "anexo-4-2-2-3-1-2-frequencia-de-ocorrencia-das-especies-de-aves-registradas-nas-trilhas",
+        "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr",
+        "anexo-iv",
+        "relatorio-tecnico"
+      ],
+      "secoes": [
+        {
+          "documento": "relatorio-tecnico",
+          "de": 64,
+          "ate": 148,
+          "nota": "meio biótico e fauna"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 196,
+          "ate": 206,
+          "nota": "atrativos naturais"
+        }
+      ]
+    },
+    "social": {
+      "nome": "Socioeconômico e participação",
+      "documentos": [
+        "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021",
+        "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr",
+        "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr",
+        "anexo-6-5-2-diagnostico-de-vizinhanca-plano-manejo-do-pnmsr",
+        "anexo-6-5-3-questionario-com-as-instituicoes-e-atores-sociais",
+        "anexo-ii",
+        "anexo-v",
+        "anexo-vi",
+        "relatorio-tecnico"
+      ],
+      "secoes": [
+        {
+          "documento": "relatorio-tecnico",
+          "de": 16,
+          "ate": 26,
+          "nota": "contexto socioeconômico"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 157,
+          "ate": 170,
+          "nota": "caracterização do entorno"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 171,
+          "ate": 195,
+          "nota": "diagnóstico socioeconômico e percepção"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 207,
+          "ate": 230,
+          "nota": "participação social"
+        }
+      ]
+    },
+    "gestao": {
+      "nome": "Gestão e planejamento da UC",
+      "documentos": [
+        "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr",
+        "anexo-i",
+        "anexo-iii",
+        "anexo-iv",
+        "relatorio-tecnico",
+        "zoneamento-do-pnmsr",
+        "zoneamento-do-pnmsr-b"
+      ],
+      "secoes": [
+        {
+          "documento": "relatorio-tecnico",
+          "de": 9,
+          "ate": 15,
+          "nota": "apresentação e objetivos do plano"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 196,
+          "ate": 206,
+          "nota": "atrativos"
+        },
+        {
+          "documento": "relatorio-tecnico",
+          "de": 231,
+          "ate": 247,
+          "nota": "zoneamento interno"
+        }
+      ]
+    }
+  },
+  "documentos": {
+    "relatorio-tecnico": [
+      "ambiental",
+      "fisico",
+      "gestao",
+      "juridico-territorial",
+      "social"
+    ],
+    "anexo-i": [
+      "gestao",
+      "juridico-territorial"
+    ],
+    "anexo-ii": [
+      "social"
+    ],
+    "anexo-iii": [
+      "fisico",
+      "gestao"
+    ],
+    "anexo-iv": [
+      "ambiental",
+      "gestao"
+    ],
+    "anexo-v": [
+      "social"
+    ],
+    "anexo-vi": [
+      "social"
+    ],
+    "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem": [
+      "fisico"
+    ],
+    "anexo-3-3-5-2area-de-preservacao-permanente": [
+      "ambiental",
+      "fisico",
+      "juridico-territorial"
+    ],
+    "anexo-3-3-6-1mapa-altimetrico-do-parque-natural-municipal-de-sao-roque": [
+      "fisico"
+    ],
+    "anexo-3-3-6-2mapa-declividade-do-parque-natural-municipal-de-sao-roque": [
+      "fisico"
+    ],
+    "anexo-3-3-7-1mapa-pedologico-do-parque-natural-municipal-de-sao-roque": [
+      "fisico"
+    ],
+    "anexo-3-3-7-3-1-analises-quimicas-dos-pontos-de-coleta": [
+      "fisico"
+    ],
+    "anexo-3-3-7-3-2-analises-fisicas-dos-pontos-de-coleta": [
+      "fisico"
+    ],
+    "anexo-3-3-7-3-3-analises-morfologicas-dos-pontos-de-coleta-e-observacoes": [
+      "fisico"
+    ],
+    "anexo-4-1-3-2-1-mapa-de-distribuicao-sistematica-das-parcelas-fitossociologicas": [
+      "ambiental"
+    ],
+    "anexo-4-1-4-3-1-especies-identificadas-no-levatamento-fitossociologico-do-pnmsr": [
+      "ambiental"
+    ],
+    "anexo-4-2-2-3-1-1-lista-das-especies-de-aves-registradas-durante-as-quatro-campanhas": [
+      "ambiental"
+    ],
+    "anexo-4-2-2-3-1-2-frequencia-de-ocorrencia-das-especies-de-aves-registradas-nas-trilhas": [
+      "ambiental"
+    ],
+    "anexo-5-4-1-1-classificacao-de-uso-e-ocupacao-do-solo-no-interior-do-pnmsr": [
+      "fisico",
+      "gestao",
+      "juridico-territorial"
+    ],
+    "anexo-5-4-1-2-classificacao-de-uso-e-ocupacao-do-solo-vinculada-as-areas-de-preservacao-permanente-do-pnmsr": [
+      "ambiental",
+      "fisico",
+      "juridico-territorial"
+    ],
+    "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021": [
+      "fisico",
+      "juridico-territorial",
+      "social"
+    ],
+    "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr": [
+      "social"
+    ],
+    "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr": [
+      "juridico-territorial",
+      "social"
+    ],
+    "anexo-6-5-2-diagnostico-de-vizinhanca-plano-manejo-do-pnmsr": [
+      "juridico-territorial",
+      "social"
+    ],
+    "anexo-6-5-3-questionario-com-as-instituicoes-e-atores-sociais": [
+      "social"
+    ],
+    "zoneamento-do-pnmsr": [
+      "fisico",
+      "gestao"
+    ],
+    "zoneamento-do-pnmsr-b": [
+      "fisico",
+      "gestao"
+    ]
+  },
+  "pendentes": [],
+  "eixos_vazios": []
+}
