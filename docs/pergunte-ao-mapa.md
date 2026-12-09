@@ -57,10 +57,11 @@ gerado por `ferramentas/09_qa.py` a partir das fontes (markdowns + `indice.json`
 
 ```
 pack.json = {
-  gerado_em, paginas_totais,
-  chunks:  [{slug, p, t}...]      // texto integral em fatias citáveis (~0,55 MB)
-  df:      [[termo, n]...]        // estatística BM25 (~0,12 MB)
-  normas, contexto, entidades, lacunas, analises  // camadas curadas
+  gerado_em, nota,
+  documentos: {slug: {titulo, paginas}},
+  chunks:   [{s, p, t}...]   // texto integral em fatias citáveis (~0,55 MB)
+  analises: [{s, t}...]      // julgamentos curados (eixos/analises), s = "analise:<eixo>/<escopo>"
+  normas, contexto, entidades, lacunas  // camadas curadas
 }
 ```
 
@@ -117,13 +118,26 @@ lacuna é exatamente o padrão de rigor do repositório.
 - **Dados pessoais**: o pack contém só o acervo público e camadas curadas —
   `documentos_iniciais/` segue fora do repo.
 
-## Próximos passos (implementação)
+## Status da implementação (2026-12-09 — fases 1 e 2 NO AR)
 
-1. `ferramentas/09_qa.py` — gerador do pack + teste de integridade (todo chunk
-   cita slug+página válidos; contagens batem com o catálogo).
-2. Copiar markdowns completos para `publico/fontes/markdown/` (+ tabelas se
-   couber).
-3. `publico/qa.js` + painel mobile-first no portal: chips de dossiê + campo
-   de busca + resultados com citação/link (fase 1+2 juntas).
-4. Ciclo seguinte: fase 3 (opt-in Qwen3-0.6B via transformers.js) e depois
-   fase 4 (BYOK).
+| Peça | Arquivo | Estado |
+|---|---|---|
+| Gerador do pack | `ferramentas/09_qa.py` | pronto — `publico/dados/qa/pack.json` (0,66 MB; 1.064 chunks + 3 análises; 38 normas; 12 contexto; 11 entidades; 14 lacunas) |
+| Markdowns completos publicados | `publico/fontes/markdown/` (28) | pronto — toda citação `[[p.N]]` abre o trecho real |
+| Visualizador de fonte | `publico/fontes/ver.html?doc=<slug>&p=<N>` | pronto — âncora por página, citação clicável |
+| Painel "Pergunte ao mapa" | `publico/qa.js` + `#painel-qa` | pronto — botão "Perguntar" na barra; BM25 client-side (índice ~35 ms); dossiê por toque (ray-casting + distância ponto-segmento); chips; Esc e scrim fecham |
+| Teste de fumaça DOM | jsdom + stub de Leaflet (fora do repo, `/tmp`) | 13/13 asserções — inclui regressão do fecho do painel (`btn-fechar`) |
+| Fases 3-4 (IA opt-in / BYOK) | — | pendente — ciclo seguinte |
+
+Notas de implementação (diferem do esboço, por causa dos dados reais):
+
+- O BM25 é montado no cliente a partir dos próprios chunks (sem campo `df` no
+  pack) — uma passada, ~35 ms para 1.064 trechos.
+- Os vetores contêm `GeometryCollection` (PDA 2019, RBCV), `LineString` e
+  `MultiLineString`: o teste espacial desdobra geometrias (`qaPoligonosDe`) e a
+  distância é ponto→segmento (`qaDistAGeometriaMetros`), não por vértices.
+- A RBCV é camada de **linha** — "dentro/fora" não se aplica; o painel informa
+  a distância ao limite e a relação curada (integra-sistema, [[p.11]]).
+- Citações de análise linkam para o GitHub; citações de documento linkam para
+  `ver.html` com a página. Cache-busting `?v=` em CSS/JS evita portal velho
+  no celular.

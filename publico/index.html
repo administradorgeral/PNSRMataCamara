@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="estilo.css?v=20261209a">
 </head>
 <body>
 <header id="barra">
@@ -14,6 +14,7 @@
     <strong>PNMSR</strong>
     <span>Mapas · Plano de Manejo</span>
   </div>
+  <button id="btn-perguntar" aria-label="Abrir perguntas ao mapa">Perguntar</button>
   <button id="btn-camadas" aria-label="Abrir camadas" aria-expanded="false">Camadas</button>
 </header>
 
@@ -55,7 +56,29 @@
   </div>
 </section>
 
+<section id="painel-qa" hidden aria-label="Pergunte ao mapa">
+  <div id="qa-alca" aria-hidden="true"><span></span></div>
+  <div id="qa-cabeca">
+    <div id="qa-cabeca-txt">
+      <strong>Pergunte ao mapa</strong>
+      <small>Busca no acervo com citação de página · toque em um ponto do mapa para o dossiê do lugar</small>
+    </div>
+    <button id="qa-fechar" aria-label="Fechar perguntas">×</button>
+  </div>
+  <div id="painel-qa-corpo">
+    <div id="qa-status">carregando o acervo…</div>
+    <div class="qa-busca">
+      <input id="qa-input" type="search" placeholder="ex.: trilhas, nascentes, zoneamento…" autocomplete="off">
+      <button id="qa-btn" class="acao">Buscar</button>
+    </div>
+    <div id="qa-chips"></div>
+    <div id="qa-resultados"></div>
+    <div id="qa-dossie"><p class="qa-vazio">Abra o mapa e toque em um ponto para ver o dossiê do lugar: zoneamento vigente, zoneamento ambiental, APA Itupararanga, cartas que cobrem o ponto, contexto territorial, normas aplicáveis e lacunas abertas.</p></div>
+  </div>
+</section>
+
 <script src="leaflet/leaflet.js"></script>
-<script src="app.js"></script>
+<script src="app.js?v=20261209a"></script>
+<script src="qa.js?v=20261209a"></script>
 </body>
 </html>

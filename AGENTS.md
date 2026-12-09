@@ -31,9 +31,9 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 |---|---|---|
 | `documentos_iniciais/` | PDFs de origem (28 arquivos) | **Imutável** — nunca editar/apagar |
 | `documentos_processados/` | Saída gerada: `markdown/`, `tabelas/`, `mapas/`, `placas/`, `catalogo.json`, `triagem.json` | Só regenerar via ferramentas; conteúdo verbatim |
-| `ferramentas/` | `01_triagem.py` a `04_eixos.py` (acervo/eixos), `05_gis.py` (portal), `06_ponto.py` (dossiê por ponto), `07_fontes_externas.py` (manifesto + KMZ→GeoJSON), `08_citacoes.py` (checa citações das análises) | Editável; rodar com o `.venv` do projeto |
+| `ferramentas/` | `01_triagem.py` a `04_eixos.py` (acervo/eixos), `05_gis.py` (portal), `06_ponto.py` (dossiê por ponto), `07_fontes_externas.py` (manifesto + KMZ→GeoJSON), `08_citacoes.py` (checa citações das análises), `09_qa.py` (gera `publico/dados/qa/pack.json` do "Pergunte ao mapa") | Editável; rodar com o `.venv` do projeto |
 | `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` + `normas.yaml` + `entidades.yaml` (tabela canônica de entidades territoriais) + `contexto-territorial.yaml` (relações com FKs para entidades) + `lacunas.yaml` (fontes), `indice.json` (gerado), `analises/` (julgamentos) | Fontes editáveis com justificativa; norma sem citação no acervo exige `fonte_externa`; contexto com predicados fechados e sujeito/objeto validados contra `entidades.yaml`; lacunas com ciclo aberta→fechada; `indice.json` só via `04_eixos.py` |
-| `publico/` | Portal GIS móvel (GitHub Pages): `index.html`, `app.js`, `estilo.css`, `leaflet/`, `mapas/`, `dados/`, `fontes/` | **Tudo gerado por `05_gis.py`** exceto index/app/estilo; site autossuficiente |
+| `publico/` | Portal GIS móvel (GitHub Pages): `index.html`, `app.js`, `qa.js` (Pergunte ao mapa, D15), `estilo.css`, `leaflet/`, `mapas/`, `dados/`, `fontes/` (markdowns + `ver.html`) | **Gerado por `05_gis.py`** exceto index/app/qa/estilo e `fontes/ver.html` (manuais); `dados/qa/pack.json` é gerado por `09_qa.py`; versionar CSS/JS com `?v=` ao alterá-los |
 | `.github/workflows/` | Deploy automático de `publico/` ao GitHub Pages | Não editar sem necessidade |
 | `docs/` | Estudos e especificações (`formato-de-conversao.md`, `memoria-de-projeto.md`, `eixos-de-conhecimento.md`, `conhecimento-multidimensional.md`, `gama-conhecimento.md`, `pergunte-ao-mapa.md`, `fontes-externas.md`) | Manter atualizado ao mudar regras; D15 define a arquitetura do "Pergunte ao mapa" (determinístico + BM25 primeiro, LLM só opt-in via pack derivado `09_qa.py`) |
 | `fontes_externas/` | Material externo trazido com procedência: legislação (LCs 39/40/41/65/66/102 de 2006-2020 vigentes; LC 125/2022 ANULADA com acórdão; Lei Estadual 11.579/2003 APA Itupararanga; PLs 03/04-2026 REJEITADOS + emendas + relatórios de votação; Código Florestal; Lei 11.428/2006 + mapa IBGE; CONAMA 303/428; Lei 9.866/1997 APM; Deliberação CONSEMA 16/2010), `pda-2019/` (estudo integral + mapas oficiais), `referenciais/` (Roteiros Metodológicos de plano de manejo SP 2022 e ICMBio 2018, MMA/GIZ UCs municipais, PM oficial da APA Itupararanga), estudos do PDM 2026, geodados (KMZ originais + GeoJSON, incl. APA Itupararanga) | **Nunca editar o conteúdo**; qualquer arquivo novo exige regenerar `MANIFESTO.json` (`07_fontes_externas.py`); normas externas citam-se pelo id em `eixos/normas.yaml`, leis rejeitadas/anuladas nunca são norma vigente; referenciais entram no caderno com tipo `referencial` |
@@ -67,6 +67,9 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 
 # portal GIS: regenera publico/ (webp, georef GeoPDF, legendas, fontes)
 ./.venv/Scripts/python.exe ferramentas/05_gis.py
+
+# pack do "Pergunte ao mapa" — rodar após 02/03/04 quando o acervo ou os eixos mudarem
+./.venv/Scripts/python.exe ferramentas/09_qa.py
 ```
 
 ## Julgamento por eixos de conhecimento

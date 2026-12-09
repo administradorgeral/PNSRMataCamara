@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2b22">
+<title>Fonte — PNMSR</title>
+<style>
+  :root { --verde: #1d2b22; --papel: #f7f6f2; --tinta: #20241f; --linha: #d8d5cc; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+         color: var(--tinta); background: var(--papel); }
+  header { position: sticky; top: 0; background: var(--verde); color: #fff;
+           padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
+  header a { color: #fff; font-size: 13px; text-decoration: none;
+             border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 6px 12px; }
+  header strong { font-size: 14px; flex: 1; min-width: 0; overflow: hidden;
+                  text-overflow: ellipsis; white-space: nowrap; }
+  main { max-width: 860px; margin: 0 auto; padding: 16px 16px 40px; }
+  h3 { font-size: 17px; margin: 22px 0 8px; }
+  h4 { font-size: 15px; margin: 18px 0 6px; }
+  p { margin: 8px 0; }
+  .p-anc { color: #1f5c3d; background: #e4efe8; font-size: 11.5px; border-radius: 999px;
+           padding: 2px 8px; text-decoration: none; margin: 0 4px 0 2px; vertical-align: 1px; }
+  :target { background: #fff3c4; outline: 2px solid #e6c860; border-radius: 6px; }
+  table { border-collapse: collapse; font-size: 13px; max-width: 100%; display: block; overflow-x: auto; }
+  td, th { border: 1px solid var(--linha); padding: 4px 8px; text-align: left; }
+  footer { color: #6a6f66; font-size: 12px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<header>
+  <a href="../">← mapa</a>
+  <strong id="titulo">carregando…</strong>
+</header>
+<main id="conteudo"><p>carregando…</p></main>
+<footer>Texto integral convertido com validação (documentos_processados → publico/fontes/markdown). Citação pelo padrão <code>[[p.N]]</code> do acervo.</footer>
+<script>
+"use strict";
+const q = new URLSearchParams(location.search);
+const doc = q.get("doc") || "";
+const pAlvo = parseInt(q.get("p") || "", 10);
+const titulo = document.getElementById("titulo");
+const conteudo = document.getElementById("conteudo");
+
+function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+
+function renderizar(md) {
+  const linhas = md.split(/\r?\n/);
+  const fora = [];
+  let emHtml = false;
+  for (const linha of linhas) {
+    if (/^\s*</.test(linha)) { emHtml = linha.trim() !== ""; fora.push(esc(linha)); continue; }
+    if (emHtml) { fora.push(esc(linha)); continue; }
+    let t = esc(linha);
+    t = t.replace(/\[\[p\.(\d+)\]\]/g, '<a class="p-anc" id="p-$1" href="#p-$1">p.$1</a>');
+    const h = t.match(/^(#{1,4})\s+(.*)$/);
+    if (h) { fora.push(`<h${Math.min(h[1].length + 1, 5)}>${h[2]}</h${Math.min(h[1].length + 1, 5)}>`); continue; }
+    if (!t.trim()) { fora.push(""); continue; }
+    t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
+    fora.push(`<p>${t}</p>`);
+  }
+  conteudo.innerHTML = fora.join("\n");
+}
+
+if (!/^[a-z0-9\-]+$/.test(doc)) {
+  titulo.textContent = "documento inválido";
+  conteudo.innerHTML = "<p>Use <code>ver.html?doc=&lt;slug&gt;&amp;p=&lt;pagina&gt;</code>.</p>";
+} else {
+  titulo.textContent = doc;
+  fetch("markdown/" + doc + ".md")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then((md) => {
+      renderizar(md);
+      if (pAlvo >= 1) {
+        const alvo = document.getElementById("p-" + pAlvo);
+        if (alvo) alvo.scrollIntoView({ block: "center" });
+        else conteudo.insertAdjacentHTML("afterbegin", `<p><em>página ${pAlvo} não marcada neste documento.</em></p>`);
+      }
+    })
+    .catch((e) => {
+      titulo.textContent = "erro";
+      conteudo.innerHTML = `<p>Falha ao carregar <code>markdown/${doc}.md</code> (${e.message}).</p>`;
+    });
+}
+</script>
+</body>
+</html>
