@@ -7,7 +7,7 @@
    Sem modelo, sem chave: fases 3-4 (IA opt-in) virão depois. */
 
 const QA_REPO = "https://github.com/administradorgeral/PNSRMataCamara/blob/main/";
-const QA = { pack: null, carregando: null, indice: null, vetores: null, marcador: null };
+const QA = { pack: null, carregando: null, indice: null, vetores: null, marcador: null, ponto: null };
 
 const QA_STOP = new Set(("a o e de da do das dos em no na nos nas um uma uns umas por para com que se ao aos à às ou mas como mais ser é são sua seu suas seus esta este isso tudo toda todos onde entre sobre pela pelo das isto aquilo dos das pela pelas pelo pelos qual quais quando onde sendo dado dados frente após até desde muito muitos").split(/\s+/));
 
@@ -92,26 +92,195 @@ function qaTitulo(slug) {
   return slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, " ");
 }
 
+/* ---------- D16: motor de julgamento — interpretar → montar → compor.
+   Síntese GUIADA sobre o conhecimento curado do pack (análises, normas,
+   contexto, lacunas): a máquina compõe com citações, nunca inventa texto.
+   Este mesmo pacote é o que a fase 3 (LLM opt-in) receberá como RAG. ---------- */
+
+function qaScoreTexto(texto, toks) {
+  let n = 0;
+  for (const t of new Set(qaTokenizar(texto))) if (toks.has(t)) n++;
+  return n;
+}
+
+function qaInterpretar(consulta) {
+  const q = consulta.toLowerCase();
+  const toks = new Set(qaTokenizar(consulta));
+  const tem = (...palavras) => palavras.some((w) => q.includes(w));
+  const forcar = [];
+  if (tem("posso", "pode", "permitido", "permitida", "construir", "constru", "desmatar", "supress", "licen", "lote", "edificar", "ocupar")) forcar.push("juridico-territorial");
+  if (tem("população", "populacao", "espera", "deseja", "morador", "vizinho", "visita", "participa")) forcar.push("social");
+  if (tem("água", "agua", "nascente", "córrego", "corrego", "bacia", "drenagem", "abastecimento", "inunda")) forcar.push("fisico");
+  if (tem("fauna", "flora", "espécie", "especie", "ave", "vegeta", "mata", "conserva")) forcar.push("ambiental");
+  if (tem("trilha", "uso público", "uso publico", "infraestrutura", "gestão", "gestao", "programa", "amortecimento", "zoneamento")) forcar.push("gestao");
+  const hits = new Map();
+  for (const e of QA.pack.eixos || []) {
+    let s = 0;
+    for (const sin of e.sinais || []) {
+      const ts = qaTokenizar(sin);
+      if (ts.length && ts.every((t) => toks.has(t))) s += 2;
+      else if (ts.some((t) => toks.has(t))) s += 1;
+    }
+    if (s > 0) hits.set(e.id, s);
+  }
+  forcar.forEach((id) => hits.set(id, (hits.get(id) || 0) + 3));
+  const eixos = [...hits].sort((a, b) => b[1] - a[1]).slice(0, 2).map(([id]) => id);
+  return {
+    toks, eixos,
+    lugar: !!QA.ponto,
+    permissao: tem("posso", "pode", "permitido", "permitida", "construir", "constru", "desmatar", "supress", "licen", "lote", "edificar", "ocupar"),
+    conflito: tem("conflito", "tensão", "tensao", "diverg", "contrad", "choque"),
+    lacuna: tem("falta", "não há", "nao ha", "lacuna", "inexist", "desconhec", "pendent"),
+  };
+}
+
+function qaPacote(consulta) {
+  const p = qaInterpretar(consulta);
+  // lente: docs vinculados aos eixos acionados restringem a busca verbatim
+  const docsLente = p.eixos.length
+    ? new Set(Object.entries(QA.pack.vinculos || {})
+        .filter(([, es]) => es.some((e) => p.eixos.includes(e)))
+        .map(([slug]) => slug))
+    : null;
+  const bruto = qaBuscar(consulta, 40);
+  let trechos = docsLente ? bruto.filter((r) => docsLente.has(r.item.s)).slice(0, 4) : bruto.slice(0, 4);
+  if (!trechos.length) trechos = bruto.slice(0, 4);
+
+  const achados = [];
+  for (const a of QA.pack.analises_estruturadas || []) {
+    if (p.eixos.length && !p.eixos.includes(a.eixo)) continue;
+    for (const ach of a.achados) {
+      const s = qaScoreTexto(ach.texto, p.toks);
+      if (s > 0) achados.push({ s, analise: a.id, eixo: a.eixo, ...ach });
+    }
+  }
+  achados.sort((a, b) => b.s - a.s);
+
+  const relacoes = [];
+  for (const a of QA.pack.analises_estruturadas || []) {
+    for (const r of a.relacoes || []) {
+      const s = qaScoreTexto(r.fato + " " + r.detalhe, p.toks);
+      if (s > 0 || (p.conflito && r.termo)) relacoes.push({ s, analise: a.id, ...r });
+    }
+  }
+  relacoes.sort((a, b) => b.s - a.s);
+
+  const normas = QA.pack.normas
+    .map((n) => ({ n, s: ((n.eixos || []).some((e) => p.eixos.includes(e)) ? 2 : 0)
+      + qaScoreTexto((n.assunto || "") + " " + (n.base || ""), p.toks) }))
+    .filter((x) => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 5).map((x) => x.n);
+
+  const nomeEnt = Object.fromEntries((QA.pack.entidades || []).map((e) => [e.id, (e.nome || e.id)]));
+  const contexto = (QA.pack.contexto || [])
+    .map((r) => ({ r, s: qaScoreTexto((nomeEnt[r.sujeito] || r.sujeito) + " " + (nomeEnt[r.objeto] || r.objeto), p.toks) }))
+    .filter((x) => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 3).map((x) => x.r);
+
+  const lacunas = QA.pack.lacunas.filter((l) => l.status === "aberta")
+    .map((l) => ({ l, s: (p.eixos.includes(l.eixo) ? 2 : 0) + qaScoreTexto(l.descricao || "", p.toks) }))
+    .filter((x) => x.s > 0 || (p.lacuna && !p.eixos.length))
+    .sort((a, b) => b.s - a.s).slice(0, 4).map((x) => x.l);
+
+  return { p, trechos, achados: achados.slice(0, 4), relacoes: relacoes.slice(0, 3), normas, contexto, lacunas };
+}
+
+function qaCitacoesDoc(evs, max = 3) {
+  const partes = [];
+  for (const e of evs || []) {
+    const titulo = esc(qaTitulo(e.slug));
+    (e.paginas || []).slice(0, 2).forEach((pag, i) => {
+      partes.push(`<a class="qa-md" href="fontes/ver.html?doc=${e.slug}&p=${pag}">${i === 0 ? titulo + " " : ""}[[p.${pag}]]</a>`);
+    });
+    if (partes.length >= max) break;
+  }
+  return partes.slice(0, max).join(" · ");
+}
+
+function qaNomeEixo(id) {
+  const e = (QA.pack.eixos || []).find((x) => x.id === id);
+  return e ? e.nome || id : id;
+}
+
+function qaCabecalhoLente(pac) {
+  const lente = pac.p.eixos.length ? pac.p.eixos.map(qaNomeEixo).join(" + ") : "busca livre";
+  const lugar = pac.p.lugar ? ` · lugar tocado: ${QA.ponto.lat.toFixed(5)}, ${QA.ponto.lon.toFixed(5)}` : "";
+  return `<p class="qa-lente">Lente de julgamento: <strong>${esc(lente)}</strong>${lugar} — síntese montada do acervo; confira as evidências.</p>`;
+}
+
+function qaSecaoResposta(pac) {
+  let html = "";
+  if (pac.p.permissao && QA.ponto) {
+    const z40 = (QA.ponto.porVetor["zoneamento-vigente-lc40-2006"] || [])[0];
+    const pda = (QA.ponto.porVetor["zoneamento-ambiental-pda-2019"] || [])[0];
+    html += `<div class="qa-resposta"><strong>No lugar tocado</strong> (${QA.ponto.lat.toFixed(5)}, ${QA.ponto.lon.toFixed(5)}): `
+      + (z40 ? `zona <strong>${esc(z40.denominacao || z40.sigla || "—")}</strong> da LC 40/2006 — ${esc(qaCorta(z40.descricao || "", 160))}` : "sem feição do zoneamento vigente")
+      + (pda ? ` · classe ambiental <strong>${esc(pda.classe || pda.codigo_classe || "—")}</strong> — ${esc(qaCorta(pda.implicacao_uso || "", 140))}` : "")
+      + `.</div>`;
+  }
+  if (pac.achados.length) {
+    html += `<div class="qa-resposta"><strong>O que o julgamento curado diz</strong><ul>`
+      + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${QA_REPO}blob/main/eixos/analises/${a.analise}.md" target="_blank" rel="noopener">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
+      + `</ul></div>`;
+  }
+  if (pac.normas.length) {
+    html += `<div class="qa-resposta"><strong>Base normativa aplicável</strong><ul>`
+      + pac.normas.map((n) => {
+        const cit = (n.citacoes || [])[0];
+        return `<li>${esc(n.numero && n.numero !== "" ? n.numero : n.id)} — ${esc(n.assunto)}`
+          + (cit ? ` <a class="qa-md" href="fontes/ver.html?doc=${cit.slug}&p=${cit.p}">[[p.${cit.p}]]</a>` : "")
+          + (n.fonte_externa ? " " + qaLinkFonteExterna(n.fonte_externa) : "") + `</li>`;
+      }).join("")
+      + `</ul></div>`;
+  }
+  if (pac.contexto.length) {
+    html += `<div class="qa-resposta"><strong>Contexto territorial pertinente</strong>${qaFormatarContexto(pac.contexto)}</div>`;
+  }
+  return html;
+}
+
+const QA_COR_TERMO = { harmonia: "#2e7d32", complementaridade: "#1565c0", "tensão": "#ef6c00", conflito: "#c62828" };
+
+function qaSecaoRelacoes(pac) {
+  if (!pac.relacoes.length) return "";
+  return `<div class="qa-resposta"><strong>Relações entre eixos</strong>`
+    + pac.relacoes.map((r) => `<p class="qa-rel">${r.termo ? `<span class="qa-termo" style="background:${QA_COR_TERMO[r.termo] || "#666"}">${esc(r.termo)}</span> ` : ""}${esc(r.fato)}${r.a ? ` — ${esc(r.a)} ↔ ${esc(r.b)}` : ""} <a class="qa-md" href="${QA_REPO}blob/main/eixos/analises/${r.analise}.md" target="_blank" rel="noopener">análise</a><br><small>${esc(r.detalhe)}</small></p>`).join("")
+    + `</div>`;
+}
+
+function qaSecaoLacunas(pac) {
+  if (!pac.lacunas.length) return "";
+  return `<div class="qa-resposta"><strong>Lacunas abertas pertinentes</strong>`
+    + pac.lacunas.map((l) => `<p class="qa-lacuna">${esc(l.id)} — ${esc(l.descricao)}</p>`).join("")
+    + `<p class="qa-vazio">Lacuna é resposta legítima: o acervo ainda não responde. Registro completo: <a href="${QA_REPO}blob/main/eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p></div>`;
+}
+
+function qaSecaoEvidencias(pac, consulta) {
+  if (!pac.trechos.length) return "";
+  return `<div class="qa-resposta"><strong>Evidências no acervo (verbatim)</strong>`
+    + pac.trechos.map(({ item }) => {
+      const trecho = item.t.slice(0, 240);
+      let cit, extra = "";
+      if (item.s.startsWith("analise:")) {
+        const caminho = "eixos/analises/" + item.s.slice(8) + ".md";
+        cit = `<a href="${QA_REPO + caminho}" target="_blank" rel="noopener">${esc(item.s.slice(8))}</a>`;
+        extra = " <small>(análise curada do repositório)</small>";
+      } else {
+        const doc = qaTitulo(item.s);
+        cit = `<a href="fontes/ver.html?doc=${item.s}&p=${item.p}" target="_blank" rel="noopener">${esc(doc)} [[p.${item.p}]]</a>`;
+      }
+      return `<div class="qa-item">${qaResaltar(trecho, consulta)}… <span class="qa-cit">${cit}${extra}</span></div>`;
+    }).join("")
+    + `</div>`;
+}
+
 function qaRenderResultados(consulta) {
   const alvo = el("qa-resultados");
-  const rs = qaBuscar(consulta, 5);
-  if (!rs.length) {
+  const pac = qaPacote(consulta);
+  const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.contexto.length;
+  if (!temAlgo) {
     alvo.innerHTML = `<p class="qa-vazio">Nada encontrado no acervo para “${esc(consulta)}”. Isso pode ser uma lacuna registrada — veja as lacunas no dossiê ou em <a href="${QA_REPO}blob/main/eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p>`;
     return;
   }
-  alvo.innerHTML = rs.map(({ item }) => {
-    const trecho = item.t.slice(0, 240);
-    let cit, extra = "";
-    if (item.s.startsWith("analise:")) {
-      const caminho = "eixos/analises/" + item.s.slice(8) + ".md";
-      cit = `<a href="${QA_REPO + caminho}" target="_blank" rel="noopener">${esc(item.s.slice(8))}</a>`;
-      extra = " <small>(análise curada do repositório)</small>";
-    } else {
-      const doc = qaTitulo(item.s);
-      cit = `<a href="fontes/ver.html?doc=${item.s}&p=${item.p}" target="_blank" rel="noopener">${esc(doc)} [[p.${item.p}]]</a>`;
-    }
-    return `<div class="qa-item">${qaResaltar(trecho, consulta)}… <span class="qa-cit">${cit}${extra}</span></div>`;
-  }).join("");
+  alvo.innerHTML = qaCabecalhoLente(pac) + qaSecaoResposta(pac) + qaSecaoRelacoes(pac) + qaSecaoLacunas(pac) + qaSecaoEvidencias(pac, consulta);
 }
 
 /* ---------- dossiê do ponto (determinístico) ---------- */
@@ -219,10 +388,11 @@ function qaIntersecao(lat, lon) {
   return achados;
 }
 
-function qaFormatarContexto() {
+function qaFormatarContexto(lista) {
+  const linhas = lista || QA.pack.contexto;
   const nomes = Object.fromEntries(QA.pack.entidades.map((e) => [e.id, e.nome || e.id]));
   const fmt = (id) => String(id).startsWith("papel:") ? id.slice(6).replace(/-/g, " ") : (nomes[id] || id);
-  return QA.pack.contexto.map((r) =>
+  return linhas.map((r) =>
     `<p><strong>${esc(fmt(r.sujeito))}</strong> ${esc(r.predicado)} <strong>${esc(fmt(r.objeto))}</strong> <small>(${esc(r.confianca)}${r.evidencia ? " · " + esc(qaCorta(r.evidencia, 100)) : ""})</small></p>`
   ).join("");
 }
@@ -239,6 +409,7 @@ function qaDossie(latlng) {
     QA.marcador = L.circleMarker([lat, lon], { radius: 7, color: "#fff", weight: 2, fillColor: "#c0392b", fillOpacity: 0.95 }).addTo(mapa);
 
     const achados = qaIntersecao(lat, lon);
+    QA.ponto = { lat, lon, porVetor: achados };  // alimenta a lente de julgamento (D16)
     const cartas = (typeof camadas !== "undefined" ? camadas : [])
       .filter((c) => c.cfg.tipo !== "vetor")
       .filter((c) => { const b = boundsDe(c.cfg); return lat <= b[1][0] && lat >= b[0][0] && lon <= b[1][1] && lon >= b[0][1]; });
@@ -354,7 +525,7 @@ el("qa-input").addEventListener("keydown", (ev) => {
   if (ev.key === "Enter") el("qa-btn").onclick();
 });
 
-["trilhas e uso público", "nascentes e córregos", "zona de amortecimento", "fauna ameaçada", "incêndio"].forEach((q) => {
+["Posso construir no entorno do parque?", "Quais os conflitos entre uso urbano e conservação?", "Para onde vai a água do parque?", "O que a população espera do parque?", "O que falta ao plano de manejo?"].forEach((q) => {
   const b = document.createElement("button");
   b.className = "acao qa-chip";
   b.textContent = q;

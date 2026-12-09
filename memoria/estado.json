@@ -3,8 +3,8 @@
   "atualizado_em": "2026-12-09T08:20:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "D15 (Pergunte ao mapa) fases 1-2 implementadas e publicadas: pack derivado (09_qa.py → publico/dados/qa/pack.json, 0,66 MB, 1.064 chunks + 3 análises), 28 markdowns em publico/fontes/markdown, ver.html com âncora por página, painel 'Perguntar' (BM25 client-side ~35 ms + dossiê determinístico por toque com ray-casting que desdobra GeometryCollection e distância ponto→segmento), chips, Esc/scrim, cache-busting ?v=; teste de fumaça DOM (jsdom, fora do repo) 13/13",
-  "proxima_acao": "fase 3 do D15 (IA local opt-in: Qwen3-0.6B via transformers.js, RAG restrito ao pack, desligada por padrão) e depois fase 4 (BYOK em localStorage); pendências de acervo: lac-04 (validar camadas vs PM APA), lac-05 (textos municipais — sessão manual), lac-06 (ADPF 747 — download manual), lac-07 (comparativo 500 m), lac-10 (texto LC 103/2020), lac-11 (clima em série — CDA/BDMEP manual), lac-12 (visitação em série), lac-14 (abrangência APM)",
+  "tarefa_atual": "D16 implementado: 'Pergunte ao mapa' refatorado de índice para motor de julgamento — pack v2 (09_qa.py: analises_estruturadas com achados/relações/lacunas parseados, eixos, vinculos, normas.citacoes) + qa.js v2 (qaInterpretar intenção+eixos → qaPacote com BM25 sob a lente e conhecimento curado ranqueado → cartão de resposta com cadeia de evidência, relações entre eixos em vocabulário fechado, lacunas, evidências verbatim); 22/22 testes jsdom",
+  "proxima_acao": "fase 3 do D15 (IA local opt-in: Qwen3-0.6B via transformers.js recebendo o pacote do motor D16 como RAG restrito, instrução fechada, desligada por padrão) e depois fase 4 (BYOK); pendências de acervo: lac-04 (validar camadas vs PM APA), lac-05 (textos municipais — sessão manual), lac-06 (ADPF 747 — download manual), lac-07 (comparativo 500 m), lac-10 (texto LC 103/2020), lac-11 (clima em série — CDA/BDMEP manual), lac-12 (visitação em série), lac-14 (abrangência APM)",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",

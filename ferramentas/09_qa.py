@@ -99,6 +99,106 @@ def chunks_das_analises():
     return saida
 
 
+# ---------- D16: estruturação dos julgamentos curados para o motor de resposta ----------
+
+def bullets(secao_txt):
+    """Linhas '- ' de uma seção markdown, juntando continuação indentada."""
+    saida = []
+    for linha in secao_txt.split("\n"):
+        if re.match(r"^\s*-\s+", linha):
+            saida.append(re.sub(r"^\s*-\s+", "", linha).strip())
+        elif saida and linha.strip():
+            saida[-1] += " " + linha.strip()
+    return [b for b in saida if b]
+
+
+def parse_evidencias(ev, slugs_validos):
+    """Extrai [{slug, paginas}] de um trecho 'slug [[p.N]], [[p.M]] ...'."""
+    evidencias, atual = [], None
+    for m in re.finditer(r"([a-z0-9][a-z0-9\-]+)|\[\[p\.(\d+)\]\]", ev):
+        if m.group(1):
+            if atual:
+                evidencias.append(atual)
+            slug = m.group(1)
+            atual = {"slug": slug if slug in slugs_validos else None, "paginas": []}
+        elif atual is not None:
+            atual["paginas"].append(int(m.group(2)))
+    if atual:
+        evidencias.append(atual)
+    return [e for e in evidencias if e["slug"] and e["paginas"]]
+
+
+def parse_achado(linha, slugs_validos):
+    """'fato — evidência: slug [[p.N]] (tipo)' → {texto, evidencias, qualidade}."""
+    partes = re.split(r"\s+—\s+evidência:\s+", linha, maxsplit=1)
+    texto = partes[0].strip()
+    qualidade, ev = "", partes[1] if len(partes) == 2 else ""
+    if ev:
+        mtipo = re.search(r"\(([^()]*)\)\s*$", ev)
+        if mtipo:
+            qualidade = mtipo.group(1).strip()
+            ev = ev[: mtipo.start()]
+    return {"texto": texto, "evidencias": parse_evidencias(ev, slugs_validos), "qualidade": qualidade}
+
+
+RE_RELACAO = re.compile(
+    r"^(?P<fato>.+?)\s+—\s+(?P<a>[a-z\-]+)\s+↔\s+(?P<b>[a-z\-]+):\s*"
+    r"(?P<termo>harmonia|complementaridade|tensão|conflito)\s+—\s+(?P<detalhe>.+)$",
+    re.S,
+)
+
+
+def parse_analise(md_path, slugs_validos):
+    """Análise curada → estrutura consultável (D16). Tolerante: seção ausente
+    vira lista vazia; linha fora do padrão preserva o texto sem evidência."""
+    texto = md_path.read_text(encoding="utf-8")
+    m = re.match(r"^---\s*\n(.*?)\n---\s*\n", texto, re.S)
+    if not m:
+        raise SystemExit(f"análise sem frontmatter: {md_path}")
+    fm = yaml.safe_load(m.group(1)) or {}
+    corpo = texto[m.end():]
+
+    def secao(nome):
+        mm = re.search(rf"^## {nome}\s*\n(.*?)(?=^## |\Z)", corpo, re.M | re.S)
+        return mm.group(1).strip() if mm else ""
+
+    achados = [parse_achado(b, slugs_validos) for b in bullets(secao("Achados"))]
+    relacoes = []
+    for b in bullets(secao("Relações entre eixos")):
+        r = RE_RELACAO.match(b)
+        if r:
+            relacoes.append({
+                "fato": r.group("fato").strip(),
+                "a": r.group("a"), "b": r.group("b"), "termo": r.group("termo"),
+                "detalhe": r.group("detalhe").strip(),
+            })
+        else:
+            relacoes.append({"fato": b, "a": "", "b": "", "termo": "", "detalhe": ""})
+    return {
+        "id": md_path.relative_to(EIXOS / "analises").with_suffix("").as_posix(),
+        "eixo": fm.get("eixo", ""),
+        "escopo": (fm.get("escopo") or "").strip(),
+        "documentos": fm.get("documentos") or [],
+        "normas": fm.get("normas") or [],
+        "achados": achados,
+        "relacoes": relacoes,
+        "lacunas": [parse_achado(b, slugs_validos) for b in bullets(secao("Lacunas do acervo"))],
+        "conclusao": bullets(secao("Conclusão")),
+        "qualidade": bullets(secao("Qualidade da evidência")),
+    }
+
+
+def analises_estruturadas(slugs_validos):
+    raiz = EIXOS / "analises"
+    saida = []
+    for md in sorted(raiz.rglob("*.md")):
+        partes = md.relative_to(raiz).parts
+        if any(p.startswith("_") for p in partes):
+            continue
+        saida.append(parse_analise(md, slugs_validos))
+    return saida
+
+
 def secao(nome, caminho, chave):
     dados = yaml.safe_load(caminho.read_text(encoding="utf-8")) or {}
     valores = dados.get(chave, []) or []
@@ -123,6 +223,30 @@ def main():
     contexto = secao("contexto", EIXOS / "contexto-territorial.yaml", "relacoes")
     entidades = secao("entidades", EIXOS / "entidades.yaml", "entidades")
     lacunas = secao("lacunas", EIXOS / "lacunas.yaml", "lacunas")
+    eixos_def = secao("eixos", EIXOS / "eixos.yaml", "eixos")
+    vinculos_raw = (yaml.safe_load((EIXOS / "vinculos.yaml").read_text(encoding="utf-8")) or {}).get("documentos", {}) or {}
+
+    ids_eixos = {e.get("id") for e in eixos_def}
+    vinculos = {}
+    for slug, v in vinculos_raw.items():
+        if slug not in catalogo:
+            erros.append(f"vinculos.yaml: slug fora do catálogo: {slug}")
+            continue
+        conj = set(v.get("eixos") or [])
+        for s in v.get("secoes") or []:
+            if s.get("eixo"):
+                conj.add(s["eixo"])
+        fora = conj - ids_eixos
+        if fora:
+            erros.append(f"vinculos.yaml {slug}: eixos inexistentes: {sorted(fora)}")
+        vinculos[slug] = sorted(conj)
+
+    analises = analises_estruturadas(set(catalogo.keys()))
+    for a in analises:
+        if a["eixo"] not in ids_eixos:
+            erros.append(f"análise {a['id']}: eixo inexistente: {a['eixo']}")
+        if not a["achados"]:
+            erros.append(f"análise {a['id']}: sem achados parseados — modelo mudou?")
 
     ids_entidades = {e.get("id") for e in entidades}
     for r in contexto:
@@ -136,12 +260,18 @@ def main():
 
     pack = {
         "gerado_em": date.today().isoformat(),
-        "nota": "derivado por ferramentas/09_qa.py — nunca edite à mão (D15)",
+        "nota": "derivado por ferramentas/09_qa.py — nunca edite à mão (D15/D16)",
         "documentos": documentos,
         "chunks": chunks,
         "analises": chunks_das_analises(),
+        "analises_estruturadas": analises,
+        "eixos": [
+            {k: e.get(k) for k in ("id", "nome", "escopo", "perguntas_de_julgamento", "sinais")}
+            for e in eixos_def
+        ],
+        "vinculos": vinculos,
         "normas": [
-            {k: n.get(k) for k in ("id", "tipo", "esfera", "numero", "data", "assunto", "base", "eixos", "fonte_externa")}
+            {k: n.get(k) for k in ("id", "tipo", "esfera", "numero", "data", "assunto", "base", "eixos", "citacoes", "fonte_externa")}
             for n in normas
         ],
         "contexto": [
@@ -177,8 +307,10 @@ def main():
         sys.exit(1)
 
     abertas = sum(1 for l in pack["lacunas"] if l.get("status") == "aberta")
+    n_achados = sum(len(a["achados"]) for a in analises)
+    n_relacoes = sum(len(a["relacoes"]) for a in analises)
     print(f"pack: {SAIDA.relative_to(RAIZ)} ({tamanho/1e6:.2f} MB)")
-    print(f"chunks do acervo: {len(chunks)} | análises: {len(pack['analises'])} | normas: {len(normas)} | contexto: {len(contexto)} | entidades: {len(entidades)} | lacunas: {abertas} abertas/{len(lacunas) - abertas} fechadas")
+    print(f"chunks do acervo: {len(chunks)} | análises: {len(analises)} ({n_achados} achados, {n_relacoes} relações) | normas: {len(normas)} | contexto: {len(contexto)} | entidades: {len(entidades)} | lacunas: {abertas} abertas/{len(lacunas) - abertas} fechadas")
     print(f"markdowns copiados para publico/fontes/markdown/: {copiados}")
 
 

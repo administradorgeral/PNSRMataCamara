@@ -147,3 +147,30 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   série) são respostas de primeira classe — dizer "não há dado" com citação
   do registro é o padrão do repositório. Estudo e especificação do pack:
   docs/pergunte-ao-mapa.md.
+
+## D16 — Motor de julgamento do "Pergunte ao mapa" (2026-12-09)
+
+**Contexto.** Usuário apontou com razão que as fases 1-2 do D15 eram um índice:
+localizavam fatos (dossiê) e trechos (BM25), mas não julgavam. A inteligência
+territorial já estava curada (análises com achados evidenciados e relações
+entre eixos em vocabulário fechado, normas com base, contexto com FKs, lacunas)
+e inerte no pack — texto corrido que nenhuma camada do portal conseguia usar.
+
+**Decisão.** Dá-se ao portal um motor de resposta embasada SEM LLM, em três
+etapas sobre o pack v2: (1) interpretar a pergunta (intenções: permissão,
+conflito, lacuna, lugar; roteio por eixos via sinais de eixos.yaml + gatilhos
+de intenção); (2) montar o pacote de raciocínio (BM25 sob a lente dos eixos
+acionados via vinculos.yaml, achados das análises ranqueados, relações entre
+eixos pertinentes, normas do eixo com citação, contexto por entidade, lacunas
+abertas); (3) compor um cartão de resposta com cadeia de evidência — cada
+frase com citação [[p.N]], análise ou PDF externo. A síntese é template +
+fatos curados: a máquina compõe e valida, nunca inventa (D8). Rejeitado:
+gerar texto livre no cliente sem modelo (alucinação) e deixar o julgamento
+para a fase 3 (a fase 3 virá EM CIMA disto: o pacote montado é o RAG que o
+LLM opt-in receberá com instrução fechada).
+
+**Implementação.** 09_qa.py v2 (analises_estruturadas, eixos, vinculos,
+normas.citacoes; parser tolerante do _MODELO.md); qa.js v2 (qaInterpretar,
+qaPacote, compositor em seções; chips com intenção; lugar tocado alimenta a
+resposta). Testes: 13 regressão + 9 do motor (jsdom), todos passando.
+Especificação: docs/pergunte-ao-mapa.md, seção D16.

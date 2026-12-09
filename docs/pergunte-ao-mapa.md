@@ -141,3 +141,35 @@ Notas de implementação (diferem do esboço, por causa dos dados reais):
 - Citações de análise linkam para o GitHub; citações de documento linkam para
   `ver.html` com a página. Cache-busting `?v=` em CSS/JS evita portal velho
   no celular.
+
+## D16 — motor de julgamento (fase 2.5, implementada em 2026-12-09)
+
+Diagnóstico aceito: as fases 1-2 eram um **índice** — localizavam fatos e
+trechos, mas não *julgavam*. A inteligência territorial já existia no acervo
+curado (análises com achados evidenciados, relações entre eixos com vocabulário
+fechado, normas com base, contexto com FKs) e estava inerte no pack (texto
+corrido). A refatoração dá ao portal um **motor de resposta embasada sem LLM**:
+
+1. **Pack v2** (`09_qa.py`): `analises_estruturadas` (frontmatter + Achados com
+   `{texto, evidencias:[{slug, paginas}], qualidade}` + Relações entre eixos
+   `{fato, a, b, termo, detalhe}` + lacunas + conclusão), `eixos` (nome,
+   perguntas de julgamento, sinais), `vinculos` (doc→eixos, incl. seções) e
+   `normas.citacoes`. Tolerante: linha fora do padrão preserva o texto.
+2. **Interpretar** (`qaInterpretar`): intenção da pergunta (permissão, conflito,
+   lacuna, lugar tocado) + roteio por eixos (sinais de `eixos.yaml` + gatilhos
+   de intenção → eixo).
+3. **Montar** (`qaPacote`): busca BM25 **sob a lente** (só docs vinculados aos
+   eixos acionados), achados das análises ranqueados contra a pergunta,
+   relações entre eixos pertinentes, normas do eixo (com citação), relações de
+   contexto por entidade citada, lacunas abertas pertinentes.
+4. **Compor** (`qaRenderResultados`): cartão com Lente → No lugar tocado (se
+   houver ponto) → O que o julgamento curado diz (achados + citações + análise
+   de origem) → Base normativa → Contexto territorial → Relações entre eixos
+   (termo colorido do vocabulário fechado) → Lacunas → Evidências verbatim
+   (o BM25 original, rebaixado a evidência).
+
+Guardas de honestidade: o motor **só compõe com citação** — cada frase do
+cartão linka `[[p.N]]`, análise ou PDF externo; sem rota, responde que não
+encontrou e aponta as lacunas; a síntese é template + fatos curados (a máquina
+valida, nunca inventa — D8). É também o **pacote de RAG pronto** para a fase 3:
+o LLM opt-in receberá exatamente este pacote com instrução fechada.
