@@ -89,7 +89,7 @@ somente editando `eixos/vinculos.yaml` (com justificativa) e validando com
    é BYOK: o visitante cola a sua no portal e ela fica só em
    `localStorage["pnmsr-gemini-key"]` do aparelho dele. Commit é auditado
    com grep anti-vazamento.
-2. A IA (`qa-ia.js`, modelo `gemini-3.6-flash` via `generateContent`) recebe
+2. A IA (`qa-ia.js`, `gemini-4-carbon` com fallback automático para `gemini-3.6-flash`, via `generateContent` com `thinkingBudget: 0` — bancada em `docs/pergunte-ao-mapa.md`) recebe
    SOMENTE o pacote do motor D16 (`QA.ultimoPacote`) com instrução fechada
    (responder só com os blocos, citar `[[p.N]]`, declarar `LACUNA:` sem
    evidência). Nunca ampliar a fonte sem rever a validação.

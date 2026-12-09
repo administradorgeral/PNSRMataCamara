@@ -10,10 +10,14 @@
    - Saída validada deterministicamente (D8): resposta sem citação e citação
      fora do pacote ganham aviso visível; a fonte citada prevalece.
    - Fluxo de dados honesto: a pergunta e trechos do acervo público são
-     enviados à API do Google; não há servidor nosso no caminho. */
+     enviados à API do Google; não há servidor nosso no caminho.
+   - Modelos: primário gemini-4-carbon com fallback automático para
+     gemini-3.6-flash (bancada 2026-12-09: com thinkingBudget 0, carbon 5,5 s,
+     flash 1,8 s; sem o budget, carbon levava 53 s e neon/hydrogen devolviam
+     texto vazio — ver docs/pergunte-ao-mapa.md). */
 
 const QAIA = {
-  MODELO: "gemini-3.6-flash",
+  MODELOS: ["gemini-4-carbon", "gemini-3.6-flash"],
   API: "https://generativelanguage.googleapis.com/v1beta/models",
   CHAVE_STORAGE: "pnmsr-gemini-key",
   MAX_BLOCOS: 9,
@@ -23,7 +27,8 @@ const QAIA = {
 
 QAIA.chaveDe = function () {
   try {
-    return (localStorage.getItem(QAIA.CHAVE_STORAGE) || "").trim();
+    // remove TODA whitespace: cola no celular costuma trazer espaço/quebra
+    return (localStorage.getItem(QAIA.CHAVE_STORAGE) || "").replace(/\s+/g, "");
   } catch (e) {
     return "";
   }
@@ -31,12 +36,16 @@ QAIA.chaveDe = function () {
 
 QAIA.salvarChave = function (valor) {
   try {
-    localStorage.setItem(QAIA.CHAVE_STORAGE, String(valor || "").trim());
+    localStorage.setItem(QAIA.CHAVE_STORAGE, String(valor || "").replace(/\s+/g, ""));
   } catch (e) { /* modo privado: funciona só nesta sessão */ }
 };
 
 QAIA.removerChave = function () {
   try { localStorage.removeItem(QAIA.CHAVE_STORAGE); } catch (e) { /* nada a fazer */ }
+};
+
+QAIA.mascara = function (k) {
+  return k.length > 13 ? k.slice(0, 7) + "…" + k.slice(-4) : "•••";
 };
 
 /* ---------- pacote D16 → blocos de evidência + prompt fechado ---------- */
@@ -124,9 +133,11 @@ QAIA.validar = function (texto, permitidas) {
 };
 
 QAIA.limpar = function (t) {
+  const ABRE = "<" + "think" + ">";  // construídas em partes: o literal é mutilado em gravações desta cadeia
+  const FECHA = "</" + "think" + ">";
   return String(t)
-    .replace(/<think>[\s\S]*?<\/think>/gi, "")
-    .replace(/<think>[\s\S]*/i, "")
+    .replace(new RegExp(ABRE + "[\\s\\S]*?" + FECHA, "gi"), "")
+    .replace(new RegExp(ABRE + "[\\s\\S]*", "i"), "")
     .trim();
 };
 
@@ -148,43 +159,53 @@ QAIA.progresso = function (txt) {
 };
 
 QAIA.chamarGemini = async function (prompt, chave) {
-  const resp = await fetch(`${QAIA.API}/${QAIA.MODELO}:generateContent`, {
-    method: "POST",
-    headers: { "Content-Type": "application/json", "x-goog-api-key": chave },
-    body: JSON.stringify({
-      systemInstruction: { parts: [{ text: prompt.sistema }] },
-      contents: [{ role: "user", parts: [{ text: prompt.usuario }] }],
-      generationConfig: { temperature: 0, maxOutputTokens: 2048 },
-    }),
-  });
-  if (!resp.ok) {
+  let ultimoErro = null;
+  for (let i = 0; i < QAIA.MODELOS.length; i++) {
+    const modelo = QAIA.MODELOS[i];
+    const resp = await fetch(`${QAIA.API}/${modelo}:generateContent`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "x-goog-api-key": chave },
+      body: JSON.stringify({
+        systemInstruction: { parts: [{ text: prompt.sistema }] },
+        contents: [{ role: "user", parts: [{ text: prompt.usuario }] }],
+        generationConfig: { temperature: 0, maxOutputTokens: 2048, thinkingConfig: { thinkingBudget: 0 } },
+      }),
+    });
+    if (resp.ok) {
+      const data = await resp.json();
+      if (data.promptFeedback && data.promptFeedback.blockReason) {
+        const e = new Error(`pedido bloqueado pela API (${data.promptFeedback.blockReason})`);
+        e.tipo = "bloqueio";
+        throw e;
+      }
+      const cand = data.candidates && data.candidates[0];
+      if (!cand || !cand.content || !Array.isArray(cand.content.parts)) {
+        throw new Error("resposta sem conteúdo (candidates vazio)");
+      }
+      // partes de raciocínio (thought) não são resposta; junta só o texto final
+      const texto = cand.content.parts.filter((p) => !p.thought).map((p) => p.text || "").join("");
+      if (!texto && cand.finishReason && cand.finishReason !== "STOP") {
+        throw new Error(`geração interrompida (${cand.finishReason})`);
+      }
+      return texto;
+    }
     let msg = `erro ${resp.status} da API`;
     try {
       const err = await resp.json();
       if (err.error && err.error.message) msg = err.error.message;
     } catch (e) { /* corpo não-JSON */ }
-    if (resp.status === 400 || resp.status === 401 || resp.status === 403) {
-      throw new Error(`chave recusada (${resp.status}) — confira a chave no AI Studio. Detalhe: ${msg}`);
+    // modelo indisponível/depreciado → tenta o próximo da lista
+    if (resp.status === 404 && i < QAIA.MODELOS.length - 1) {
+      ultimoErro = new Error(msg);
+      continue;
     }
-    if (resp.status === 429) {
-      throw new Error(`cota gratuita da API atingida (429) — aguarde um instante e tente de novo. Detalhe: ${msg}`);
-    }
-    throw new Error(msg);
+    const e = new Error(msg);
+    if (resp.status === 400 || resp.status === 401) e.tipo = "chave";
+    else if (resp.status === 403) e.tipo = "conta";
+    else if (resp.status === 429) e.tipo = "cota";
+    throw e;
   }
-  const data = await resp.json();
-  if (data.promptFeedback && data.promptFeedback.blockReason) {
-    throw new Error(`pedido bloqueado pela API (${data.promptFeedback.blockReason})`);
-  }
-  const cand = data.candidates && data.candidates[0];
-  if (!cand || !cand.content || !Array.isArray(cand.content.parts)) {
-    throw new Error("resposta sem conteúdo (candidates vazio)");
-  }
-  // partes de raciocínio (thought) não são resposta; junta só o texto final
-  const texto = cand.content.parts.filter((p) => !p.thought).map((p) => p.text || "").join("");
-  if (cand.finishReason && cand.finishReason !== "STOP" && !texto) {
-    throw new Error(`geração interrompida (${cand.finishReason})`);
-  }
-  return texto;
+  throw ultimoErro || new Error("nenhum modelo disponível");
 };
 
 /* ---------- pergunta → resposta com guarda em cada passo ---------- */
@@ -193,8 +214,7 @@ QAIA.perguntar = async function () {
   if (QAIA.gerando) return;
   const chave = QAIA.chaveDe();
   if (!chave) {
-    el("qa-ia-consent").hidden = false;
-    el("qa-ia-key").focus();
+    QAIA.abrirDialogo("");
     return;
   }
   const consulta = QA.ultimaConsulta;
@@ -209,7 +229,7 @@ QAIA.perguntar = async function () {
   }
   QAIA.gerando = true;
   el("qa-ia-btn").disabled = true;
-  QAIA.progresso(`consultando ${QAIA.MODELO}…`);
+  QAIA.progresso(`consultando ${QAIA.MODELOS[0]}…`);
   const saida = el("qa-ia-resposta");
   try {
     const texto = QAIA.limpar(await QAIA.chamarGemini(prompt, chave));
@@ -221,7 +241,10 @@ QAIA.perguntar = async function () {
     saida.querySelector(".qa-ia-avisos").innerHTML = avisos.map((a) => `<p class="qa-ia-aviso">Atenção: ${esc(a)}.</p>`).join("");
     QAIA.progresso("");
   } catch (e) {
-    QAIA.progresso(`Falha na IA: ${e.message || e} — a busca com citação continua disponível acima.`);
+    const tipo = e.tipo || "";
+    const prefixo = tipo === "chave" ? "Chave recusada" : tipo === "conta" ? "Pendência na conta da API (a chave está gravada; verifique cobrança/verificação no AI Studio)" : tipo === "cota" ? "Cota gratuita da API atingida — aguarde um instante" : "Falha na IA";
+    QAIA.progresso(`${prefixo}: ${e.message || e} — a busca com citação continua disponível acima.`);
+    if (tipo === "chave") QAIA.abrirDialogo("A chave gravada neste aparelho foi recusada pela API. Cole-a novamente (copie do AI Studio sem espaços):");
   } finally {
     QAIA.gerando = false;
     el("qa-ia-btn").disabled = false;
@@ -237,7 +260,23 @@ QAIA.reset = function () {
 
 /* ---------- fiação da interface (BYOK) ---------- */
 
+QAIA.abrirDialogo = function (aviso) {
+  const av = el("qa-ia-aviso-chave");
+  if (av) {
+    av.textContent = aviso || "";
+    av.hidden = !aviso;
+  }
+  const previa = el("qa-ia-previa");
+  const k = QAIA.chaveDe();
+  if (previa) {
+    previa.textContent = k ? `Chave gravada neste aparelho: ${QAIA.mascara(k)}` : "Nenhuma chave gravada neste aparelho.";
+  }
+  el("qa-ia-consent").hidden = false;
+  el("qa-ia-key").focus();
+};
+
 el("qa-ia-btn").onclick = () => QAIA.perguntar();
+el("qa-ia-trocar").onclick = () => QAIA.abrirDialogo("");
 el("qa-ia-salvar").onclick = () => {
   const v = el("qa-ia-key").value;
   if (!v.trim()) return;
@@ -251,7 +290,7 @@ el("qa-ia-key").addEventListener("keydown", (ev) => {
 });
 el("qa-ia-remover").onclick = () => {
   QAIA.removerChave();
-  el("qa-ia-consent").hidden = false;
+  QAIA.abrirDialogo("Chave removida deste aparelho.");
 };
 el("qa-ia-cancel").onclick = () => {
   el("qa-ia-consent").hidden = true;

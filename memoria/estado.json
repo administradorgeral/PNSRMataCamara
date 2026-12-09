@@ -1,10 +1,10 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T22:40:00-03:00",
+  "atualizado_em": "2026-12-09T23:30:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "IA do portal substituída por Gemini BYOK (a pedido do usuário): qa-ia.js chama gemini-3.6-flash (generateContent) com a chave do visitante em localStorage — mesma instrução fechada e validador do D16; 51/51 testes jsdom (29 novos + 22 de regressão); grep anti-vazamento antes do commit (chave NUNCA em arquivo)",
-  "proxima_acao": "BLOQUEIO EXTERNO: a chave do usuário recebe 403 'billing account has a payment or verification issue' em TODOS os generateContent (listagem de modelos OK) — o usuário deve regularizar em https://aistudio.google.com/billing; com a conta regularizada a chave funciona no portal sem nova publicação (BYOK). Depois: testar resposta real no portal; pendências de acervo lac-04..lac-14 inalteradas",
+  "tarefa_atual": "IA do portal: gemini-4-carbon primário com fallback automático para gemini-3.6-flash (thinkingBudget:0 — bancada em docs/pergunte-ao-mapa.md); fluxo da chave BYOK corrigido (higienização de colagem na gravação/leitura, prévia mascarada, troca/remoção permanente, 400/401 reabrem diálogo, 403 distingue conta de chave); billing da conta do usuário regularizado — generateContent funciona; 56/56 testes jsdom",
+  "proxima_acao": "Usuário cola a chave no portal (agora higienizada; se já gravou uma com espaço, a leitura conserta) e testa em celular; monitorar 429 de cota gratuita; pendências de acervo lac-04..lac-14 inalteradas",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",

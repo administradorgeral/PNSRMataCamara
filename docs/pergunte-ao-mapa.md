@@ -235,3 +235,45 @@ Testes: `teste-ia.cjs` reescrito para o caminho API com `fetch` mockado —
 modelo/cabeçalho/corpo corretos, chave no header e NUNCA na URL, filtragem de
 `thought`, citações linkadas, validador, 429/400 sem crash, reset por busca) +
 regressão 13/13 + 9/9 = **51 asserções verdes**.
+
+## D15 fase 3 v2 — modelos Gemini 4 testados, bancada e correções do fluxo da chave (2026-12-09)
+
+Com o bloqueio de billing resolvido pelo usuário, a chave passou a funcionar
+em `generateContent`. O usuário ofereceu como candidatos os modelos Gemini 4
+(`gemini-4-carbon`, `gemini-4-neon`, `gemini-4-hydrogen` — o catálogo do
+projeto tem também `gemini-4-argon`). Bancada com o prompt REAL do portal
+(pacote D16 da pergunta "Posso construir no entorno do parque?", 8 páginas
+permitidas, temperature 0, maxOutputTokens 2048):
+
+| Modelo | Padrão | Com `thinkingConfig.thinkingBudget: 0` |
+|---|---|---|
+| gemini-4-carbon | 52,9 s — pensa 1.191 tokens, boa resposta (103 palavras) | **5,5 s**, 103 palavras, citações [[p.159]]/[[p.236]] no pacote, STOP |
+| gemini-4-neon | 14,3 s — 2.048 tokens TODOS em raciocínio, **texto vazio** | 6,9 s, 93 palavras, citações no pacote |
+| gemini-4-hydrogen | 8,2 s — 2.048 em raciocínio, **texto vazio** | 5,3 s, 97 palavras, citações no pacote |
+| gemini-3.6-flash | 6,6 s, 1.060 de pensamento, boa resposta | 1,8 s, 96 palavras, citações no pacote |
+
+Decisão: **primário `gemini-4-carbon`** (primeiro candidato do usuário,
+resposta mais rica na bancada) com **fallback automático para
+`gemini-3.6-flash`** em 404 (modelo deprecado/indisponível). `thinkingBudget:
+0` em ambos — sem ele carbon leva 53 s e neon/hydrogen não entregam texto.
+O raciocínio pesado não faz falta: o julgamento já é feito pelo motor D16
+(julgamentos curados + vocabulário fechado); o modelo só redige com citação.
+
+Causa provável do 400 "API key not valid" que o usuário viu no portal: a
+mesma chave, testada daqui, lista modelos (200) e gera conteúdo (OK) — a
+colagem no celular provavelmente trouxe espaço/quebra. Correções no fluxo da
+chave (`publico/qa-ia.js`, `index.html`):
+
+1. **Higienização** na gravação E na leitura (`replace(/\s+/g, "")`) — uma
+   chave já gravada com espaço é consertada só de reler;
+2. **Prévia mascarada** no diálogo ("Chave gravada: AQ.abc…bmrw") para
+   conferir qual chave está no aparelho sem expô-la;
+3. **Botão permanente "trocar ou remover a chave"** junto ao botão principal
+   (antes o diálogo só abria sem chave — uma chave ruim ficava presa);
+4. **400/401 reabrem o diálogo** com aviso para recolar a chave; **403** tem
+   mensagem distinta (pendência da CONTA — cobrança/verificação —, chave
+   gravada está boa); 429 segue como cota.
+
+Testes: `teste-ia.cjs` v2 — 34 asserções (sanitização, máscara, troca,
+carbon→flash fallback com 404, classificação 400/403/429, thinkingBudget no
+corpo, thought filtrado, validador, reset) + regressão 13 + 9 = **56 verdes**.
