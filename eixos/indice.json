@@ -39,6 +39,9 @@
         "lei-municipal-2178-1993",
         "lei-municipal-2972-2006",
         "lei-complementar-40-2006",
+        "lei-complementar-39-2006",
+        "proposta-plc-03-2026-pdm",
+        "proposta-plc-04-2026-luos",
         "lei-municipal-5053-2019",
         "lei-federal-9985-2000",
         "lei-federal-6902-1981",
@@ -192,6 +195,7 @@
       "normas": [
         "lei-municipal-2499-1999",
         "lei-complementar-40-2006",
+        "lei-complementar-39-2006",
         "lei-municipal-5053-2019",
         "lei-federal-9985-2000",
         "decreto-federal-6101-2007",
@@ -259,11 +263,23 @@
       ]
     },
     {
+      "id": "lei-complementar-39-2006",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "08/11/2006",
+      "assunto": "institui o Plano Diretor do Município (vigente; cabeçalho do texto aponta alterações por LC 82/2015, Lei 4.988/2019 e Decreto 9.059/2019)",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
       "id": "lei-complementar-40-2006",
       "tipo": "lei",
       "esfera": "municipal",
-      "data": "2006",
-      "assunto": "zoneamento municipal; fixa os índices urbanísticos do entorno (ZUE - Zoneamento de Interesse Turístico: lote mínimo 1.000 m², coef. de aproveitamento 0,6 no lote / 0,3 na gleba, taxa de ocupação 30%, permeabilidade 70%, altura máxima 8 m, recuos)",
+      "data": "08/11/2006",
+      "assunto": "uso, ocupação e parcelamento do solo; zoneamento municipal; fixa os índices urbanísticos do entorno (ZUE - Zoneamento de Interesse Turístico: lote mínimo 1.000 m², coef. de aproveitamento 0,6 no lote / 0,3 na gleba, taxa de ocupação 30%, permeabilidade 70%, altura máxima 8 m, recuos)",
       "citacoes": [
         {
           "slug": "anexo-i",
@@ -526,6 +542,28 @@
       ],
       "eixos": [
         "ambiental"
+      ]
+    },
+    {
+      "id": "proposta-plc-03-2026-pdm",
+      "tipo": "projeto-de-lei",
+      "esfera": "municipal",
+      "data": "14/10/2026",
+      "assunto": "PROPOSTA (rejeitada): alterava a Lei Complementar nº 39/2006 (revisão do Plano Diretor) — REJEITADA pela Câmara em 08/12/2026",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "proposta-plc-04-2026-luos",
+      "tipo": "projeto-de-lei",
+      "esfera": "municipal",
+      "data": "14/10/2026",
+      "assunto": "PROPOSTA (rejeitada): alterava a Lei Complementar nº 40/2006 (uso, ocupação e parcelamento do solo) — REJEITADA pela Câmara em 08/12/2026",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
       ]
     }
   ],

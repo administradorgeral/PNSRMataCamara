@@ -28,7 +28,7 @@ EIXOS_YAML = RAIZ / "eixos" / "eixos.yaml"
 VINCULOS_YAML = RAIZ / "eixos" / "vinculos.yaml"
 NORMAS_YAML = RAIZ / "eixos" / "normas.yaml"
 CATALOGO = RAIZ / "documentos_processados" / "catalogo.json"
-TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista"}
+TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista", "projeto-de-lei"}
 ESFERAS = {"federal", "estadual", "municipal"}
 SECOES_OBRIGATORIAS = [
     "## Achados",

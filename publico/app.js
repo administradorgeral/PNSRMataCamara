@@ -7,7 +7,7 @@ const PREFIXO_DOC = "fontes/";
 const mapa = L.map("mapa", { zoomControl: false, attributionControl: false });
 L.control.zoom({ position: "topright" }).addTo(mapa);
 L.control.attribution({ position: "bottomleft", prefix: false })
-  .addAttribution("Cartas: Plano de Manejo PNMSR · Base © OpenStreetMap").addTo(mapa);
+  .addAttribution("Cartas: Plano de Manejo PNMSR · Zoneamentos: Prefeitura de São Roque · Base © OpenStreetMap").addTo(mapa);
 
 let camadas = [];          // {cfg, overlay, visivel, opacidade}
 let baseOsm = null;
@@ -17,16 +17,46 @@ const el = (id) => document.getElementById(id);
 const lista = el("lista-camadas");
 
 function boundsDe(cfg) {
-  const ll = cfg.georef.latlon;
+  const ll = cfg.georef ? cfg.georef.latlon : cfg.bbox;
   return [[ll.sul, ll.oeste], [ll.norte, ll.leste]];
+}
+
+/* vetores: cor por feição, opacidade aplicada ao grupo */
+function estiloVetor(c, f) {
+  const p = (f && f.properties) || {};
+  const cor = p.cor_hex || p.cor || "#8b8b8b";
+  return { color: cor, fillColor: cor, weight: 1.4,
+           opacity: Math.min(1, 0.35 + c.opacidade),
+           fillOpacity: 0.08 + 0.42 * c.opacidade };
 }
 
 function criarOverlay(c) {
   if (c.overlay) return c.overlay;
+  if (c.cfg.tipo === "vetor") {
+    c.overlay = L.geoJSON(null, {
+      pane: "vetores",
+      style: (f) => estiloVetor(c, f),
+      onEachFeature: (f, l) => {
+        const p = f.properties || {};
+        const rotulo = String(p.nome_classe || p.zoneamento || p.zona || p.classe || p.name || p.nome || "");
+        const diretriz = String(p.diretriz_ambiental || p.base_legal || p.description || "").slice(0, 200);
+        l.bindPopup(`<strong>${esc(rotulo)}</strong>${diretriz ? `<br><small>${esc(diretriz)}</small>` : ""}`);
+      },
+    });
+    fetch(c.cfg.arquivo).then((r) => r.json())
+      .then((gj) => { c.overlay.addData(gj); if (c.visivel) aplicarOpacidadeVetor(c); })
+      .catch((e) => console.error("falha ao carregar vetor", c.cfg.id, e));
+    return c.overlay;
+  }
   c.overlay = L.imageOverlay(c.cfg.imagem, boundsDe(c.cfg), {
     opacity: c.opacidade, interactive: false, alt: c.cfg.titulo,
   });
   return c.overlay;
+}
+
+function aplicarOpacidadeVetor(c) {
+  if (!c.overlay || !mapa.hasLayer(c.overlay)) return;
+  c.overlay.eachLayer((l) => { if (l.feature) l.setStyle(estiloVetor(c, l.feature)); });
 }
 
 function aplicarZIndex() {
@@ -39,7 +69,8 @@ function atualizarCamada(c) {
   if (c.visivel) {
     criarOverlay(c);
     if (!mapa.hasLayer(c.overlay)) c.overlay.addTo(mapa);
-    c.overlay.setOpacity(c.opacidade);
+    if (c.cfg.tipo === "vetor") aplicarOpacidadeVetor(c);
+    else c.overlay.setOpacity(c.opacidade);
   } else if (c.overlay && mapa.hasLayer(c.overlay)) {
     mapa.removeLayer(c.overlay);
   }
@@ -47,13 +78,24 @@ function atualizarCamada(c) {
 }
 
 function enquadrarTudo() {
-  const b = L.latLngBounds(camadas.map((c) => boundsDe(c.cfg)));
+  // vetores municipais têm abrangência maior que as cartas: enquadra só as cartas
+  const b = L.latLngBounds(camadas.filter((c) => c.cfg.tipo !== "vetor").map((c) => boundsDe(c.cfg)));
   mapa.fitBounds(b, { padding: [16, 16] });
 }
 
 /* ---------- legenda ---------- */
 const SEM_META = /^(Escala|Proje|Datum|Fuso|Respons|Desenho|Analista|Metros|Meters)/i;
 function legendaHtml(cfg) {
+  if (cfg.tipo === "vetor") {
+    const chips = (cfg.legenda_cores || [])
+      .map((l) => `<p><span class="cor-chip" style="background:${l.cor}"></span>${esc(l.texto)}</p>`)
+      .join("");
+    const meta = Object.entries(cfg.metadados)
+      .map(([k, v]) => `<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join("");
+    return `<div class="legenda">${chips || "<p><em>(sem classes derivadas)</em></p>"}</div>
+      ${meta ? `<table class="meta-tabela">${meta}</table>` : ""}
+      <div class="links-doc"><small>${esc(String(cfg.feicoes))} feições · carregada sob demanda</small></div>`;
+  }
   const vistos = new Set();
   const linhas = cfg.legenda.filter((l) => {
     if (SEM_META.test(l)) return false;
@@ -197,16 +239,20 @@ ligarArrasto(el("painel-cabeca"));
 
 /* ---------- montagem ---------- */
 fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
+  mapa.createPane("vetores").style.zIndex = 5;   // vetores sob as cartas raster
   camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
-  el("dica-geo").textContent = `${camadas.length} cartas georreferenciadas pelos metadados GeoPDF`;
+  (dados.vetores || []).forEach((cfg) => camadas.push({ cfg, overlay: null, visivel: false, opacidade: 0.6 }));
+  const nV = (dados.vetores || []).length;
+  el("dica-geo").textContent = `${camadas.length - nV} cartas georreferenciadas pelos metadados GeoPDF` + (nV ? ` + ${nV} camadas de contexto municipal` : "");
 
   const selA = el("sel-a"), selB = el("sel-b");
-  camadas.forEach((c) => {
+  const rasters = camadas.filter((c) => c.cfg.tipo !== "vetor");
+  rasters.forEach((c) => {
     selA.add(new Option(c.cfg.nome, c.cfg.id));
     selB.add(new Option(c.cfg.nome, c.cfg.id));
   });
-  selA.value = camadas[0].cfg.id;
-  selB.value = camadas[camadas.length - 1].cfg.id;
+  selA.value = rasters[0].cfg.id;
+  selB.value = rasters[rasters.length - 1].cfg.id;
   const reaplicarComparar = () => { if (modoComparar) { desativarComparar(); ativarComparar(); } };
   selA.onchange = reaplicarComparar;
   selB.onchange = reaplicarComparar;

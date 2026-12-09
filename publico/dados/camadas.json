@@ -834,6 +834,236 @@
    "bytes_webp": 150592
   }
  ],
+ "vetores": [
+  {
+   "id": "zoneamento-vigente-lc40-2006",
+   "nome": "Zoneamento vigente (LC 40/2006)",
+   "titulo": "PMD 2006 homologado — Prefeitura de São Roque",
+   "tipo": "vetor",
+   "arquivo": "dados/vetores/zoneamento-vigente-lc40-2006.geojson",
+   "feicoes": 31,
+   "legenda_cores": [
+    {
+     "cor": "#7c3aed",
+     "texto": "Central"
+    },
+    {
+     "cor": "#2563eb",
+     "texto": "Consolidação urbana"
+    },
+    {
+     "cor": "#dc2626",
+     "texto": "Densidade Alta"
+    },
+    {
+     "cor": "#ca8a04",
+     "texto": "Densidade Baixa"
+    },
+    {
+     "cor": "#ea580c",
+     "texto": "Densidade Media"
+    },
+    {
+     "cor": "#475569",
+     "texto": "Industrial"
+    },
+    {
+     "cor": "#15803d",
+     "texto": "Preservação"
+    },
+    {
+     "cor": "#65a30d",
+     "texto": "Rural"
+    },
+    {
+     "cor": "#0891b2",
+     "texto": "ZUCAer"
+    },
+    {
+     "cor": "#14b8a6",
+     "texto": "ZUE-Chacaras de SJN"
+    },
+    {
+     "cor": "#0284c7",
+     "texto": "ZUE-Chacaras em Manancial"
+    },
+    {
+     "cor": "#d97706",
+     "texto": "ZUE-Desenvolvimento Econômico"
+    },
+    {
+     "cor": "#059669",
+     "texto": "ZUE-Desenvolvimento Turistico"
+    },
+    {
+     "cor": "#9333ea",
+     "texto": "ZUE-Ocupação Estratégica"
+    }
+   ],
+   "metadados": {
+    "procedência": "Prefeitura de São Roque (KMZ oficial, 31 zonas; integração do hub pd2 — Registro de Fontes v1.2.0)"
+   },
+   "bbox": {
+    "oeste": -47.208424,
+    "sul": -23.654481,
+    "leste": -46.992157,
+    "norte": -23.410893
+   }
+  },
+  {
+   "id": "zoneamento-proposto-pl-2026",
+   "nome": "Zoneamento proposto (rejeitado)",
+   "titulo": "PL-C 03 e 04/2026 — rejeitados pela Câmara em 08/12/2026",
+   "tipo": "vetor",
+   "arquivo": "dados/vetores/zoneamento-proposto-pl-2026.geojson",
+   "feicoes": 33,
+   "legenda_cores": [
+    {
+     "cor": "#00ff00",
+     "texto": "Rural"
+    },
+    {
+     "cor": "#e31a1c",
+     "texto": "ZUE - Alta Intensidade"
+    },
+    {
+     "cor": "#7c39c4",
+     "texto": "ZUE - Atividades Especial da RT"
+    },
+    {
+     "cor": "#007fff",
+     "texto": "ZUE - Chácaras Manancial"
+    },
+    {
+     "cor": "#ff0000",
+     "texto": "ZUE - Desenvolvimento Econômico"
+    },
+    {
+     "cor": "#fece3d",
+     "texto": "ZUE - Interesse Turístico"
+    },
+    {
+     "cor": "#ff7fdf",
+     "texto": "ZUE - Ocupação Estratégica"
+    },
+    {
+     "cor": "#729900",
+     "texto": "ZUPA"
+    },
+    {
+     "cor": "#e31a1c",
+     "texto": "ZUR - Alta Densidade"
+    },
+    {
+     "cor": "#fbfb7d",
+     "texto": "ZUR - Baixa Densidade"
+    },
+    {
+     "cor": "#ff7f7f",
+     "texto": "ZUR - Média Densidade"
+    },
+    {
+     "cor": "#b05c08",
+     "texto": "Zona Urbana Central"
+    },
+    {
+     "cor": "#7c39c4",
+     "texto": "Zona Urbana Industrial"
+    }
+   ],
+   "metadados": {
+    "procedência": "KMZ oficial da proposta (pd2); conversão por ferramentas/07_fontes_externas.py — NÃO constitui norma vigente"
+   },
+   "bbox": {
+    "oeste": -47.208893,
+    "sul": -23.653945,
+    "leste": -46.990932,
+    "norte": -23.411531
+   }
+  },
+  {
+   "id": "zoneamento-ambiental-pda-2019",
+   "nome": "Zoneamento ambiental (PDA 2019)",
+   "titulo": "PDA 2019 — Anexo 8.3.1-1 (reconstrução)",
+   "tipo": "vetor",
+   "arquivo": "dados/vetores/zoneamento-ambiental-pda-2019.geojson",
+   "feicoes": 9,
+   "legenda_cores": [
+    {
+     "cor": "#FFFF00",
+     "texto": "Subzona Especial de Controle Escoamento Superficial Águas Pluviais"
+    },
+    {
+     "cor": "#FFAA00",
+     "texto": "Subzona Especial para Controle de Processos Erosivos"
+    },
+    {
+     "cor": "#E8BEFF",
+     "texto": "Subzona de Desenvolvimento Socioambiental"
+    },
+    {
+     "cor": "#CA7AF5",
+     "texto": "Subzona de Desenvolvimento Socioeconômico - Castelo Branco"
+    },
+    {
+     "cor": "#73DFFF",
+     "texto": "Subzona de Manancial em Usos Intensivos ou Urbanizados"
+    },
+    {
+     "cor": "#00C5FF",
+     "texto": "Subzona de Manancial em Áreas Rurais"
+    },
+    {
+     "cor": "#004DA8",
+     "texto": "Subzona de Áreas Hidrologicamente Sensíveis"
+    },
+    {
+     "cor": "#FF7F7F",
+     "texto": "Zona Prioritária de Gestão aos Processos de Urbanização"
+    },
+    {
+     "cor": "#4CE600",
+     "texto": "Zona Prioritária de Proteção à Biodiversidade"
+    }
+   ],
+   "metadados": {
+    "procedência": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2) — validar contra o anexo oficial, que NÃO está no acervo"
+   },
+   "bbox": {
+    "oeste": -47.20887,
+    "sul": -23.65383,
+    "leste": -46.99322,
+    "norte": -23.41144
+   }
+  },
+  {
+   "id": "rbcv-cinturao-verde",
+   "nome": "RBCV — Cinturão Verde (UNESCO)",
+   "titulo": "Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo",
+   "tipo": "vetor",
+   "arquivo": "dados/vetores/rbcv-cinturao-verde.geojson",
+   "feicoes": 2,
+   "legenda_cores": [
+    {
+     "cor": "#0F172A",
+     "texto": "Limite RBCV"
+    },
+    {
+     "cor": "#38A800",
+     "texto": "Zona Núcleo"
+    }
+   ],
+   "metadados": {
+    "procedência": "UNESCO/MaB — delimitação via hub pd2; RBCV citada no relatório [[p.11]] e [[p.173]]"
+   },
+   "bbox": {
+    "oeste": -47.425001,
+    "sul": -24.627155,
+    "leste": -45.318976,
+    "norte": -22.760997
+   }
+  }
+ ],
  "sem_georef": [
   {
    "id": "zoneamento-do-pnmsr",

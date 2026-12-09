@@ -63,17 +63,71 @@ normas:
     tipo: lei
     esfera: municipal
     numero: "40/2006, Art. 105, quadros VI-IX"
-    data: "2006"
+    data: "08/11/2006"
     assunto: >-
-      zoneamento municipal; fixa os índices urbanísticos do entorno (ZUE -
-      Zoneamento de Interesse Turístico: lote mínimo 1.000 m², coef. de
-      aproveitamento 0,6 no lote / 0,3 na gleba, taxa de ocupação 30%,
-      permeabilidade 70%, altura máxima 8 m, recuos)
+      uso, ocupação e parcelamento do solo; zoneamento municipal; fixa os
+      índices urbanísticos do entorno (ZUE - Zoneamento de Interesse Turístico:
+      lote mínimo 1.000 m², coef. de aproveitamento 0,6 no lote / 0,3 na gleba,
+      taxa de ocupação 30%, permeabilidade 70%, altura máxima 8 m, recuos)
     citacoes:
       - {slug: anexo-i, p: 2}
       - {slug: relatorio-tecnico, p: 159}
     eixos: [juridico-territorial, gestao]
     base: permissivo urbanístico do entorno direto, citado nas consultas de viabilidade urbanística (plataforma Geopixel)
+    fonte_externa: fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf
+    observacoes: >-
+      texto integral (75 p.) no repositório; cabeçalho do texto aponta alteração
+      por LC 82/2015; a proposta de alteração (PL-C 04/2026) foi REJEITADA pela
+      Câmara (08/12/2026) — o texto de 2006 segue vigente
+
+  - id: lei-complementar-39-2006
+    tipo: lei
+    esfera: municipal
+    numero: "39"
+    data: "08/11/2006"
+    assunto: >-
+      institui o Plano Diretor do Município (vigente; cabeçalho do texto aponta
+      alterações por LC 82/2015, Lei 4.988/2019 e Decreto 9.059/2019)
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: plano diretor vigente do município; qualifica o território no entorno do parque e baseia o PDA 2019
+    fonte_externa: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf
+    observacoes: >-
+      NÃO citado no acervo do PNMSR — entra pela corrente externa (D11);
+      proposta de alteração (PL-C 03/2026) REJEITADA pela Câmara (08/12/2026)
+
+  - id: proposta-plc-03-2026-pdm
+    tipo: projeto-de-lei
+    esfera: municipal
+    numero: "03/2026 (EXECUTIVO)"
+    data: "14/10/2026"
+    assunto: >-
+      PROPOSTA (rejeitada): alterava a Lei Complementar nº 39/2006 (revisão do
+      Plano Diretor) — REJEITADA pela Câmara em 08/12/2026
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: registro do processo legislativo; NÃO constitui norma vigente — o Plano Diretor segue a LC 39/2006
+    fonte_externa: fontes_externas/legislacao/pl-complementar-03-2026-altera-lc-39-rejeitado.pdf
+    observacoes: >-
+      rejeição: informação do usuário em 09/12/2026 (fonte externa ao acervo);
+      9 emendas do processo em fontes_externas/legislacao/emendas/; mapas da
+      proposta em fontes_externas/geodados/kmz/zoneamentos-pl-2026-rejeitado.kmz
+
+  - id: proposta-plc-04-2026-luos
+    tipo: projeto-de-lei
+    esfera: municipal
+    numero: "04/2026 (EXECUTIVO)"
+    data: "14/10/2026"
+    assunto: >-
+      PROPOSTA (rejeitada): alterava a Lei Complementar nº 40/2006 (uso,
+      ocupação e parcelamento do solo) — REJEITADA pela Câmara em 08/12/2026
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: registro do processo legislativo; NÃO constitui norma vigente — o permissivo do solo segue a LC 40/2006
+    fonte_externa: fontes_externas/legislacao/pl-complementar-04-2026-altera-lc-40-rejeitado.pdf
+    observacoes: >-
+      rejeição: informação do usuário em 09/12/2026 (fonte externa ao acervo);
+      5 emendas do processo em fontes_externas/legislacao/emendas/
 
   - id: lei-municipal-5053-2019
     tipo: lei

@@ -287,11 +287,12 @@ def main():
                     "sobreposição entre camadas é consistente; base OSM pode apresentar "
                     "deslocamento de dezenas de metros (datum)",
         "camadas": camadas,
+        "vetores": gerar_vetores(),
         "sem_georef": sem_georef,
     }
     (D_DADOS / "camadas.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
     total = sum(c["bytes_webp"] for c in camadas)
-    print(f"camadas georreferenciadas: {len(camadas)} | sem georef: {len(sem_georef)} | webp total: {total//1024} KB")
+    print(f"camadas georreferenciadas: {len(camadas)} | vetores: {len(dados['vetores'])} | sem georef: {len(sem_georef)} | webp total: {total//1024} KB")
     for c in camadas:
         ll = c["georef"]["latlon"]
         print(f"  {c['id'][:52]:<54} N{ll['norte']:.5f} S{ll['sul']:.5f} L{ll['leste']:.5f} O{ll['oeste']:.5f}")
@@ -299,6 +300,101 @@ def main():
 
 def meta_titulo(c: dict) -> str:
     return c.get("titulo") or c.get("codigo_anexo") or c["slug"]
+
+
+# ---------- camadas vetoriais de contexto (fontes externas, D12) ----------
+VETORES = [
+    {
+        "id": "zoneamento-vigente-lc40-2006",
+        "nome": "Zoneamento vigente (LC 40/2006)",
+        "titulo": "PMD 2006 homologado — Prefeitura de São Roque",
+        "fonte": "fontes_externas/geodados/geojson/zoneamento-pmd2006-vigente.geojson",
+        "campo_classe": "zona",
+        "campo_cor": "cor",
+        "procedencia": "Prefeitura de São Roque (KMZ oficial, 31 zonas; integração do hub pd2 — Registro de Fontes v1.2.0)",
+    },
+    {
+        "id": "zoneamento-proposto-pl-2026",
+        "nome": "Zoneamento proposto (rejeitado)",
+        "titulo": "PL-C 03 e 04/2026 — rejeitados pela Câmara em 08/12/2026",
+        "fonte": "fontes_externas/geodados/geojson/zoneamentos-pl-2026-rejeitado.geojson",
+        "campo_classe": "zoneamento",
+        "campo_cor": "cor_hex",
+        "procedencia": "KMZ oficial da proposta (pd2); conversão por ferramentas/07_fontes_externas.py — NÃO constitui norma vigente",
+    },
+    {
+        "id": "zoneamento-ambiental-pda-2019",
+        "nome": "Zoneamento ambiental (PDA 2019)",
+        "titulo": "PDA 2019 — Anexo 8.3.1-1 (reconstrução)",
+        "fonte": "fontes_externas/geodados/geojson/zoneamento-ambiental-pda2019.geojson",
+        "campo_classe": "nome_classe",
+        "campo_cor": "cor_hex",
+        "procedencia": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2) — validar contra o anexo oficial, que NÃO está no acervo",
+    },
+    {
+        "id": "rbcv-cinturao-verde",
+        "nome": "RBCV — Cinturão Verde (UNESCO)",
+        "titulo": "Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo",
+        "fonte": "fontes_externas/geodados/geojson/rbcv-cinturao-verde.geojson",
+        "campo_classe": "classe",
+        "campo_cor": "cor_hex",
+        "procedencia": "UNESCO/MaB — delimitação via hub pd2; RBCV citada no relatório [[p.11]] e [[p.173]]",
+    },
+]
+
+
+def bbox_geojson(dados: dict) -> dict | None:
+    xs, ys = [], []
+
+    def anda(c):
+        if isinstance(c[0], (int, float)):
+            xs.append(c[0]); ys.append(c[1])
+        else:
+            for cc in c:
+                anda(cc)
+
+    for f in dados.get("features", []):
+        coords = (f.get("geometry") or {}).get("coordinates")
+        if coords:
+            anda(coords)
+    if not xs:
+        return None
+    return {"oeste": round(min(xs), 6), "sul": round(min(ys), 6),
+            "leste": round(max(xs), 6), "norte": round(max(ys), 6)}
+
+
+def cores_da_legenda(dados: dict, campo_classe: str, campo_cor: str) -> list:
+    pares = {}
+    for f in dados.get("features", []):
+        p = f.get("properties", {})
+        classe = p.get(campo_classe) or p.get("classe") or p.get("nome") or "?"
+        cor = p.get(campo_cor) or p.get("cor_hex") or p.get("cor")
+        if isinstance(classe, str) and classe not in pares:
+            pares[classe] = cor if (isinstance(cor, str) and cor.startswith("#")) else "#8b8b8b"
+    return [{"cor": cor, "texto": classe} for classe, cor in sorted(pares.items())]
+
+
+def gerar_vetores() -> list:
+    d_vetores = PUBLICO / "dados" / "vetores"
+    d_vetores.mkdir(parents=True, exist_ok=True)
+    saida = []
+    for v in VETORES:
+        origem = RAIZ / v["fonte"]
+        if not origem.exists():
+            print(f"AVISO: vetor ausente: {v['fonte']}")
+            continue
+        dados_g = json.loads(origem.read_text(encoding="utf-8"))
+        (d_vetores / f"{v['id']}.geojson").write_text(
+            json.dumps(dados_g, ensure_ascii=False), encoding="utf-8")
+        saida.append({
+            "id": v["id"], "nome": v["nome"], "titulo": v["titulo"],
+            "tipo": "vetor", "arquivo": f"dados/vetores/{v['id']}.geojson",
+            "feicoes": len(dados_g.get("features", [])),
+            "legenda_cores": cores_da_legenda(dados_g, v.get("campo_classe", "classe"), v.get("campo_cor", "cor_hex")),
+            "metadados": {"procedência": v["procedencia"]},
+        })
+        saida[-1]["bbox"] = bbox_geojson(dados_g) or {"oeste": -180, "sul": -90, "leste": 180, "norte": 90}
+    return saida
 
 
 if __name__ == "__main__":

@@ -1,0 +1,222 @@
+# -*- coding: utf-8 -*-
+"""Gerencia as fontes externas (fontes_externas/): manifesto e conversão KMZ→GeoJSON.
+
+Papéis:
+  1. Manifesto (derivado): percorre fontes_externas/ e grava MANIFESTO.json
+     (sha256, bytes; para PDF nº de páginas, para GeoJSON nº de feições).
+     Regenerar sempre que a pasta mudar — igual a catalogo.json e indice.json.
+  2. Conversão KMZ → GeoJSON: KML → lon/lat (WGS84/CRS84), cores KML (aabbggrr)
+     → #rrggbb, propriedades ExtendedData/Data/SimpleData preservadas.
+     Procedência direta do arquivo original — não depende de conversões de
+     terceiros (hub pd2), que podem ser reprocessadas de versões antigas.
+Uso: python 07_fontes_externas.py             (manifesto + conversões)
+     python 07_fontes_externas.py --manifesto (só manifesto)
+"""
+import hashlib
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+import zipfile
+from datetime import date
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+FONTE = RAIZ / "fontes_externas"
+MANIFESTO = FONTE / "MANIFESTO.json"
+
+NS = {"k": "http://www.opengis.net/kml/2.2"}
+
+PROVENIENCIA = {
+    "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+    "estudos-pdm-2026": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
+    "geodados/kmz": "Originais oficiais (KMZ) — hub sao-roque-gis-hub / pd2",
+    "geodados/geojson": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
+}
+
+
+def sha256_de(arquivo: Path) -> str:
+    h = hashlib.sha256()
+    with arquivo.open("rb") as f:
+        for bloco in iter(lambda: f.read(65536), b""):
+            h.update(bloco)
+    return h.hexdigest()
+
+
+def info_pdf(arquivo: Path) -> dict:
+    try:
+        import pymupdf
+
+        with pymupdf.open(arquivo) as doc:
+            primeira = " ".join(doc[0].get_text().split())[:200]
+            return {"paginas": doc.page_count, "abertura": primeira}
+    except Exception as e:  # PDF inválido ou pymupdf indisponível: manifesto segue
+        return {"erro_leitura": str(e)[:120]}
+
+
+def info_geojson(arquivo: Path) -> dict:
+    try:
+        d = json.loads(arquivo.read_text(encoding="utf-8"))
+        feats = d.get("features", [])
+        crs = (d.get("crs") or {}).get("properties", {}).get("name", "CRS84 (lon/lat)")
+        return {"feicoes": len(feats), "crs": crs}
+    except Exception as e:
+        return {"erro_leitura": str(e)[:120]}
+
+
+# ---------- conversão KMZ → GeoJSON ----------
+
+def cor_kml_para_hex(cor: str) -> str | None:
+    """KML usa aabbggrr (alpha, azul, verde, vermelho)."""
+    m = re.fullmatch(r"([0-9a-fA-F]{8})", cor or "")
+    if not m:
+        return None
+    aa, bb, gg, rr = m.group(1)[0:2], m.group(1)[2:4], m.group(1)[4:6], m.group(1)[6:8]
+    return f"#{rr}{gg}{bb}".lower()
+
+
+def resolver_estilos(raiz) -> dict:
+    estilos = {}
+    for sm in raiz.findall(".//k:StyleMap", NS):
+        normal = sm.find("k:Pair[@key='normal']/k:styleUrl", NS)
+        if normal is not None:
+            estilos[f"#{sm.get('id')}"] = normal.text
+    cores = {}
+    for st in raiz.findall(".//k:Style", NS):
+        cor = None
+        pol = st.find("k:PolyStyle/k:color", NS)
+        lin = st.find("k:LineStyle/k:color", NS)
+        if pol is not None and cor_kml_para_hex(pol.text or ""):
+            cor = cor_kml_para_hex(pol.text)
+        elif lin is not None:
+            cor = cor_kml_para_hex(lin.text or "")
+        if cor:
+            cores[f"#{st.get('id')}"] = cor
+    def final(url: str | None) -> str | None:
+        visto = set()
+        while url and url in estilos and url not in visto:
+            visto.add(url)
+            url = estilos[url]
+        return cores.get(url) if url else None
+    return final
+
+
+def anel_para_geojson(coordenadas) -> list:
+    pts = []
+    for trio in (coordenadas.text or "").split():
+        partes = trio.split(",")
+        if len(partes) >= 2:
+            pts.append([float(partes[0]), float(partes[1])])
+    return pts
+
+
+def geometria_de(placemark) -> dict | None:
+    aneis_ext = [anel_para_geojson(c) for c in placemark.findall(".//k:outerBoundaryIs/k:LinearRing/k:coordinates", NS)]
+    aneis_int = [anel_para_geojson(c) for c in placemark.findall(".//k:innerBoundaryIs/k:LinearRing/k:coordinates", NS)]
+    if aneis_ext:
+        return {"type": "Polygon", "coordinates": [r + ([] if i >= len(aneis_int) else [aneis_int[i]]) for i, r in enumerate(aneis_ext)]}
+    linhas = [anel_para_geojson(c) for c in placemark.findall(".//k:LineString/k:coordinates", NS)]
+    if linhas:
+        return {"type": "MultiLineString", "coordinates": linhas} if len(linhas) > 1 else {"type": "LineString", "coordinates": linhas[0]}
+    pontos = [[float(p.text.split(",")[0]), float(p.text.split(",")[1])]
+              for p in placemark.findall(".//k:Point/k:coordinates", NS) if p.text]
+    if pontos:
+        return {"type": "MultiPoint", "coordinates": pontos} if len(pontos) > 1 else {"type": "Point", "coordinates": pontos[0]}
+    return None
+
+
+def propriedades_de(placemark, cor_final) -> dict:
+    props = {}
+    nome = placemark.find("k:name", NS)
+    if nome is not None and nome.text:
+        props["name"] = nome.text.strip()
+    for d in placemark.findall("k:ExtendedData/k:Data", NS):
+        v = d.find("k:value", NS)
+        if d.get("name") and v is not None and v.text:
+            props[d.get("name")] = v.text.strip()
+    for sd in placemark.findall("k:ExtendedData/k:SchemaData/k:SimpleData", NS):
+        if sd.get("name") and sd.text:
+            props[sd.get("name")] = sd.text.strip()
+    desc = placemark.find("k:description", NS)
+    if desc is not None and desc.text:
+        props["description"] = re.sub(r"<[^>]+>", " ", desc.text).strip()[:300]
+    if cor_final:
+        props["cor_hex"] = cor_final
+    return props
+
+
+def converter_kmz(kmz: Path, destino: Path) -> dict:
+    with zipfile.ZipFile(kmz) as z:
+        kml_name = next(n for n in z.namelist() if n.lower().endswith(".kml"))
+        raiz = ET.fromstring(z.read(kml_name))
+    cor_final = resolver_estilos(raiz)
+    feats = []
+    for pm in raiz.findall(".//k:Placemark", NS):
+        geom = geometria_de(pm)
+        if geom is None:
+            continue
+        url = pm.find("k:styleUrl", NS)
+        props = propriedades_de(pm, cor_final(url.text if url is not None else None))
+        feats.append({"type": "Feature", "properties": props, "geometry": geom})
+    saida = {"type": "FeatureCollection", "crs": {"type": "name", "properties": {"name": "CRS84 (lon/lat WGS84)"}}, "features": feats}
+    destino.write_text(json.dumps(saida, ensure_ascii=False), encoding="utf-8")
+    return {"feicoes": len(feats), "saida": str(destino.relative_to(RAIZ))}
+
+
+CONVERSOES_KMZ = [
+    ("geodados/kmz/zoneamentos-pl-2026-rejeitado.kmz", "geodados/geojson/zoneamentos-pl-2026-rejeitado.geojson"),
+    ("geodados/kmz/zoneamento-pmd2006-vigente.kmz", "geodados/geojson/zoneamento-pmd2006-do-kmz.geojson"),
+]
+
+
+def main():
+    if not FONTE.exists():
+        print("fontes_externas/ não existe")
+        sys.exit(1)
+
+    conversoes = {}
+    if "--manifesto" not in sys.argv:
+        for origem, destino in CONVERSOES_KMZ:
+            k = FONTE / origem
+            g = FONTE / destino
+            if k.exists():
+                try:
+                    conversoes[origem] = converter_kmz(k, g)
+                    print(f"KMZ→GeoJSON: {origem} → {conversoes[origem]['feicoes']} feições")
+                except Exception as e:
+                    conversoes[origem] = {"erro": str(e)[:200]}
+                    print(f"ERRO convertendo {origem}: {e}")
+
+    entradas = []
+    for arquivo in sorted(FONTE.rglob("*")):
+        if not arquivo.is_file():
+            continue
+        rel = str(arquivo.relative_to(FONTE)).replace("\\", "/")
+        item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": sha256_de(arquivo)[:12]}
+        sub = rel.split("/")[0] if "/" in rel else ""
+        item["proveniencia"] = PROVENIENCIA.get("/".join(rel.split("/")[:2]) if rel.startswith("geodados") else sub, "pd2 (repositório de estudo do PDM/LUOS de São Roque)")
+        if arquivo.suffix.lower() == ".pdf":
+            item.update(info_pdf(arquivo))
+        elif arquivo.suffix.lower() == ".geojson":
+            item.update(info_geojson(arquivo))
+        elif arquivo.suffix.lower() == ".kmz":
+            item["nota"] = "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
+        entradas.append(item)
+
+    manifesto = {
+        "gerado_em": date.today().isoformat(),
+        "origem": "C:/Users/admin/Desktop/pd2 — repositório de apoio à revisão do PDM/LUOS de São Roque (PL-C 03/2026 e PL-C 04/2026, rejeitados pela Câmara em 08/12/2026 — informação do usuário em 09/12/2026)",
+        "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
+        "conversoes_kmz": conversoes,
+        "arquivos": entradas,
+    }
+    MANIFESTO.write_text(json.dumps(manifesto, ensure_ascii=False, indent=1), encoding="utf-8")
+    n_pdf = sum(1 for e in entradas if e["arquivo"].endswith(".pdf"))
+    n_geo = sum(1 for e in entradas if e["arquivo"].endswith(".geojson"))
+    n_kmz = sum(1 for e in entradas if e["arquivo"].endswith(".kmz"))
+    total_mb = sum(e["bytes"] for e in entradas) / 1e6
+    print(f"manifesto: {len(entradas)} arquivos ({n_pdf} PDF, {n_geo} geojson, {n_kmz} KMZ) = {total_mb:.1f} MB → {MANIFESTO.relative_to(RAIZ)}")
+
+
+if __name__ == "__main__":
+    main()

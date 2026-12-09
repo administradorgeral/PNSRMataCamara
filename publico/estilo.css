@@ -134,3 +134,8 @@ details, details summary { cursor: pointer; }
   #painel { left: auto; width: 420px; border-radius: 16px 0 0 0; }
   #dica-geo { bottom: auto; top: 10px; }
 }
+
+/* camadas vetoriais: chips de cor na legenda */
+.cor-chip { display: inline-block; width: 11px; height: 11px; border-radius: 3px;
+  margin-right: 6px; vertical-align: -1px; border: 1px solid rgba(0, 0, 0, 0.25); }
+.legenda p { margin: 3px 0; }

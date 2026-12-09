@@ -74,3 +74,18 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   são registradas com 4 termos fechados (harmonia/complementaridade/tensão/
   conflito): fechado é o que torna comparável; o validador exige a seção e os
   termos, nunca julga o mérito (D8 se aplica). Estudo: docs/eixos-abastecimento.md.
+- **D12 [2026-12-09] Fontes externas entram com procedência auditável e status
+  legislativo explícito; material rejeitado é preservado como registro, nunca
+  como norma.** Motivo: o acervo do PNMSR não contém o direito urbanístico
+  municipal — o entorno do parque é regulado pelas LCs 39/40 de 2006 (hoje
+  com texto integral em `fontes_externas/legislacao/`), e a revisão de 2026
+  (PL-C 03/04) foi REJEITADA pela Câmara em 08/12/2026: os PLs ficam
+  registrados com `tipo: projeto-de-lei` no caderno de normas — a rejeição
+  CONGELA o permissivo de 2006. Cada arquivo externo tem hash no
+  `MANIFESTO.json` (regenerável por `07_fontes_externas.py`); GeoJSON de
+  terceiros entra marcado como integração/reconstrução quando não homologado
+  (PDA 2019, RBCV); camadas derivadas de análise alheia (R7XX) não entram sem
+  rederivação. O portal ganhou 4 camadas vetoriais de contexto municipal
+  (carregadas sob demanda, painel sob as cartas raster) geradas por
+  `05_gis.py` a partir das fontes externas — mesma disciplina fonte→derivado.
+  Estudo: docs/fontes-externas.md.
