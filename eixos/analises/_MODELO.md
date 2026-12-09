@@ -38,8 +38,12 @@ Formato de cada item:
 - <resposta à pergunta, com o grau de confiança e o que a limita>
 ```
 
-Regras: toda afirmação factual cita `[[p.N]]`; lacunas são explícitas (eixo
-sem documento é lacuna, não erro); nada de conteúdo sem fonte — o julgamento
-sintetiza, nunca inventa; nas relações entre eixos, use o vocabulário fechado
-(harmonia, complementaridade, tensão, conflito) — palavra livre torna a
-relação incomparável com as demais análises.
+Regras: toda afirmação factual cita a fonte — acervo com `slug [[p.N]]`
+(colchetes reservados ao acervo; checados por `08_citacoes.py`) ou externa com
+`arquivo.pdf, p.N` (checado contra o PDF); lacunas são explícitas (eixo
+sem documento é lacuna, não erro — registre-as também em `eixos/lacunas.yaml`);
+nada de conteúdo sem fonte — o julgamento sintetiza, nunca inventa; nas
+relações entre eixos, use o vocabulário fechado (harmonia, complementaridade,
+tensão, conflito) — palavra livre torna a relação incomparável com as demais
+análises; contextos territoriais (além do mapa) vivem em
+`eixos/contexto-territorial.yaml`, não nas análises.

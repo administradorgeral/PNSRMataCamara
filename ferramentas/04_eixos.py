@@ -11,8 +11,12 @@ Checagens:
   - nenhum slug vinculado duas vezes ao mesmo eixo
   - normas: id único, tipo/esfera válidos, assunto e base obrigatórios, eixo
     definido, citação com slug existente e página dentro do documento
-Saída: eixos/indice.json (por eixo -> docs/seções/normas; por doc -> eixos;
-normas; pendentes)
+  - contexto: id único, predicado do vocabulário fechado, base/evidência e
+    confiança obrigatórias, eixo definido
+  - lacunas: id único, eixo definido, status válido; fechada exige data e
+    evidência de fechamento
+Saída: eixos/indice.json (por eixo -> docs/seções/normas/lacunas; por doc ->
+eixos; normas; contexto; lacunas; pendentes)
 Exit 1 em erro de integridade.
 """
 import json
@@ -27,9 +31,14 @@ RAIZ = Path(__file__).resolve().parent.parent
 EIXOS_YAML = RAIZ / "eixos" / "eixos.yaml"
 VINCULOS_YAML = RAIZ / "eixos" / "vinculos.yaml"
 NORMAS_YAML = RAIZ / "eixos" / "normas.yaml"
+CONTEXTO_YAML = RAIZ / "eixos" / "contexto-territorial.yaml"
+LACUNAS_YAML = RAIZ / "eixos" / "lacunas.yaml"
 CATALOGO = RAIZ / "documentos_processados" / "catalogo.json"
-TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista", "projeto-de-lei"}
+TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista", "projeto-de-lei", "decisao-judicial"}
 ESFERAS = {"federal", "estadual", "municipal"}
+PREDICADOS_CONTEXTO = {"contido-em", "fora-de", "adjacente-a", "sobreposto-a", "montante-de", "jusante-de", "integra-sistema", "exerce-papel-de"}
+CONFIANCAS = {"alta", "media", "baixa"}
+STATUS_LACUNA = {"aberta", "fechada"}
 SECOES_OBRIGATORIAS = [
     "## Achados",
     "## Relações entre eixos",
@@ -162,6 +171,53 @@ def main():
                 if not (isinstance(p, int) and 1 <= p <= paginas):
                     erros.append(f"norma {nid}: página inválida em {slug}: p={p} (paginas={paginas})")
 
+    # contexto-territorial.yaml — relações de contexto (o que não está no mapa)
+    contexto = []
+    if CONTEXTO_YAML.exists():
+        ctx_yaml = yaml.safe_load(CONTEXTO_YAML.read_text(encoding="utf-8")) or {}
+        relacoes = ctx_yaml.get("relacoes", []) or []
+        ids_ctx = [r.get("id", "") for r in relacoes]
+        if len(ids_ctx) != len(set(ids_ctx)):
+            erros.append("ids de relação duplicados em contexto-territorial.yaml")
+        for r in relacoes:
+            rid = str(r.get("id", "")).strip() or "(sem id)"
+            if r.get("predicado") not in PREDICADOS_CONTEXTO:
+                erros.append(f"contexto {rid}: predicado inválido: {r.get('predicado')} (vocabulário fechado)")
+            if not str(r.get("sujeito", "")).strip() or not str(r.get("objeto", "")).strip():
+                erros.append(f"contexto {rid}: sujeito e objeto obrigatórios")
+            if not str(r.get("base", "")).strip():
+                erros.append(f"contexto {rid}: sem 'base' (justificativa obrigatória)")
+            if not str(r.get("evidencia", "")).strip():
+                erros.append(f"contexto {rid}: sem 'evidencia'")
+            if r.get("confianca") not in CONFIANCAS:
+                erros.append(f"contexto {rid}: confianca inválida: {r.get('confianca')} (alta|media|baixa)")
+            for e in r.get("eixos") or []:
+                if e not in set_eixos:
+                    erros.append(f"contexto {rid}: eixo não definido: {e}")
+        contexto = relacoes
+
+    # lacunas.yaml — registro de lacunas do repositório
+    lacunas = []
+    if LACUNAS_YAML.exists():
+        lac_yaml = yaml.safe_load(LACUNAS_YAML.read_text(encoding="utf-8")) or {}
+        lacunas = lac_yaml.get("lacunas", []) or []
+        ids_lac = [l.get("id", "") for l in lacunas]
+        if len(ids_lac) != len(set(ids_lac)):
+            erros.append("ids duplicados em lacunas.yaml")
+        for l in lacunas:
+            lid = str(l.get("id", "")).strip() or "(sem id)"
+            if not str(l.get("descricao", "")).strip():
+                erros.append(f"lacuna {lid}: sem descrição")
+            if not str(l.get("origem", "")).strip():
+                erros.append(f"lacuna {lid}: sem 'origem' (onde foi identificada)")
+            if l.get("status") not in STATUS_LACUNA:
+                erros.append(f"lacuna {lid}: status inválido: {l.get('status')} (aberta|fechada)")
+            if l.get("status") == "fechada" and (not l.get("fechada_em") or not str(l.get("fechada_com", "")).strip()):
+                erros.append(f"lacuna {lid}: fechada sem 'fechada_em'/'fechada_com' (evidência obrigatória)")
+            for e in (l.get("eixo") if isinstance(l.get("eixo"), list) else [l.get("eixo")]):
+                if e not in set_eixos:
+                    erros.append(f"lacuna {lid}: eixo não definido: {e}")
+
     n_analises = validar_analises(erros)
 
     pendentes = sorted(s for s in catalogo if s not in por_doc)
@@ -173,12 +229,19 @@ def main():
             print(f"  - {e}")
         sys.exit(1)
 
+    def eixos_da(l):
+        v = l.get("eixo")
+        return v if isinstance(v, list) else ([v] if v else [])
+
+    lacunas_abertas = [l for l in lacunas if l.get("status") == "aberta"]
     indice = {
         "gerado_em": date.today().isoformat(),
         "fontes": [
             "eixos/eixos.yaml",
             "eixos/vinculos.yaml",
             "eixos/normas.yaml",
+            "eixos/contexto-territorial.yaml",
+            "eixos/lacunas.yaml",
             "documentos_processados/catalogo.json",
         ],
         "eixos": {
@@ -187,6 +250,9 @@ def main():
                 "documentos": sorted(por_eixo[e["id"]]["documentos"]),
                 "secoes": por_eixo[e["id"]]["secoes"],
                 "normas": norm_por_eixo[e["id"]],
+                "lacunas_abertas": sorted(
+                    l["id"] for l in lacunas_abertas if e["id"] in eixos_da(l)
+                ),
             }
             for e in eixos["eixos"]
         },
@@ -203,6 +269,21 @@ def main():
             for n in sorted(normas, key=lambda x: x.get("id", ""))
         ],
         "documentos": por_doc,
+        "contexto": [
+            {
+                "id": r.get("id"),
+                "sujeito": r.get("sujeito"),
+                "predicado": r.get("predicado"),
+                "objeto": r.get("objeto"),
+                "eixos": r.get("eixos"),
+                "confianca": r.get("confianca"),
+            }
+            for r in sorted(contexto, key=lambda x: x.get("id", ""))
+        ],
+        "lacunas": {
+            "abertas": sorted(l["id"] for l in lacunas_abertas),
+            "fechadas": sorted(l["id"] for l in lacunas if l.get("status") == "fechada"),
+        },
         "pendentes": pendentes,
         "eixos_vazios": eixos_vazios,
     }
@@ -218,7 +299,9 @@ def main():
         n_docs = len(por_eixo[e]["documentos"])
         n_sec = len(por_eixo[e]["secoes"])
         n_norm = len(norm_por_eixo[e])
-        print(f"  {e:<22} docs={n_docs:>2} secoes={n_sec:>2} normas={n_norm}")
+        n_lac = sum(1 for l in lacunas_abertas if e in eixos_da(l))
+        print(f"  {e:<22} docs={n_docs:>2} secoes={n_sec:>2} normas={n_norm:>2} lacunas_abertas={n_lac}")
+    print(f"contexto territorial: {len(contexto)} relações | lacunas: {len(lacunas_abertas)} abertas, {len(lacunas) - len(lacunas_abertas)} fechadas")
     if pendentes:
         print("pendentes (sem vínculo):")
         for p in pendentes:

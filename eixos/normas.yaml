@@ -78,7 +78,10 @@ normas:
     observacoes: >-
       texto integral (75 p.) no repositório; cabeçalho do texto aponta alteração
       por LC 82/2015; a proposta de alteração (PL-C 04/2026) foi REJEITADA pela
-      Câmara (08/12/2026) — o texto de 2006 segue vigente
+      Câmara (08/12/2026) — o texto de 2006 segue vigente; cadeia de alterações
+      arquivada: LC 65/2008 (fontes_externas/legislacao/) e Tabela Histórica de
+      Índices até 2020 (fontes_externas/legislacao/tabela-historica-indices-
+      lc-40-2006-ate-2020.pdf)
 
   - id: lei-complementar-39-2006
     tipo: lei
@@ -94,7 +97,10 @@ normas:
     fonte_externa: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf
     observacoes: >-
       NÃO citado no acervo do PNMSR — entra pela corrente externa (D11);
-      proposta de alteração (PL-C 03/2026) REJEITADA pela Câmara (08/12/2026)
+      proposta de alteração (PL-C 03/2026) REJEITADA pela Câmara (08/12/2026);
+      alterações arquivadas: LC 66/2012 (ZUCAer), LC 102/2020 (art. 58), Lei
+      5.496/2022 e LC 125/2022 (ANULADA pelo TJSP — com acórdão), em
+      fontes_externas/legislacao/
 
   - id: proposta-plc-03-2026-pdm
     tipo: projeto-de-lei
@@ -132,6 +138,154 @@ normas:
       08/12/2026 — 9 contrários × 5 favoráveis, votação nominal
       (fontes_externas/legislacao/pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf);
       5 emendas do processo em fontes_externas/legislacao/emendas/
+
+  - id: lei-estadual-11579-2003-apa-itupararanga
+    tipo: lei
+    esfera: estadual
+    numero: "11.579"
+    data: "02/12/2003"
+    assunto: >-
+      altera a Lei Estadual 10.100/1998 e fixa a redação da APA da Represa de
+      Itupararanga: a bacia hidrográfica formadora da represa (Alumínio, Cotia,
+      Ibiúna, Mairinque, Piedade, São Roque, Vargem Grande Paulista e
+      Votorantim), coordenada pela Secretaria do Meio Ambiente
+    citacoes: []
+    eixos: [juridico-territorial, ambiental]
+    base: regime estadual de proteção a mananciais vigente em parte do município; o PNMSR NÃO está no polígono da APA (teste espacial 09/12/2026 — ver eixos/contexto-territorial.yaml)
+    fonte_externa: fontes_externas/legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf
+    observacoes: >-
+      texto integral (1 p., ficha informativa ALESP) no repositório; plano de
+      manejo da APA: Decreto Estadual 52.879/2008; Lei de mananciais:
+      9.866/1997 — ambos não arquivados (lac-08)
+
+  - id: lei-complementar-41-2006-codigo-obras
+    tipo: lei
+    esfera: municipal
+    numero: "41"
+    data: "2006"
+    assunto: >-
+      Código de Obras e Edificações de São Roque — regras de edificação
+      aplicáveis no município, inclusive no entorno do parque (ZUE)
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: completa o permissivo do entorno — a LC 40/2006 fixa índices e a LC 41/2006 regula a edificação
+    fonte_externa: fontes_externas/legislacao/lc-41-2006-codigo-obras-vigente.pdf
+
+  - id: lei-complementar-65-2008-modifica-lc-40
+    tipo: lei
+    esfera: municipal
+    numero: "65"
+    data: "2008"
+    assunto: >-
+      modificativa do zoneamento da LC 40/2006 — alteração vigente na cadeia
+      normativa do uso do solo
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: parte da cadeia de alterações vigentes do permissivo do solo (o texto-base de 2006 não é a última palavra zona a zona)
+    fonte_externa: fontes_externas/legislacao/lc-65-2008-modifica-zoneamento-lc-40-vigente.pdf
+    observacoes: >-
+      verificar incidência no ZUE do entorno do PNMSR (comparativo em lac-07)
+
+  - id: lei-complementar-66-2012-zucaer
+    tipo: lei
+    esfera: municipal
+    numero: "66"
+    data: "2012"
+    assunto: >-
+      cria a ZUCAer (zona de atividades aeroportuárias — Complexo Catarina);
+      alteração vigente do PDM/usos do solo no eixo aeroportuário
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: zoneamento especial vigente do município; contexto do uso do solo (não alcança o entorno do parque)
+    fonte_externa: fontes_externas/legislacao/lc-66-2012-cria-zucaer-vigente.pdf
+
+  - id: lei-complementar-102-2020-altera-lc-39
+    tipo: lei
+    esfera: municipal
+    numero: "102"
+    data: "2020"
+    assunto: >-
+      altera o art. 58 da LC 39/2006 (ZUR Maylasky) — alteração vigente do
+      Plano Diretor
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: a LC 39/2006 vigente é a de 2006 MAIS suas alterações; registrar as alterações evita ler o texto-base como se fosse integral
+    fonte_externa: fontes_externas/legislacao/lc-102-2020-altera-art-58-lc-39-vigente.pdf
+
+  - id: lei-complementar-125-2022-anulada
+    tipo: lei
+    esfera: municipal
+    numero: "125"
+    data: "2022"
+    assunto: >-
+      ANULADA pelo TJSP (ADI 2048131-35.2024): regularização/desafetação —
+      NÃO constitui norma vigente; registro da cadeia legislativa
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: registro do processo legislativo com status judicial — exemplifica por que cada alteração precisa de verificação de vigência antes de uso
+    fonte_externa: fontes_externas/legislacao/lc-125-2022-desafetacao-anulada-tjsp.pdf
+    observacoes: >-
+      anulada pelo TJSP — acórdão arquivado: fontes_externas/legislacao/
+      tjsp-acordao-adi-2048131-35-2024-anula-lc-125-2022.pdf
+
+  - id: tjsp-acordao-adi-2048131-2024
+    tipo: decisao-judicial
+    esfera: estadual
+    numero: "ADI 2048131-35.2024"
+    data: "2024"
+    assunto: >-
+      TJSP declara inconstitucionalidade da LC 125/2022 (desafetações) —
+      sustentáculo do status "anulada" registrado no caderno
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: controle judicial de constitucionalidade estadual com efeito direto na cadeia normativa municipal
+    fonte_externa: fontes_externas/legislacao/tjsp-acordao-adi-2048131-35-2024-anula-lc-125-2022.pdf
+
+  - id: lei-municipal-5496-2022-desafetacao
+    tipo: lei
+    esfera: municipal
+    numero: "5.496"
+    data: "2022"
+    assunto: >-
+      desafetação da quadra marginal (centro) — alteração de destinação de
+      bem público, vigente
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: integra a cadeia de alterações 2020-2022 do PDM; sem incidência direta no parque, arquivada para vigência verificável
+    fonte_externa: fontes_externas/legislacao/lei-5496-2022-desafetacao-quadra-marginal-centro.pdf
+
+  - id: lei-federal-11428-2006-mata-atlantica
+    tipo: lei
+    esfera: federal
+    numero: "11.428"
+    data: "14/12/2006"
+    assunto: >-
+      dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata
+      Atlântica — vale por bioma, independe de recorte municipal ou APA
+    citacoes: []
+    eixos: [ambiental, juridico-territorial]
+    base: o PNMSR é remanescente de Mata Atlântica; o regime do bioma é restrição "fora do mapa" que alcança o parque mesmo fora da APA (ver eixos/contexto-territorial.yaml)
+    fonte_externa: >-
+      hub pd2 base_conhecimento_ia.json (cruzamentos_legislacao: grau
+      "Proteção Absoluta" sobre a vegetação) — texto integral NÃO arquivado
+      (lac-06)
+
+  - id: lei-complementar-103-2020-pda
+    tipo: lei
+    esfera: municipal
+    numero: "103"
+    data: "2020"
+    assunto: >-
+      Lei Complementar do Plano Diretor Ambiental (PDA) — insere o PNMSR na
+      Subzona Prioritária para Conservação da Biodiversidade
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: identificação da norma que o acervo cita apenas como "Plano Diretor Ambiental, 2019" (relatorio-tecnico [[p.12]])
+    fonte_externa: >-
+      fontes_externas/pda-2019/pda-2019-texto-integral.pdf (Relatório Final do
+      estudo que fundamentou a lei — Contrato FEHIDRO 255/2014, 144 p., jun.
+      2019; identificação "LC 103/2020" em criterios.pdf p.2) — o TEXTO DA LEI
+      não está arquivado (lac-10)
 
   - id: lei-municipal-5053-2019
     tipo: lei
@@ -264,6 +418,12 @@ normas:
       - {slug: relatorio-tecnico, p: 12}
     eixos: [juridico-territorial, gestao]
     base: instrumento municipal de planejamento ambiental que qualifica o território do parque
+    observacoes: >-
+      IDENTIFICADO (09/12/2026): a lei é a LC 103/2020 (ver id
+      lei-complementar-103-2020-pda); o estudo que a fundamentou — Relatório
+      Final do PDA, Contrato FEHIDRO 255/2014, 144 p., jun. 2019 — está
+      arquivado em fontes_externas/pda-2019/ junto com o mapa oficial do
+      Anexo 8.3.1-1 (zoneamento) e o mapa oficial da RBCV 2019
 
   - id: plano-diretor-municipal-2005
     tipo: plano

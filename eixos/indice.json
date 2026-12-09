@@ -4,6 +4,8 @@
     "eixos/eixos.yaml",
     "eixos/vinculos.yaml",
     "eixos/normas.yaml",
+    "eixos/contexto-territorial.yaml",
+    "eixos/lacunas.yaml",
     "documentos_processados/catalogo.json"
   ],
   "eixos": {
@@ -42,12 +44,27 @@
         "lei-complementar-39-2006",
         "proposta-plc-03-2026-pdm",
         "proposta-plc-04-2026-luos",
+        "lei-estadual-11579-2003-apa-itupararanga",
+        "lei-complementar-41-2006-codigo-obras",
+        "lei-complementar-65-2008-modifica-lc-40",
+        "lei-complementar-66-2012-zucaer",
+        "lei-complementar-102-2020-altera-lc-39",
+        "lei-complementar-125-2022-anulada",
+        "tjsp-acordao-adi-2048131-2024",
+        "lei-municipal-5496-2022-desafetacao",
+        "lei-federal-11428-2006-mata-atlantica",
+        "lei-complementar-103-2020-pda",
         "lei-municipal-5053-2019",
         "lei-federal-9985-2000",
         "lei-federal-6902-1981",
         "decreto-federal-6101-2007",
         "plano-diretor-ambiental-2019",
         "plano-diretor-municipal-2005"
+      ],
+      "lacunas_abertas": [
+        "lac-05-alteracoes-lc-39-40",
+        "lac-07-comparativo-500m-vigente-proposto",
+        "lac-08-delimitacao-oficial-apa"
       ]
     },
     "fisico": {
@@ -83,7 +100,10 @@
           "nota": "uso e ocupação do solo"
         }
       ],
-      "normas": []
+      "normas": [],
+      "lacunas_abertas": [
+        "lac-09-contexto-hidrologico-parque"
+      ]
     },
     "ambiental": {
       "nome": "Ambiental (meio biótico e conservação)",
@@ -112,10 +132,15 @@
         }
       ],
       "normas": [
+        "lei-estadual-11579-2003-apa-itupararanga",
+        "lei-federal-11428-2006-mata-atlantica",
         "portaria-mma-444-2018",
         "mma-2014-fauna",
         "decreto-estadual-63853-2018",
         "decreto-estadual-60133-2014"
+      ],
+      "lacunas_abertas": [
+        "lac-06-codigo-florestal-conama-mata-atlantica"
       ]
     },
     "social": {
@@ -159,7 +184,8 @@
       ],
       "normas": [
         "lei-estadual-12780-2007"
-      ]
+      ],
+      "lacunas_abertas": []
     },
     "gestao": {
       "nome": "Gestão e planejamento da UC",
@@ -196,11 +222,16 @@
         "lei-municipal-2499-1999",
         "lei-complementar-40-2006",
         "lei-complementar-39-2006",
+        "lei-complementar-103-2020-pda",
         "lei-municipal-5053-2019",
         "lei-federal-9985-2000",
         "decreto-federal-6101-2007",
         "lei-estadual-12780-2007",
         "plano-diretor-ambiental-2019"
+      ],
+      "lacunas_abertas": [
+        "lac-04-validar-reconstrucoes-pda-rbcv",
+        "lac-10-texto-lc-103-2020"
       ]
     }
   },
@@ -263,6 +294,40 @@
       ]
     },
     {
+      "id": "lei-complementar-102-2020-altera-lc-39",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2020",
+      "assunto": "altera o art. 58 da LC 39/2006 (ZUR Maylasky) — alteração vigente do Plano Diretor",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-complementar-103-2020-pda",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2020",
+      "assunto": "Lei Complementar do Plano Diretor Ambiental (PDA) — insere o PNMSR na Subzona Prioritária para Conservação da Biodiversidade",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
+      "id": "lei-complementar-125-2022-anulada",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2022",
+      "assunto": "ANULADA pelo TJSP (ADI 2048131-35.2024): regularização/desafetação — NÃO constitui norma vigente; registro da cadeia legislativa",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
       "id": "lei-complementar-39-2006",
       "tipo": "lei",
       "esfera": "municipal",
@@ -296,6 +361,51 @@
       ]
     },
     {
+      "id": "lei-complementar-41-2006-codigo-obras",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2006",
+      "assunto": "Código de Obras e Edificações de São Roque — regras de edificação aplicáveis no município, inclusive no entorno do parque (ZUE)",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-complementar-65-2008-modifica-lc-40",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2008",
+      "assunto": "modificativa do zoneamento da LC 40/2006 — alteração vigente na cadeia normativa do uso do solo",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-complementar-66-2012-zucaer",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2012",
+      "assunto": "cria a ZUCAer (zona de atividades aeroportuárias — Complexo Catarina); alteração vigente do PDM/usos do solo no eixo aeroportuário",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-estadual-11579-2003-apa-itupararanga",
+      "tipo": "lei",
+      "esfera": "estadual",
+      "data": "02/12/2003",
+      "assunto": "altera a Lei Estadual 10.100/1998 e fixa a redação da APA da Represa de Itupararanga: a bacia hidrográfica formadora da represa (Alumínio, Cotia, Ibiúna, Mairinque, Piedade, São Roque, Vargem Grande Paulista e Votorantim), coordenada pela Secretaria do Meio Ambiente",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "ambiental"
+      ]
+    },
+    {
       "id": "lei-estadual-12780-2007",
       "tipo": "lei",
       "esfera": "estadual",
@@ -310,6 +420,18 @@
       "eixos": [
         "gestao",
         "social"
+      ]
+    },
+    {
+      "id": "lei-federal-11428-2006-mata-atlantica",
+      "tipo": "lei",
+      "esfera": "federal",
+      "data": "14/12/2006",
+      "assunto": "dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica — vale por bioma, independe de recorte municipal ou APA",
+      "citacoes": [],
+      "eixos": [
+        "ambiental",
+        "juridico-territorial"
       ]
     },
     {
@@ -480,6 +602,17 @@
       ]
     },
     {
+      "id": "lei-municipal-5496-2022-desafetacao",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "2022",
+      "assunto": "desafetação da quadra marginal (centro) — alteração de destinação de bem público, vigente",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
       "id": "mma-2014-fauna",
       "tipo": "lista",
       "esfera": "federal",
@@ -561,6 +694,17 @@
       "esfera": "municipal",
       "data": "14/10/2026",
       "assunto": "PROPOSTA (rejeitada): alterava a Lei Complementar nº 40/2006 (uso, ocupação e parcelamento do solo) — REJEITADA pela Câmara em 08/12/2026",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial"
+      ]
+    },
+    {
+      "id": "tjsp-acordao-adi-2048131-2024",
+      "tipo": "decisao-judicial",
+      "esfera": "estadual",
+      "data": "2024",
+      "assunto": "TJSP declara inconstitucionalidade da LC 125/2022 (desafetações) — sustentáculo do status \"anulada\" registrado no caderno",
       "citacoes": [],
       "eixos": [
         "juridico-territorial"
@@ -670,6 +814,91 @@
     "zoneamento-do-pnmsr-b": [
       "fisico",
       "gestao"
+    ]
+  },
+  "contexto": [
+    {
+      "id": "ctx-apa-sul-sao-roque",
+      "sujeito": "apa-itupararanga",
+      "predicado": "contido-em",
+      "objeto": "sao-roque-municipio",
+      "eixos": [
+        "juridico-territorial",
+        "ambiental"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "ctx-macrozona-ue-papel-amortecimento",
+      "sujeito": "macrozona-urbanizacao-especifica",
+      "predicado": "exerce-papel-de",
+      "objeto": "amortecimento-do-pnmsr",
+      "eixos": [
+        "gestao",
+        "juridico-territorial",
+        "social"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "ctx-pnmsr-contido-rbcv",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "contido-em",
+      "objeto": "rbcv-unesco",
+      "eixos": [
+        "juridico-territorial",
+        "ambiental",
+        "gestao"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-fora-apa-itupararanga",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "fora-de",
+      "objeto": "apa-itupararanga",
+      "eixos": [
+        "juridico-territorial"
+      ],
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-integra-bioma-mata-atlantica",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "integra-sistema",
+      "objeto": "bioma-mata-atlantica",
+      "eixos": [
+        "ambiental",
+        "juridico-territorial"
+      ],
+      "confianca": "media"
+    },
+    {
+      "id": "ctx-pnmsr-integra-estrutura-verde-municipal",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "integra-sistema",
+      "objeto": "estrutura-verde-municipal-proposta",
+      "eixos": [
+        "social",
+        "ambiental"
+      ],
+      "confianca": "media"
+    }
+  ],
+  "lacunas": {
+    "abertas": [
+      "lac-04-validar-reconstrucoes-pda-rbcv",
+      "lac-05-alteracoes-lc-39-40",
+      "lac-06-codigo-florestal-conama-mata-atlantica",
+      "lac-07-comparativo-500m-vigente-proposto",
+      "lac-08-delimitacao-oficial-apa",
+      "lac-09-contexto-hidrologico-parque",
+      "lac-10-texto-lc-103-2020"
+    ],
+    "fechadas": [
+      "lac-01-ata-votacao-pls-2026",
+      "lac-02-apa-itupararanga",
+      "lac-03-anexo-8311-oficial-pda"
     ]
   },
   "pendentes": [],

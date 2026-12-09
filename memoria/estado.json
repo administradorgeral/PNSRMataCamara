@@ -1,10 +1,10 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T06:13:00-03:00",
+  "atualizado_em": "2026-12-09T06:37:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "Rejeição dos PLs 2026 documentada por fonte primária (Relatórios de Votação, Sessão nº 42, 08/12/2026, 9×5) — lacuna da ata fechada; julgamento e caderno atualizados",
-  "proxima_acao": "Verificar se o PNMSR está na APM Itupararanga (Lei Estadual 9.866/1997); comparativo espacial vigente × proposto no anel 500 m; PDA 2019 anexo oficial; pendências: 07_citacoes.py, paletas.yaml, georref do zoneamento na origem",
+  "tarefa_atual": "D13 (conhecimento multidimensional): contexto territorial + registro de lacunas + checador de citações; caderno +10 normas do pd2; PNMSR FORA da APA Itupararanga (pendente nº 1 fechada negativa); análise social do PDM 2026; julgamento jurídico refocado no vigente; portal sem a camada rejeitada e com a APA",
+  "proxima_acao": "lac-04 validar reconstruções PDA/RBCV contra mapas oficiais arquivados; lac-07 comparativo vigente×proposto no anel 500 m; lac-05/06 trazer LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019, Código Florestal, CONAMA, Lei 11.428/2006, ADPF 747; portal: paletas.yaml e georref do zoneamento na origem",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",

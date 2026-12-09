@@ -1,0 +1,85 @@
+# FONTE — registro de lacunas do repositório (o que falta para julgar melhor).
+# Identificar lacunas é o principal mecanismo de abastecimento: cada lacuna
+# aberta é um pedido de material; cada fechamento deve citar a evidência que a
+# fechou. Validado por ferramentas/04_eixos.py (ids únicos, eixo definido,
+# status válido, fechamento com data e evidência).
+# Regras:
+#   - status: aberta | fechada. Fechada exige `fechada_em` + `fechada_com`.
+#   - `origem` diz ONDE a lacuna foi identificada (análise, doc, estudo).
+#   - lacuna fechada NUNCA é apagada: vira registro (append-only, como a memória).
+#   - `eixo` é o eixo que a pergunta exige; pode ser multi (`[a, b]`).
+versao: 1
+
+lacunas:
+  - id: lac-01-ata-votacao-pls-2026
+    eixo: juridico-territorial
+    descricao: ata/registro primário da votação dos PL-C 03/04-2026 (08/12/2026)
+    origem: analise eixos/analises/juridico-territorial/entorno-ocupacao-e-conservacao.md e docs/fontes-externas.md
+    status: fechada
+    fechada_em: 2026-12-09
+    fechada_com: Relatórios de Votação arquivados (Sessão Ordinária nº 42, 9 × 5, nominal) — fontes_externas/legislacao/pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf e pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf (hash no MANIFESTO)
+
+  - id: lac-02-apa-itupararanga
+    eixo: juridico-territorial
+    descricao: se o PNMSR está na APA Itupararanga (Lei Estadual 10.100/1998 alterada pela 11.579/2003) — candidata a restrição estadual mais forte sobre o território
+    origem: pendências do projeto (estado.json) e resposta à consulta do PDM que invoca a APA (hub pd2, AUD-026)
+    status: fechada
+    fechada_em: 2026-12-09
+    fechada_com: resposta NEGATIVA por teste espacial (0/6.542 amostras de ~5 m dentro do polígono; parque ~2,9 km ao norte do limite da APA; ZA 500 m não alcança) — ver eixos/contexto-territorial.yaml (ctx-pnmsr-fora-apa-itupararanga); Lei Estadual 11.579/2003 arquivada em fontes_externas/legislacao/ e camada da APA no portal
+
+  - id: lac-03-anexo-8311-oficial-pda
+    eixo: gestao
+    descricao: mapa oficial do Anexo 8.3.1-1 do PDA 2019 (a reconstrução vetorial não tinha com o que ser validada)
+    origem: eixos/analises/juridico-territorial/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026.md (Lacunas)
+    status: fechada
+    fechada_em: 2026-12-09
+    fechada_com: mapa oficial arquivado em fontes_externas/pda-2019/mapa-anexo-8-3-1-1-zoneamento-2019.pdf (com o texto integral do estudo, pda-2019-texto-integral.pdf, 144 p.) — a VALIDAÇÃO da reconstrução contra o mapa segue aberta (lac-04)
+
+  - id: lac-04-validar-reconstrucoes-pda-rbcv
+    eixo: gestao
+    descricao: validar as reconstruções vetoriais do PDA 2019 (9 subzonas) e da RBCV contra os mapas oficiais agora arquivados
+    origem: procedência das camadas do portal (05_gis.py) e fechamento de lac-03
+    status: aberta
+    como_fechar: sobrepor georref do mapa oficial (fontes_externas/pda-2019/) à reconstrução (fontes_externas/geodados/geojson/) e registrar divergências; atualizar `procedencia` no portal
+
+  - id: lac-05-alteracoes-lc-39-40
+    eixo: juridico-territorial
+    descricao: textos das alterações ainda não trazidas da LC 39/2006 (LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019) e da LC 40/2006 (LC 82/2015)
+    origem: cabeçalho dos textos vigentes arquivados; docs/fontes-externas.md
+    status: aberta
+    como_fechar: arquivar os textos em fontes_externas/legislacao/ com hash (LC 65/2008, LC 66/2012, LC 102/2020 e Lei 5.496/2022 JÁ foram arquivadas em 09/12/2026)
+
+  - id: lac-06-codigo-florestal-conama-mata-atlantica
+    eixo: ambiental
+    descricao: textos de referência ambiental que o acervo NÃO traz — Código Florestal (Lei 12.651/2012), CONAMA (303/2002; 428/2010), Lei da Mata Atlântica (Lei 11.428/2006) e ADPF 747/2021
+    origem: eixos/normas.yaml (observacoes) e eixos/contexto-territorial.yaml (ctx-pnmsr-integra-bioma-mata-atlantica)
+    status: aberta
+    como_fechar: arquivar os textos e registrar as citações no caderno; o regime do bioma vale para o parque INDEPENDENTE da APA (contexto fora do mapa)
+
+  - id: lac-07-comparativo-500m-vigente-proposto
+    eixo: juridico-territorial
+    descricao: delta espacial zona a zona entre o zoneamento vigente (LC 40/2006) e o proposto rejeitado, no anel de 500 m do parque
+    origem: eixos/analises/juridico-territorial/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026.md (Conclusão)
+    status: aberta
+    como_fechar: produzir o comparativo com as duas malas (fontes_externas/geodados/geojson/) via 06_ponto.py/julgamento; registrar em análise jurídica
+
+  - id: lac-08-delimitacao-oficial-apa
+    eixo: juridico-territorial
+    descricao: decreto/delimitação oficial da APA Itupararanga e da APM (Lei Estadual 9.866/1997) — o polígono em uso é integração do hub pd2, não ato oficial arquivado
+    origem: fechamento de lac-02 (resposta negativa limitada pela ausência do ato oficial)
+    status: aberta
+    como_fechar: arquivar o ato oficial de delimitação (Decreto 54.298/2009 e regulamentação da APM, se aplicável) e re-executar o teste espacial
+
+  - id: lac-09-contexto-hidrologico-parque
+    eixo: fisico
+    descricao: bacia receptora da drenagem do parque — a camada municipal de hidrografia do hub não mostra rio nomeado dentro/adjacente ao perímetro; o acervo não nomeia a bacia
+    origem: estudo de contexto de 09/12/2026 (teste espacial hidrografia × perímetro do parque)
+    status: aberta
+    como_fechar: extrair a rede de drenagem do mapa anexo-3-3-5-1 (raster) ou obter mapa de bacias oficial e registrar a conexão rio→represa→sistema produtor
+
+  - id: lac-10-texto-lc-103-2020
+    eixo: gestao
+    descricao: texto integral da LC 103/2020 (Plano Diretor Ambiental como LEI) — o arquivado em fontes_externas/pda-2019/ é o relatório final do estudo que a fundamentou (jun. 2019), não a lei
+    origem: identificação do PDA como LC 103/2020 (fontes_externas/estudos-pdm-2026/criterios.pdf, p.2) no caderno de normas
+    status: aberta
+    como_fechar: arquivar o texto da LC 103/2020 e completar o caderno (eixos/normas.yaml, id lei-complementar-103-2020-pda) com citação página a página

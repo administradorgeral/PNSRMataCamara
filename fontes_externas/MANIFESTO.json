@@ -166,6 +166,14 @@
    "abertura": "ETAPA 3 Minutas Normativas Janeiro/2026"
   },
   {
+   "arquivo": "geodados/geojson/apa-itupararanga-sao-roque.geojson",
+   "bytes": 42848,
+   "sha256_12": "a13ac1544298",
+   "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
+   "feicoes": 2,
+   "crs": "CRS84 (lon/lat)"
+  },
+  {
    "arquivo": "geodados/geojson/distritos.geojson",
    "bytes": 273088,
    "sha256_12": "6618115b3e72",
@@ -387,6 +395,22 @@
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
   },
   {
+   "arquivo": "legislacao/lc-102-2020-altera-art-58-lc-39-vigente.pdf",
+   "bytes": 46213,
+   "sha256_12": "5929559e08cc",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 1,
+   "abertura": ""
+  },
+  {
+   "arquivo": "legislacao/lc-125-2022-desafetacao-anulada-tjsp.pdf",
+   "bytes": 1780217,
+   "sha256_12": "fccb11f58ba0",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 1,
+   "abertura": "1 PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE E S T A D O D E S Ã O P A U L O Lei Complementar n.º 125 De 13 de dezembro de 2022 PROJETO DE LEI COMPLEMENTAR Nº 011/2022-E, De 12 de dezembro de 2022 "
+  },
+  {
    "arquivo": "legislacao/lc-39-2006-plano-diretor-vigente.pdf",
    "bytes": 600274,
    "sha256_12": "fe75465598ce",
@@ -401,6 +425,46 @@
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 75,
    "abertura": "LEI COMPLEMENTAR N° 40, DE 8 DE NOVEMBRO DE 2006 (Vide Lei complementar n° 40, de 2006) (Vide Lei complementar n° 82, de 2015) Projeto de Lei Complementar n° 04, de 31/7/2006. Autógrafo n° 2904, de 4/"
+  },
+  {
+   "arquivo": "legislacao/lc-41-2006-codigo-obras-vigente.pdf",
+   "bytes": 293675,
+   "sha256_12": "5901998c7b3f",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 51,
+   "abertura": "Lei Complementar n.º 41 De 22 de novembro de 2006 PROJETO DE LEI COMPLEMENTAR N.º 05, de 15/09/2006 AUTÓGRAFO N.º 2914, de 14/11/2006 Institui o Código de Obras e Edificações do Município da Estância "
+  },
+  {
+   "arquivo": "legislacao/lc-65-2008-modifica-zoneamento-lc-40-vigente.pdf",
+   "bytes": 275682,
+   "sha256_12": "5ff43bb1b616",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 12,
+   "abertura": ""
+  },
+  {
+   "arquivo": "legislacao/lc-66-2012-cria-zucaer-vigente.pdf",
+   "bytes": 351465,
+   "sha256_12": "0da29b3e6601",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 12,
+   "abertura": ""
+  },
+  {
+   "arquivo": "legislacao/lei-5496-2022-desafetacao-quadra-marginal-centro.pdf",
+   "bytes": 1774744,
+   "sha256_12": "8489330bd037",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 2,
+   "abertura": "1 PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE E S T A D O D E S Ã O P A U L O - São Roque – Terra do Vinho, Bonita por Natureza – LEI 5.496 De 19 de agosto de 2022 PROJETO DE LEI Nº 81/2022 - E De 1"
+  },
+  {
+   "arquivo": "legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf",
+   "bytes": 86757,
+   "sha256_12": "674803e394ed",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 1,
+   "abertura": "A Ficha informativa LEI Nº 11.579, DE 02 DE DEZEMBRO DE 2003 (PL 381/2001 - Hamilton Pereira) Altera a Lei n. 10.100, de 1.º de dezembro de 1998. O GOVERNADOR DO ESTADO DE SÃO PAULO: Faço saber que a "
   },
   {
    "arquivo": "legislacao/pl-complementar-03-2026-altera-lc-39-rejeitado.pdf",
@@ -433,6 +497,46 @@
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "CÂMARA MUNICIPAL DE RUA SÃO PAULO - DE 251/252 AO FIM, 355 - 18135-125 Relatório de Votação SÃO ROQUE 50.804.079/0001-81 - (11) 4784-8444 Voto Data/Hora Parlamentar Partido SESSÃO ORDINÁRIA - Nº 42 do"
+  },
+  {
+   "arquivo": "legislacao/tabela-historica-indices-lc-40-2006-ate-2020.pdf",
+   "bytes": 183314,
+   "sha256_12": "a6715571561f",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 2,
+   "abertura": "QUADRO RESUMO DE ÍNDICES URBANÍSTICOS ZONAS USOS PERMITIDOS Lote mínimo (m²) Coef. de Aproveitamen to Taxa de Ocupação Taxa de Permea bilidade Altura Max. (m) Recuo Frontal (m) Recuo Lateral (m) Recuo"
+  },
+  {
+   "arquivo": "legislacao/tjsp-acordao-adi-2048131-35-2024-anula-lc-125-2022.pdf",
+   "bytes": 139120,
+   "sha256_12": "dfe56d7ca316",
+   "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
+   "paginas": 1,
+   "abertura": "Página 1 de 1 TRIBUNAL DE JUSTIÇA DO ESTADO DE SÃO PAULO Órgão Especial · Secretaria Judiciária · Comunicado Oficial nº 44545 AÇÃO DIRETA PROCEDENTE · V.U. PROCESSO DE ORIGEM: Ação Direta de Inconstit"
+  },
+  {
+   "arquivo": "pda-2019/mapa-anexo-8-3-1-1-zoneamento-2019.pdf",
+   "bytes": 1155186,
+   "sha256_12": "04b392e5b315",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 1,
+   "abertura": "Subz. Desenv. Socioeconômico Castelo Branco Subz. Desenv. Sociambiental Nordeste Subz. Desenv. Socioambiental Morro do Saboó Subz.Desenv. Socioambiental Canguera Subz.Desenv. Socioambiental Canguera 2"
+  },
+  {
+   "arquivo": "pda-2019/mapa-rbcv-2019-oficial.pdf",
+   "bytes": 2120988,
+   "sha256_12": "719d998bd773",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 1,
+   "abertura": "46°0'0\"O 46°0'0\"O 47°0'0\"O 47°0'0\"O 23°0'0\"S 23°0'0\"S 24°0'0\"S 24°0'0\"S 25°0'0\"S 25°0'0\"S Legenda Limite RBCV Zona Núcleo Zona de amortecimento e conectividade Zona de transição e cooperação Mancha Ur"
+  },
+  {
+   "arquivo": "pda-2019/pda-2019-texto-integral.pdf",
+   "bytes": 9214147,
+   "sha256_12": "d5166087672f",
+   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "paginas": 144,
+   "abertura": "Plano Diretor Ambiental e Sistema WebGis de Gestão Ambiental do Município de São Roque, SP. RELATÓRIO FINAL No SINFEHIDRO: 2013 – SMT_COB-64 CONTRATO FEHIDRO NO: 255/2014 São Roque, junho de 2019."
   }
  ]
 }

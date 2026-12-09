@@ -89,3 +89,20 @@ Uma decisão só volta a pauta se o pressuposto dela mudar (registrar Dn+1).
   (carregadas sob demanda, painel sob as cartas raster) geradas por
   `05_gis.py` a partir das fontes externas — mesma disciplina fonte→derivado.
   Estudo: docs/fontes-externas.md.
+- **D13 [2026-12-09] Conhecimento multidimensional: manter a arquitetura de
+  arquivos; o que muda é o modelo de conhecimento, não a tecnologia.**
+  Motivo: o caso APA Itupararanga mostrou que contenção espacial não basta —
+  o parque participa de sistemas fora do mapa (RBCV, bioma Mata Atlântica,
+  papel de amortecimento atribuído pelo PDM, estrutura verde demandada).
+  Concretiza-se em DUAS NOVAS FONTES curadas — `eixos/contexto-territorial.yaml`
+  (relações `sujeito→predicado→objeto` com predicados fechados: contido-em,
+  fora-de, adjacente-a, sobreposto-a, montante-de, jusante-de,
+  integra-sistema, exerce-papel-de; sempre com base/evidência/confiança) e
+  `eixos/lacunas.yaml` (ciclo aberta→fechada com evidência de fechamento;
+  fechada nunca é apagada) — validadas por `04_eixos.py`, mescladas no
+  `indice.json`, mais `08_citacoes.py` (checagem formal: acervo `[[p.N]]` vs
+  markdown; externo `arquivo.pdf, p.N` vs PDF). Descartadas COM GATILHOS
+  CONDICIONAIS (reabrir como D13b): banco de grafos, banco vetorial/RAG
+  (triagem sugerida, nunca fonte — D8), SQLite como fonte (ok como ÍNDICE
+  DERIVADO acima de ~200 docs/500 relações), ontologia RDF/OWL. Estudo:
+  docs/conhecimento-multidimensional.md.

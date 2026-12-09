@@ -35,16 +35,20 @@ Propriedades exigidas (e como o desenho as cumpre):
 
 ```
 eixos/
-  eixos.yaml      FONTE — definição dos eixos (id, escopo, perguntas, sinais)
-  vinculos.yaml   FONTE — documento(s) ↔ eixo(s), com justificativa e seções
-  indice.json     GERADO — visão mesclada: por eixo → docs; por doc → eixos; pendentes
-  analises/       julgamentos escritos pela IA (1 md por eixo×escopo), a partir de _MODELO.md
+  eixos.yaml                 FONTE — definição dos eixos (id, escopo, perguntas, sinais)
+  vinculos.yaml              FONTE — documento(s) ↔ eixo(s), com justificativa e seções
+  normas.yaml                FONTE — caderno de normas (citação no acervo ou fonte_externa; D11)
+  contexto-territorial.yaml  FONTE — relações de contexto além do mapa, predicados fechados (D13)
+  lacunas.yaml               FONTE — registro de lacunas, com ciclo aberta→fechada evidenciado (D13)
+  indice.json                GERADO — visão mesclada: por eixo → docs/seções/normas/lacunas; contexto; pendentes
+  analises/                  julgamentos escritos pela IA (1 md por eixo×escopo), a partir de _MODELO.md
 ```
 
 Separação estrita entre **fonte** (YAML, editado por pessoas/IA com critério) e
 **derivado** (`indice.json`, sempre regenerável — igual a `catalogo.json`). O
 `catalogo.json` permanece puro (fatos de extração); eixos são camada separada,
-mescladas só no `indice.json`. Decisão D7.
+mescladas só no `indice.json`. Decisão D7. Contexto e lacunas: D13 (estudo em
+`docs/conhecimento-multidimensional.md`).
 
 ## Como a IA julga
 
@@ -53,10 +57,15 @@ mescladas só no `indice.json`. Decisão D7.
 3. Percorrer os documentos do eixo (via `indice.json`, abrindo o `markdown/`
    do documento e as seções indicadas).
 4. Produzir `eixos/analises/<eixo>/<escopo>.md` com o modelo `_MODELO.md`:
-   achados **com citação `[[p.N]]`**, lacunas (o que o acervo não responde),
-   conflitos (onde dois eixos divergem sobre o mesmo fato) e qualidade da
-   evidência (documento primário vs. interpretação).
-5. Registrar o passo em `memoria/registro.md`.
+   achados **com citação `[[p.N]]`** (acervo) ou `arquivo.pdf, p.N` (fonte
+   externa — os colchetes são reservados ao acervo; o `08_citacoes.py` checa
+   ambos), lacunas (o que o acervo não responde), relações entre eixos com o
+   vocabulário fechado e qualidade da evidência.
+5. Verificar o **contexto territorial** antes de conclusões sobre o território:
+   contenção (`dentro/fora`) é só um operador — ver
+   `contexto-territorial.yaml` (o caso APA Itupararanga mostra por quê).
+6. Fechar o ciclo: lacuna nova/fechada → `lacunas.yaml`; contexto novo →
+   `contexto-territorial.yaml`; passo dado → `memoria/registro.md`.
 
 Os conflitos entre eixos são o produto mais valioso do sistema: são eles que
 uma leitura plana não enxerga (ex.: uso do solo consolidado no entorno vs.

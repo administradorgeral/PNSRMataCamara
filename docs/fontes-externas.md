@@ -10,18 +10,34 @@ rejeitados pela Câmara em 08/12/2026** — Sessão Ordinária nº 42, 9 contrá
 **o permissivo vigente segue sendo o de 2006** — a rejeição congela o desenho
 jurídico do entorno.
 
-## O que foi trazido (49 arquivos, ~64 MB, manifesto em `MANIFESTO.json`)
+## O que foi trazido (66 arquivos, ~82 MB, manifesto em `MANIFESTO.json`)
 
-### 1. Legislação (`legislacao/`) — 18 PDFs
+### 1. Legislação (`legislacao/`) — 29 PDFs (28 leis/atos + 14 emendas)
 | Arquivo | O que é | Situação |
 |---|---|---|
 | `lc-39-2006-plano-diretor-vigente.pdf` (43 p.) | Plano Diretor de 2006 | **VIGENTE** (alterações citadas no cabeçalho: LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019) |
 | `lc-40-2006-uso-ocupacao-solo-vigente.pdf` (75 p.) | Uso, ocupação e parcelamento do solo | **VIGENTE** — é a lei citada 27× pelo acervo (anexo-i, índices do ZUE) |
+| `lc-41-2006-codigo-obras-vigente.pdf` | Código de Obras e Edificações | **VIGENTE** — completa o permissivo do entorno |
+| `lc-65-2008-modifica-zoneamento-lc-40-vigente.pdf` | modificativa do zoneamento | **VIGENTE** — parte da cadeia da LC 40 |
+| `lc-66-2012-cria-zucaer-vigente.pdf` | ZUCAer (Complexo Catarina) | **VIGENTE** |
+| `lc-102-2020-altera-art-58-lc-39-vigente.pdf` | altera art. 58 (ZUR Maylasky) | **VIGENTE** — parte da cadeia da LC 39 |
+| `lei-5496-2022-desafetacao-quadra-marginal-centro.pdf` | desafetação | **VIGENTE** |
+| `lc-125-2022-desafetacao-anulada-tjsp.pdf` | regularização/desafetação | **ANULADA pelo TJSP** — registro, nunca vigente |
+| `tjsp-acordao-adi-2048131-35-2024-anula-lc-125-2022.pdf` | acórdão TJSP | evidência da anulação |
+| `lei-estadual-11579-2003-criacao-apa-itupararanga.pdf` | APA da Represa de Itupararanga (bacia formadora; altera Lei 10.100/1998) | **VIGENTE** (estadual) — o PNMSR está FORA da APA (teste espacial 09/12/2026) |
+| `tabela-historica-indices-lc-40-2006-ate-2020.pdf` | índices históricos da LC 40 | suplemento da cadeia |
 | `pl-complementar-03-2026-altera-lc-39-rejeitado.pdf` (52 p.) | Mensagem + texto da proposta de revisão do PDM | **REJEITADO** |
 | `pl-complementar-04-2026-altera-lc-40-rejeitado.pdf` (66 p.) | Mensagem + texto da proposta de revisão do uso do solo | **REJEITADO** |
 | `emendas/pl-03-2026-emenda-01..09.pdf` e `pl-04-2026-emenda-01..05.pdf` | 14 emendas do processo (03–08/12/2026) | processo morto com a rejeição |
 | `pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf` (1 p.) | Relatório de Votação — Sessão Ordinária nº 42, 08/12/2026: **Rejeitado, 9 × 5**, nominal | fonte primária da rejeição |
 | `pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf` (1 p.) | Relatório de Votação — Sessão Ordinária nº 42, 08/12/2026: **Rejeitado, 9 × 5**, nominal | fonte primária da rejeição |
+
+### 1a. Plano Diretor Ambiental (`pda-2019/`) — 3 PDFs (novo, 09/12/2026)
+| Arquivo | O que é | Uso |
+|---|---|---|
+| `pda-2019-texto-integral.pdf` (144 p.) | Relatório Final do PDA (Contrato FEHIDRO 255/2014, jun. 2019) — o estudo que fundamentou a LC 103/2020 | fonte da identificação do PDA como lei; **o texto da lei segue em lac-10** |
+| `mapa-anexo-8-3-1-1-zoneamento-2019.pdf` | mapa OFICIAL do Anexo 8.3.1-1 (zoneamento do PDA) | fecha a lacuna do anexo; valida a reconstrução vetorial (lac-04) |
+| `mapa-rbcv-2019-oficial.pdf` | mapa oficial da RBCV 2019 | valida a camada RBCV do portal (lac-04) |
 
 ### 2. Estudos oficiais da consulta pública (`estudos-pdm-2026/`) — 19 PDFs
 Os dois mais distilados, trazidos integralmente:
@@ -41,12 +57,15 @@ cidade.
   zoneamento vigente (PMD2006), zoneamentos da proposta rejeitada, setores
   censitários IBGE CD2022.
 - GeoJSON: `zoneamento-pmd2006-vigente` (31 zonas, PEC Classe A),
-  `zoneamentos-pl-2026-rejeitado` (33 feições, convertido por
-  `07_fontes_externas.py` direto do KMZ), `zoneamento-ambiental-pda2019`
+  `zoneamento-ambiental-pda2019`
   (9 subzonas — **reconstrução digital** do Anexo 8.3.1-1), `rbcv-cinturao-verde`
-  (limite + zona-núcleo UNESCO), vegetação arbórea municipal (origem: PDA 2019
+  (limite + zona-núcleo UNESCO), `apa-itupararanga-sao-roque` (novo,
+  09/12/2026 — polígono da APA no município; **exibido no portal**), vegetação arbórea municipal (origem: PDA 2019
   Anexo 5.3.2.1-1), hidrografia, distritos, setores censitários, território
-  municipal, minuta 2006.
+  municipal, minuta 2006. O `zoneamentos-pl-2026-rejeitado.geojson` (33 zonas)
+  permanece arquivado como **registro do processo rejeitado** — foi REMOVIDO
+  do portal em 09/12/2026 (a discussão vigente é o parque, não o zoneamento
+  da cidade; exibi-lo confundia).
 
 **Procedência**: KMZs oficiais têm hash próprio; os GeoJSON do hub `pd2` são
 integrações/reconstruções documentadas nas propriedades de cada feição
@@ -76,30 +95,33 @@ Arquivos grandes (>17 MB) ou derivados de análise própria do pd2:
    tem texto no repositório (antes: só os índices transcritos no anexo-i).
 2. **LC 39/2006 (PDM)** — não era citada pelo acervo; agora registrada no
    caderno com `fonte_externa`.
-3. **Zoneamento municipal vetorial** — o portal ganha as camadas "Zoneamento
-   vigente (LC 40/2006)", "Zoneamento proposto (rejeitado)", "Zoneamento
-   ambiental (PDA 2019)" e "RBCV" sobre as cartas do parque.
-4. **Contexto social municipal** — atas e demandas da consulta pública do PDM.
+3. **Zoneamento municipal vetorial** — o portal exibe "Zoneamento vigente
+   (LC 40/2006)", "Zoneamento ambiental (PDA 2019)", "RBCV" e, desde
+   09/12/2026, "APA Itupararanga (estadual)" — com o teste espacial que mostra
+   o parque FORA da APA. A camada "Zoneamento proposto (rejeitado)" foi
+   removida do portal (registro em `geodados/`, não em exibição).
+4. **Contexto social municipal** — atas e demandas da consulta pública do PDM
+   (base da análise do eixo social de 09/12/2026).
+5. **Cadeia de alterações da LC 39/40** — LC 41/2006, LC 65/2008, LC 66/2012,
+   LC 102/2020, Lei 5.496/2022 e LC 125/2022 (anulada, com acórdão).
+6. **PDA 2019** — texto integral do estudo e mapas oficiais (Anexo 8.3.1-1 e
+   RBCV); identificação da lei como LC 103/2020.
 
-## Lacunas que este material ABRE (lista de trabalho)
+## Lacunas que este material ABRE (registro formal em `eixos/lacunas.yaml`)
 
-1. **PDA 2019, Anexo 8.3.1-1 oficial** — a camada vetorial é reconstrução;
-   obter o anexo oficial para validar (o acervo só cita o PDA em [[p.12]]).
-2. **APM Itupararanga** (Lei Estadual 9.866/1997) — o hub registra a camada
-   como "aguardando inclusão"; **verificar se o PNMSR está dentro da APM** —
-   se estiver, é a restrição jurídica mais forte de todas e hoje não está no
-   acervo nem aqui.
-3. ~~**Ata da votação de 08/12/2026**~~ **FECHADA em 09/12/2026** — os
-   Relatórios de Votação (Sessão Ordinária nº 42, 9 × 5, nominal) foram
-   arquivados em `legislacao/`; a rejeição é hoje fato documentado por fonte
-   primária.
-4. **Código Florestal e CONAMA** — seguem ausentes (lacuna já registrada em
-   `eixos/analises/juridico-territorial/entorno-ocupacao-e-conservacao.md`).
-5. **LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019** — alterações da LC
-   39/2006 citadas no cabeçalho do texto, não trazidas.
-6. **Comparativo espacial vigente × proposto no entorno de 500 m** — as duas
-   malas de zoneamento estão aqui; o delta espacial no entorno do parque é um
-   julgamento a produzir (`06_ponto.py` já dá o dossiê por ponto).
+1. **APM Itupararanga** (Lei Estadual 9.866/1997) — a **APA foi fechada
+   NEGATIVA** (teste espacial: parque fora; lac-02), mas a delimitação oficial
+   da APA/APM não está arquivada (lac-08).
+2. **Validação das reconstruções** PDA/RBCV contra os mapas oficiais agora
+   arquivados (lac-04).
+3. **Código Florestal e CONAMA** — seguem ausentes (lac-06; agora com a Lei
+   da Mata Atlântica 11.428/2006 e a ADPF 747/2021).
+4. **LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019** — alterações da LC
+   39/2006 citadas no cabeçalho, não trazidas (lac-05).
+5. **Texto da LC 103/2020** (o arquivado é o estudo de 2019) (lac-10).
+6. **Comparativo espacial vigente × proposto no entorno de 500 m** (lac-07).
+7. **Contexto hidrológico do parque** — bacia receptora da drenagem não
+   nomeada no acervo nem na camada municipal (lac-09).
 
 ## Regras de uso (D11/D12)
 

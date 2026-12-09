@@ -1,0 +1,86 @@
+# FONTE — registro de contexto territorial (o que NÃO está no mapa do parque
+# mas qualifica o território). Validado por ferramentas/04_eixos.py.
+# Motivação (turno de 09/12/2026): saber que o PNMSR está FORA da APA
+# Itupararanga não basta — o parque participa de sistemas contextuais
+# (reserva da biosfera, bioma, papel de amortecimento, estrutura verde)
+# que nenhum mapa do parque mostra. O contexto é uma RELAÇÃO curada e
+# justificada, nunca inferida silenciosamente.
+# Regras:
+#   - predicados são um vocabulário FECHADO (comparabilidade, como nas
+#     relações entre eixos): contido-em, fora-de, adjacente-a, sobreposto-a,
+#     montante-de, jusante-de, integra-sistema, exerce-papel-de.
+#   - toda relação tem `base` (justificativa) e `evidencia` (citação do acervo
+#     `slug [[p.N]]` OU referência externa declarada `arquivo, p.N`/integração).
+#   - `confianca` é obrigatória: alta (acervo ou fonte primária), media
+#     (integração de terceiros), baixa (inferência não confirmada).
+#   - entidades são nomes curtos estáveis (sem registro separado; o id da
+#     relação é a unidade de governo deste arquivo).
+versao: 1
+
+relacoes:
+  - id: ctx-pnmsr-contido-rbcv
+    sujeito: pnmsr-mata-da-camara
+    predicado: contido-em
+    objeto: rbcv-unesco
+    eixos: [juridico-territorial, ambiental, gestao]
+    base: o parque integra a Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO/MaB) — reconhecimento internacional que não aparece nas cartas do parque nem no zoneamento municipal
+    evidencia: relatorio-tecnico [[p.11]] e [[p.173]]; camada rbcv-cinturao-verde no portal
+    confianca: alta
+
+  - id: ctx-pnmsr-fora-apa-itupararanga
+    sujeito: pnmsr-mata-da-camara
+    predicado: fora-de
+    objeto: apa-itupararanga
+    eixos: [juridico-territorial]
+    base: >-
+      teste espacial (09/12/2026, malha ~5 m) — 0 de 6.542 pontos do perímetro
+      público do parque caem no polígono da APA; o parque (lat -23,524 a
+      -23,535) fica ~2,9 km ao norte do limite setentrional da APA (-23,562),
+      e nem a Zona de Amortecimento de 500 m alcança o polígono
+    evidencia: fontes_externas/geodados/geojson/apa-itupararanga-sao-roque.geojson (integração do hub pd2) × perímetro público da UC (div_mata_camara, 120,04 ha); lei-estadual-11579-2003-apa-itupararanga (fontes_externas/legislacao/)
+    confianca: alta
+    observacoes: a ausência do decreto de delimitação oficial da APA no repositório limita a verificação independente — ver lacuna lac-08
+
+  - id: ctx-apa-sul-sao-roque
+    sujeito: apa-itupararanga
+    predicado: contido-em
+    objeto: sao-roque-municipio
+    eixos: [juridico-territorial, ambiental]
+    base: a APA da Represa de Itupararanga cobre o SUL do município (bacia formadora da represa) — 10.805,84 ha, 35,19% do território, com regime próprio de mananciais (Lei Estadual 9.866/1997; plano de manejo Decreto Estadual 52.879/2008); o regime existe no município sem alcançar o parque
+    evidencia: lei-estadual-11579-2003-apa-itupararanga (fontes_externas/legislacao/, p.1 — municípios da bacia); camada apa-itupararanga-sao-roque.geojson (propriedades da feição — 35,19% e 10.805,84 ha)
+    confianca: media
+    observacoes: polígono é integração do hub pd2; delimitação oficial não arquivada
+
+  - id: ctx-pnmsr-integra-bioma-mata-atlantica
+    sujeito: pnmsr-mata-da-camara
+    predicado: integra-sistema
+    objeto: bioma-mata-atlantica
+    eixos: [ambiental, juridico-territorial]
+    base: >-
+      o parque é remanescente de Mata Atlântica; o regime jurídico do bioma
+      (Lei Federal 11.428/2006, Decreto 6.660/2008, ADPF 747 STF) vale por
+      BIOMA, não por recorte municipal — é o exemplo central de restrição
+      "fora do mapa", pois mesmo fora da APA o parque segue sob regime
+      estadual/federal de proteção do bioma
+    evidencia: relatorio-tecnico [[p.101]] (vegetação classificada no bioma); hub pd2 base_conhecimento_ia.json — cruzamentos_legislacao com Lei 11.428/2006 (grau "Proteção Absoluta" sobre a vegetação) e ADPF 747/2021
+    confianca: media
+    observacoes: textos da Lei 11.428/2006 e da ADPF 747 não arquivados — ver lacuna lac-06
+
+  - id: ctx-macrozona-ue-papel-amortecimento
+    sujeito: macrozona-urbanizacao-especifica
+    predicado: exerce-papel-de
+    objeto: amortecimento-do-pnmsr
+    eixos: [gestao, juridico-territorial, social]
+    base: na resposta oficial à consulta pública do PDM 2026, a equipe municipal atribuiu à Macrozona de Urbanização Específica (50% do território municipal) o papel de amortecimento das áreas protegidas, "especialmente o Parque Natural Municipal da Mata da Câmara", registrando que estudos da zona de amortecimento do parque estavam em andamento — o papel de amortecimento do parque foi, assim, assumido pelo planejamento MUNICIPAL, um contexto que não aparece em nenhuma carta do parque
+    evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.48 (resposta da equipe à demanda "Garantia de zonas de amortecimento… especialmente o Parque Natural Municipal da Mata da Câmara")
+    confianca: media
+    observacoes: resposta no processo do PDM REJEITADO — expressa entendimento técnico da época, não norma vigente
+
+  - id: ctx-pnmsr-integra-estrutura-verde-municipal
+    sujeito: pnmsr-mata-da-camara
+    predicado: integra-sistema
+    objeto: estrutura-verde-municipal-proposta
+    eixos: [social, ambiental]
+    base: nas audiências do PDM 2026 o parque foi tratado como âncora da estrutura verde municipal junto a parques propostos (Pedreira, Morro do Saboó, Alagados do Carmo) e corredores ambientais — a demanda social projeta uma REDE, da qual o PNMSR é o elemento existente mais maduro; a proximidade contextual (mesmos problemas de parcelamento no entorno, ver Saboó p.5) qualifica o PNMSR como referência de método, não caso isolado
+    evidencia: fontes_externas/estudos-pdm-2026/ata-audiencia-centro.pdf, p.4 e p.6; ata-audiencia-saboo.pdf, p.3 e p.5; consolidacao-da-proposta.pdf, p.32-37 (sugestões 88-94, Alagados do Carmo como parque natural); relatorio-de-demandas.pdf, p.2 (demanda nº 77 "Proteção da Mata da Câmara e da UPD")
+    confianca: media

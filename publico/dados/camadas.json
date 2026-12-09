@@ -911,74 +911,30 @@
    }
   },
   {
-   "id": "zoneamento-proposto-pl-2026",
-   "nome": "Zoneamento proposto (rejeitado)",
-   "titulo": "PL-C 03 e 04/2026 — rejeitados pela Câmara em 08/12/2026",
+   "id": "apa-itupararanga",
+   "nome": "APA Itupararanga (estadual)",
+   "titulo": "Lei Estadual 11.579/2003 — mananciais, sul do município (o PNMSR fica FORA da APA)",
    "tipo": "vetor",
-   "arquivo": "dados/vetores/zoneamento-proposto-pl-2026.geojson",
-   "feicoes": 33,
+   "arquivo": "dados/vetores/apa-itupararanga.geojson",
+   "feicoes": 2,
    "legenda_cores": [
     {
-     "cor": "#00ff00",
-     "texto": "Rural"
+     "cor": "#E60000",
+     "texto": "Limite Norte da APA Itupararanga (Divisor Hidrográfico)"
     },
     {
-     "cor": "#e31a1c",
-     "texto": "ZUE - Alta Intensidade"
-    },
-    {
-     "cor": "#7c39c4",
-     "texto": "ZUE - Atividades Especial da RT"
-    },
-    {
-     "cor": "#007fff",
-     "texto": "ZUE - Chácaras Manancial"
-    },
-    {
-     "cor": "#ff0000",
-     "texto": "ZUE - Desenvolvimento Econômico"
-    },
-    {
-     "cor": "#fece3d",
-     "texto": "ZUE - Interesse Turístico"
-    },
-    {
-     "cor": "#ff7fdf",
-     "texto": "ZUE - Ocupação Estratégica"
-    },
-    {
-     "cor": "#729900",
-     "texto": "ZUPA"
-    },
-    {
-     "cor": "#e31a1c",
-     "texto": "ZUR - Alta Densidade"
-    },
-    {
-     "cor": "#fbfb7d",
-     "texto": "ZUR - Baixa Densidade"
-    },
-    {
-     "cor": "#ff7f7f",
-     "texto": "ZUR - Média Densidade"
-    },
-    {
-     "cor": "#b05c08",
-     "texto": "Zona Urbana Central"
-    },
-    {
-     "cor": "#7c39c4",
-     "texto": "Zona Urbana Industrial"
+     "cor": "#0070FF",
+     "texto": "Área de Proteção Ambiental da Represa de Itupararanga (APA Itupararanga)"
     }
    ],
    "metadados": {
-    "procedência": "KMZ oficial da proposta (pd2); conversão por ferramentas/07_fontes_externas.py — NÃO constitui norma vigente"
+    "procedência": "Integração do hub pd2 sobre a Lei Estadual 11.579/2003 (texto arquivado em fontes_externas/legislacao/); teste espacial 09/12/2026: 0/6.542 pontos do parque dentro da APA — ver eixos/contexto-territorial.yaml"
    },
    "bbox": {
-    "oeste": -47.208893,
-    "sul": -23.653945,
-    "leste": -46.990932,
-    "norte": -23.411531
+    "oeste": -47.20885,
+    "sul": -23.65388,
+    "leste": -47.02441,
+    "norte": -23.56188
    }
   },
   {
