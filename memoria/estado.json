@@ -3,8 +3,8 @@
   "atualizado_em": "2026-12-09T05:10:00-03:00",
   "atualizado_por": "Mistral Vibe",
   "fase_atual": "publicado",
-  "tarefa_atual": "Polimento do portal concluído (nomes de camada curados; fecho do painel por ×, scrim e gesto de arraste; A/B reaplica ao vivo) — aguardando push/publicação",
-  "proxima_acao": "Fazer commit+push do polimento e verificar publicação; depois testar em celular real (toque, divisor A/B, legendas, fecho do painel)",
+  "tarefa_atual": "Polimento publicado (commit 9d381ac): nomes de camada curados e fecho do painel por ×, scrim e gesto — verificado online (200 e conteúdo novo servido)",
+  "proxima_acao": "Testar em celular real (toque, divisor A/B, legendas, fecho do painel por gesto/scrim)",
   "bloqueios": [],
   "notas": [
     "Site: https://administradorgeral.github.io/PNSRMataCamara/",
