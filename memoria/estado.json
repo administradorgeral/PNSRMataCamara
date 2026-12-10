@@ -1,18 +1,18 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-10T18:30:53-03:00",
+  "atualizado_em": "2026-12-10T18:33:25-03:00",
   "atualizado_por": "Codex",
-  "fase_atual": "validação para publicação",
-  "tarefa_atual": "Integrar o leitor do Anexo III e os destinos únicos do relatório no portal. A edição local coincide por SHA-256 com o PDF da Prefeitura. Curadoria em territorio/anexo-iii.yaml e regra D17.",
-  "proxima_acao": "Publicar a revisão e executar ferramentas/teste_leitor.py contra a URL do Pages. Registrar o resultado no histórico e no Space. Em seguida, repetir em aparelho físico e verificar a fonte oficial e a precisão do perímetro antes de qualquer consulta por imóvel.",
+  "fase_atual": "publicado e verificado em navegador móvel emulado",
+  "tarefa_atual": "Leitor do Anexo III em produção no commit 921288b. As 9 páginas, as legendas, o aviso da p.10 e os 248 destinos do relatório passaram em 320 e 390 px no Pages. Corrigida a consulta a polígonos com vazios.",
+  "proxima_acao": "Repetir em aparelho físico a abertura pelo painel e pela citação, a leitura dos símbolos, o arraste com a prancha ampliada e o aviso da p.10. Para avançar na consulta por imóvel, identificar o ato que delimita a zona de amortecimento e obter cartografia oficial correspondente, com versão, sistema de referência e precisão verificável. A convocação de audiências de 9 e 16/12/2026 documenta a discussão pública.",
   "bloqueios": [
     "Homologação física do leitor depende de acesso a um celular. ADB não encontrou aparelho conectado.",
     "As coordenadas embutidas nas sete cartas do Anexo III têm extensão incompatível com a área local. Incidência por imóvel exige ato aplicável e cartografia validada."
   ],
   "notas": [
-    "Portal https://administradorgeral.github.io/PNSRMataCamara/ · repositório https://github.com/administradorgeral/PNSRMataCamara.",
+    "Portal https://administradorgeral.github.io/PNSRMataCamara/ · implantação verificada https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48652367289.",
     "Retomada complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393. Consultar memoria/registro.md e memoria/decisoes.md para histórico.",
-    "Teste reproduzível e referências oficiais em docs/portal-gis.md. O PDF e os 9 PNG permanecem no acervo local.",
+    "Edição do PDF municipal conferida por SHA-256. Ver procedência em territorio/anexo-iii.yaml, especificação e comandos em docs/portal-gis.md. O acervo da Mata da Câmara inicia a base territorial consultável por lugar, data, evento e tema.",
     "D15/D16: Gemini BYOK recebe só o pacote do motor. Teste em celular com chave do visitante e observação de cota 429 seguem pendentes.",
     "Consultar eixos/lacunas.yaml. Abertas lac-04, 05, 06, 07, 10, 11, 12 e 14. O confronto com os mapas oficiais é lac-04."
   ]
