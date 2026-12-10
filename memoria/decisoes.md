@@ -174,3 +174,9 @@ normas.citacoes; parser tolerante do _MODELO.md); qa.js v2 (qaInterpretar,
 qaPacote, compositor em seções; chips com intenção; lugar tocado alimenta a
 resposta). Testes: 13 regressão + 9 do motor (jsdom), todos passando.
 Especificação: docs/pergunte-ao-mapa.md, seção D16.
+
+## D17 [2026-12-10] Citação gráfica por documento, edição e página
+
+O leitor identifica o Anexo III pelo slug e associa cada página ao PNG catalogado e ao WebP correspondente. A curadoria de legendas fica em `territorio/anexo-iii.yaml`, vinculada à edição do PDF. Símbolos vêm do recorte da própria página. O texto em tamanho de leitura preserva rótulos truncados com indicação do corte. A consulta por imóvel requer ato aplicável e base posicional validada. Detalhes e teste reproduzível em `docs/portal-gis.md`.
+
+Nos textos, só o marcador isolado cria o destino de página. Outras ocorrências, inclusive no sumário, apontam para ele. Pedido inexistente, ausência de trecho e falha ao carregar a imagem recebem mensagens próprias.

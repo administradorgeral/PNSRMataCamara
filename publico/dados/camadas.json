@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-09",
- "nota_crs": "coordenadas geográficas conforme GCS do PDF (SAD69/SIRGAS2000); sobreposição entre camadas é consistente; base OSM pode apresentar deslocamento de dezenas de metros (datum)",
+ "gerado_em": "2026-12-10",
+ "nota_crs": "Consulte o método de cada carta. A grade UTM impressa usa SIRGAS 2000, fuso 23S. A carta de parcelas usa GPTS com baixa confiança. O ajuste à grade e a base OSM servem como referências para consulta visual.",
  "camadas": [
   {
    "id": "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem",
@@ -983,7 +983,7 @@
     }
    ],
    "metadados": {
-    "procedência": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2) — validar contra o anexo oficial, que NÃO está no acervo"
+    "procedência": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2). Comparação pendente com o mapa oficial em fontes_externas/pda-2019/ (lac-04)."
    },
    "bbox": {
     "oeste": -47.20887,
@@ -1037,7 +1037,9 @@
    "id": "anexo-iii",
    "titulo": "Pranchas · zona de amortecimento",
    "origem_md": "fontes/markdown/anexo-iii.md",
-   "motivo": "mapas escaneados da zona de amortecimento; PDF sem extensão geoespacial",
+   "pdf_oficial": "https://ecrie.com.br/sistema/conteudos/arquivo/a_306_3_6_24112026163104.pdf",
+   "pagina_prefeitura": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo",
+   "motivo": "Pranchas para consulta visual. A posição dos limites no território precisa de validação.",
    "imagens": [
     "mapas/anexo-iii__p1.webp",
     "mapas/anexo-iii__p2.webp",
@@ -1048,6 +1050,463 @@
     "mapas/anexo-iii__p7.webp",
     "mapas/anexo-iii__p8.webp",
     "mapas/anexo-iii__p9.webp"
+   ],
+   "pranchas": [
+    {
+     "pagina": 1,
+     "imagem": "mapas/anexo-iii__p1.webp",
+     "titulo": "Capa",
+     "gpts": "ausente",
+     "descricao": "Diagnóstico Ambiental e Plano de Manejo do Parque Natural Municipal de São Roque “Mata da Câmara”. Mapas - Zona de Amortecimento.",
+     "legendas": []
+    },
+    {
+     "pagina": 2,
+     "imagem": "mapas/anexo-iii__p2.webp",
+     "titulo": "Propriedades limítrofes ao PNMSR",
+     "gpts": "inconsistente",
+     "legendas": [
+      {
+       "titulo": "Legenda",
+       "linhas": [
+        "Limite Mata da Câmara",
+        "Limites confrontantes",
+        "Google Satellite"
+       ],
+       "recorte": "mapas/anexo-iii__p2__legenda1.webp",
+       "largura_ref": 427,
+       "centros": [
+        [
+         45,
+         121
+        ],
+        [
+         45,
+         157
+        ],
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 3,
+     "imagem": "mapas/anexo-iii__p3.webp",
+     "titulo": "Vistas aéreas",
+     "gpts": "ausente",
+     "legendas": [
+      {
+       "titulo": "Vista aérea das Zonas de Amortecimento",
+       "linhas": [
+        "Superior esquerda · 2011",
+        "Superior direita · 2016",
+        "Inferior esquerda · 2021",
+        "Inferior direita · 2026"
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 4,
+     "imagem": "mapas/anexo-iii__p4.webp",
+     "titulo": "Uso do solo na área de amortecimento do PNMSR",
+     "gpts": "inconsistente",
+     "legendas": [
+      {
+       "titulo": "Legenda",
+       "linhas": [
+        "Limite da área de amortecimento do PNMSR",
+        "Área urbana",
+        "Cultura agrícola",
+        "Rede viária",
+        "Pastagem",
+        "Vegetação em estágio pioneiro com influência hídrica",
+        "Represa",
+        "Silvicultura",
+        "Solo exposto",
+        "Uso intensivo",
+        "Vegetação em estágio inicial",
+        "Vegetação em estágio médio e/ou avançado",
+        "Vegetação em estágio pioneiro"
+       ],
+       "recorte": "mapas/anexo-iii__p4__legenda1.webp",
+       "largura_ref": 1095,
+       "centros": [
+        [
+         46,
+         117
+        ],
+        [
+         46,
+         153
+        ],
+        [
+         46,
+         188
+        ],
+        [
+         46,
+         224
+        ],
+        [
+         46,
+         259
+        ],
+        [
+         46,
+         295
+        ],
+        [
+         46,
+         330
+        ],
+        [
+         46,
+         366
+        ],
+        [
+         46,
+         401
+        ],
+        [
+         46,
+         437
+        ],
+        [
+         46,
+         472
+        ],
+        [
+         46,
+         508
+        ],
+        [
+         46,
+         543
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 5,
+     "imagem": "mapas/anexo-iii__p5.webp",
+     "titulo": "Curvas de nível da área de amortecimento",
+     "gpts": "inconsistente",
+     "legendas": [
+      {
+       "titulo": "Legenda",
+       "linhas": [
+        "Limite da área de amortecimento do PNMSR",
+        "Curvas de nível"
+       ],
+       "recorte": "mapas/anexo-iii__p5__legenda1.webp",
+       "largura_ref": 1095,
+       "centros": [
+        [
+         46,
+         117
+        ],
+        [
+         46,
+         153
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 6,
+     "imagem": "mapas/anexo-iii__p6.webp",
+     "titulo": "Hidrografia do PNMSR",
+     "gpts": "inconsistente",
+     "legendas": [
+      {
+       "titulo": "Legenda",
+       "linhas": [
+        "Limite do PNMSR",
+        "Hidrográfia"
+       ],
+       "recorte": "mapas/anexo-iii__p6__legenda1.webp",
+       "largura_ref": 1095,
+       "centros": [
+        [
+         46,
+         117
+        ],
+        [
+         46,
+         153
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 7,
+     "imagem": "mapas/anexo-iii__p7.webp",
+     "titulo": "Uso do solo e limites de amortecimento",
+     "gpts": "inconsistente",
+     "legendas": [
+      {
+       "titulo": "Legenda",
+       "linhas": [
+        "Limite PNMSR",
+        "Limite amortecimento de 3km",
+        "Limite amortecimento 500m",
+        "Área urbana",
+        "Cultura agrícola",
+        "Pastagem",
+        "Represa",
+        "Silvicultura",
+        "Solo exposto e/ou mineração",
+        "Uso intensivo",
+        "Vegetação arbórea e arbustiva em estágio inicial",
+        "Vegetação arbórea e arbustiva em estágio médio e avançado",
+        "Vegetação pioneira",
+        "Vegetação pioneira com influência hídrica"
+       ],
+       "recorte": "mapas/anexo-iii__p7__legenda1.webp",
+       "largura_ref": 1232,
+       "centros": [
+        [
+         65,
+         133
+        ],
+        [
+         65,
+         173
+        ],
+        [
+         65,
+         213
+        ],
+        [
+         65,
+         254
+        ],
+        [
+         65,
+         294
+        ],
+        [
+         65,
+         334
+        ],
+        [
+         65,
+         374
+        ],
+        [
+         65,
+         414
+        ],
+        [
+         65,
+         454
+        ],
+        [
+         65,
+         494
+        ],
+        [
+         65,
+         535
+        ],
+        [
+         65,
+         575
+        ],
+        [
+         65,
+         615
+        ],
+        [
+         65,
+         655
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 8,
+     "imagem": "mapas/anexo-iii__p8.webp",
+     "titulo": "Sobreposição da proposta de revisão de 2026 e do Plano Diretor Ambiental de 2019",
+     "gpts": "inconsistente",
+     "nota": "O primeiro rótulo da coluna direita termina na borda da legenda na própria prancha. A referência a 2026 identifica uma proposta de revisão.",
+     "legendas": [
+      {
+       "titulo": "Legenda",
+       "linhas": [
+        "Limite PNMSR",
+        "Zona de Amortecimento 3 km",
+        "Zona de Amortecimento 500 m",
+        "PDA 2019",
+        "Subzona Desenvolvimento Socioambiental",
+        "Subzona Especial de Controle Escoamento Superficial",
+        "Subzona Especial para Controle de Processos Erosivos",
+        "Zona Prioritária de Gestão aos Processos de Urbaniz[…]",
+        "Zona Prioritária de Proteção à Biodiversidade",
+        "PDA 2026",
+        "Macrozona de Consolidação Urbana",
+        "Macrozona de Urbanização Específica",
+        "Macrozona Rural"
+       ],
+       "recorte": "mapas/anexo-iii__p8__legenda1.webp",
+       "largura_ref": 1454,
+       "centros": [
+        [
+         54,
+         119
+        ],
+        [
+         54,
+         154
+        ],
+        [
+         54,
+         189
+        ],
+        null,
+        [
+         59,
+         285
+        ],
+        [
+         59,
+         321
+        ],
+        [
+         59,
+         356
+        ],
+        [
+         806,
+         119
+        ],
+        [
+         806,
+         154
+        ],
+        null,
+        [
+         806,
+         250
+        ],
+        [
+         806,
+         285
+        ],
+        [
+         806,
+         321
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "pagina": 9,
+     "imagem": "mapas/anexo-iii__p9.webp",
+     "titulo": "Comparação da proposta de revisão de 2026 e do Plano Diretor Ambiental de 2019",
+     "gpts": "inconsistente",
+     "nota": "A referência a 2026 identifica uma proposta de revisão.",
+     "legendas": [
+      {
+       "titulo": "Legenda do mapa superior",
+       "linhas": [
+        "Limite PNMSR",
+        "Zona de Amortecimento 3 km",
+        "Zona de Amortecimento 500 m",
+        "PDA 2026",
+        "Macrozona de Consolidação Urbana",
+        "Macrozona de Urbanização Específica",
+        "Macrozona Rural"
+       ],
+       "recorte": "mapas/anexo-iii__p9__legenda1.webp",
+       "largura_ref": 665,
+       "centros": [
+        [
+         35,
+         126
+        ],
+        [
+         35,
+         161
+        ],
+        [
+         35,
+         196
+        ],
+        null,
+        [
+         40,
+         292
+        ],
+        [
+         40,
+         328
+        ],
+        [
+         40,
+         363
+        ]
+       ]
+      },
+      {
+       "titulo": "Legenda do mapa inferior",
+       "linhas": [
+        "Limite PNMSR",
+        "Zona de Amortecimento 3 km",
+        "Zona de Amortecimento 500 m",
+        "PDA 2019",
+        "Subzona Desenvolvimento Socioambiental",
+        "Subzona Especial de Controle Escoamento Superficial",
+        "Subzona Especial para Controle de Processos Erosivos",
+        "Zona Prioritária de Gestão aos Processos de Urbanização",
+        "Zona Prioritária de Proteção à Biodiversidade"
+       ],
+       "recorte": "mapas/anexo-iii__p9__legenda2.webp",
+       "largura_ref": 665,
+       "centros": [
+        [
+         35,
+         115
+        ],
+        [
+         35,
+         150
+        ],
+        [
+         35,
+         185
+        ],
+        null,
+        [
+         40,
+         281
+        ],
+        [
+         40,
+         317
+        ],
+        [
+         40,
+         384
+        ],
+        [
+         40,
+         450
+        ],
+        [
+         40,
+         518
+        ]
+       ]
+      }
+     ]
+    }
    ]
   }
  ]

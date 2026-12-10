@@ -9,8 +9,8 @@
   "datum": "SIRGAS2000 (aprox. WGS84 p/ leitura em campo)",
   "rotulo": "demonstracao-corrego-oeste"
  },
- "gerado_em": "2026-12-09",
- "janela_m": 500.0,
+ "gerado_em": "2026-12-10",
+ "janela_m": 500,
  "camadas": [
   {
    "nome": "Planialtimétrico + drenagem",
@@ -215,7 +215,7 @@
   },
   {
    "titulo": "Pranchas · zona de amortecimento",
-   "motivo": "mapas escaneados da zona de amortecimento; PDF sem extensão geoespacial"
+   "motivo": "Pranchas para consulta visual. A posição dos limites no território precisa de validação."
   }
  ],
  "eixos": {

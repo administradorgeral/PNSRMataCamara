@@ -2,9 +2,8 @@
 """Prepara os dados do GIS móvel (publico/).
 
 Para cada documento cartográfico do acervo:
-  1. Georreferência: extrai o array /GPTS (cantos geográficos) da extensão
-     geoespacial do PDF (Adobe GeoPDF) - canto com menor abrangência é o quadro
-     do mapa (o maior é o bbox da projeção UTM, descartado).
+  1. Georreferência: lê /VP → /Measure → /GPTS por página e usa a grade UTM
+     impressa para o ajuste das cartas que a contêm (D10).
   2. Metadados: escala, projeção/datum/fuso, responsável técnico, desenho -
      expressos no texto das cartas.
   3. Legenda: linhas textuais da página (exclui coordenadas numéricas) + CSVs.
@@ -14,10 +13,15 @@ Saída: publico/mapas/*.webp e publico/dados/camadas.json
 import json
 import re
 from datetime import date
+from hashlib import sha256
 from itertools import combinations
+from math import isfinite
 from pathlib import Path
 
 import pymupdf
+import pdfplumber
+import yaml
+from pdfminer.pdftypes import dict_value, list_value
 from PIL import Image
 from pyproj import Transformer
 
@@ -33,7 +37,6 @@ D_DADOS.mkdir(parents=True, exist_ok=True)
 PREFIXO_DOC = "fontes/"
 
 MAX_LADO = 2048
-GPTS_RE = re.compile(rb"/GPTS\s*\[([^\]]+)\]")
 
 # UTM 23S SIRGAS2000 (datum impresso nas cartas) -> geográfico
 T23S = Transformer.from_crs("EPSG:31983", "EPSG:4326", always_xy=True)
@@ -127,29 +130,30 @@ def nome_curto(slug: str, titulo: str) -> str:
     return (t[:34].rsplit(" ", 1)[0] + "…") if len(t) > 34 else t
 
 
-def extrair_gpts(raw: bytes) -> dict | None:
-    """Extrai o quadro do mapa do array /GPTS (qualquer nº par de pontos).
-    Rejeita abrangências > 2 graus (bbox de projeção ou georef inconsistente).
-    Retorna None se não houver GPTS válido; 'inconsistente' quando há GPTS
-    mas com abrangência fora da realidade do parque."""
+def extrair_gpts(pagina) -> dict | str | None:
+    """Seleciona a menor extensão local nos viewports da própria página."""
     candidatos = []
-    for m in GPTS_RE.finditer(raw):
-        try:
-            vals = [float(x) for x in m.group(1).split()]
-        except ValueError:
+    tem_gpts = False
+    for viewport in list_value(pagina.page_obj.attrs.get("VP", [])):
+        medida = dict_value(dict_value(viewport).get("Measure", {}))
+        if "GPTS" not in medida:
             continue
-        if len(vals) < 8 or len(vals) % 2:
+        tem_gpts = True
+        try:
+            vals = [float(v) for v in list_value(medida["GPTS"])]
+        except (TypeError, ValueError):
+            continue
+        if len(vals) < 8 or len(vals) % 2 or not all(map(isfinite, vals)):
             continue
         lats = vals[0::2]
         lons = vals[1::2]
         candidatos.append({"sul": min(lats), "norte": max(lats),
                            "oeste": min(lons), "leste": max(lons)})
-    if not candidatos:
-        return None
     validos = [c for c in candidatos
-               if c["norte"] - c["sul"] < 2 and c["leste"] - c["oeste"] < 2]
+               if -90 <= c["sul"] < c["norte"] <= 90 and -180 <= c["oeste"] < c["leste"] <= 180
+               and c["norte"] - c["sul"] < 2 and c["leste"] - c["oeste"] < 2]
     if not validos:
-        return "inconsistente"
+        return "inconsistente" if tem_gpts else None
     melhor = min(validos, key=lambda c: (c["norte"] - c["sul"]) * (c["leste"] - c["oeste"]))
     return melhor
 
@@ -196,6 +200,63 @@ def webp_de(origem: Path, destino: Path) -> int:
     return destino.stat().st_size
 
 
+def anexo_ilustrado(c):
+    slug = c["slug"]
+    pdf = RAIZ / c["arquivo_origem"]
+    leitura = yaml.safe_load((RAIZ / "territorio" / f"{slug}.yaml").read_text(encoding="utf-8"))
+    if sha256(pdf.read_bytes()).hexdigest() != leitura["sha256"]:
+        raise ValueError(f"{slug}: conferir legendas e recortes contra a nova edição do PDF")
+    md = c["saidas"]["markdown"]
+    (D_FONTES / md).parent.mkdir(parents=True, exist_ok=True)
+    (D_FONTES / md).write_bytes((PROC / md).read_bytes())
+    pranchas = []
+    with pdfplumber.open(pdf) as doc:
+        for rel in c["saidas"]["placas"]:
+            stem = Path(rel).stem
+            marca = re.fullmatch(re.escape(slug) + r"__p([1-9]\d*)", stem)
+            if not marca:
+                raise ValueError(f"Prancha sem página identificável: {rel}")
+            numero = int(marca[1])
+            info = leitura["paginas"][numero]
+            webp = f"mapas/{stem}.webp"
+            webp_de(PROC / rel, PUBLICO / webp)
+            gpts = extrair_gpts(doc.pages[numero - 1])
+            prancha = {"pagina": numero, "imagem": webp, "titulo": info["titulo"],
+                       "gpts": "presente" if isinstance(gpts, dict) else (gpts or "ausente")}
+            for campo in ("descricao", "nota"):
+                if campo in info:
+                    prancha[campo] = info[campo]
+            prancha["legendas"] = []
+            with Image.open(PROC / rel) as img:
+                for i, legenda in enumerate(info.get("legendas", []), 1):
+                    parte = {"titulo": legenda["titulo"], "linhas": legenda["linhas"]}
+                    if "caixa" in legenda:
+                        x0, y0, x1, y1 = legenda["caixa"]
+                        caixa = tuple(round(v) for v in (x0*img.width, y0*img.height,
+                                                         x1*img.width, y1*img.height))
+                        recorte = f"mapas/{stem}__legenda{i}.webp"
+                        img.crop(caixa).save(PUBLICO / recorte, "WEBP", lossless=True)
+                        parte["recorte"] = recorte
+                        largura_ref = legenda["largura_ref"]
+                        altura_ref = (caixa[3] - caixa[1]) * largura_ref / (caixa[2] - caixa[0])
+                        centros = legenda["centros"]
+                        if len(centros) != len(parte["linhas"]) or any(
+                            not (26 <= x <= largura_ref - 26 and 16 <= y <= altura_ref - 16)
+                            for x, y in (ponto for ponto in centros if ponto is not None)
+                        ):
+                            raise ValueError(f"{slug} p.{numero}: conferir símbolos da legenda {i}")
+                        parte.update(largura_ref=largura_ref, centros=centros)
+                    prancha["legendas"].append(parte)
+            pranchas.append(prancha)
+        pranchas.sort(key=lambda p: p["pagina"])
+        if [p["pagina"] for p in pranchas] != list(range(1, len(doc.pages) + 1)):
+            raise ValueError(f"{slug}: as pranchas devem corresponder às páginas do PDF")
+    return {"id": slug, "titulo": nome_curto(slug, meta_titulo(c)), "origem_md": PREFIXO_DOC + md,
+            "pdf_oficial": leitura["pdf_oficial"], "pagina_prefeitura": leitura["pagina_prefeitura"],
+            "motivo": "Pranchas para consulta visual. A posição dos limites no território precisa de validação.",
+            "imagens": [p["imagem"] for p in pranchas], "pranchas": pranchas}
+
+
 def main():
     catalogo = json.loads((PROC / "catalogo.json").read_text(encoding="utf-8"))["documentos"]
     camadas = []
@@ -206,8 +267,8 @@ def main():
         if not pngs:
             continue
         pdf = RAIZ / c["arquivo_origem"]
-        raw = pdf.read_bytes()
-        gpts = extrair_gpts(raw)
+        with pdfplumber.open(pdf) as fonte:
+            gpts = extrair_gpts(fonte.pages[0])
         doc = pymupdf.open(pdf)
         texto = doc[0].get_text("text")
         doc.close()
@@ -261,31 +322,14 @@ def main():
                 "motivo": motivo,
             })
 
-    # pranchas cartográficas reconhecidas por curadoria (sem GPTS no PDF)
-    for slug, motivo in (("anexo-iii", "mapas escaneados da zona de amortecimento; PDF sem extensão geoespacial"),):
-        if slug in catalogo and slug not in {s["id"] for s in sem_georef}:
-            c = catalogo[slug]
-            origem_md = c["saidas"].get("markdown", "")
-            if origem_md:
-                destino = D_FONTES / origem_md
-                destino.parent.mkdir(parents=True, exist_ok=True)
-                destino.write_bytes((PROC / origem_md).read_bytes())
-            imagens = []
-            for rel in c["saidas"].get("placas", []):
-                webp_rel = f"mapas/{Path(rel).stem}.webp"
-                imagens.append(webp_rel)
-                webp_de(PROC / rel, PUBLICO / webp_rel)
-            sem_georef.append({
-                "id": slug, "titulo": nome_curto(slug, meta_titulo(c)),
-                "origem_md": PREFIXO_DOC + origem_md,
-                "motivo": motivo, "imagens": imagens,
-            })
+    if "anexo-iii" in catalogo:
+        sem_georef.append(anexo_ilustrado(catalogo["anexo-iii"]))
 
     dados = {
         "gerado_em": date.today().isoformat(),
-        "nota_crs": "coordenadas geográficas conforme GCS do PDF (SAD69/SIRGAS2000); "
-                    "sobreposição entre camadas é consistente; base OSM pode apresentar "
-                    "deslocamento de dezenas de metros (datum)",
+        "nota_crs": "Consulte o método de cada carta. A grade UTM impressa usa SIRGAS 2000, fuso 23S. "
+                    "A carta de parcelas usa GPTS com baixa confiança. O ajuste à grade e a base OSM "
+                    "servem como referências para consulta visual.",
         "camadas": camadas,
         "vetores": gerar_vetores(),
         "sem_georef": sem_georef,
@@ -329,7 +373,7 @@ VETORES = [
         "fonte": "fontes_externas/geodados/geojson/zoneamento-ambiental-pda2019.geojson",
         "campo_classe": "nome_classe",
         "campo_cor": "cor_hex",
-        "procedencia": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2) — validar contra o anexo oficial, que NÃO está no acervo",
+        "procedencia": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2). Comparação pendente com o mapa oficial em fontes_externas/pda-2019/ (lac-04).",
     },
     {
         "id": "rbcv-cinturao-verde",

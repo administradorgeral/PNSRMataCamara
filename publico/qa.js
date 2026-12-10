@@ -213,12 +213,12 @@ function qaSecaoResposta(pac) {
     const pda = (QA.ponto.porVetor["zoneamento-ambiental-pda-2019"] || [])[0];
     html += `<div class="qa-resposta"><strong>No lugar tocado</strong> (${QA.ponto.lat.toFixed(5)}, ${QA.ponto.lon.toFixed(5)}): `
       + (z40 ? `zona <strong>${esc(z40.denominacao || z40.sigla || "—")}</strong> da LC 40/2006 — ${esc(qaCorta(z40.descricao || "", 160))}` : "sem feição do zoneamento vigente")
-      + (pda ? ` · classe ambiental <strong>${esc(pda.classe || pda.codigo_classe || "—")}</strong> — ${esc(qaCorta(pda.implicacao_uso || "", 140))}` : "")
+      + (pda ? ` · classe na reconstrução do PDA 2019 <strong>${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</strong> — ${esc(qaCorta(pda.implicacao_uso || "", 140))}` : "")
       + `.</div>`;
   }
   if (pac.achados.length) {
     html += `<div class="qa-resposta"><strong>O que o julgamento curado diz</strong><ul>`
-      + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${QA_REPO}blob/main/eixos/analises/${a.analise}.md" target="_blank" rel="noopener">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
+      + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${QA_REPO}eixos/analises/${a.analise}.md" target="_blank" rel="noopener">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
       + `</ul></div>`;
   }
   if (pac.normas.length) {
@@ -242,7 +242,7 @@ const QA_COR_TERMO = { harmonia: "#2e7d32", complementaridade: "#1565c0", "tens�
 function qaSecaoRelacoes(pac) {
   if (!pac.relacoes.length) return "";
   return `<div class="qa-resposta"><strong>Relações entre eixos</strong>`
-    + pac.relacoes.map((r) => `<p class="qa-rel">${r.termo ? `<span class="qa-termo" style="background:${QA_COR_TERMO[r.termo] || "#666"}">${esc(r.termo)}</span> ` : ""}${esc(r.fato)}${r.a ? ` — ${esc(r.a)} ↔ ${esc(r.b)}` : ""} <a class="qa-md" href="${QA_REPO}blob/main/eixos/analises/${r.analise}.md" target="_blank" rel="noopener">análise</a><br><small>${esc(r.detalhe)}</small></p>`).join("")
+    + pac.relacoes.map((r) => `<p class="qa-rel">${r.termo ? `<span class="qa-termo" style="background:${QA_COR_TERMO[r.termo] || "#666"}">${esc(r.termo)}</span> ` : ""}${esc(r.fato)}${r.a ? ` — ${esc(r.a)} ↔ ${esc(r.b)}` : ""} <a class="qa-md" href="${QA_REPO}eixos/analises/${r.analise}.md" target="_blank" rel="noopener">análise</a><br><small>${esc(r.detalhe)}</small></p>`).join("")
     + `</div>`;
 }
 
@@ -250,7 +250,7 @@ function qaSecaoLacunas(pac) {
   if (!pac.lacunas.length) return "";
   return `<div class="qa-resposta"><strong>Lacunas abertas pertinentes</strong>`
     + pac.lacunas.map((l) => `<p class="qa-lacuna">${esc(l.id)} — ${esc(l.descricao)}</p>`).join("")
-    + `<p class="qa-vazio">Lacuna é resposta legítima: o acervo ainda não responde. Registro completo: <a href="${QA_REPO}blob/main/eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p></div>`;
+    + `<p class="qa-vazio">Lacuna é resposta legítima: o acervo ainda não responde. Registro completo: <a href="${QA_REPO}eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p></div>`;
 }
 
 function qaSecaoEvidencias(pac, consulta) {
@@ -280,7 +280,7 @@ function qaRenderResultados(consulta) {
   if (typeof QAIA !== "undefined" && QAIA.reset) QAIA.reset(); // resposta anterior não vale para a nova pergunta
   const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.contexto.length;
   if (!temAlgo) {
-    alvo.innerHTML = `<p class="qa-vazio">Nada encontrado no acervo para “${esc(consulta)}”. Isso pode ser uma lacuna registrada — veja as lacunas no dossiê ou em <a href="${QA_REPO}blob/main/eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p>`;
+    alvo.innerHTML = `<p class="qa-vazio">Nada encontrado no acervo para “${esc(consulta)}”. Isso pode ser uma lacuna registrada — veja as lacunas no dossiê ou em <a href="${QA_REPO}eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p>`;
     return;
   }
   alvo.innerHTML = qaCabecalhoLente(pac) + qaSecaoResposta(pac) + qaSecaoRelacoes(pac) + qaSecaoLacunas(pac) + qaSecaoEvidencias(pac, consulta);
@@ -310,10 +310,9 @@ function qaPoligonosDe(g) {
 }
 
 function qaPontoEmPoligono(lat, lon, poligono) {
-  for (let anel = 0; anel < poligono.length; anel++) {
-    if (qaPontoEmAro(lat, lon, poligono[anel])) return anel === 0; // anel 0 = exterior; 1+ = vazio
-  }
-  return false;
+  const [exterior, ...vazios] = poligono;
+  return Boolean(exterior && qaPontoEmAro(lat, lon, exterior))
+    && !vazios.some(anel => qaPontoEmAro(lat, lon, anel));
 }
 
 function qaPontoEmAro(lat, lon, aro) {
@@ -371,7 +370,7 @@ function qaCorta(s, n) {
 
 function qaPropRotulo(p, cfgId) {
   if (cfgId === "zoneamento-vigente-lc40-2006") return p.denominacao || p.sigla || "";
-  if (cfgId === "zoneamento-ambiental-pda-2019") return p.classe || p.codigo_classe || "";
+  if (cfgId === "zoneamento-ambiental-pda-2019") return p.nome_classe || p.classe || p.codigo_classe || "";
   if (cfgId === "apa-itupararanga") return "APA da Represa de Itupararanga";
   if (cfgId === "rbcv-cinturao-verde") return p.nome || p.categoria || "RBCV — Cinturão Verde";
   return p.nome_classe || p.zoneamento || p.zona || p.classe || p.nome || "";
@@ -424,12 +423,12 @@ function qaDossie(latlng) {
     const z40Fonte = [z40 && z40.lei_regulamentadora ? esc(z40.lei_regulamentadora) : "",
       z40 && z40.fonte_oficial ? esc(z40.fonte_oficial) : ""].filter(Boolean).join(" · ");
     html += linha("Zoneamento vigente (LC 40/2006):", z40
-      ? `<span class="qa-zona" style="border-color:${z40.cor_hex || "#888"}">${esc(z40.denominacao || z40.sigla || "—")}</span> ${z40.descricao ? esc(z40.descricao) : ""}${z40Fonte ? ` <small>(${z40Fonte})</small>` : ""}`
+      ? `<span class="qa-zona" style="border-color:${z40.cor || z40.cor_hex || "#888"}">${esc(z40.denominacao || z40.sigla || "—")}</span> ${z40.descricao ? esc(z40.descricao) : ""}${z40Fonte ? ` <small>(${z40Fonte})</small>` : ""}`
       : "sem feição vetorial neste ponto");
 
     const pda = (achados["zoneamento-ambiental-pda-2019"] || [])[0];
-    html += linha("Zoneamento ambiental (PDA 2019):", pda
-      ? `<span class="qa-zona" style="border-color:${pda.cor_hex || "#888"}">${esc(pda.classe || pda.codigo_classe || "—")}</span> ${pda.implicacao_uso ? esc(pda.implicacao_uso) : ""}${pda.diretriz_ambiental ? ` <small>Diretriz: ${esc(pda.diretriz_ambiental)}</small>` : ""}`
+    html += linha("Zoneamento ambiental (reconstrução do PDA 2019):", pda
+      ? `<span class="qa-zona" style="border-color:${pda.cor_hex || "#888"}">${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</span> ${pda.implicacao_uso ? esc(pda.implicacao_uso) : ""}${pda.diretriz_ambiental ? ` <small>Diretriz: ${esc(pda.diretriz_ambiental)}</small>` : ""}`
       : "sem feição vetorial neste ponto");
 
     const apa = (achados["apa-itupararanga"] || [])[0];
@@ -453,7 +452,7 @@ function qaDossie(latlng) {
     })());
 
     html += linha("Cartas que cobrem o ponto:", cartas.length
-      ? cartas.map((c) => `<span class="qa-chip-carta">${esc(c.cfg.nome)}</span>${c.cfg.origem_md ? ` <a class="qa-md" href="fontes/ver.html?doc=${String(c.cfg.origem_md).replace(/^markdown\//, "").replace(/\.md$/, "")}">texto</a>` : ""}`).join(" ")
+      ? cartas.map((c) => `<span class="qa-chip-carta">${esc(c.cfg.nome)}</span>${c.cfg.origem_md ? ` <a class="qa-md" href="${linkPagina(c.cfg.id, 1)}">texto</a>` : ""}`).join(" ")
       : "nenhuma");
 
     html += `<div class="qa-linha"><strong>Contexto territorial do parque</strong>${qaFormatarContexto()}</div>`;

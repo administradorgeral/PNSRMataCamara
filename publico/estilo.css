@@ -128,7 +128,7 @@ details, details summary { cursor: pointer; }
 #lista-sem-geo li { border-top: 1px solid var(--linha); padding: 8px 2px; }
 #lista-sem-geo small { color: #6a6f66; display: block; }
 #lista-sem-geo .imagens { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-#lista-sem-geo .imagens a { font-size: 12px; color: #1f5c3d; background: #e4efe8; padding: 5px 9px; border-radius: 999px; text-decoration: none; }
+#lista-sem-geo .imagens a { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; font-size: 14px; color: #1f5c3d; background: #e4efe8; padding: 5px 9px; border-radius: 8px; text-decoration: none; }
 
 @media (min-width: 720px) {
   #painel { left: auto; width: 420px; border-radius: 16px 0 0 0; }

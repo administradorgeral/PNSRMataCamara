@@ -1,6 +1,6 @@
 # Dossiê do ponto demonstracao-corrego-oeste (-23.53150, -47.11000)
 
-- UTM 23S SIRGAS2000: E 284586 · N 7396057 — gerado em 2026-12-09 por `06_ponto.py`
+- UTM 23S SIRGAS2000: E 284586 · N 7396057 — gerado em 2026-12-10 por `06_ponto.py`
 - Janela dos recortes: 500 m. Recorte mostra 500 m de lado, centrado no ponto.
 
 ## Camadas georreferenciadas no ponto

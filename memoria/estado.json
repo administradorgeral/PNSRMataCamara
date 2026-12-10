@@ -1,23 +1,19 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-09T23:30:00-03:00",
-  "atualizado_por": "Mistral Vibe",
-  "fase_atual": "publicado",
-  "tarefa_atual": "IA do portal: gemini-4-carbon primário com fallback automático para gemini-3.6-flash (thinkingBudget:0 — bancada em docs/pergunte-ao-mapa.md); fluxo da chave BYOK corrigido (higienização de colagem na gravação/leitura, prévia mascarada, troca/remoção permanente, 400/401 reabrem diálogo, 403 distingue conta de chave); billing da conta do usuário regularizado — generateContent funciona; 56/56 testes jsdom",
-  "proxima_acao": "Usuário cola a chave no portal (agora higienizada; se já gravou uma com espaço, a leitura conserta) e testa em celular; monitorar 429 de cota gratuita; pendências de acervo lac-04..lac-14 inalteradas",
-  "bloqueios": [],
+  "atualizado_em": "2026-12-10T18:30:53-03:00",
+  "atualizado_por": "Codex",
+  "fase_atual": "validação para publicação",
+  "tarefa_atual": "Integrar o leitor do Anexo III e os destinos únicos do relatório no portal. A edição local coincide por SHA-256 com o PDF da Prefeitura. Curadoria em territorio/anexo-iii.yaml e regra D17.",
+  "proxima_acao": "Publicar a revisão e executar ferramentas/teste_leitor.py contra a URL do Pages. Registrar o resultado no histórico e no Space. Em seguida, repetir em aparelho físico e verificar a fonte oficial e a precisão do perímetro antes de qualquer consulta por imóvel.",
+  "bloqueios": [
+    "Homologação física do leitor depende de acesso a um celular. ADB não encontrou aparelho conectado.",
+    "As coordenadas embutidas nas sete cartas do Anexo III têm extensão incompatível com a área local. Incidência por imóvel exige ato aplicável e cartografia validada."
+  ],
   "notas": [
-    "Site: https://administradorgeral.github.io/PNSRMataCamara/",
-    "Repo: https://github.com/administradorgeral/PNSRMataCamara",
-    "documentos_iniciais/ fica só no local (dados pessoais; ver .gitignore)",
-    "Para atualizar o portal: 05_gis.py (e 09_qa.py se o acervo/eixos mudaram) → commit → push (workflow publica)",
-    "Deploy Pages: se deploy-pages falhar com 'Found 0 artifacts'/'Multiple artifacts', apagar os artefatos github-pages do run via API e re-dispatch por workflow_dispatch — NUNCA rerun-failed-jobs (duplica artefato); workflow já tem sleep 20 de propagação",
-    "Nomes de camada: curadoria em NOMES_CURADOS (05_gis.py) com fallback heurístico; quirk do catálogo: anexo-iii tem codigo_anexo='relatorio-tecnico'",
-    "Quirk do relatorio-tecnico: [[p.N]] aparece no índice E no corpo — extrair conteúdo pela ÚLTIMA ocorrência do marcador",
-    "Quirks dos vetores: PDA 2019 e RBCV têm GeometryCollection; RBCV e APA têm feições de linha — teste espacial do QA desdobra geometrias e trata linha como limite, não como área",
-    "Quirk de gravação: o literal da tag think do Qwen3 é mutilado ao escrever via heredoc/edit nesta cadeia — usar concatenação '<'+'think'+'>' em python",
-    "qa-ia.js: Gemini BYOK — a chave NUNCA em arquivo do repo (Pages público); fica em localStorage do visitante; recebe só QA.ultimoPacote; QAIA.validar marca resposta sem citação e citação fora do pacote; carregar depois de qa.js",
-    "Chave de API que circulou no chat: recomenda-se ROTAÇÃO em aistudio.google.com/apikey quando conveniente",
-    "Quirk de gravação: o literal da tag think do Qwen3 é mutilado ao escrever via heredoc/edit nesta cadeia — usar concatenação '<'+'think'+'>' em python"
+    "Portal https://administradorgeral.github.io/PNSRMataCamara/ · repositório https://github.com/administradorgeral/PNSRMataCamara.",
+    "Retomada complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393. Consultar memoria/registro.md e memoria/decisoes.md para histórico.",
+    "Teste reproduzível e referências oficiais em docs/portal-gis.md. O PDF e os 9 PNG permanecem no acervo local.",
+    "D15/D16: Gemini BYOK recebe só o pacote do motor. Teste em celular com chave do visitante e observação de cota 429 seguem pendentes.",
+    "Consultar eixos/lacunas.yaml. Abertas lac-04, 05, 06, 07, 10, 11, 12 e 14. O confronto com os mapas oficiais é lac-04."
   ]
 }

@@ -1,6 +1,6 @@
 # Portal GIS móvel — estudo e especificação
 
-Versão: 1.0 — implementado em `publico/` (gerado por `ferramentas/05_gis.py`).
+Versão: 1.1 — implementado em `publico/` (gerado por `ferramentas/05_gis.py`).
 
 ## Objetivo
 
@@ -22,53 +22,88 @@ publico/
 
 - **Sem build, sem framework**: 3 arquivos de aplicação (~11 KB) + Leaflet
   (147 KB). Carga inicial ≈ 200 KB + 1 imagem; o acervo inteiro de camadas tem
-  **~3,7 MB** (com todas as fontes citadas incluídas).
+  tamanho variável conforme o conjunto de mapas, vetores e fontes publicado.
 - **Autossuficiência**: o portal não referencia nada fora da sua pasta —
   markdowns e CSVs citados são copiados para `fontes/` pelo gerador. Assim
   funciona igual em GitHub Pages, em pendrive ou em qualquer subpasta.
 - **Preload zero**: cada carta só baixa quando o usuário liga a camada.
 
-## Georreferência a partir dos metadados das cartas (o estudo central)
+## Posição das cartas no mapa
 
-Os PDFs cartográficos são exportações de SIG (padrão **GeoPDF** da Adobe) e
-carregam metadados geoespaciais embutidos que o conversor textual não expõe.
-A descoberta foi feita varrendo os bytes brutos dos PDFs por marcadores
-(`LGIDict`, `GPTS`, `GCS`, `EPSG`):
+O gerador lê os objetos de cada página do PDF, inclusive os comprimidos, pelo caminho
+`/VP → /Measure → /GPTS`. As coordenadas são pares latitude/longitude. Entre os
+quadros candidatos, o filtro descarta extensões de dois graus ou mais em qualquer
+eixo. Passar nesse filtro só indica uma extensão plausível.
 
-1. **`/Measure /Subtype/GEO` com `/GPTS` e `/LPTS`** — presente em 10 cartas
-   (planialtimétrico, APP, altimétrico, declividade, pedológico, parcelas
-   fitossociológicas, uso e ocupação ×3, propriedades vizinhas). `GPTS` traz os
-   **cantos do quadro do mapa em latitude/longitude** (GCS SAD69); `LPTS` mapeia
-   esses cantos à página. Basta extrair o array e usar o retângulo como bounds
-   da camada — georreferência exata, sem interpolação.
-2. **Dois arrays por PDF**: um do quadro do mapa (~0,03°) e outro da zona UTM
-   inteira (~8°). O gerador escolhe o de menor abrangência (regra: < 2°).
-3. **Metadados textuais das cartas** (escala, projeção, datum, fuso, responsável
-   técnico, desenho) são parseados do texto das páginas e exibidos na legenda
-   de cada camada — ex.: escala 1:5.000, UTM SIRGAS 2000 fuso 23S.
+Em nove cartas, o portal posiciona a imagem pela grade UTM impressa, com ajuste aos
+rótulos de leste e norte em SIRGAS 2000, fuso 23S (D10). O catálogo registra o
+número de rótulos usados e o resíduo do ajuste. A carta de parcelas fitossociológicas
+usa o quadro GPTS e aparece no catálogo com confiança baixa. A acurácia absoluta
+no terreno exige controle independente. Ver `docs/consulta-ponto.md`.
 
-### Achado relevante: georreferência inconsistente nos ZONEAMENTOS
+Os dois zoneamentos avulsos declaram coordenadas que abrangem centenas de quilômetros.
+O portal os mantém entre as cartas sem georreferência confiável. Para os polígonos
+vetoriais, a consulta de ponto considera o contorno externo e desconta cada anel
+interno. [GeoJSON, seção 3.1.6](https://www.rfc-editor.org/rfc/rfc7946.html#section-3.1.6)
 
-Os dois PDFs "ZONEAMENTO DO PNMSR" têm extensão GeoPDF, mas o `GPTS` embutido
-abrang **~150 × 250 km** (lat −23,2..−24,8; lon −46,7..−49,0) — erro de
-exportação no software de origem (frame errado no layout). O gerador rejeita e
-registra o motivo; esses mapas aparecem no grupo "cartas sem georreferência
-confiável". **Correção definitiva é na fonte**: reexportar o zoneamento do SIG
-com o data frame correto e o portal passa a georreferenciá-lo automaticamente.
-O ANEXO III (mapas escaneados) não tem extensão geoespacial nem grade textual —
-mesmo tratamento, com as pranchas convertidas a WebP.
+## Citação de uma página do Anexo III
 
-### Datum (caveat honesto)
+A rota `fontes/ver.html?doc=anexo-iii&p=N` identifica a edição e a página.
+O painel de camadas oferece nove links. Nos demais documentos, cada marcador
+isolado `[[p.N]]` cria um destino no corpo. As referências do sumário apontam para
+esse destino. O leitor distingue uma página fora do intervalo de uma página do PDF
+que só tem registro no acervo gráfico e carece de trecho marcado no leitor textual.
 
-As camadas usam os GCS declarados nos PDFs (SAD69/SIRGAS 2000). Sobreposição
-**entre camadas é consistente** (mesmo referencial). A base OSM (opcional, fora
-por padrão) usa WGS84/Mercator e pode apresentar deslocamento de dezenas de
-metros em relação ao SAD69 — registrado na UI e no `camadas.json`.
+| Páginas do Anexo III | O que o leitor apresenta |
+|---|---|
+| 1 | Capa e identificação do documento |
+| 3 | Quatro vistas aéreas com posição e ano impressos |
+| 2 e 4 a 9 | Prancha ampliável, rótulos e símbolos da legenda. A p.9 tem duas legendas |
+| Fora de 1 a 9 | Aviso com o número solicitado e links para as páginas existentes |
+
+O catálogo de conversão associa cada PNG à página pelo nome `anexo-iii__pN`.
+O arquivo `territorio/anexo-iii.yaml` registra o identificador da edição, a leitura
+dos rótulos, os limites dos recortes e a posição dos símbolos. `05_gis.py` verifica a
+edição e a sequência de páginas e publica o WebP integral e os recortes sem perdas.
+O leitor mostra o símbolo original ao lado do rótulo e permite ampliar a prancha.
+Na p.8, `[…]` indica o corte já visível na legenda impressa. Nas pp.8 e 9, o título
+identifica a comparação com uma proposta de revisão de 2026.
+
+Na capa e na página das vistas aéreas, o PDF não declara GPTS. Nas sete cartas,
+as amplitudes dos quadros variam de 1,36° a 1,94° em latitude e de 2,07° a 2,95°
+em longitude (valores arredondados para fora). O portal oferece essas pranchas
+para consulta documental. A incidência sobre um imóvel depende do ato de delimitação
+aplicável, de cartografia com procedência e de precisão conhecida.
+
+Em 10/12/2026 o PDF do Anexo III disponível no portal municipal tinha o mesmo
+SHA-256 do original local, registrado por inteiro no YAML. O leitor oferece o
+link para essa edição. A Prefeitura identifica o material como parte da elaboração
+do plano. O comunicado de 08/12 registra a convocação de audiências para 9 e 16/12.
+[Materiais da Prefeitura](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo)
+e [convocação das audiências](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara).
+
+### Como repetir a aceitação
+
+Com o ambiente do projeto, instale o Playwright apenas para o teste de navegador:
+
+```powershell
+./.venv/Scripts/python.exe -m pip install playwright
+./.venv/Scripts/python.exe -m playwright install chromium
+./.venv/Scripts/python.exe ferramentas/teste_leitor.py --largura 320
+./.venv/Scripts/python.exe ferramentas/teste_leitor.py --largura 390 --base-url https://administradorgeral.github.io/PNSRMataCamara/
+```
+
+O ensaio usa toque emulado. Abre as nove pranchas pelo mapa, segue uma citação do
+“Pergunte ao mapa”, decodifica imagens, confere legendas, testa ampliação e as falhas
+de página e imagem. Percorre os 28 documentos, o sumário e os 248 destinos do
+relatório. `--capturas PASTA` grava as telas do anexo. Em aparelho físico, repetir
+as mesmas entradas e verificar o gesto de arrastar a prancha ampliada e a leitura
+dos símbolos. A largura de 320 pixels CSS segue o critério de refluxo do texto.
+[W3C, WCAG 2.2, Reflow](https://www.w3.org/WAI/WCAG22/Understanding/reflow.html)
 
 ## Funcionalidades do portal
 
-- **Sobreposição geográfica real**: cada carta assenta nas coordenadas dos seus
-  GPTS — camadas de origens diferentes se alinham sem ajuste manual.
+- A comparação de cartas usa o método registrado para cada camada em `dados/camadas.json`.
 - **Transparência** por camada (slider, 0–100%).
 - **Reordenação de camadas** (↑/↓) com z-index aplicado na hora.
 - **Compara A/B**: duas camadas lado a lado com divisor arrastável (pointer

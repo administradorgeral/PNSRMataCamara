@@ -4,85 +4,228 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1d2b22">
-<title>Fonte — PNMSR</title>
+<title>Fonte · PNMSR</title>
 <style>
-  :root { --verde: #1d2b22; --papel: #f7f6f2; --tinta: #20241f; --linha: #d8d5cc; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-         color: var(--tinta); background: var(--papel); }
-  header { position: sticky; top: 0; background: var(--verde); color: #fff;
-           padding: 10px 14px; display: flex; align-items: center; gap: 10px; }
-  header a { color: #fff; font-size: 13px; text-decoration: none;
-             border: 1px solid rgba(255,255,255,.4); border-radius: 999px; padding: 6px 12px; }
-  header strong { font-size: 14px; flex: 1; min-width: 0; overflow: hidden;
-                  text-overflow: ellipsis; white-space: nowrap; }
-  main { max-width: 860px; margin: 0 auto; padding: 16px 16px 40px; }
-  h3 { font-size: 17px; margin: 22px 0 8px; }
-  h4 { font-size: 15px; margin: 18px 0 6px; }
-  p { margin: 8px 0; }
-  .p-anc { color: #1f5c3d; background: #e4efe8; font-size: 11.5px; border-radius: 999px;
-           padding: 2px 8px; text-decoration: none; margin: 0 4px 0 2px; vertical-align: 1px; }
-  :target { background: #fff3c4; outline: 2px solid #e6c860; border-radius: 6px; }
-  table { border-collapse: collapse; font-size: 13px; max-width: 100%; display: block; overflow-x: auto; }
-  td, th { border: 1px solid var(--linha); padding: 4px 8px; text-align: left; }
-  footer { color: #6a6f66; font-size: 12px; margin-top: 28px; }
+  [hidden] { display: none !important; }
+  body { margin: 0; font: 16px/1.5 system-ui, sans-serif; color: #202a23; background: #f7f6f2; }
+  header { position: sticky; top: 0; z-index: 1; padding: 4px 16px; display: flex; align-items: center;
+           gap: 16px; color: white; background: #1d2b22; }
+  header a { color: white; white-space: nowrap; }
+  header strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  header strong.anexo { white-space: normal; line-height: 1.25; }
+  main, footer { max-width: 850px; margin: auto; padding: 16px; }
+  main { overflow-wrap: anywhere; }
+  h1 { margin: .2em 0 .5em; font-size: clamp(1.45rem, 5vw, 2rem); line-height: 1.2; }
+  h2, h3 { margin: 1em 0 .4em; line-height: 1.25; }
+  p { margin: .6em 0; }
+  a, summary { color: #175937; }
+  header a, nav a, button, summary { min-height: 44px; align-content: center; }
+  nav { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  nav a, button { display: inline-grid; place-items: center; font: inherit; padding: 6px 12px;
+                  border: 1px solid #a7b7ab; border-radius: 6px; text-decoration: none; background: #fff; color: #184d31; }
+  nav a { min-width: 44px; }
+  nav [aria-current] { background: #245138; color: white; }
+  button, summary { cursor: pointer; }
+  .pagina, .p-anc { color: #1f5c3d; background: #e4efe8; border-radius: 4px; padding: 2px 6px; }
+  .pagina { display: inline-block; scroll-margin-top: 66px; margin-top: 1rem; }
+  .p-anc { font-size: .9em; }
+  .citada, :target.pagina { background: #fff1b8; outline: 2px solid #b78726; }
+  figure { margin: 14px 0; }
+  .quadro { overflow: auto; max-height: 68vh; border: 1px solid #c5cfc7; background: white; }
+  .quadro img { display: block; width: 100%; height: auto; }
+  .quadro.ampliado img { width: auto; max-width: none; }
+  .legenda { border-top: 1px solid #ccd5cd; padding: 4px 0 12px; }
+  .legenda ul { margin: 6px 0 10px; padding-left: 1.35em; }
+  .legenda li { padding: 2px 0; }
+  .legenda .chaves { list-style: none; padding: 0; }
+  .chaves li { display: flex; gap: .5em; align-items: flex-start; margin: .25em 0; }
+  .chaves .sem-simbolo { font-weight: 600; }
+  .amostra { position: relative; overflow: hidden; width: 52px; height: 32px; flex: none; }
+  .amostra img { position: absolute; max-width: none; }
+  .recorte { display: block; max-width: 100%; height: auto; }
+  .contexto, .aviso { padding: 10px 14px; border-left: 3px solid #668777; background: #eaf0e9; }
+  .aviso { border-color: #aa7922; background: #fff2d4; }
+  table { display: block; width: fit-content; max-width: 100%; overflow-x: auto; border-collapse: collapse; font-size: .9rem; }
+  th, td { padding: 4px 8px; border: 1px solid #c5cfc7; text-align: left; }
+  footer { font-size: .9rem; border-top: 1px solid #ccd5cd; }
 </style>
 </head>
 <body>
-<header>
-  <a href="../">← mapa</a>
-  <strong id="titulo">carregando…</strong>
-</header>
-<main id="conteudo"><p>carregando…</p></main>
-<footer>Texto integral convertido com validação (documentos_processados → publico/fontes/markdown). Citação pelo padrão <code>[[p.N]]</code> do acervo.</footer>
+<header><a href="../">← Mapa</a><strong id="titulo">Fonte do plano de manejo</strong></header>
+<main id="conteudo"><p>Carregando a fonte…</p></main>
+<footer id="fonte" hidden></footer>
 <script>
 "use strict";
 const q = new URLSearchParams(location.search);
 const doc = q.get("doc") || "";
-const pAlvo = parseInt(q.get("p") || "", 10);
 const titulo = document.getElementById("titulo");
 const conteudo = document.getElementById("conteudo");
-
-function esc(s) { return s.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
-
+const fonte = document.getElementById("fonte");
+function esc(s) {
+  return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+function aviso(texto) {
+  return `<p class="aviso" role="status">${esc(texto)}</p>`;
+}
+function formatar(linha) {
+  return esc(linha).replace(/&lt;br\s*\/?&gt;/gi, "<br>")
+    .replace(/\[\[p\.(\d+)\]\]/g, '<a class="p-anc" href="#p-$1">p.$1</a>')
+    .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>");
+}
 function renderizar(md) {
-  const linhas = md.split(/\r?\n/);
-  const fora = [];
-  let emHtml = false;
+  const linhas = md.replace(/<!-- (?:Start|End) of picture text -->/g, "").split(/\r?\n/);
+  const html = [];
+  let emTabela = false;
   for (const linha of linhas) {
-    if (/^\s*</.test(linha)) { emHtml = linha.trim() !== ""; fora.push(esc(linha)); continue; }
-    if (emHtml) { fora.push(esc(linha)); continue; }
-    let t = esc(linha);
-    t = t.replace(/\[\[p\.(\d+)\]\]/g, '<a class="p-anc" id="p-$1" href="#p-$1">p.$1</a>');
-    const h = t.match(/^(#{1,4})\s+(.*)$/);
-    if (h) { fora.push(`<h${Math.min(h[1].length + 1, 5)}>${h[2]}</h${Math.min(h[1].length + 1, 5)}>`); continue; }
-    if (!t.trim()) { fora.push(""); continue; }
-    t = t.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*\n]+)\*/g, "$1<em>$2</em>");
-    fora.push(`<p>${t}</p>`);
-  }
-  conteudo.innerHTML = fora.join("\n");
-}
-
-if (!/^[a-z0-9\-]+$/.test(doc)) {
-  titulo.textContent = "documento inválido";
-  conteudo.innerHTML = "<p>Use <code>ver.html?doc=&lt;slug&gt;&amp;p=&lt;pagina&gt;</code>.</p>";
-} else {
-  titulo.textContent = doc;
-  fetch("markdown/" + doc + ".md")
-    .then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); })
-    .then((md) => {
-      renderizar(md);
-      if (pAlvo >= 1) {
-        const alvo = document.getElementById("p-" + pAlvo);
-        if (alvo) alvo.scrollIntoView({ block: "center" });
-        else conteudo.insertAdjacentHTML("afterbegin", `<p><em>página ${pAlvo} não marcada neste documento.</em></p>`);
+    const t = linha.trim();
+    if (t.startsWith("|") && t.endsWith("|")) {
+      if (!emTabela) html.push("<table><tbody>");
+      emTabela = true;
+      const celulas = t.slice(1, -1).split("|");
+      if (!celulas.every(c => /^:?-+:?$/.test(c.trim()))) {
+        html.push("<tr>" + celulas.map(c => `<td>${formatar(c)}</td>`).join("") + "</tr>");
       }
-    })
-    .catch((e) => {
-      titulo.textContent = "erro";
-      conteudo.innerHTML = `<p>Falha ao carregar <code>markdown/${doc}.md</code> (${e.message}).</p>`;
-    });
+      continue;
+    }
+    if (emTabela) html.push("</tbody></table>");
+    emTabela = false;
+    const marca = t.match(/^\[\[p\.(\d+)\]\]$/);
+    if (marca) {
+      html.push(`<a class="pagina" id="p-${marca[1]}" href="#p-${marca[1]}">Página ${marca[1]}</a>`);
+    } else if (/^<\/?(?:table|thead|tbody|tfoot|tr|td|th)>/i.test(t)) {
+      // Só tags estruturais sem atributos passam para o HTML.
+      html.push(formatar(linha).replace(/&lt;(\/?(?:table|thead|tbody|tfoot|tr|td|th))&gt;/gi, "<$1>"));
+    } else if (t) {
+      const h = t.match(/^(#{1,4})\s+(.*)$/);
+      html.push(h ? `<h${h[1].length + 1}>${formatar(h[2])}</h${h[1].length + 1}>` : `<p>${formatar(linha)}</p>`);
+    }
+  }
+  if (emTabela) html.push("</tbody></table>");
+  conteudo.innerHTML = html.join("\n");
 }
+function paginaPedida() {
+  const fragmento = location.hash.match(/^#p-(.*)$/);
+  return fragmento ? fragmento[1] : q.get("p");
+}
+function lerNumero(valor) {
+  return /^[1-9]\d*$/.test(valor) && Number.isSafeInteger(Number(valor)) ? Number(valor) : null;
+}
+function apontarTexto(total) {
+  conteudo.querySelector(".aviso")?.remove();
+  conteudo.querySelector(".citada")?.classList.remove("citada");
+  const pedido = paginaPedida();
+  if (pedido === null) return;
+  const n = lerNumero(pedido);
+  const alvo = n && document.getElementById("p-" + n);
+  if (alvo) {
+    alvo.classList.add("citada");
+    alvo.scrollIntoView({ block: "start" });
+  } else {
+    const msg = !n ? "Referência de página inválida." : n > total ? `A página ${n} não existe neste documento de ${total} páginas.`
+      : `A página ${n} consta no documento, mas não tem trecho marcado nesta versão para leitura.`;
+    conteudo.insertAdjacentHTML("afterbegin", aviso(msg));
+    window.scrollTo(0, 0);
+  }
+}
+function paginador(pranchas, atual) {
+  return '<nav aria-label="Páginas do Anexo III">' + pranchas.map(p =>
+    `<a href="?doc=anexo-iii&amp;p=${p.pagina}" aria-label="Página ${p.pagina}"${p.pagina === atual ? ' aria-current="page"' : ""}>${p.pagina}</a>`
+  ).join("") + "</nav>";
+}
+function legendaHtml(l) {
+  const itens = l.linhas.map((s, i) => {
+    const centro = l.centros?.[i];
+    if (!centro) return `<li class="sem-simbolo">${esc(s)}</li>`;
+    const [x, y] = centro;
+    return `<li><span class="amostra" aria-hidden="true"><img src="../${esc(l.recorte)}" alt=""
+      style="width:${l.largura_ref}px;left:${26-x}px;top:${16-y}px"></span><span>${esc(s)}</span></li>`;
+  }).join("");
+  const detalhe = l.recorte ? `<details><summary>Ver cores e símbolos na legenda original</summary>
+    <a href="../${esc(l.recorte)}"><img loading="lazy" class="recorte" src="../${esc(l.recorte)}" alt="Ampliar recorte original · ${esc(l.titulo)}"></a></details>` : "";
+  return `<section class="legenda"><h2>${esc(l.titulo)}</h2><ul${l.centros ? ' class="chaves"' : ""}>${itens}</ul>${detalhe}</section>`;
+}
+function mostrarPrancha(entrada) {
+  const pranchas = entrada.pranchas;
+  const n = lerNumero(paginaPedida() ?? "1");
+  const p = pranchas.find(item => item.pagina === n);
+  const total = pranchas.length;
+  fonte.innerHTML = `<a href="${esc(entrada.pdf_oficial)}${p ? "#page=" + n : ""}">PDF original da Prefeitura</a>
+    · <a href="${esc(entrada.pagina_prefeitura)}">Processo do plano de manejo</a>
+    · <a href="markdown/anexo-iii.md">Abrir texto convertido em Markdown</a>`;
+  titulo.textContent = "Anexo III · Zona de amortecimento";
+  titulo.classList.add("anexo");
+  document.title = `Anexo III${p ? " · Página " + n : ""} · PNMSR`;
+  if (!p) {
+    const msg = n ? `A página ${n} não existe no Anexo III. O documento tem ${total} páginas.` : "Referência de página inválida.";
+    conteudo.innerHTML = '<h1>Página indisponível</h1>' + aviso(msg) + "<p>Escolha uma página do anexo.</p>" + paginador(pranchas);
+    return;
+  }
+  conteudo.innerHTML = `<p id="p-${n}">Página ${n} de ${total}</p><h1>${esc(p.titulo)}</h1>
+    <figure><div class="quadro" id="quadro"><img id="prancha" alt="Anexo III, página ${n} · ${esc(p.titulo)}"></div>
+    <figcaption>${p.descricao ? esc(p.descricao) : ""}</figcaption></figure>
+    <button id="zoom" type="button" aria-controls="quadro" aria-pressed="false">Ampliar prancha</button>
+    ${p.legendas.map(legendaHtml).join("")}
+    ${p.nota ? aviso(p.nota) : ""}
+    <p class="contexto">${p.gpts === "inconsistente" ? "As coordenadas embutidas nesta página abrangem centenas de quilômetros. " : ""}Para situar uma rua ou um imóvel, é preciso conferir o ato de delimitação e uma base cartográfica com precisão conhecida.</p>
+    ${paginador(pranchas, n)}`;
+  const img = document.getElementById("prancha");
+  const quadro = document.getElementById("quadro");
+  const zoom = document.getElementById("zoom");
+  for (const secao of conteudo.querySelectorAll(".legenda")) {
+    secao.addEventListener("error", (evento) => {
+      if (evento.target.tagName !== "IMG" || secao.querySelector(".aviso")) return;
+      secao.querySelectorAll(".amostra, details").forEach(item => { item.hidden = true; });
+      secao.insertAdjacentHTML("beforeend", aviso("Falha ao carregar os símbolos desta legenda. Consulte a prancha ampliada ou recarregue a página."));
+    }, true);
+  }
+  img.onerror = () => {
+    quadro.innerHTML = aviso(`Falha ao carregar a imagem da página ${n}. Recarregue a página para tentar novamente.`);
+    zoom.hidden = true;
+  };
+  img.src = "../" + p.imagem;
+  zoom.onclick = () => {
+    const ampliado = quadro.classList.toggle("ampliado");
+    zoom.setAttribute("aria-pressed", String(ampliado));
+    zoom.textContent = ampliado ? "Ajustar à tela" : "Ampliar prancha";
+    quadro.tabIndex = ampliado ? 0 : -1;
+    if (!ampliado) quadro.scrollTo(0, 0);
+  };
+}
+async function carregar() {
+  if (!/^[a-z0-9-]+$/.test(doc)) {
+    conteudo.innerHTML = aviso("Documento inválido. Abra uma fonte pelo mapa.");
+    return;
+  }
+  const caminho = "markdown/" + doc + ".md";
+  if (doc === "anexo-iii") {
+    titulo.textContent = "Anexo III · Zona de amortecimento";
+    const res = await fetch("../dados/camadas.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error("Falha ao carregar o catálogo de pranchas.");
+    const entrada = (await res.json()).sem_georef.find(item => item.id === doc);
+    if (!entrada?.pranchas?.length) throw new Error("O catálogo de pranchas do Anexo III está indisponível.");
+    mostrarPrancha(entrada);
+    window.addEventListener("hashchange", () => mostrarPrancha(entrada));
+  } else {
+    const res = await fetch(caminho);
+    if (!res.ok) throw new Error("O texto deste documento está indisponível.");
+    const md = await res.text();
+    const meta = md.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n/);
+    const nome = meta?.[1].match(/^titulo: (.*(?:\r?\n  [^\r\n]+)*)/m)?.[1];
+    titulo.textContent = nome ? nome.replace(/\r?\n +/g, " ") : doc;
+    document.title = titulo.textContent + " · PNMSR";
+    const total = Number(meta?.[1].match(/^paginas: (\d+)/m)?.[1]);
+    renderizar(md.slice(meta?.[0].length || 0));
+    apontarTexto(total);
+    window.addEventListener("hashchange", () => apontarTexto(total));
+    fonte.innerHTML = `<a href="${caminho}">Abrir texto convertido em Markdown</a>`;
+  }
+  fonte.hidden = false;
+}
+carregar().catch(e => {
+  conteudo.innerHTML = aviso(e.message + " Recarregue a página para tentar novamente.");
+});
 </script>
 </body>
 </html>

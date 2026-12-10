@@ -1,9 +1,11 @@
 "use strict";
 
 /* Portal de mapas do PNMSR — leve, sem build, mobile-first.
-   Camadas georreferenciadas pelos metadados GeoPDF (GPTS) das próprias cartas. */
+   Método e confiança da georreferência constam no catálogo de cada carta. */
 
-const PREFIXO_DOC = "fontes/";
+function linkPagina(slug, pagina) {
+  return "fontes/ver.html?" + new URLSearchParams({ doc: slug, p: pagina });
+}
 const mapa = L.map("mapa", { zoomControl: false, attributionControl: false });
 L.control.zoom({ position: "topright" }).addTo(mapa);
 L.control.attribution({ position: "bottomleft", prefix: false })
@@ -107,8 +109,8 @@ function legendaHtml(cfg) {
   const p = linhas.map((l) => `<p>${esc(l)}</p>`).join("");
   const meta = Object.entries(cfg.metadados)
     .map(([k, v]) => `<tr><td>${k}</td><td>${esc(v)}</td></tr>`).join("");
-  const links = [cfg.origem_md ? `<a href="${PREFIXO_DOC}${cfg.origem_md}">markdown fonte</a>` : ""]
-    .concat((cfg.csv || []).map((c) => `<a href="${PREFIXO_DOC}${c}">CSV ${esc(c.split("__p")[1] || "")}</a>`))
+  const links = [cfg.origem_md ? `<a href="${linkPagina(cfg.id, 1)}">Ler fonte</a> <a href="${esc(cfg.origem_md)}">Markdown</a>` : ""]
+    .concat((cfg.csv || []).map((c) => `<a href="${esc(c)}">CSV ${esc(c.split("__p")[1] || "")}</a>`))
     .filter(Boolean).join("");
   return `<div class="legenda">${p || "<p><em>(legenda não textualizada na carta)</em></p>"}</div>
     ${meta ? `<table class="meta-tabela">${meta}</table>` : ""}
@@ -243,7 +245,7 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
   (dados.vetores || []).forEach((cfg) => camadas.push({ cfg, overlay: null, visivel: false, opacidade: 0.6 }));
   const nV = (dados.vetores || []).length;
-  el("dica-geo").textContent = `${camadas.length - nV} cartas georreferenciadas pelos metadados GeoPDF` + (nV ? ` + ${nV} camadas de contexto municipal` : "");
+  el("dica-geo").textContent = `${camadas.length - nV} cartas georreferenciadas` + (nV ? ` + ${nV} camadas de contexto municipal` : "");
 
   const selA = el("sel-a"), selB = el("sel-b");
   const rasters = camadas.filter((c) => c.cfg.tipo !== "vetor");
@@ -260,9 +262,10 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   const semGeo = el("lista-sem-geo");
   (dados.sem_georef || []).forEach((s) => {
     const li = document.createElement("li");
-    const imgs = (s.imagens || []).map((p) => `<a href="${PREFIXO_DOC}${p}">prancha ${esc(p.match(/p(\d+)/)?.[1] || "")}</a>`).join("");
-    li.innerHTML = `<strong>${esc(s.titulo)}</strong><small>${esc(s.motivo)}</small>
-      <div class="links-doc"><a href="${PREFIXO_DOC}${s.origem_md}">markdown fonte</a></div>
+    const imgs = (s.pranchas || []).map((p) =>
+      `<a href="${linkPagina(s.id, p.pagina)}" aria-label="Página ${p.pagina} · ${esc(p.titulo)}">p. ${p.pagina}</a>`).join("");
+    li.innerHTML = `<strong>${s.id === "anexo-iii" ? "Anexo III · Zona de amortecimento" : esc(s.titulo)}</strong><small>${esc(s.motivo)}</small>
+      <div class="links-doc"><a href="${linkPagina(s.id, 1)}">Ler fonte</a> <a href="${esc(s.origem_md)}">Markdown</a></div>
       ${imgs ? `<div class="imagens">${imgs}</div>` : ""}`;
     semGeo.appendChild(li);
   });
