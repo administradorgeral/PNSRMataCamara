@@ -64,9 +64,18 @@ def verificar(browser, base, largura, captura):
     page.locator("#btn-comparar").click()
     page.locator("#btn-comparar").click()
     expect(vetor.locator(".bt-vis")).to_have_attribute("aria-pressed", "true")
-    page.goto(urljoin(base, "mapa.html?painel=perguntar"))
+    # Uma interrupção inicial e uma segunda requisição lenta reproduzem a conexão móvel.
+    busca = urljoin(base, "mapa.html?painel=perguntar")
+    page.route("**/dados/qa/pack.json", lambda rota: rota.abort(), times=1)
+    page.goto(busca)
+    expect(page.locator("#qa-status")).to_contain_text("tentar novamente")
+    pendentes = []
+    page.route("**/dados/qa/pack.json", lambda rota: pendentes.append(rota), times=1)
     page.locator("#qa-input").fill("Qual é a área da zona de amortecimento?")
-    page.locator("#qa-btn").click()
+    with page.expect_request("**/dados/qa/pack.json"):
+        page.locator("#qa-btn").click()
+    expect(page.locator("#qa-status")).to_contain_text("responder à pergunta")
+    pendentes[0].continue_()
     page.locator('#qa-resultados a[href^="estudos/"]').first.click()
     expect(page.locator("#achados")).to_be_visible()
     assert not erros, erros

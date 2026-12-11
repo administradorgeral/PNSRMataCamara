@@ -46,7 +46,8 @@ function qaCarregar() {
         qaStatus(`Acervo carregado: ${QA.pack.chunks.length} trechos · ${QA.pack.documentos ? Object.keys(QA.pack.documentos).length : 28} documentos · ${nAbertas} lacunas abertas (índice em ${Math.round(ms)} ms)`);
       })
       .catch((e) => {
-        qaStatus("Falha ao carregar dados/qa/pack.json — verifique a publicação.");
+        QA.carregando = null;
+        qaStatus("Falha ao carregar o acervo. Toque em Buscar para tentar novamente.");
         console.error(e);
       });
   }
@@ -280,7 +281,12 @@ function qaSecaoEvidencias(pac, consulta) {
     + `</div>`;
 }
 
-function qaRenderResultados(consulta) {
+async function qaRenderResultados(consulta) {
+  if (!QA.pack) {
+    qaStatus("Carregando o acervo para responder à pergunta…");
+    await qaCarregar();
+    if (!QA.pack) return;
+  }
   const alvo = el("qa-resultados");
   const pac = qaPacote(consulta);
   QA.ultimaConsulta = consulta; // consumido pela IA local (qa-ia.js)
