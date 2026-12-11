@@ -57,6 +57,8 @@ documentos_processados/
   (linhas de cabeçalho múltiplas são preservadas como estão; a interpretação
   fica por conta da IA leitora, não do conversor).
 
+Quando as células estão embutidas como imagem em uma página que também contém texto, a transcrição conferida pode ser registrada em `territorio/tabelas-raster/<slug>.yaml`. O conversor verifica o SHA-256 do PDF e da imagem, a página e a legenda antes de posicionar a tabela. Conserva os rótulos, as casas decimais impressas, as células vazias e os cabeçalhos em mais de uma linha. O CSV e a imagem original recebem o sufixo `__tr1` e o catálogo relaciona as imagens em `saidas.imagens_tabelas`. Essa cobertura é explícita por tabela. Em 11/12/2026 foram conferidas as tabelas 7.3-1, 7.3-2 e 7.4-1 do relatório. O leitor oferece os dois arquivos ao lado das células. Uma divergência do original é explicada nas análises e nas notas editoriais do portal.
+
 ## Classificação dos documentos
 
 | Classe | Critério (triagem) | Tratamento |

@@ -34,7 +34,7 @@ MIN_CHUNKS = 500
 TAM_MAX_BYTES = 3_000_000
 TAM_CHUNK = 700
 
-RE_PAGINA = re.compile(r"\[\[p\.(\d+)\]\]")
+RE_PAGINA = re.compile(r"^\[\[p\.(\d+)\]\][ \t]*$", re.M)
 
 
 def fatiar(texto, limite=TAM_CHUNK):
@@ -177,6 +177,7 @@ def parse_analise(md_path, slugs_validos):
     return {
         "id": md_path.relative_to(EIXOS / "analises").with_suffix("").as_posix(),
         "eixo": fm.get("eixo", ""),
+        "eixos_complementares": fm.get("eixos_complementares") or [],
         "escopo": (fm.get("escopo") or "").strip(),
         "documentos": fm.get("documentos") or [],
         "normas": fm.get("normas") or [],
@@ -243,6 +244,8 @@ def main():
 
     analises = analises_estruturadas(set(catalogo.keys()))
     for a in analises:
+        if set(a["eixos_complementares"]) - ids_eixos:
+            erros.append(f"análise {a['id']}: eixo complementar desconhecido")
         if a["eixo"] not in ids_eixos:
             erros.append(f"análise {a['id']}: eixo inexistente: {a['eixo']}")
         if not a["achados"]:
@@ -297,6 +300,12 @@ def main():
     for arquivo in sorted(MD.glob("*.md")):
         shutil.copy2(arquivo, COPIA_MD / arquivo.name)
         copiados += 1
+    for doc in catalogo.values():
+        for imagem in doc["saidas"].get("imagens_tabelas", []):
+            for rel in (Path(imagem), Path(imagem).with_suffix(".csv")):
+                destino = COPIA_MD.parent / rel
+                destino.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(MD.parent / rel, destino)
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     conteudo = json.dumps(pack, ensure_ascii=False, separators=(",", ":"))

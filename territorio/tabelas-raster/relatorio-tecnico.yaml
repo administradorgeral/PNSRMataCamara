@@ -1,0 +1,61 @@
+# Transcrição das células na ordem da imagem. Cabeçalhos agrupados ocupam duas linhas.
+sha256: 7ad2c3dccb1183082cc638f7eb32200c560c99a28be83d2c8dc568c2f4e4cb97
+paginas:
+  153:
+    legenda: "Tabela 7.3-1."
+    imagem_sha256: 03084aed1fc69b6b5cda25b4a0d03c7a46a7b839215401d0ee6ed0cba0f8c103
+    celulas: |
+      Classe de Solo|Distância Linear (m)
+      Rodovia|2.295,20
+      Exóticas|51,33
+      Floresta secundária inicial/médio sem sub-bosque|216,3
+      Pastagem|368,9
+      Floresta Secundária Médio/Avançado|3.195,25
+      Floresta Secundária Inicial|840,56
+      Pastagem suja|1.378,20
+      Solo exposto|148,6
+      Construção|64,53
+      Total|8.558,87
+  155:
+    legenda: "Tabela 7.3-2."
+    imagem_sha256: 278d3461fe0a8a0e3137b8f86e9bd51974f57ca93d4bc50827074f042f7b8d0a
+    celulas: |
+      Classe de Solo|Área (ha)
+      Agricultura|6,03
+      Construção|21,48
+      Estrada|10,84
+      Exóticas|0,74
+      Floresta Secundária Inicial|38,17
+      Floresta secundária inicial/médio sem sub-bosque|21,2
+      Floresta Secundária Médio/Avançado|102,72
+      Instalações agricolas|0,02
+      Lago|0,55
+      Pastagem|86,49
+      Pastagem suja|76,54
+      Pinus/Eucalipto|16,68
+      Rodovia|4,37
+      Solo exposto|6,19
+      Uso florestal diversificado|38,3
+      Total|430,32
+  156:
+    legenda: "Tabela 7.4-1."
+    imagem_sha256: f54b963ec7b658d541c3fe950b1caa6ffb86f6f4d664febe1cea66c7b022b9cc
+    celulas: |
+      Classe ocupação de solo -|2011||2021||Δ%
+      |Área (ha)|%|Área (ha)|%|
+      Agricultura|5,47|1%|6,03|1%|0%
+      Construção|17,85|4%|21,48|5%|1%
+      Estrada|9,95|2%|10,84|3%|0%
+      Exóticas|0,25|0%|0,74|0%|0%
+      Floresta Secundária Inicial|73,21|17%|38,17|9%|-8%
+      Floresta Secundária Inicial/médio sem sub-bosque|18,84|4%|21,20|5%|1%
+      Floresta Secundária Médio/avançado|77,47|18%|102,72|24%|6%
+      Instalações agrícolas|0,02|0%|0,02|0%|0%
+      Lago|0,55|0%|0,55|0%|0%
+      Pastagem|103,75|24%|86,49|20%|-4%
+      Pastagem suja|52,55|12%|76,54|18%|6%
+      Pinus/Eucalipto|18,88|4%|16,68|4%|-1%
+      Rodovia|4,37|1%|4,37|1%|0%
+      Solo exposto|10,56|2%|6,19|1%|0%
+      Uso florestal diversificado|36,60|9%|38,30|9%|0%
+      Total|430,32|100%|430,32|100%|

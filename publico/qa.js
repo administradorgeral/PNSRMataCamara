@@ -148,7 +148,8 @@ function qaPacote(consulta) {
 
   const achados = [];
   for (const a of QA.pack.analises_estruturadas || []) {
-    if (p.eixos.length && !p.eixos.includes(a.eixo)) continue;
+    const eixosDaAnalise = [a.eixo, ...(a.eixos_complementares || [])];
+    if (p.eixos.length && !p.eixos.some((e) => eixosDaAnalise.includes(e))) continue;
     for (const ach of a.achados) {
       const s = qaScoreTexto(ach.texto, p.toks);
       if (s > 0) achados.push({ s, analise: a.id, eixo: a.eixo, ...ach });

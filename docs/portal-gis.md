@@ -133,6 +133,8 @@ dos símbolos. A largura de 320 pixels CSS segue o critério de refluxo do texto
 
 O Anexo III conserva a comparação histórica nas p.8 e 9, identificadas por `situacao: proposta-rejeitada` em `territorio/anexo-iii.yaml`. O leitor mostra a votação antes de ambas as imagens, inclusive na abertura por citação. A página 3 contém uma observação aérea de 2026 e conserva a data da imagem. O leitor acrescenta notas editoriais nas p.225, 235, 236 e 246 do relatório. A fonte convertida permanece verbatim. O teste `ferramentas/teste_leitor.py` verifica a presença e a posição dos avisos, os destinos e a classificação desses materiais na consulta.
 
+As p.153, 155 e 156 do relatório também oferecem transcrição, imagem original e CSV das tabelas de uso do solo. As notas nas p.154–156 explicam a divergência entre os recortes. Depois de converter o relatório, `09_qa.py` publica as fontes e indexa blocos delimitados pelo marcador isolado de página. `conferir_area_entorno.py` reproduz as somas e a medição parcial da carta 5.4.3-1.
+
 - Cartas muito grandes (panorâmicas em alta zoom) podem ficar granuladas no
   limite do WebP 2048 px; o próximo passo de escala é piramide de *tiles* XYZ
   gerada pelo mesmo script (Leaflet consome sem mudança de arquitetura).

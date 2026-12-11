@@ -7,7 +7,7 @@ sha256_12: 7ad2c3dccb11
 paginas: 248
 tipo: nativo
 metodo: texto-nativo
-extraido_em: '2026-12-08'
+extraido_em: '2026-12-11'
 ferramentas: pymupdf 2.2; pymupdf4llm 2.2; pdfplumber 0.11
 ---
 
@@ -3211,6 +3211,20 @@ O PNMSR conta, em sua extensão total, com um perímetro de aproximadamente 8.56
 
 
 
+<!-- tabela-raster: relatorio-tecnico__p153__tr1.png -->
+| Classe de Solo | Distância Linear (m) |
+| --- | --- |
+| Rodovia | 2.295,20 |
+| Exóticas | 51,33 |
+| Floresta secundária inicial/médio sem sub-bosque | 216,3 |
+| Pastagem | 368,9 |
+| Floresta Secundária Médio/Avançado | 3.195,25 |
+| Floresta Secundária Inicial | 840,56 |
+| Pastagem suja | 1.378,20 |
+| Solo exposto | 148,6 |
+| Construção | 64,53 |
+| Total | 8.558,87 |
+
 **Tabela 7.3-1.** Distância em metros lineares de cada classe de uso e ocupação do solo no perímetro do Parque Natural Municipal de São Roque. 
 
 Destaca-se a divisa para a Rua Emiliano Di Cavalcanti, que em sua maior totalidade não é pavimentada, apresentando alguns pontos de erosão moderada e com dois pontos sendo utilizados para depósito de lixo pelos moradores do bairro. Essa parte conta com 175 metros de asfalto, pela Estrada Mário de Andrade e o restante, 2.120 metros, são compostos pela rodovia não pavimentada seguindo pela porção leste do parque. 
@@ -3255,6 +3269,26 @@ No setor sul do mapa, é relevante a ocupação antrópica por meio de áreas ha
 
 
 
+<!-- tabela-raster: relatorio-tecnico__p155__tr1.png -->
+| Classe de Solo | Área (ha) |
+| --- | --- |
+| Agricultura | 6,03 |
+| Construção | 21,48 |
+| Estrada | 10,84 |
+| Exóticas | 0,74 |
+| Floresta Secundária Inicial | 38,17 |
+| Floresta secundária inicial/médio sem sub-bosque | 21,2 |
+| Floresta Secundária Médio/Avançado | 102,72 |
+| Instalações agricolas | 0,02 |
+| Lago | 0,55 |
+| Pastagem | 86,49 |
+| Pastagem suja | 76,54 |
+| Pinus/Eucalipto | 16,68 |
+| Rodovia | 4,37 |
+| Solo exposto | 6,19 |
+| Uso florestal diversificado | 38,3 |
+| Total | 430,32 |
+
 **Tabela 7.3-2.** Área em hectares de cada classe de uso e ocupação do solo no entorno de 500 metros do PNMSR, município de São Roque. 
 
 155 
@@ -3274,6 +3308,27 @@ Também se constata um acréscimo de 6% em áreas de pastagem suja, demonstrando
 A classe de ocupação do solo referente a construção apresentou um crescimento de 1%. 
 
 
+
+<!-- tabela-raster: relatorio-tecnico__p156__tr1.png -->
+| Classe ocupação de solo - | 2011 |  | 2021 |  | Δ% |
+| --- | --- | --- | --- | --- | --- |
+|  | Área (ha) | % | Área (ha) | % |  |
+| Agricultura | 5,47 | 1% | 6,03 | 1% | 0% |
+| Construção | 17,85 | 4% | 21,48 | 5% | 1% |
+| Estrada | 9,95 | 2% | 10,84 | 3% | 0% |
+| Exóticas | 0,25 | 0% | 0,74 | 0% | 0% |
+| Floresta Secundária Inicial | 73,21 | 17% | 38,17 | 9% | -8% |
+| Floresta Secundária Inicial/médio sem sub-bosque | 18,84 | 4% | 21,20 | 5% | 1% |
+| Floresta Secundária Médio/avançado | 77,47 | 18% | 102,72 | 24% | 6% |
+| Instalações agrícolas | 0,02 | 0% | 0,02 | 0% | 0% |
+| Lago | 0,55 | 0% | 0,55 | 0% | 0% |
+| Pastagem | 103,75 | 24% | 86,49 | 20% | -4% |
+| Pastagem suja | 52,55 | 12% | 76,54 | 18% | 6% |
+| Pinus/Eucalipto | 18,88 | 4% | 16,68 | 4% | -1% |
+| Rodovia | 4,37 | 1% | 4,37 | 1% | 0% |
+| Solo exposto | 10,56 | 2% | 6,19 | 1% | 0% |
+| Uso florestal diversificado | 36,60 | 9% | 38,30 | 9% | 0% |
+| Total | 430,32 | 100% | 430,32 | 100% |  |
 
 **Tabela 7.4-1.** Comparação do uso e ocupação do solo do PNMSR entre os anos de 2011 e 2021. 
 

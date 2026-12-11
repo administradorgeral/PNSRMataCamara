@@ -1,17 +1,17 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-11T08:22:25-03:00",
+  "atualizado_em": "2026-12-11T13:42:17-03:00",
   "atualizado_por": "Codex",
-  "fase_atual": "D18 validada localmente, em publicação",
-  "tarefa_atual": "Consulta das pranchas 8 e 9 identifica a rejeição dos PLCs 03/04 de 2026. Auditoria dos 500 m, presença do tema na revisão urbana e alcance de Ganem arquivados em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md.",
-  "proxima_acao": "Verificar a publicação de D18. Para lac-15, localizar o desenho assimétrico do GT de 17/09, a matriz por setor e a devolutiva sobre os 500 m. Conferir ato, memorial e precisão antes de atribuir incidência a imóvel. Homologar a leitura em celular físico.",
+  "fase_atual": "D18 publicada e verificada. D19 em publicação.",
+  "tarefa_atual": "Conferência da área do entorno. Tabelas 7.3-1, 7.3-2 e 7.4-1 recuperadas com imagem e CSV. Há divergência de 265,29 ha entre texto e tabelas. A amostra de quatro classes da carta de 2021 supera 165,03 ha.",
+  "proxima_acao": "Concluir aceite público de D19. Obter os polígonos de 165,03 e 430,32 ha com metadados, máscara e inclusão/exclusão do parque. Localizar matriz de fragilidade e traçado do GT de 17/09 e confrontar com a decisão dos 500 m (lac-15). Conferir ato e memorial antes de consultar por imóvel. Testar em celular físico.",
   "bloqueios": [
     "Ato e cartografia correspondente da ZA sem verificação. Os GPTS de sete pranchas são incompatíveis com a área local.",
     "Faltam desenho georreferenciado da alternativa da oficina e motivação por setor para testar a influência da revisão urbana.",
     "ADB sem aparelho físico para homologação."
   ],
   "notas": [
-    "Ponto de partida: memoria/registro.md e memoria/decisoes.md, D17 e D18. Portal https://administradorgeral.github.io/PNSRMataCamara/. Retomada complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393.",
+    "Consultar D18/D19 em memoria/decisoes.md e eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Reproduzir com ferramentas/conferir_area_entorno.py e ferramentas/teste_leitor.py. Page complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393.",
     "As votações nominais de 08/12 foram 9 × 5 em cada projeto. O material da revisão p.100 registra a reunião de 13/01 sobre o parque e a ZA. O nome de chácaras tem antecedente nas leis de 2006.",
     "Ganem 2015 é referência técnica. A IN 1/2007 citada na p.235 foi revogada pelo art. 15 da IN 7/2017. A IN 22/2026 disciplina as UCs federais. A LC 103/2020, art. 12, I, identifica a subzona da Mata da Câmara no PDA.",
     "Acompanhar eixos/lacunas.yaml, em especial lac-04 (cartas oficiais), lac-10 (arquivar LC 103) e lac-15. O teste físico com BYOK e cota 429 também permanece pendente."

@@ -116,7 +116,7 @@ def tabelas_da_pagina(pdfp: pdfplumber.PDF, n0: int) -> list[dict]:
     return res
 
 
-def csv_de_tabela(slug: str, pagina: int, idx: int, tab: list) -> Path:
+def csv_de_tabela(slug: str, pagina: int, idx: int | str, tab: list) -> Path:
     import csv
     cam = D_TAB / f"{slug}__p{pagina}__t{idx}.csv"
     with cam.open("w", newline="", encoding="utf-8-sig") as f:
@@ -130,6 +130,39 @@ def render_pagina(pg: pymupdf.Page, cam: Path, dpi: int) -> Path:
         pix = pg.get_pixmap(dpi=max(72, dpi // 2))
     pix.save(cam)
     return cam
+
+
+def incluir_tabelas_raster(doc, slug, assinatura, chunks, saidas):
+    fonte = RAIZ / "territorio" / "tabelas-raster" / f"{slug}.yaml"
+    if not fonte.exists():
+        return
+    config = yaml.safe_load(fonte.read_text(encoding="utf-8"))
+    if config["sha256"] != assinatura:
+        raise ValueError(f"{slug}: conferir tabelas raster na nova edição")
+    for pagina, tab in config["paginas"].items():
+        trecho = chunks[pagina - 1]
+        marca = f"**{tab['legenda']}**"
+        meta = trecho["metadata"]
+        if meta.get("page_number", meta.get("page")) != pagina or trecho["text"].count(marca) != 1:
+            raise ValueError(f"{slug} p.{pagina}: legenda da tabela não localizada")
+        imagens = (doc.extract_image(x[0]) for x in doc[pagina - 1].get_images())
+        original = next((i for i in imagens if hashlib.sha256(i["image"]).hexdigest() == tab["imagem_sha256"]), None)
+        if original is None:
+            raise ValueError(f"{slug} p.{pagina}: imagem da tabela não confere")
+        linhas = [linha.split("|") for linha in tab["celulas"].splitlines()]
+        colunas = len(linhas[0])
+        if any(len(linha) != colunas for linha in linhas):
+            raise ValueError(f"{slug} p.{pagina}: linhas com larguras diferentes")
+        # Sufixo distinto das tabelas extraídas por pdfplumber na mesma página.
+        csv = csv_de_tabela(slug, pagina, "r1", linhas)
+        img = csv.with_suffix("." + original["ext"])
+        img.write_bytes(original["image"])
+        saidas["tabelas"].append(f"tabelas/{csv.name}")
+        saidas.setdefault("imagens_tabelas", []).append(f"tabelas/{img.name}")
+        tabela = ["| " + " | ".join(linha) + " |" for linha in linhas]
+        tabela.insert(1, "| " + " | ".join(["---"] * colunas) + " |")
+        bloco = f"<!-- tabela-raster: {img.name} -->\n" + "\n".join(tabela)
+        trecho["text"] = trecho["text"].replace(marca, bloco + "\n\n" + marca)
 
 
 def indice_do_toc(toc: list) -> str:
@@ -152,7 +185,8 @@ def converter(pdf: Path, force: bool) -> dict | None:
     n_pag = len(doc)
     tipo = classificar(doc)
     toc = doc.get_toc(simple=True)
-    sha12 = hashlib.sha256(pdf.read_bytes()).hexdigest()[:12]
+    assinatura = hashlib.sha256(pdf.read_bytes()).hexdigest()
+    sha12 = assinatura[:12]
     codigo = codigo_anexo(pdf.name)
     saidas = {"markdown": f"markdown/{slug}.md", "tabelas": [], "mapas": [], "placas": []}
     avisos = []
@@ -196,6 +230,7 @@ def converter(pdf: Path, force: bool) -> dict | None:
             avisos.append("camada_de_texto_corrompida (códigos CID): páginas afetadas ficam apenas como imagem")
     else:
         chunks = pymupdf4llm.to_markdown(pdf, page_chunks=True, show_progress=False)
+        incluir_tabelas_raster(doc, slug, assinatura, chunks, saidas)
         md = "\n\n".join(
             f"[[p.{c.get('metadata', {}).get('page', i + 1)}]]\n\n{c['text']}"
             for i, c in enumerate(chunks)
@@ -259,15 +294,18 @@ def main():
         print("nenhum PDF encontrado", file=sys.stderr)
         sys.exit(1)
 
+    houve_erro = False
     for pdf in pdfs:
         slug = slug_do_pdf(pdf)
         print(f"-> {slug} ({pdf.stat().st_size // 1024} KB)")
         try:
             r = converter(pdf, args.force)
         except Exception as e:  # noqa: BLE001
+            houve_erro = True
             print(f"  ERRO {slug}: {e}", file=sys.stderr)
-            catalogo[slug] = {"slug": slug, "status": "ERRO", "erro": str(e),
-                              "arquivo_origem": f"documentos_iniciais/{pdf.name}"}
+            if catalogo.get(slug, {}).get("status") != "convertido":
+                catalogo[slug] = {"slug": slug, "status": "ERRO", "erro": str(e),
+                                  "arquivo_origem": f"documentos_iniciais/{pdf.name}"}
             continue
         if r:
             r["status"] = "convertido"
@@ -282,6 +320,8 @@ def main():
         "documentos": dict(sorted(catalogo.items())),
     }, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"catalogo: {cat_path}")
+    if houve_erro:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

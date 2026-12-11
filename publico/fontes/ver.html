@@ -65,6 +65,9 @@ const fonte = document.getElementById("fonte");
 const repo = "https://github.com/administradorgeral/PNSRMataCamara/blob/main/";
 const analise = repo + "eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md";
 const notasRelatorio = {
+  154: "O texto informa aproximadamente 165,03 ha no recorte de 500 m. As tabelas das páginas 155 e 156 registram 430,32 ha. Falta identificar os polígonos usados para explicar a diferença.",
+  155: "As 15 classes desta tabela somam 430,32 ha, total 265,29 ha maior que a área mencionada na página 154. Os dois números vêm do original.",
+  156: "A tabela usa 430,32 ha nos dois anos. A coluna final compara a participação percentual de cada classe. Para construção, 4% e 5% correspondem a uma diferença de cerca de um ponto percentual.",
   225: "A oficina de 17 de setembro propôs 500 m e uma extensão assimétrica de até 3 km. A expressão sobre chácaras e mananciais também tem antecedente nas leis municipais de 2006.",
   235: "A IN ICMBio 1/2007 citada nesta página tratava de reservas extrativistas e de desenvolvimento sustentável federais. O art. 15 da IN 7/2017 a revogou. Os dois raios descritos aqui serviram ao estudo.",
   236: "A equipe escolheu 500 m. A justificativa desta página é geral. Para verificar o efeito sobre uma rua ou um imóvel, é preciso conferir o ato municipal e a cartografia correspondente.",
@@ -88,6 +91,12 @@ function renderizar(md) {
   let emTabela = false;
   for (const linha of linhas) {
     const t = linha.trim();
+    const raster = t.match(/^<!-- tabela-raster: ([a-z0-9-]+__p\d+__tr\d+)\.png -->$/);
+    if (raster) {
+      const base = "tabelas/" + raster[1];
+      html.push(`<p class="origem-tabela"><a href="${base}.png">Ver tabela na imagem original</a> · <a href="${base}.csv">Baixar células em CSV</a></p>`);
+      continue;
+    }
     if (t.startsWith("|") && t.endsWith("|")) {
       if (!emTabela) html.push("<table><tbody>");
       emTabela = true;

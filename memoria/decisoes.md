@@ -184,3 +184,7 @@ Nos textos, só o marcador isolado cria o destino de página. Outras ocorrência
 ## D18 [2026-12-11] Uso documental da revisão urbana rejeitada
 
 Conservar as pranchas integrais e a votação. Nas p.8–9 do Anexo III, a consulta pública identifica a rejeição antes da imagem e já no seletor. Cartas ou vetores da revisão rejeitada só servem à investigação histórica. O mapa de consulta e a interseção por ponto usam a seleção de camadas documentada em `05_gis.py`. No pacote D16, projetos, atos revogados ou anulados e referências metodológicas recebem identificação própria, inclusive nos blocos da IA. A investigação sobre a escolha de 500 m exige evidência por setor, conforme lac-15.
+
+## D19 [2026-12-11] Tabelas em imagem e alcance das áreas calculadas
+
+Transcrever tabelas raster conferidas por página e por hash, com original gráfico e CSV acessíveis na citação. A interpretação conserva os números divergentes no relatório. Os 430,32 ha são o denominador das tabelas e os 165,03 ha são a área indicada no texto da p.154. A carta temática permite testar a compatibilidade desses números com a superfície desenhada. A incidência por imóvel continua dependente de ato, memorial e cartografia. Ver `docs/formato-de-conversao.md`, lac-15 e `ferramentas/conferir_area_entorno.py`.

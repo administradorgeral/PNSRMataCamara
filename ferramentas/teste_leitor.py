@@ -1,7 +1,11 @@
 """Aceitação do leitor em navegador móvel emulado. Ver docs/portal-gis.md."""
 import argparse
+import csv
+import hashlib
+import io
 import json
 import re
+from decimal import Decimal
 from contextlib import contextmanager
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -87,6 +91,10 @@ def verificar(page, base, capturas):
     page.goto(base)
     page.locator("#btn-perguntar").tap()
     expect(page.locator("#qa-status")).to_contain_text("Acervo carregado")
+    page.locator("#qa-input").fill("Qual a área da zona de amortecimento?")
+    page.locator("#qa-btn").tap()
+    expect(page.locator("#qa-resultados")).to_contain_text("265,29 ha")
+    assert page.evaluate("QAIA.blocosDe(QA.ultimoPacote).some(b => b.includes('430,32 ha') && b.includes('165,03 ha'))")
     page.locator("#qa-input").fill("Plano Diretor 2026 proposta rejeitada")
     page.locator("#qa-btn").tap()
     historico = page.locator(".qa-resposta").filter(has=page.get_by_text("Histórico legislativo e documental", exact=True))
@@ -142,6 +150,23 @@ def verificar(page, base, capturas):
         if md.stem == "relatorio-tecnico":
             assert ids == [f"p-{n}" for n in range(1, 249)]
             expect(page.locator("#p-235 + aside")).to_contain_text("revogou")
+            expect(page.locator("#p-155 + aside")).to_contain_text("265,29 ha")
+            for numero in (153, 155, 156):
+                origem = page.locator(f'.origem-tabela a[href$="__p{numero}__tr1.png"]')
+                expect(origem).to_have_count(1)
+                figura = page.request.get(origem.evaluate("a => a.href"))
+                assert figura.ok
+                dados = page.locator(f'.origem-tabela a[href$="__p{numero}__tr1.csv"]')
+                arquivo = page.request.get(dados.evaluate("a => a.href"))
+                assert arquivo.ok
+                png = PUBLICO / f"fontes/tabelas/relatorio-tecnico__p{numero}__tr1.png"
+                assert hashlib.sha256(figura.body()).digest() == hashlib.sha256(png.read_bytes()).digest()
+                tabela = origem.locator("xpath=../following-sibling::table[1]")
+                linhas = list(csv.reader(io.StringIO(arquivo.body().decode("utf-8-sig"))))
+                assert tabela.locator("tr").evaluate_all("rs => rs.map(r => Array.from(r.cells, c => c.textContent.trim()))") == linhas
+                if numero == 155:
+                    assert len(linhas[1:-1]) == 15
+                    assert sum(Decimal(r[1].replace(",", ".")) for r in linhas[1:-1]) == Decimal("430.32")
             page.locator('.p-anc[href="#p-13"]').first.tap()
             expect(page.locator("#p-13")).to_be_in_viewport()
             assert page.locator("#p-13").bounding_box()["y"] >= page.locator("header").bounding_box()["height"]

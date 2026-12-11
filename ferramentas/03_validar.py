@@ -84,7 +84,7 @@ def validar_doc(cat: dict, rng: random.Random) -> dict:
                 r["status"] = "ERRO"
         doc.close()
 
-    for grupo in ("tabelas", "mapas", "placas"):
+    for grupo in ("tabelas", "mapas", "placas", "imagens_tabelas"):
         for rel in cat["saidas"].get(grupo, []):
             f = DESTINO / rel
             if not f.exists() or f.stat().st_size < 15:
