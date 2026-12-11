@@ -180,3 +180,7 @@ Especificação: docs/pergunte-ao-mapa.md, seção D16.
 O leitor identifica o Anexo III pelo slug e associa cada página ao PNG catalogado e ao WebP correspondente. A curadoria de legendas fica em `territorio/anexo-iii.yaml`, vinculada à edição do PDF. Símbolos vêm do recorte da própria página. O texto em tamanho de leitura preserva rótulos truncados com indicação do corte. A consulta por imóvel requer ato aplicável e base posicional validada. Detalhes e teste reproduzível em `docs/portal-gis.md`.
 
 Nos textos, só o marcador isolado cria o destino de página. Outras ocorrências, inclusive no sumário, apontam para ele. Pedido inexistente, ausência de trecho e falha ao carregar a imagem recebem mensagens próprias.
+
+## D18 [2026-12-11] Uso documental da revisão urbana rejeitada
+
+Conservar as pranchas integrais e a votação. Nas p.8–9 do Anexo III, a consulta pública identifica a rejeição antes da imagem e já no seletor. Cartas ou vetores da revisão rejeitada só servem à investigação histórica. O mapa de consulta e a interseção por ponto usam a seleção de camadas documentada em `05_gis.py`. No pacote D16, projetos, atos revogados ou anulados e referências metodológicas recebem identificação própria, inclusive nos blocos da IA. A investigação sobre a escolha de 500 m exige evidência por setor, conforme lac-15.

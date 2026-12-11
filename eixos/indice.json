@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-09",
+  "gerado_em": "2026-12-11",
   "fontes": [
     "eixos/eixos.yaml",
     "eixos/vinculos.yaml",
@@ -123,13 +123,16 @@
         "lei-estadual-9866-1997-apm-mananciais",
         "plano-de-manejo-apa-itupararanga",
         "deliberacao-consema-16-2010",
+        "ganem-2015-zonas-de-amortecimento",
+        "in-icmbio-01-2007-revogada",
         "roteiro-mma-giz-criacao-ucs-municipais",
         "plano-diretor-municipal-2005"
       ],
       "lacunas_abertas": [
         "lac-05-alteracoes-lc-39-40",
         "lac-07-comparativo-500m-vigente-proposto",
-        "lac-14-apm-sao-roque-e-decreto-apa"
+        "lac-14-apm-sao-roque-e-decreto-apa",
+        "lac-15-criterios-do-perimetro-da-za"
       ]
     },
     "fisico": {
@@ -205,7 +208,8 @@
         "decreto-estadual-60133-2014",
         "lei-federal-12651-2012-codigo-florestal",
         "resolucao-conama-303-2002",
-        "plano-de-manejo-apa-itupararanga"
+        "plano-de-manejo-apa-itupararanga",
+        "ganem-2015-zonas-de-amortecimento"
       ],
       "lacunas_abertas": [
         "lac-06-codigo-florestal-conama-mata-atlantica"
@@ -304,6 +308,8 @@
         "lei-estadual-9866-1997-apm-mananciais",
         "plano-de-manejo-apa-itupararanga",
         "deliberacao-consema-16-2010",
+        "ganem-2015-zonas-de-amortecimento",
+        "in-icmbio-01-2007-revogada",
         "roteiro-metodologico-sp-2022",
         "roteiro-metodologico-icmbio-2018",
         "roteiro-mma-giz-criacao-ucs-municipais"
@@ -385,6 +391,42 @@
       ]
     },
     {
+      "id": "ganem-2015-zonas-de-amortecimento",
+      "tipo": "referencial",
+      "esfera": "federal",
+      "data": "2015",
+      "assunto": "Zonas de amortecimento de unidades de conservação. Estudo da Consultoria Legislativa sobre critérios ecológicos, uso do solo, participação e limites identificáveis em campo.",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 246
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "ambiental",
+        "gestao"
+      ]
+    },
+    {
+      "id": "in-icmbio-01-2007-revogada",
+      "tipo": "instrucao-normativa",
+      "uso": "historico",
+      "esfera": "federal",
+      "data": "2007-09-18",
+      "assunto": "Instrução revogada. O art. 6º, V, citado no relatório, tratava dos planos de manejo de RESEX e RDS federais.",
+      "citacoes": [
+        {
+          "slug": "relatorio-tecnico",
+          "p": 235
+        }
+      ],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
       "id": "lei-complementar-102-2020-altera-lc-39",
       "tipo": "lei",
       "esfera": "municipal",
@@ -400,7 +442,7 @@
       "tipo": "lei",
       "esfera": "municipal",
       "data": "2020",
-      "assunto": "Lei Complementar do Plano Diretor Ambiental (PDA) — insere o PNMSR na Subzona Prioritária para Conservação da Biodiversidade",
+      "assunto": "Institui o Plano Diretor Ambiental. O art. 12, I, inclui Mata da Câmara entre as quatro subzonas da Zona Prioritária de Proteção à Biodiversidade.",
       "citacoes": [],
       "eixos": [
         "juridico-territorial",
@@ -410,6 +452,7 @@
     {
       "id": "lei-complementar-125-2022-anulada",
       "tipo": "lei",
+      "uso": "historico",
       "esfera": "municipal",
       "data": "2022",
       "assunto": "ANULADA pelo TJSP (ADI 2048131-35.2024): regularização/desafetação — NÃO constitui norma vigente; registro da cadeia legislativa",
@@ -759,6 +802,7 @@
     {
       "id": "plano-diretor-ambiental-2019",
       "tipo": "plano",
+      "uso": "referencial",
       "esfera": "municipal",
       "data": "2019",
       "assunto": "insere o PNMSR na Subzona Prioritária para Conservação da Biodiversidade",
@@ -776,6 +820,7 @@
     {
       "id": "plano-diretor-municipal-2005",
       "tipo": "plano",
+      "uso": "historico",
       "esfera": "municipal",
       "data": "2005",
       "assunto": "Plano Diretor Municipal de São Roque",
@@ -844,7 +889,7 @@
       "tipo": "resolucao",
       "esfera": "federal",
       "data": "17/12/2010",
-      "assunto": "licenciamento ambiental — autorização do órgão da Unidade de Conservação afetada e sua zona de amortecimento",
+      "assunto": "licenciamento ambiental de empreendimentos que afetem unidades de conservação, com hipóteses distintas para EIA/RIMA e ciência ao gestor",
       "citacoes": [],
       "eixos": [
         "juridico-territorial",
@@ -1111,7 +1156,8 @@
       "lac-10-texto-lc-103-2020",
       "lac-11-clima-em-serie",
       "lac-12-visitação-em-serie",
-      "lac-14-apm-sao-roque-e-decreto-apa"
+      "lac-14-apm-sao-roque-e-decreto-apa",
+      "lac-15-criterios-do-perimetro-da-za"
     ],
     "fechadas": [
       "lac-01-ata-votacao-pls-2026",

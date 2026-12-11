@@ -223,7 +223,7 @@ def anexo_ilustrado(c):
             gpts = extrair_gpts(doc.pages[numero - 1])
             prancha = {"pagina": numero, "imagem": webp, "titulo": info["titulo"],
                        "gpts": "presente" if isinstance(gpts, dict) else (gpts or "ausente")}
-            for campo in ("descricao", "nota"):
+            for campo in ("descricao", "nota", "situacao"):
                 if campo in info:
                     prancha[campo] = info[campo]
             prancha["legendas"] = []

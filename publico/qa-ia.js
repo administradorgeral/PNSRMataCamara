@@ -50,24 +50,31 @@ QAIA.mascara = function (k) {
 
 /* ---------- pacote D16 → blocos de evidência + prompt fechado ---------- */
 
-QAIA.blocosDe = function (pac) {
+QAIA.blocosDe = function (pac, mapaPaginas = {}) {
   const nomes = Object.fromEntries((QA.pack.entidades || []).map((e) => [e.id, e.nome || e.id]));
   const blocos = [];
-  const add = (rotulo, texto) => {
-    if (texto && blocos.length < QAIA.MAX_BLOCOS) blocos.push(`[${rotulo}] ${String(texto).trim()}`);
+  const add = (rotulo, texto, evidencias = []) => {
+    if (!texto || blocos.length >= QAIA.MAX_BLOCOS) return;
+    blocos.push(`[${rotulo}] ${String(texto).trim()}`);
+    for (const e of evidencias) {
+      for (const pagina of e.paginas || []) mapaPaginas[pagina] ??= e.slug;
+    }
   };
   (pac.achados || []).slice(0, 3).forEach((a) => {
     const cit = (a.evidencias || []).map((e) => (e.paginas || []).map((p) => `[[p.${p}]]`).join(" ")).filter(Boolean).join(" ");
-    add(`Julgamento curado do plano ${cit}`, a.texto);
+    add(`Julgamento curado do plano ${cit}`, a.texto, a.evidencias);
   });
-  (pac.normas || []).slice(0, 3).forEach((n) => {
-    const cit = n.citacoes && n.citacoes[0] ? ` [[p.${n.citacoes[0].p}]]` : "";
-    add(`Norma ${n.numero && n.numero !== "" ? n.numero : n.id}${cit}`, n.assunto || "");
-  });
+  const documento = (rotulo, n) => {
+    const c = n.citacoes?.[0];
+    add(`${rotulo} · ${n.numero || n.id}${c ? ` [[p.${c.p}]]` : ""}`, n.assunto, c ? [{ slug: c.slug, paginas: [c.p] }] : []);
+  };
+  (pac.historico || []).slice(0, 2).forEach((n) => documento("Histórico, sem efeito normativo", n));
+  (pac.referenciais || []).slice(0, 1).forEach((n) => documento("Estudo técnico", n));
   (pac.trechos || []).slice(0, 3).forEach(({ item }) => {
     if (item.s.startsWith("analise:")) return; // análises já entram como julgamento curado
-    add(`${qaTitulo(item.s)} [[p.${item.p}]]`, item.t.slice(0, QAIA.MAX_TRECHO));
+    add(`${qaTitulo(item.s)} [[p.${item.p}]]`, item.t.slice(0, QAIA.MAX_TRECHO), [{ slug: item.s, paginas: [item.p] }]);
   });
+  (pac.normas || []).slice(0, 3).forEach((n) => documento("Norma", n));
   (pac.contexto || []).slice(0, 2).forEach((r) => {
     const sujeito = nomes[r.sujeito] || r.sujeito, objeto = nomes[r.objeto] || r.objeto;
     add("Contexto territorial curado", `${sujeito} ${r.predicado} ${objeto} — evidência: ${r.evidencia || r.base || ""}`);
@@ -80,27 +87,11 @@ QAIA.blocosDe = function (pac) {
 
 QAIA.montarPrompt = function (consulta) {
   const pac = QA.ultimoPacote || {};
-  const blocos = QAIA.blocosDe(pac);
+  const mapaPaginas = {};
+  const blocos = QAIA.blocosDe(pac, mapaPaginas);
   if (!blocos.length) return null;
   const corpo = blocos.join("\n");
-  const mapaPaginas = {};
-  const permitidas = new Set();
-  // mapa página→slug a partir dos dados ESTRUTURADOS do pacote (não do texto
-  // do rótulo, que pode diferir do slug por acento/traço)
-  const registra = (slug, paginas) => {
-    if (!slug) return;
-    (paginas || []).forEach((p) => {
-      if (!mapaPaginas[p]) mapaPaginas[p] = slug;
-      permitidas.add(Number(p));
-    });
-  };
-  (pac.achados || []).slice(0, 3).forEach((a) => (a.evidencias || []).forEach((e) => registra(e.slug, e.paginas)));
-  (pac.normas || []).slice(0, 3).forEach((n) => (n.citacoes || []).forEach((c) => registra(c.slug, [c.p])));
-  (pac.trechos || []).slice(0, 3).forEach(({ item }) => {
-    if (item.s.startsWith("analise:")) return;
-    registra(item.s, [item.p]);
-  });
-  for (const m of corpo.matchAll(/\[\[p\.(\d+)\]\]/g)) permitidas.add(Number(m[1]));
+  const permitidas = new Set(Object.keys(mapaPaginas).map(Number));
   return {
     sistema: [
       "Você é o assistente do Plano de Manejo do Parque Natural Municipal de São Roque \"Mata da Câmara\".",

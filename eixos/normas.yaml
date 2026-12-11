@@ -213,6 +213,7 @@ normas:
     fonte_externa: fontes_externas/legislacao/lc-102-2020-altera-art-58-lc-39-vigente.pdf
 
   - id: lei-complementar-125-2022-anulada
+    uso: historico
     tipo: lei
     esfera: municipal
     numero: "125"
@@ -277,16 +278,13 @@ normas:
     numero: "103"
     data: "2020"
     assunto: >-
-      Lei Complementar do Plano Diretor Ambiental (PDA) — insere o PNMSR na
-      Subzona Prioritária para Conservação da Biodiversidade
+      Institui o Plano Diretor Ambiental. O art. 12, I, inclui Mata da Câmara
+      entre as quatro subzonas da Zona Prioritária de Proteção à Biodiversidade.
     citacoes: []
     eixos: [juridico-territorial, gestao]
     base: identificação da norma que o acervo cita apenas como "Plano Diretor Ambiental, 2019" (relatorio-tecnico [[p.12]])
-    fonte_externa: >-
-      fontes_externas/pda-2019/pda-2019-texto-integral.pdf (Relatório Final do
-      estudo que fundamentou a lei — Contrato FEHIDRO 255/2014, 144 p., jun.
-      2019; identificação "LC 103/2020" em criterios.pdf p.2) — o TEXTO DA LEI
-      não está arquivado (lac-10)
+    fonte_externa: https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020?Export=Pdf
+    observacoes: O texto da lei foi conferido online. O estudo municipal de 2019 está arquivado em fontes_externas/pda-2019/. A cópia oficial local da lei é objeto de lac-10.
 
   - id: lei-municipal-5053-2019
     tipo: lei
@@ -410,6 +408,7 @@ normas:
     base: entrada bibliográfica do relatório; base dos programas de educação ambiental
 
   - id: plano-diretor-ambiental-2019
+    uso: referencial
     tipo: plano
     esfera: municipal
     numero: "s/n (acervo cita apenas 'Plano Diretor Ambiental, 2019')"
@@ -460,14 +459,15 @@ normas:
     numero: "428"
     data: "17/12/2010"
     assunto: >-
-      licenciamento ambiental — autorização do órgão da Unidade de Conservação
-      afetada e sua zona de amortecimento
+      licenciamento ambiental de empreendimentos que afetem unidades de conservação,
+      com hipóteses distintas para EIA/RIMA e ciência ao gestor
     citacoes: []
     eixos: [juridico-territorial, gestao]
     base: >-
-      pertinente a qualquer empreendimento que afete o PNMSR ou seu entorno;
-      garante à gestão da UC ser ouvida no licenciamento; o acervo não a cita
-    fonte_externa: fontes_externas/legislacao/resolucao-conama-428-2010.pdf (9 p., espelho SIAM-MG)
+      Conferir os arts. 1º e 5º na redação das Resoluções 473/2015 e 508/2025,
+      em conjunto com a Lei 15.190/2025. Distâncias de licenciamento têm finalidade
+      própria. A delimitação da ZA do parque exige fundamento no SNUC e ato competente.
+    fonte_externa: fontes_externas/legislacao/resolucao-conama-428-redacao-508-2025.pdf
 
   - id: lei-estadual-9866-1997-apm-mananciais
     tipo: lei
@@ -511,6 +511,29 @@ normas:
     eixos: [gestao, juridico-territorial]
     base: ato colegiado que confere validade ao PM da APA — emenda da cadeia de legitimidade do zoneamento da APA
     fonte_externa: fontes_externas/legislacao/deliberacao-consema-apa-itupararanga.pdf (18 p., sma.sp.gov.br)
+
+  - id: ganem-2015-zonas-de-amortecimento
+    tipo: referencial
+    esfera: federal
+    numero: Roseli Senna Ganem (2015)
+    data: "2015"
+    assunto: Zonas de amortecimento de unidades de conservação. Estudo da Consultoria Legislativa sobre critérios ecológicos, uso do solo, participação e limites identificáveis em campo.
+    citacoes: [{slug: relatorio-tecnico, p: 246}]
+    eixos: [juridico-territorial, ambiental, gestao]
+    base: As páginas 8 a 10 orientam a comparação de alternativas. A referência à IN ICMBio 1/2007 requer atualização pela revogação em 2017. O estudo não prescreve um raio para a Mata da Câmara.
+    fonte_externa: fontes_externas/referenciais/ganem-2015-zonas-de-amortecimento.pdf
+
+  - id: in-icmbio-01-2007-revogada
+    tipo: instrucao-normativa
+    uso: historico
+    esfera: federal
+    numero: IN ICMBio 1/2007
+    data: "2007-09-18"
+    assunto: Instrução revogada. O art. 6º, V, citado no relatório, tratava dos planos de manejo de RESEX e RDS federais.
+    citacoes: [{slug: relatorio-tecnico, p: 235}]
+    eixos: [juridico-territorial, gestao]
+    base: O art. 15 da IN 7/2017 revogou expressamente a IN 1/2007. O documento externo vinculado é o ato de revogação.
+    fonte_externa: fontes_externas/legislacao/in-icmbio-07-2017-planos-de-manejo.pdf
 
   - id: roteiro-metodologico-sp-2022
     tipo: referencial
@@ -563,6 +586,7 @@ normas:
       Anexo 8.3.1-1 (zoneamento) e o mapa oficial da RBCV 2019
 
   - id: plano-diretor-municipal-2005
+    uso: historico
     tipo: plano
     esfera: municipal
     numero: "s/n (acervo cita apenas 'Plano Diretor Municipal de São Roque, 2005')"

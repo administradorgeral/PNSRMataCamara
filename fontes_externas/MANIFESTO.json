@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-09",
- "origem": "C:/Users/admin/Desktop/pd2 — repositório de apoio à revisão do PDM/LUOS de São Roque (PL-C 03/2026 e PL-C 04/2026, rejeitados pela Câmara em 08/12/2026 — informação do usuário em 09/12/2026)",
+ "gerado_em": "2026-12-11",
+ "origem": "Acervo municipal de apoio e fontes complementares identificadas por arquivo. Os relatórios nominais da 42ª sessão da Câmara registram a rejeição dos PLCs 03 e 04 em 08/12/2026.",
  "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
  "conversoes_kmz": {
   "geodados/kmz/zoneamentos-pl-2026-rejeitado.kmz": {
@@ -403,6 +403,16 @@
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
   },
   {
+   "arquivo": "legislacao/in-icmbio-07-2017-planos-de-manejo.pdf",
+   "bytes": 264051,
+   "sha256_12": "d1a230f934ae",
+   "proveniencia": "ICMBio",
+   "url": "https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/legislacao/instrucoes-normativas/arquivos/intrucao_normativa_07_2017.pdf",
+   "sha256": "d1a230f934aec4443ba8bba3ba584616153b59c0eaacee6f91a72bb666dc2b80",
+   "paginas": 8,
+   "abertura": "02070.003748/2013-99 Número Sei:2311141 MINISTÉRIO DO MEIO AMBIENTE INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE GABINETE DA PRESIDÊNCIA EQSW 103/104, Bloco “C”, Complexo Administrativo - B"
+  },
+  {
    "arquivo": "legislacao/lc-102-2020-altera-art-58-lc-39-vigente.pdf",
    "bytes": 46213,
    "sha256_12": "5929559e08cc",
@@ -555,6 +565,16 @@
    "abertura": "Resolução CONAMA nº 428, de 17 de Dezembro de 2010. Dispõe, no âmbito do licenciamento ambiental, sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que tra"
   },
   {
+   "arquivo": "legislacao/resolucao-conama-428-redacao-508-2025.pdf",
+   "bytes": 185715,
+   "sha256_12": "a691d47119b5",
+   "proveniencia": "CONAMA, texto com alterações até a Resolução 508/2025",
+   "url": "https://conama.mma.gov.br/?id=622&option=com_sisconama&task=arquivo.download",
+   "sha256": "a691d47119b59e9681b1b25bdd7d70394fdb9a82b5d66dbd2bf596269ecad6ef",
+   "paginas": 5,
+   "abertura": "MINISTÉRIO DO MEIO AMBIENTE CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA RESOLUÇÃO N° 428, DE 17 DE DEZEMBRO DE 2010 Correlações: • Alterada pela Resolução nº 473/2015 (altera o §2º do art. 1º e o inciso"
+  },
+  {
    "arquivo": "legislacao/tabela-historica-indices-lc-40-2006-ate-2020.pdf",
    "bytes": 183314,
    "sha256_12": "a6715571561f",
@@ -593,6 +613,16 @@
    "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
    "paginas": 144,
    "abertura": "Plano Diretor Ambiental e Sistema WebGis de Gestão Ambiental do Município de São Roque, SP. RELATÓRIO FINAL No SINFEHIDRO: 2013 – SMT_COB-64 CONTRATO FEHIDRO NO: 255/2014 São Roque, junho de 2019."
+  },
+  {
+   "arquivo": "referenciais/ganem-2015-zonas-de-amortecimento.pdf",
+   "bytes": 416079,
+   "sha256_12": "a89fc8c8a638",
+   "proveniencia": "Consultoria Legislativa da Câmara dos Deputados, Roseli Senna Ganem",
+   "url": "https://bd.camara.leg.br/bd/items/58f69aa4-4fd6-447b-a3eb-11b9cd2c94c7",
+   "sha256": "a89fc8c8a638fa706695fcd12955833f539d1361a6b326ad5d06a223b59bd0c0",
+   "paginas": 22,
+   "abertura": "ESTUDO Câmara dos Deputados Praça dos Três Poderes Consultoria Legislativa Anexo III - Térreo Brasília - DF ZONAS DE AMORTECIMENTO DE UNIDADES DE CONSERVAÇÃO Roseli Senna Ganem Consultor Legislativo d"
   },
   {
    "arquivo": "referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf",

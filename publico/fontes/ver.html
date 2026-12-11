@@ -62,6 +62,14 @@ const doc = q.get("doc") || "";
 const titulo = document.getElementById("titulo");
 const conteudo = document.getElementById("conteudo");
 const fonte = document.getElementById("fonte");
+const repo = "https://github.com/administradorgeral/PNSRMataCamara/blob/main/";
+const analise = repo + "eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md";
+const notasRelatorio = {
+  225: "A oficina de 17 de setembro propôs 500 m e uma extensão assimétrica de até 3 km. A expressão sobre chácaras e mananciais também tem antecedente nas leis municipais de 2006.",
+  235: "A IN ICMBio 1/2007 citada nesta página tratava de reservas extrativistas e de desenvolvimento sustentável federais. O art. 15 da IN 7/2017 a revogou. Os dois raios descritos aqui serviram ao estudo.",
+  236: "A equipe escolheu 500 m. A justificativa desta página é geral. Para verificar o efeito sobre uma rua ou um imóvel, é preciso conferir o ato municipal e a cartografia correspondente.",
+  246: "O estudo de Roseli Ganem (2015) oferece critérios para investigar o entorno. A legislação posterior e os dados do parque são necessários para avaliar a escolha dos 500 m."
+};
 function esc(s) {
   return String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 }
@@ -94,6 +102,9 @@ function renderizar(md) {
     const marca = t.match(/^\[\[p\.(\d+)\]\]$/);
     if (marca) {
       html.push(`<a class="pagina" id="p-${marca[1]}" href="#p-${marca[1]}">Página ${marca[1]}</a>`);
+      if (doc === "relatorio-tecnico" && notasRelatorio[marca[1]]) {
+        html.push(`<aside class="contexto"><strong>Nota do portal</strong> · ${esc(notasRelatorio[marca[1]])} <a href="${analise}">Conferir as fontes e a análise</a></aside>`);
+      }
     } else if (/^<\/?(?:table|thead|tbody|tfoot|tr|td|th)>/i.test(t)) {
       // Só tags estruturais sem atributos passam para o HTML.
       html.push(formatar(linha).replace(/&lt;(\/?(?:table|thead|tbody|tfoot|tr|td|th))&gt;/gi, "<$1>"));
@@ -163,6 +174,11 @@ function mostrarPrancha(entrada) {
     return;
   }
   conteudo.innerHTML = `<p id="p-${n}">Página ${n} de ${total}</p><h1>${esc(p.titulo)}</h1>
+    ${p.situacao === "proposta-rejeitada" ? `<aside class="aviso" id="situacao"><strong>Proposta rejeitada em 8 de dezembro de 2026.</strong>
+      O rótulo “PDA 2026” na legenda identifica a revisão proposta. Os PLCs 03 e 04 não alteraram o Plano Diretor (LC 39/2006), o uso do solo (LC 40/2006) nem o Plano Diretor Ambiental (LC 103/2020). Para consultar um imóvel, confira as leis com suas alterações válidas e os mapas oficiais.
+      <a href="${repo}fontes_externas/legislacao/pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf">Votação do Plano Diretor</a> ·
+      <a href="${repo}fontes_externas/legislacao/pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf">Votação do uso do solo</a> ·
+      <a href="${analise}">Comparar as fontes</a></aside>` : ""}
     <figure><div class="quadro" id="quadro"><img id="prancha" alt="Anexo III, página ${n} · ${esc(p.titulo)}"></div>
     <figcaption>${p.descricao ? esc(p.descricao) : ""}</figcaption></figure>
     <button id="zoom" type="button" aria-controls="quadro" aria-pressed="false">Ampliar prancha</button>

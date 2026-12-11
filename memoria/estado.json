@@ -1,19 +1,19 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-10T18:33:25-03:00",
+  "atualizado_em": "2026-12-11T08:22:25-03:00",
   "atualizado_por": "Codex",
-  "fase_atual": "publicado e verificado em navegador móvel emulado",
-  "tarefa_atual": "Leitor do Anexo III em produção no commit 921288b. As 9 páginas, as legendas, o aviso da p.10 e os 248 destinos do relatório passaram em 320 e 390 px no Pages. Corrigida a consulta a polígonos com vazios.",
-  "proxima_acao": "Repetir em aparelho físico a abertura pelo painel e pela citação, a leitura dos símbolos, o arraste com a prancha ampliada e o aviso da p.10. Para avançar na consulta por imóvel, identificar o ato que delimita a zona de amortecimento e obter cartografia oficial correspondente, com versão, sistema de referência e precisão verificável. A convocação de audiências de 9 e 16/12/2026 documenta a discussão pública.",
+  "fase_atual": "D18 validada localmente, em publicação",
+  "tarefa_atual": "Consulta das pranchas 8 e 9 identifica a rejeição dos PLCs 03/04 de 2026. Auditoria dos 500 m, presença do tema na revisão urbana e alcance de Ganem arquivados em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md.",
+  "proxima_acao": "Verificar a publicação de D18. Para lac-15, localizar o desenho assimétrico do GT de 17/09, a matriz por setor e a devolutiva sobre os 500 m. Conferir ato, memorial e precisão antes de atribuir incidência a imóvel. Homologar a leitura em celular físico.",
   "bloqueios": [
-    "Homologação física do leitor depende de acesso a um celular. ADB não encontrou aparelho conectado.",
-    "As coordenadas embutidas nas sete cartas do Anexo III têm extensão incompatível com a área local. Incidência por imóvel exige ato aplicável e cartografia validada."
+    "Ato e cartografia correspondente da ZA sem verificação. Os GPTS de sete pranchas são incompatíveis com a área local.",
+    "Faltam desenho georreferenciado da alternativa da oficina e motivação por setor para testar a influência da revisão urbana.",
+    "ADB sem aparelho físico para homologação."
   ],
   "notas": [
-    "Portal https://administradorgeral.github.io/PNSRMataCamara/ · implantação verificada https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48652367289.",
-    "Retomada complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393. Consultar memoria/registro.md e memoria/decisoes.md para histórico.",
-    "Edição do PDF municipal conferida por SHA-256. Ver procedência em territorio/anexo-iii.yaml, especificação e comandos em docs/portal-gis.md. O acervo da Mata da Câmara inicia a base territorial consultável por lugar, data, evento e tema.",
-    "D15/D16: Gemini BYOK recebe só o pacote do motor. Teste em celular com chave do visitante e observação de cota 429 seguem pendentes.",
-    "Consultar eixos/lacunas.yaml. Abertas lac-04, 05, 06, 07, 10, 11, 12 e 14. O confronto com os mapas oficiais é lac-04."
+    "Ponto de partida: memoria/registro.md e memoria/decisoes.md, D17 e D18. Portal https://administradorgeral.github.io/PNSRMataCamara/. Retomada complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393.",
+    "As votações nominais de 08/12 foram 9 × 5 em cada projeto. O material da revisão p.100 registra a reunião de 13/01 sobre o parque e a ZA. O nome de chácaras tem antecedente nas leis de 2006.",
+    "Ganem 2015 é referência técnica. A IN 1/2007 citada na p.235 foi revogada pelo art. 15 da IN 7/2017. A IN 22/2026 disciplina as UCs federais. A LC 103/2020, art. 12, I, identifica a subzona da Mata da Câmara no PDA.",
+    "Acompanhar eixos/lacunas.yaml, em especial lac-04 (cartas oficiais), lac-10 (arquivar LC 103) e lac-15. O teste físico com BYOK e cota 429 também permanece pendente."
   ]
 }

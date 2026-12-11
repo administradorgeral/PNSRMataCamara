@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-10",
+ "gerado_em": "2026-12-11",
  "nota_crs": "Consulte o método de cada carta. A grade UTM impressa usa SIRGAS 2000, fuso 23S. A carta de parcelas usa GPTS com baixa confiança. O ajuste à grade e a base OSM servem como referências para consulta visual.",
  "camadas": [
   {
@@ -1247,6 +1247,7 @@
      "imagem": "mapas/anexo-iii__p7.webp",
      "titulo": "Uso do solo e limites de amortecimento",
      "gpts": "inconsistente",
+     "nota": "O relatório estuda 500 m e 3 km na página 235. A oficina sugeriu uma extensão assimétrica na página 225. A equipe técnica escolheu 500 m na página 236.",
      "legendas": [
       {
        "titulo": "Legenda",
@@ -1332,9 +1333,10 @@
     {
      "pagina": 8,
      "imagem": "mapas/anexo-iii__p8.webp",
-     "titulo": "Sobreposição da proposta de revisão de 2026 e do Plano Diretor Ambiental de 2019",
+     "titulo": "Sobreposição da proposta rejeitada de 2026 e do Plano Diretor Ambiental de 2019",
      "gpts": "inconsistente",
-     "nota": "O primeiro rótulo da coluna direita termina na borda da legenda na própria prancha. A referência a 2026 identifica uma proposta de revisão.",
+     "nota": "O primeiro rótulo da coluna direita termina na borda da legenda na própria prancha.",
+     "situacao": "proposta-rejeitada",
      "legendas": [
       {
        "titulo": "Legenda",
@@ -1409,9 +1411,9 @@
     {
      "pagina": 9,
      "imagem": "mapas/anexo-iii__p9.webp",
-     "titulo": "Comparação da proposta de revisão de 2026 e do Plano Diretor Ambiental de 2019",
+     "titulo": "Comparação da proposta rejeitada de 2026 e do Plano Diretor Ambiental de 2019",
      "gpts": "inconsistente",
-     "nota": "A referência a 2026 identifica uma proposta de revisão.",
+     "situacao": "proposta-rejeitada",
      "legendas": [
       {
        "titulo": "Legenda do mapa superior",

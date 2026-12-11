@@ -156,3 +156,10 @@ lacunas:
       obter mapa/ato da APM (SEMIL/portal mananciais ou DAEE) e confrontar com
       a poligonal municipal; arquivar o ato com hash e registrar a resposta
       (positiva/negativa) no contexto territorial
+
+  - id: lac-15-criterios-do-perimetro-da-za
+    eixo: juridico-territorial
+    descricao: O relatório registra a alternativa assimétrica do GT e adota 500 m. Falta a comparação por setor que permita reproduzir a escolha e verificar quais camadas influenciaram a decisão.
+    origem: Anexo III p.7–9 e relatório técnico p.224–227 e 235–236, cotejados em 2026-12-11
+    status: aberta
+    como_fechar: Obter traçados, versões das camadas e devolutiva ou memória de cálculo. Comparar os dois desenhos com os mesmos critérios ambientais, sociais e legais e publicar os motivos por trecho. Para consulta por imóvel, conferir ainda ato, memorial e base posicional validados.

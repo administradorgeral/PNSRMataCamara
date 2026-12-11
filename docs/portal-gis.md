@@ -131,6 +131,8 @@ dos símbolos. A largura de 320 pixels CSS segue o critério de refluxo do texto
 
 ## Limites conhecidos e evolução
 
+O Anexo III conserva a comparação histórica nas p.8 e 9, identificadas por `situacao: proposta-rejeitada` em `territorio/anexo-iii.yaml`. O leitor mostra a votação antes de ambas as imagens, inclusive na abertura por citação. A página 3 contém uma observação aérea de 2026 e conserva a data da imagem. O leitor acrescenta notas editoriais nas p.225, 235, 236 e 246 do relatório. A fonte convertida permanece verbatim. O teste `ferramentas/teste_leitor.py` verifica a presença e a posição dos avisos, os destinos e a classificação desses materiais na consulta.
+
 - Cartas muito grandes (panorâmicas em alta zoom) podem ficar granuladas no
   limite do WebP 2048 px; o próximo passo de escala é piramide de *tiles* XYZ
   gerada pelo mesmo script (Leaflet consome sem mudança de arquitetura).

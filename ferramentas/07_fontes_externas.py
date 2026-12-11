@@ -27,6 +27,12 @@ MANIFESTO = FONTE / "MANIFESTO.json"
 
 NS = {"k": "http://www.opengis.net/kml/2.2"}
 
+ORIGINAIS = {
+    "referenciais/ganem-2015-zonas-de-amortecimento.pdf": ("Consultoria Legislativa da Câmara dos Deputados, Roseli Senna Ganem", "https://bd.camara.leg.br/bd/items/58f69aa4-4fd6-447b-a3eb-11b9cd2c94c7"),
+    "legislacao/in-icmbio-07-2017-planos-de-manejo.pdf": ("ICMBio", "https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/legislacao/instrucoes-normativas/arquivos/intrucao_normativa_07_2017.pdf"),
+    "legislacao/resolucao-conama-428-redacao-508-2025.pdf": ("CONAMA, texto com alterações até a Resolução 508/2025", "https://conama.mma.gov.br/?id=622&option=com_sisconama&task=arquivo.download"),
+}
+
 PROVENIENCIA = {
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
     "estudos-pdm-2026": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
@@ -175,6 +181,8 @@ def main():
         sys.exit(1)
 
     conversoes = {}
+    if "--manifesto" in sys.argv and MANIFESTO.exists():
+        conversoes = json.loads(MANIFESTO.read_text(encoding="utf-8"))["conversoes_kmz"]
     if "--manifesto" not in sys.argv:
         for origem, destino in CONVERSOES_KMZ:
             k = FONTE / origem
@@ -192,9 +200,13 @@ def main():
         if not arquivo.is_file() or arquivo.name == MANIFESTO.name:
             continue  # o manifesto não se descreve (hash de si mesmo seria sempre defasado)
         rel = str(arquivo.relative_to(FONTE)).replace("\\", "/")
-        item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": sha256_de(arquivo)[:12]}
+        assinatura = sha256_de(arquivo)
+        item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": assinatura[:12]}
         sub = rel.split("/")[0] if "/" in rel else ""
         item["proveniencia"] = PROVENIENCIA.get("/".join(rel.split("/")[:2]) if rel.startswith("geodados") else sub, "pd2 (repositório de estudo do PDM/LUOS de São Roque)")
+        if rel in ORIGINAIS:
+            item["proveniencia"], item["url"] = ORIGINAIS[rel]
+            item["sha256"] = assinatura
         if arquivo.suffix.lower() == ".pdf":
             item.update(info_pdf(arquivo))
         elif arquivo.suffix.lower() == ".geojson":
@@ -205,7 +217,7 @@ def main():
 
     manifesto = {
         "gerado_em": date.today().isoformat(),
-        "origem": "C:/Users/admin/Desktop/pd2 — repositório de apoio à revisão do PDM/LUOS de São Roque (PL-C 03/2026 e PL-C 04/2026, rejeitados pela Câmara em 08/12/2026 — informação do usuário em 09/12/2026)",
+        "origem": "Acervo municipal de apoio e fontes complementares identificadas por arquivo. Os relatórios nominais da 42ª sessão da Câmara registram a rejeição dos PLCs 03 e 04 em 08/12/2026.",
         "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
         "conversoes_kmz": conversoes,
         "arquivos": entradas,

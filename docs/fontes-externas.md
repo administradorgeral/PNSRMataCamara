@@ -150,7 +150,7 @@ manual, IAG-USP).
    como fonte (lac-04).
 4. **LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019** — textos localizados em
    siscam/legislacaodigital (exigem sessão; baixar manualmente) (lac-05).
-5. **Texto da LC 103/2020** (o arquivado é o estudo de 2019) (lac-10).
+5. **Texto da LC 103/2020**. O texto promulgado foi conferido na publicação digital da lei. A cópia oficial local com procedência verificável continua em lac-10. [Lei que instituiu o Plano Diretor Ambiental](https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020?Export=Pdf)
 6. **Comparativo espacial vigente × proposto no entorno de 500 m** (lac-07).
 7. **Clima em série** — INMET API inacessível por rotas atuais; CDA/BDMEP
    manual (lac-11).

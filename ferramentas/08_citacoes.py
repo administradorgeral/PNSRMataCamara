@@ -3,7 +3,7 @@
 
 Convenção (ver eixos/analises/_MODELO.md):
   - ACERVO:  `slug [[p.N]]`      — slug do catálogo; a página N precisa existir
-                                    como âncora `[[p.N]]` no markdown convertido.
+                                    como âncora isolada ou imagem integral catalogada.
   - EXTERNO: `arquivo.pdf, p.N`  — arquivo em fontes_externas/; o PDF precisa
                                     ter ≥ N páginas (intervalo `p.N-M` exige ambas).
 
@@ -52,7 +52,14 @@ def main():
             if not arquivo.exists():
                 erros.append(f"{rel}: markdown ausente para {slug}")
                 continue
-            if f"[[p.{p}]]" not in arquivo.read_text(encoding="utf-8"):
+            doc = catalogo[slug]
+            saidas = doc["saidas"]
+            imagens = [*saidas.get("placas", []), *saidas.get("mapas", [])]
+            tem_imagem = any(Path(i).name == f"{slug}__p{p}.png" and
+                             (CATALOGO.parent / i).is_file() for i in imagens)
+            marca = rf"^\[\[p\.{p}\]\][ \t]*$"
+            if not (1 <= int(p) <= doc["paginas"] and
+                    (tem_imagem or re.search(marca, arquivo.read_text(encoding="utf-8"), re.M))):
                 erros.append(f"{rel}: página fora do documento: {slug} [[p.{p}]]")
 
         vistos_ext = set()

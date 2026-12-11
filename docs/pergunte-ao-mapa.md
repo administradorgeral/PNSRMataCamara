@@ -277,3 +277,7 @@ chave (`publico/qa-ia.js`, `index.html`):
 Testes: `teste-ia.cjs` v2 — 34 asserções (sanitização, máscara, troca,
 carbon→flash fallback com 404, classificação 400/403/429, thinkingBudget no
 corpo, thought filtrado, validador, reset) + regressão 13 + 9 = **56 verdes**.
+
+## Uso das fontes em consultas territoriais (D18)
+
+Os projetos de lei do caderno entram no histórico. O campo opcional `uso: historico` identifica atos revogados ou anulados e entradas bibliográficas históricas. Estudos de `tipo: referencial` ou `uso: referencial` têm seção própria. O motor transporta essas distinções até os blocos da IA. A validação de páginas usa os documentos correspondentes aos blocos efetivamente enviados. As consultas por coordenada continuam restritas aos vetores selecionados no gerador do portal.

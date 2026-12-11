@@ -61,6 +61,7 @@ paginas:
         linhas: [Limite do PNMSR, Hidrográfia]
   7:
     titulo: Uso do solo e limites de amortecimento
+    nota: O relatório estuda 500 m e 3 km na página 235. A oficina sugeriu uma extensão assimétrica na página 225. A equipe técnica escolheu 500 m na página 236.
     legendas:
       - titulo: Legenda
         caixa: [0.686, 0.32, 0.996, 0.582]
@@ -82,8 +83,9 @@ paginas:
           - Vegetação pioneira
           - Vegetação pioneira com influência hídrica
   8:
-    titulo: Sobreposição da proposta de revisão de 2026 e do Plano Diretor Ambiental de 2019
-    nota: O primeiro rótulo da coluna direita termina na borda da legenda na própria prancha. A referência a 2026 identifica uma proposta de revisão.
+    titulo: Sobreposição da proposta rejeitada de 2026 e do Plano Diretor Ambiental de 2019
+    situacao: proposta-rejeitada
+    nota: O primeiro rótulo da coluna direita termina na borda da legenda na própria prancha.
     legendas:
       - titulo: Legenda
         caixa: [0.019, 0.776, 0.537, 0.984]
@@ -104,8 +106,8 @@ paginas:
           - Macrozona de Urbanização Específica
           - Macrozona Rural
   9:
-    titulo: Comparação da proposta de revisão de 2026 e do Plano Diretor Ambiental de 2019
-    nota: A referência a 2026 identifica uma proposta de revisão.
+    titulo: Comparação da proposta rejeitada de 2026 e do Plano Diretor Ambiental de 2019
+    situacao: proposta-rejeitada
     legendas:
       - titulo: Legenda do mapa superior
         caixa: [0.453, 0.01, 0.690, 0.244]

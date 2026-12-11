@@ -263,7 +263,7 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   (dados.sem_georef || []).forEach((s) => {
     const li = document.createElement("li");
     const imgs = (s.pranchas || []).map((p) =>
-      `<a href="${linkPagina(s.id, p.pagina)}" aria-label="Página ${p.pagina} · ${esc(p.titulo)}">p. ${p.pagina}</a>`).join("");
+      `<a href="${linkPagina(s.id, p.pagina)}" aria-label="Página ${p.pagina} · ${esc(p.titulo)}">p. ${p.pagina}${p.situacao === "proposta-rejeitada" ? " · proposta rejeitada" : ""}</a>`).join("");
     li.innerHTML = `<strong>${s.id === "anexo-iii" ? "Anexo III · Zona de amortecimento" : esc(s.titulo)}</strong><small>${esc(s.motivo)}</small>
       <div class="links-doc"><a href="${linkPagina(s.id, 1)}">Ler fonte</a> <a href="${esc(s.origem_md)}">Markdown</a></div>
       ${imgs ? `<div class="imagens">${imgs}</div>` : ""}`;

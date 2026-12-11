@@ -20,7 +20,7 @@ function qaTokenizar(s) {
 function qaCarregar() {
   if (QA.pack) return Promise.resolve();
   if (!QA.carregando) {
-    QA.carregando = fetch("dados/qa/pack.json")
+    QA.carregando = fetch("dados/qa/pack.json", { cache: "no-cache" })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then((pack) => {
         const t0 = performance.now();
@@ -165,10 +165,16 @@ function qaPacote(consulta) {
   }
   relacoes.sort((a, b) => b.s - a.s);
 
-  const normas = QA.pack.normas
-    .map((n) => ({ n, s: ((n.eixos || []).some((e) => p.eixos.includes(e)) ? 2 : 0)
-      + qaScoreTexto((n.assunto || "") + " " + (n.base || ""), p.toks) }))
-    .filter((x) => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 5).map((x) => x.n);
+  const documentos = QA.pack.normas.map((n) => {
+    const uso = n.tipo === "projeto-de-lei" ? "historico" : n.uso || n.tipo;
+    const complementar = uso === "historico" || uso === "referencial";
+    const afinidade = !complementar && (n.eixos || []).some((e) => p.eixos.includes(e)) ? 2 : 0;
+    const s = afinidade + qaScoreTexto([n.numero, n.assunto, n.base].join(" "), p.toks);
+    return { n, s, uso, complementar };
+  }).filter((x) => x.s > 0).sort((a, b) => b.s - a.s);
+  const normas = documentos.filter((x) => !x.complementar).slice(0, 5).map((x) => x.n);
+  const historico = documentos.filter((x) => x.uso === "historico").slice(0, 3).map((x) => x.n);
+  const referenciais = documentos.filter((x) => x.uso === "referencial").slice(0, 2).map((x) => x.n);
 
   const nomeEnt = Object.fromEntries((QA.pack.entidades || []).map((e) => [e.id, (e.nome || e.id)]));
   const contexto = (QA.pack.contexto || [])
@@ -180,7 +186,7 @@ function qaPacote(consulta) {
     .filter((x) => x.s > 0 || (p.lacuna && !p.eixos.length))
     .sort((a, b) => b.s - a.s).slice(0, 4).map((x) => x.l);
 
-  return { p, trechos, achados: achados.slice(0, 4), relacoes: relacoes.slice(0, 3), normas, contexto, lacunas };
+  return { p, trechos, achados: achados.slice(0, 4), relacoes: relacoes.slice(0, 3), normas, historico, referenciais, contexto, lacunas };
 }
 
 function qaCitacoesDoc(evs, max = 3) {
@@ -221,9 +227,10 @@ function qaSecaoResposta(pac) {
       + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${QA_REPO}eixos/analises/${a.analise}.md" target="_blank" rel="noopener">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
       + `</ul></div>`;
   }
-  if (pac.normas.length) {
-    html += `<div class="qa-resposta"><strong>Base normativa aplicável</strong><ul>`
-      + pac.normas.map((n) => {
+  for (const [titulo, lista] of [["Normas para conferir", pac.normas], ["Histórico legislativo e documental", pac.historico], ["Estudos e referências técnicas", pac.referenciais]]) {
+    if (!lista?.length) continue;
+    html += `<div class="qa-resposta"><strong>${titulo}</strong><ul>`
+      + lista.map((n) => {
         const cit = (n.citacoes || [])[0];
         return `<li>${esc(n.numero && n.numero !== "" ? n.numero : n.id)} — ${esc(n.assunto)}`
           + (cit ? ` <a class="qa-md" href="fontes/ver.html?doc=${cit.slug}&p=${cit.p}">[[p.${cit.p}]]</a>` : "")
@@ -278,7 +285,7 @@ function qaRenderResultados(consulta) {
   QA.ultimaConsulta = consulta; // consumido pela IA local (qa-ia.js)
   QA.ultimoPacote = pac;
   if (typeof QAIA !== "undefined" && QAIA.reset) QAIA.reset(); // resposta anterior não vale para a nova pergunta
-  const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.contexto.length;
+  const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.historico.length || pac.referenciais.length || pac.contexto.length;
   if (!temAlgo) {
     alvo.innerHTML = `<p class="qa-vazio">Nada encontrado no acervo para “${esc(consulta)}”. Isso pode ser uma lacuna registrada — veja as lacunas no dossiê ou em <a href="${QA_REPO}eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p>`;
     return;
@@ -400,6 +407,9 @@ function qaFormatarContexto(lista) {
 }
 
 function qaLinkFonteExterna(fe) {
+  if (/^https:\/\/[^\s]+$/.test(fe)) {
+    return `<a href="${esc(fe)}" target="_blank" rel="noopener">Fonte original</a>`;
+  }
   const m = String(fe || "").match(/(fontes_externas\/[^\s,;)"]+\.pdf)/);
   return m ? `<a href="${QA_REPO + m[1]}" target="_blank" rel="noopener">PDF</a>` : "";
 }
@@ -430,6 +440,8 @@ function qaDossie(latlng) {
     html += linha("Zoneamento ambiental (reconstrução do PDA 2019):", pda
       ? `<span class="qa-zona" style="border-color:${pda.cor_hex || "#888"}">${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</span> ${pda.implicacao_uso ? esc(pda.implicacao_uso) : ""}${pda.diretriz_ambiental ? ` <small>Diretriz: ${esc(pda.diretriz_ambiental)}</small>` : ""}`
       : "sem feição vetorial neste ponto");
+
+    html += linha("Zona de amortecimento da Mata da Câmara", `A incidência neste ponto depende de ato e cartografia validados. A equipe propôs 500 m. <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&amp;p=236">Ler a decisão da equipe</a> · <a class="qa-md" href="fontes/ver.html?doc=anexo-iii&amp;p=7">Ver a prancha</a>`);
 
     const apa = (achados["apa-itupararanga"] || [])[0];
     html += linha("APA Itupararanga:", apa

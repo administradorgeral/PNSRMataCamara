@@ -37,7 +37,7 @@ ENTIDADES_YAML = RAIZ / "eixos" / "entidades.yaml"
 CONTEXTO_YAML = RAIZ / "eixos" / "contexto-territorial.yaml"
 LACUNAS_YAML = RAIZ / "eixos" / "lacunas.yaml"
 CATALOGO = RAIZ / "documentos_processados" / "catalogo.json"
-TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista", "projeto-de-lei", "decisao-judicial", "deliberacao", "referencial"}
+TIPOS_NORMA = {"lei", "decreto", "portaria", "resolucao", "plano", "lista", "projeto-de-lei", "decisao-judicial", "deliberacao", "referencial", "instrucao-normativa"}
 ESFERAS = {"federal", "estadual", "municipal"}
 PREDICADOS_CONTEXTO = {"contido-em", "fora-de", "adjacente-a", "sobreposto-a", "montante-de", "jusante-de", "integra-sistema", "exerce-papel-de", "significa-para"}
 TIPOS_ENTIDADE = {"unidade-conservacao", "area-protegida-estadual", "bacia-hidrografica", "curso-dagua", "sistema-hidrico", "territorio-municipal", "bioma", "reserva-biosfera", "macrozona", "sistema-verde-proposto"}
@@ -148,6 +148,8 @@ def main():
                 continue
             if n.get("tipo") not in TIPOS_NORMA:
                 erros.append(f"norma {nid}: tipo inválido: {n.get('tipo')}")
+            if "uso" in n and n["uso"] not in {"historico", "referencial"}:
+                erros.append(f"norma {nid}: uso desconhecido: {n['uso']}")
             if n.get("esfera") not in ESFERAS:
                 erros.append(f"norma {nid}: esfera inválida: {n.get('esfera')}")
             if not str(n.get("assunto", "")).strip():
@@ -307,6 +309,7 @@ def main():
             {
                 "id": n.get("id"),
                 "tipo": n.get("tipo"),
+                **({"uso": n["uso"]} if "uso" in n else {}),
                 "esfera": n.get("esfera"),
                 "data": n.get("data"),
                 "assunto": n.get("assunto"),

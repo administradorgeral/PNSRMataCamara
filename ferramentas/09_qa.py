@@ -271,7 +271,7 @@ def main():
         ],
         "vinculos": vinculos,
         "normas": [
-            {k: n.get(k) for k in ("id", "tipo", "esfera", "numero", "data", "assunto", "base", "eixos", "citacoes", "fonte_externa")}
+            {k: n.get(k) for k in ("id", "tipo", "uso", "esfera", "numero", "data", "assunto", "base", "eixos", "citacoes", "fonte_externa")}
             for n in normas
         ],
         "contexto": [

@@ -40,6 +40,7 @@ def verificar(page, base, capturas):
     anexo = next(s for s in camadas["sem_georef"] if s["id"] == "anexo-iii")
     assert [p["pagina"] for p in anexo["pranchas"]] == list(range(1, 10))
     assert [p["pagina"] for p in anexo["pranchas"] if p["gpts"] == "inconsistente"] == [2, 4, 5, 6, 7, 8, 9]
+    assert not any("rejeitad" in v["id"] or "2026" in v["id"] for v in camadas["vetores"])
     for p in anexo["pranchas"]:
         n = p["pagina"]
         page.goto(base)
@@ -49,6 +50,14 @@ def verificar(page, base, capturas):
         expect(page.locator("#titulo")).to_contain_text("Anexo III")
         expect(page.locator(f"#p-{n}")).to_have_text(f"Página {n} de 9")
         expect(page.locator("h1")).to_have_text(p["titulo"])
+        situacao = page.locator("#situacao")
+        if n in (8, 9):
+            expect(situacao).to_contain_text("Proposta rejeitada em 8 de dezembro de 2026")
+            expect(situacao).to_contain_text("LC 103/2020")
+            assert situacao.evaluate("el => el.getBoundingClientRect().bottom <= document.querySelector('figure').getBoundingClientRect().top")
+            expect(situacao.locator('a[href*="relatorio-de-votacao"]')).to_have_count(2)
+        else:
+            expect(situacao).to_have_count(0)
         expect(page.get_by_role("link", name="PDF original da Prefeitura")).to_have_attribute(
             "href", f"{anexo['pdf_oficial']}#page={n}")
         img = page.locator("#prancha")
@@ -78,6 +87,20 @@ def verificar(page, base, capturas):
     page.goto(base)
     page.locator("#btn-perguntar").tap()
     expect(page.locator("#qa-status")).to_contain_text("Acervo carregado")
+    page.locator("#qa-input").fill("Plano Diretor 2026 proposta rejeitada")
+    page.locator("#qa-btn").tap()
+    historico = page.locator(".qa-resposta").filter(has=page.get_by_text("Histórico legislativo e documental", exact=True))
+    expect(historico).to_contain_text("03/2026")
+    expect(historico).to_contain_text("04/2026")
+    assert page.evaluate("""() => {
+        const pac = QA.ultimoPacote;
+        const estudos = qaPacote('Roseli Senna Ganem').referenciais;
+        const blocos = QAIA.blocosDe(pac);
+        return !pac.normas.some(n => n.tipo === 'projeto-de-lei' || n.tipo === 'referencial' || n.uso)
+          && estudos.some(n => n.id === 'ganem-2015-zonas-de-amortecimento')
+          && blocos.some(b => b.startsWith('[Histórico') && b.includes('03/2026'))
+          && !blocos.some(b => b.startsWith('[Norma') && /REJEITADA/.test(b));
+    }""")
     page.locator("#qa-input").fill("Anexo III mapas zona de amortecimento")
     page.locator("#qa-btn").tap()
     assert not page.locator('#qa-resultados a[href*="/blob/main/blob/main/"]').count()
@@ -98,6 +121,8 @@ def verificar(page, base, capturas):
           .map(([lat, lon]) => (qaIntersecao(lat, lon)[camada] || []).includes(classe));
     }""")
     assert resultados == [False, True]
+    page.evaluate("qaDossie({lat: -23.53150, lng: -47.11000})")
+    expect(page.locator("#qa-dossie")).to_contain_text("A incidência neste ponto depende de ato e cartografia validados")
     page.goto(leitor + "anexo-iii&p=10")
     expect(page.get_by_role("status")).to_contain_text("A página 10 não existe")
     expect(page.locator("#prancha")).to_have_count(0)
@@ -116,6 +141,7 @@ def verificar(page, base, capturas):
         assert ids == ["p-" + n for n in marcas] and len(ids) == len(set(ids)), md.stem
         if md.stem == "relatorio-tecnico":
             assert ids == [f"p-{n}" for n in range(1, 249)]
+            expect(page.locator("#p-235 + aside")).to_contain_text("revogou")
             page.locator('.p-anc[href="#p-13"]').first.tap()
             expect(page.locator("#p-13")).to_be_in_viewport()
             assert page.locator("#p-13").bounding_box()["y"] >= page.locator("header").bounding_box()["height"]
