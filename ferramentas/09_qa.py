@@ -23,6 +23,7 @@ from datetime import date
 from pathlib import Path
 
 import yaml
+from portal_estudos import publicar
 
 RAIZ = Path(__file__).resolve().parent.parent
 MD = RAIZ / "documentos_processados" / "markdown"
@@ -321,6 +322,7 @@ def main():
     print(f"pack: {SAIDA.relative_to(RAIZ)} ({tamanho/1e6:.2f} MB)")
     print(f"chunks do acervo: {len(chunks)} | análises: {len(analises)} ({n_achados} achados, {n_relacoes} relações) | normas: {len(normas)} | contexto: {len(contexto)} | entidades: {len(entidades)} | lacunas: {abertas} abertas/{len(lacunas) - abertas} fechadas")
     print(f"markdowns copiados para publico/fontes/markdown/: {copiados}")
+    publicar()
 
 
 if __name__ == "__main__":

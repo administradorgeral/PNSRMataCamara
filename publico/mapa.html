@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d2b22">
+<title>PNMSR — Mapas do Plano de Manejo</title>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<link rel="stylesheet" href="estilo.css?v=20261211c">
+</head>
+<body>
+<header id="barra">
+  <a id="voltar-estudo" href="index.html#estudos">← Estudos</a>
+  <div id="titulo"><strong>Mata da Câmara</strong><span>Mapa do parque</span></div>
+  <button id="btn-perguntar" aria-label="Abrir perguntas ao mapa">Perguntar</button>
+  <button id="btn-camadas" aria-label="Abrir camadas" aria-expanded="false">Camadas</button>
+</header>
+
+<div id="area-mapa">
+  <div id="mapa"></div>
+  <div id="divisor" hidden><span></span></div>
+  <div id="dica-geo">Cartas do Plano de Manejo</div>
+</div>
+
+<div id="scrim" hidden></div>
+<section id="painel" hidden aria-label="Camadas e legendas">
+  <div id="alca" aria-hidden="true"><span></span></div>
+  <div id="painel-cabeca">
+    <strong>Camadas</strong>
+    <button id="btn-fechar" aria-label="Fechar painel">×</button>
+  </div>
+  <div id="painel-corpo">
+    <div id="acoes-gerais">
+      <button id="btn-enquadrar" class="acao">Enquadrar tudo</button>
+      <label class="acao toggle"><input type="checkbox" id="chk-osm"> Base OSM <small>(datum aproximado)</small></label>
+    </div>
+
+    <div id="comparar">
+      <strong>Comparar A/B</strong>
+      <div class="linha-comparar">
+        <select id="sel-a" aria-label="Camada A"></select>
+        <select id="sel-b" aria-label="Camada B"></select>
+        <button id="btn-comparar" class="acao">Ativar</button>
+      </div>
+      <small id="nota-comparar" hidden>Arraste o divisor sobre o mapa.</small>
+    </div>
+
+    <ul id="lista-camadas"></ul>
+
+    <details id="bloco-sem-geo">
+      <summary>Cartas sem georreferência confiável</summary>
+      <ul id="lista-sem-geo"></ul>
+    </details>
+  </div>
+</section>
+
+<section id="painel-qa" hidden aria-label="Pergunte ao mapa">
+  <div id="qa-alca" aria-hidden="true"><span></span></div>
+  <div id="qa-cabeca">
+    <div id="qa-cabeca-txt">
+      <strong>Pergunte ao mapa</strong>
+      <small>Resposta embasada com citação de página · toque em um ponto do mapa para o dossiê do lugar</small>
+    </div>
+    <button id="qa-fechar" aria-label="Fechar perguntas">×</button>
+  </div>
+  <div id="painel-qa-corpo">
+    <div id="qa-status">carregando o acervo…</div>
+    <div class="qa-busca">
+      <input id="qa-input" type="search" placeholder="ex.: trilhas, nascentes, zoneamento…" autocomplete="off">
+      <button id="qa-btn" class="acao">Buscar</button>
+    </div>
+    <div id="qa-chips"></div>
+    <div id="qa-resultados"></div>
+    <div id="qa-ia">
+      <button id="qa-ia-btn" class="acao" type="button">Responder com IA (Gemini — requer chave gratuita)</button>
+      <div class="qa-ia-linha"><button id="qa-ia-trocar" class="link" type="button">trocar ou remover a chave deste aparelho</button></div>
+      <div id="qa-ia-consent" hidden>
+        <p>A IA responde <strong>somente</strong> com o pacote de evidências montado a partir do acervo, citando páginas, e a resposta é validada contra as citações. Para usar, informe sua <strong>chave gratuita da API Gemini</strong> (obtenha em <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">aistudio.google.com/apikey</a>): a chave fica <strong>apenas neste aparelho</strong> (localStorage) e nunca é publicada neste site. Sua pergunta e trechos do acervo público são enviados à API do Google para gerar a resposta; não há servidor nosso no caminho.</p>
+        <p id="qa-ia-aviso-chave" class="qa-ia-aviso" hidden></p>
+        <p id="qa-ia-previa" class="qa-previa"></p>
+        <div class="qa-ia-chave">
+          <input id="qa-ia-key" type="password" placeholder="cole aqui sua chave de API (AIza… ou AQ…)" autocomplete="off">
+          <div class="qa-ia-botoes">
+            <button id="qa-ia-salvar" class="acao" type="button">Salvar chave e responder</button>
+            <button id="qa-ia-cancel" class="acao" type="button">Agora não</button>
+          </div>
+          <div class="qa-ia-linha"><button id="qa-ia-remover" class="link" type="button">remover a chave deste aparelho</button></div>
+        </div>
+      </div>
+      <div id="qa-ia-status" hidden></div>
+      <div id="qa-ia-resposta" hidden></div>
+    </div>
+    <div id="qa-dossie"><p class="qa-vazio">Abra o mapa e toque em um ponto para ver o dossiê do lugar: zoneamento vigente, zoneamento ambiental, APA Itupararanga, cartas que cobrem o ponto, contexto territorial, normas aplicáveis e lacunas abertas.</p></div>
+  </div>
+</section>
+
+<script src="leaflet/leaflet.js"></script>
+<script src="navegacao.js?v=20261211"></script>
+<script src="app.js?v=20261211c"></script>
+<script src="qa.js?v=20261211c"></script>
+<script src="qa-ia.js?v=20261211a"></script>
+</body>
+</html>

@@ -1,0 +1,184 @@
+"""Publica os estudos canônicos e seus vínculos com o leitor e o mapa estático."""
+import json
+import re
+import shutil
+from html import escape
+from pathlib import Path
+from string import Template
+from urllib.parse import quote, urlencode
+
+import markdown
+import yaml
+
+RAIZ = Path(__file__).resolve().parents[1]
+PUBLICO = RAIZ / "publico"
+SITE = "https://administradorgeral.github.io/PNSRMataCamara/"
+REPO = "https://github.com/administradorgeral/PNSRMataCamara/blob/main/"
+EIXOS = {"juridico-territorial": "Território e legislação", "social": "Participação social",
+         "ambiental": "Biodiversidade", "fisico": "Meio físico", "gestao": "Gestão"}
+MODELOS = RAIZ / "ferramentas/modelos-portal"
+
+
+def carregar_json(caminho):
+    return json.loads((RAIZ / caminho).read_text(encoding="utf-8"))
+
+
+def modelo(nome, **valores):
+    return Template((MODELOS / nome).read_text(encoding="utf-8")).substitute(valores)
+
+
+def link_mapa(camada, estudo):
+    return "mapa.html?" + escape(urlencode({"camada": camada, "estudo": estudo}))
+
+
+def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
+    """Resolve citações consecutivas no mesmo parágrafo e conserva o destino de retorno."""
+    referencia = re.compile(
+        r"(?P<link>\[[^\]\n]+\]\([^)\n]+\)|`[^`\n]+`)"
+        r"|(?:(?P<slug>[a-z0-9-]+)\s+)?\[\[p\.(?P<pag>\d+)\]\]"
+        r"|(?P<pdf>[a-z0-9-]+\.pdf)(?:,?\s+p\.(?P<inicio>\d+)(?:[-–](?P<fim>\d+))?)?"
+    )
+    secao, numero = "", 0
+    linhas = []
+
+    def pdf(rel):
+        if not (RAIZ / "fontes_externas" / rel).is_file():
+            raise ValueError(f"Fonte externa ausente: {rel}")
+        publicados.add(rel)
+        return "../fontes/referencias/" + quote(rel)
+
+    for linha in texto.splitlines():
+        ultimo = None
+        if linha.startswith("## "):
+            secao = linha[3:].strip()
+        achado = secao == "Achados" and linha.startswith("- ")
+        if achado:
+            numero += 1
+        retorno = {"estudo": estudo}
+        if achado:
+            retorno["achado"] = numero
+
+        def destino(m):
+            nonlocal ultimo
+            if m["link"]:
+                link = m["link"]
+                if "](../../../" in link:
+                    rel = link.split("](../../../", 1)[1][:-1]
+                    if not (RAIZ / rel).is_file():
+                        raise ValueError(f"Arquivo ausente em {estudo}: {rel}")
+                    if rel.startswith("fontes_externas/") and rel.endswith(".pdf"):
+                        return link.split("](", 1)[0] + "](" + pdf(rel.removeprefix("fontes_externas/")) + ")"
+                    return link.replace("](../../../", "](" + REPO)
+                link = link.replace("](" + SITE, "](../")
+                if "](../fontes/ver.html?" in link:
+                    return link[:-1] + "&" + urlencode(retorno) + ")"
+                return link
+            if m["pdf"]:
+                arq = externos[m["pdf"]]
+                pag = int(m["inicio"] or 1)
+                if not 1 <= pag <= int(m["fim"] or pag) <= arq["paginas"]:
+                    raise ValueError(f"Página externa inválida: {m[0]}")
+                return f"[{m[0]}]({pdf(arq['arquivo'])}#page={pag})"
+            prefixo = ""
+            if m["slug"] in catalogo:
+                ultimo = m["slug"]
+            elif m["slug"]:
+                prefixo = m["slug"] + " "
+            if not ultimo or not 1 <= int(m["pag"]) <= catalogo[ultimo]["paginas"]:
+                raise ValueError(f"Citação sem documento ou página válida em {estudo}: {m[0]}")
+            nome = nomes.get(ultimo, ultimo.replace("-", " "))
+            params = urlencode({"doc": ultimo, "p": m["pag"], **retorno})
+            return f"{prefixo}[{nome}, p. {m['pag']}](../fontes/ver.html?{params})"
+
+        linha = referencia.sub(destino, linha)
+        if achado:
+            linha = f'- <span id="achado-{numero}"></span>' + linha[2:]
+        linhas.append(linha)
+    return "\n".join(linhas), numero
+
+
+def publicar():
+    catalogo = carregar_json("documentos_processados/catalogo.json")["documentos"]
+    camadas = carregar_json("publico/dados/camadas.json")
+    mapas = {c["id"]: c for c in camadas["camadas"] + camadas["vetores"]}
+    externos = {Path(a["arquivo"]).name: a for a in carregar_json("fontes_externas/MANIFESTO.json")["arquivos"]}
+    lacunas = {l["id"]: l for l in yaml.safe_load((RAIZ / "eixos/lacunas.yaml").read_text("utf-8"))["lacunas"]}
+    config = yaml.safe_load((RAIZ / "eixos/portal.yaml").read_text("utf-8"))
+    editoria = config["estudos"]
+    raiz_md = RAIZ / "eixos/analises"
+    analises = {p.relative_to(raiz_md).with_suffix("").as_posix(): p for p in raiz_md.glob("*/*.md")}
+    if set(analises) != set(editoria):
+        raise ValueError(f"Estudos sem correspondência editorial: {set(analises) ^ set(editoria)}")
+    publicados = set()
+    nomes = {c["id"]: c["nome"] for c in camadas["camadas"]}
+    nomes.update({"relatorio-tecnico": "Relatório técnico", "anexo-i": "Anexo I",
+                  "anexo-iii": "Anexo III", "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr": "Questionário de percepção"})
+    cartoes, paginas, navegacao = [], {}, {}
+    total = 0
+    for chave, ed in editoria.items():
+        caminho = analises[chave]
+        estudo = caminho.stem
+        if not re.fullmatch(r"[a-z0-9-]+", estudo) or estudo in paginas:
+            raise ValueError(f"Identificador de leitura inválido ou repetido: {estudo}")
+        _, cab, texto = caminho.read_text("utf-8").split("---", 2)
+        meta = yaml.safe_load(cab)
+        titulo, resumo = escape(ed["titulo"]), escape(ed["resumo"])
+        tema = escape(EIXOS[meta["eixo"]])
+        url = f"estudos/{estudo}.html"
+        corpo = texto.split("\n## ", 1)[1]
+        texto_citado, n = fontes_do_estudo("## " + corpo, estudo, catalogo, nomes, externos, publicados)
+        total += n
+        cartoes.append(modelo("cartao.html", tema=tema, titulo=titulo, url=url,
+                              resumo=resumo, n=n))
+
+        md = markdown.Markdown(extensions=["tables", "toc"])
+        artigo = md.convert(texto_citado)
+        indice = "".join(f'<a href="#{escape(h["id"])}">{escape(h["name"])}</a>' for h in md.toc_tokens)
+        camada = ed.get("camada")
+        navegacao[estudo] = {"titulo": ed["titulo"], "camada": camada}
+        recurso = ""
+        if camada:
+            cfg = mapas[camada]
+            recurso = (f'<aside class="recurso"><h2>Este estudo no mapa</h2><p>{escape(ed["leitura_mapa"])}</p>'
+                       f'<a class="acao" href="../{link_mapa(camada, estudo)}">{escape(cfg["nome"])} →</a></aside>')
+        proximo = ""
+        if ed.get("lacuna"):
+            lac = lacunas[ed["lacuna"]]
+            if lac["status"] == "aberta":
+                proximo = f'<aside id="em-aberto" class="recurso"><h2>O que falta verificar</h2><p>{escape(lac["como_fechar"])}</p></aside>'
+        conteudo = modelo("estudo.html", tema=tema, titulo=titulo, resumo=resumo, indice=indice,
+                          artigo=artigo, recurso=recurso, proximo=proximo,
+                          data=meta.get("revisado_em", meta["elaborado_em"]).strftime("%d/%m/%Y"),
+                          original=REPO + caminho.relative_to(RAIZ).as_posix())
+        paginas[estudo] = modelo("pagina.html", titulo=titulo, raiz="../", conteudo=conteudo)
+    destaque = config["destaque"]
+    primeiro = editoria[destaque]
+    capa = config["capa"]
+    carta = mapas[capa["camada"]]
+    destino = f"estudos/{Path(destaque).name}.html"
+    pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
+    ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente
+           else f'<a href="{destino}#achados">Consultar os achados →</a>')
+    inicio = modelo("inicio.html", titulo=escape(primeiro["titulo"]), resumo=escape(primeiro["resumo"]),
+                    estudo=destino, ler=ler, imagem=escape(carta["imagem"]),
+                    legenda=escape(capa["legenda"]), referencia=escape(capa["referencia"]),
+                    vista="mapa.html?" + urlencode({"camada": carta["id"]}), cartoes="".join(cartoes),
+                    quantidade=len(paginas), total=total)
+    saida = PUBLICO / "estudos"
+    saida.mkdir(exist_ok=True)
+    for rel in sorted(publicados):
+        destino = PUBLICO / "fontes/referencias" / rel
+        destino.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(RAIZ / "fontes_externas" / rel, destino)
+    for nome, html in paginas.items():
+        (saida / f"{nome}.html").write_text(html, encoding="utf-8")
+    for antigo in saida.glob("*.html"):
+        if antigo.stem not in paginas and "<!-- Gerado por portal_estudos.py -->" in antigo.read_text("utf-8"):
+            antigo.unlink()
+    (PUBLICO / "index.html").write_text(modelo("pagina.html", titulo="Estudos e mapas do parque", raiz="", conteudo=inicio), encoding="utf-8")
+    (PUBLICO / "dados/estudos.json").write_text(json.dumps(navegacao, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Portal: {len(paginas)} estudos integrais, {total} achados.")
+
+
+if __name__ == "__main__":
+    publicar()

@@ -1,0 +1,26 @@
+# Ordem de leitura e vínculos editoriais. O conteúdo integral vem de analises/.
+destaque: juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada
+capa:
+  camada: anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021
+  legenda: Carta de uso do solo no entorno
+  referencia: 2021 · Anexo 5.4.3-1
+estudos:
+  juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada:
+    titulo: Por que a equipe escolheu 500 metros?
+    resumo: A oficina considerou uma faixa mais extensa. O relatório adotou 500 metros e apresenta duas áreas diferentes para esse entorno.
+    camada: anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021
+    leitura_mapa: Veja a cobertura do solo cartografada em 2021. A confirmação do limite legal depende do ato municipal e da cartografia correspondente.
+    lacuna: lac-15-criterios-do-perimetro-da-za
+  juridico-territorial/entorno-ocupacao-e-conservacao:
+    titulo: O que mudou na vizinhança do parque?
+    resumo: O estudo cruza ocupação, vegetação e consultas urbanísticas e acompanha as transformações registradas na Rua Carlos Ghirardello.
+    camada: anexo-6-5-1-propriedades-vizinhas-ao-pnmsr
+    leitura_mapa: Consulte a carta de propriedades vizinhas, datada de 30 de abril de 2021. Os nomes e limites retratam a fonte naquela data.
+  juridico-territorial/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026:
+    titulo: Quais regras de uso do solo se aplicam ao entorno?
+    resumo: As consultas municipais, as leis de 2006 e as votações de 2026 ajudam a distinguir regras urbanísticas, proteção ambiental e propostas rejeitadas.
+    camada: zoneamento-vigente-lc40-2006
+    leitura_mapa: Abra o zoneamento municipal de 2006. Para uma decisão sobre imóvel, confira a lei, suas alterações e a consulta municipal correspondente.
+  social/expectativas-da-populacao-sobre-o-pnmsr-consulta-pdm-2026:
+    titulo: O que os moradores pediram para a Mata da Câmara?
+    resumo: Atas, contribuições escritas e oficinas registram pedidos de proteção. O estudo identifica quem foi ouvido e as limitações desses registros.

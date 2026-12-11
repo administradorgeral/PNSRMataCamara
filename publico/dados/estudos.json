@@ -1,0 +1,18 @@
+{
+  "zona-de-amortecimento-e-revisao-rejeitada": {
+    "titulo": "Por que a equipe escolheu 500 metros?",
+    "camada": "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021"
+  },
+  "entorno-ocupacao-e-conservacao": {
+    "titulo": "O que mudou na vizinhança do parque?",
+    "camada": "anexo-6-5-1-propriedades-vizinhas-ao-pnmsr"
+  },
+  "zoneamento-do-entorno-apos-rejeicao-dos-pls-2026": {
+    "titulo": "Quais regras de uso do solo se aplicam ao entorno?",
+    "camada": "zoneamento-vigente-lc40-2006"
+  },
+  "expectativas-da-populacao-sobre-o-pnmsr-consulta-pdm-2026": {
+    "titulo": "O que os moradores pediram para a Mata da Câmara?",
+    "camada": null
+  }
+}

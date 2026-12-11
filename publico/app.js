@@ -4,7 +4,9 @@
    Método e confiança da georreferência constam no catálogo de cada carta. */
 
 function linkPagina(slug, pagina) {
-  return "fontes/ver.html?" + new URLSearchParams({ doc: slug, p: pagina });
+  const params = new URLSearchParams({ doc: slug, p: pagina });
+  if (parametrosPortal.has("estudo")) params.set("estudo", parametrosPortal.get("estudo"));
+  return "fontes/ver.html?" + params;
 }
 const mapa = L.map("mapa", { zoomControl: false, attributionControl: false });
 L.control.zoom({ position: "topright" }).addTo(mapa);
@@ -14,6 +16,7 @@ L.control.attribution({ position: "bottomleft", prefix: false })
 let camadas = [];          // {cfg, overlay, visivel, opacidade}
 let baseOsm = null;
 let modoComparar = null;   // {a, b} ids
+let estudosDoPortal = {};
 
 const el = (id) => document.getElementById(id);
 const lista = el("lista-camadas");
@@ -47,7 +50,13 @@ function criarOverlay(c) {
     });
     fetch(c.cfg.arquivo).then((r) => r.json())
       .then((gj) => { c.overlay.addData(gj); if (c.visivel) aplicarOpacidadeVetor(c); })
-      .catch((e) => console.error("falha ao carregar vetor", c.cfg.id, e));
+      .catch(() => {
+        if (mapa.hasLayer(c.overlay)) mapa.removeLayer(c.overlay);
+        c.overlay = null;
+        c.visivel = false;
+        el("dica-geo").textContent = "Falha ao carregar " + c.cfg.nome + ". Toque na camada para tentar novamente.";
+        renderLista();
+      });
     return c.overlay;
   }
   c.overlay = L.imageOverlay(c.cfg.imagem, boundsDe(c.cfg), {
@@ -63,7 +72,8 @@ function aplicarOpacidadeVetor(c) {
 
 function aplicarZIndex() {
   camadas.forEach((c, i) => {
-    if (c.overlay && c.overlay.getElement()) c.overlay.getElement().style.zIndex = 10 + i;
+    const imagem = c.overlay?.getElement?.();
+    if (imagem) imagem.style.zIndex = 10 + camadas.length - i;
   });
 }
 
@@ -137,6 +147,13 @@ function renderLista() {
         <button class="btn-icone bt-fit" title="enquadrar">⛶</button>
       </div>
       <details><summary>Legenda e metadados</summary>${legendaHtml(c.cfg)}</details>`;
+    const linksEstudo = Object.entries(estudosDoPortal).filter(([, estudo]) => estudo.camada === c.cfg.id);
+    for (const [id, estudo] of linksEstudo) {
+      const a = document.createElement("a");
+      a.href = urlEstudo(id);
+      a.textContent = "Ler o estudo · " + estudo.titulo;
+      li.querySelector("details").append(a);
+    }
     li.querySelector(".bt-vis").onclick = () => { c.visivel = !c.visivel; renderLista(); atualizarCamada(c); };
     li.querySelector(".bt-cima").onclick = () => { [camadas[i - 1], camadas[i]] = [camadas[i], camadas[i - 1]]; renderLista(); camadas.forEach(atualizarCamada); };
     li.querySelector(".bt-baixo").onclick = () => { [camadas[i + 1], camadas[i]] = [camadas[i], camadas[i + 1]]; renderLista(); camadas.forEach(atualizarCamada); };
@@ -158,7 +175,7 @@ function porId(id) { return camadas.find((c) => c.cfg.id === id); }
 function ativarComparar() {
   const a = porId(el("sel-a").value), b = porId(el("sel-b").value);
   if (!a || !b || a === b) return;
-  modoComparar = { a: a.cfg.id, b: b.cfg.id, estados: camadas.map((c) => c.visivel) };
+  modoComparar = { a: a.cfg.id, b: b.cfg.id, estados: new Map(camadas.map(c => [c.cfg.id, c.visivel])) };
   camadas.forEach((c) => { c.visivel = c === a || c === b; atualizarCamada(c); });
   divisor.hidden = false;
   posDivisor(50);
@@ -170,7 +187,12 @@ function ativarComparar() {
 
 function desativarComparar() {
   if (!modoComparar) return;
-  camadas.forEach((c, i) => { c.visivel = modoComparar.estados[i]; if (c.overlay) c.overlay.getElement().style.clipPath = ""; atualizarCamada(c); });
+  camadas.forEach(c => {
+    c.visivel = modoComparar.estados.get(c.cfg.id);
+    const imagem = c.overlay?.getElement?.();
+    if (imagem) imagem.style.clipPath = "";
+    atualizarCamada(c);
+  });
   modoComparar = null;
   divisor.hidden = true;
   el("nota-comparar").hidden = true;
@@ -183,6 +205,7 @@ function posDivisor(pct) {
   divisor.style.left = `${(pct / 100) * r.width}px`;
   const b = porId(modoComparar.b);
   if (b && b.overlay && b.overlay.getElement()) {
+    b.overlay.getElement().style.zIndex = 12 + camadas.length;
     b.overlay.getElement().style.clipPath = `inset(0 0 0 ${pct}%)`;
   }
 }
@@ -241,7 +264,7 @@ ligarArrasto(el("painel-cabeca"));
 
 /* ---------- montagem ---------- */
 fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
-  mapa.createPane("vetores").style.zIndex = 5;   // vetores sob as cartas raster
+  mapa.createPane("vetores").style.zIndex = 390;   // entre o fundo (200) e as cartas (400)
   camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
   (dados.vetores || []).forEach((cfg) => camadas.push({ cfg, overlay: null, visivel: false, opacidade: 0.6 }));
   const nV = (dados.vetores || []).length;
@@ -270,17 +293,23 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
     semGeo.appendChild(li);
   });
 
-  const inicial = camadas.find((c) => c.cfg.id.includes("3-3-6-1")) || camadas[0];
+  const pedida = porId(parametrosPortal.get("camada"));
+  const inicial = pedida || camadas.find((c) => c.cfg.id.includes("3-3-6-1")) || camadas[0];
   inicial.visivel = true;
   renderLista();
   camadas.forEach(atualizarCamada);
   enquadrarTudo();
+  if (pedida) {
+    if (pedida.cfg.tipo !== "vetor") mapa.fitBounds(boundsDe(pedida.cfg), { padding: [12, 12] });
+    el("dica-geo").textContent = pedida.cfg.nome;
+  } else if (parametrosPortal.has("camada")) {
+    el("dica-geo").textContent = "Camada indisponível. Consulte as camadas do catálogo.";
+  }
 
   el("btn-enquadrar").onclick = enquadrarTudo;
   el("chk-osm").onchange = (ev) => {
     if (ev.target.checked && !baseOsm) {
       baseOsm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(mapa);
-      baseOsm.getElement().style.zIndex = 1;
     } else if (baseOsm) {
       ev.target.checked ? baseOsm.addTo(mapa) : mapa.removeLayer(baseOsm);
     }
@@ -289,4 +318,13 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
 }).catch((e) => {
   el("dica-geo").textContent = "Falha ao carregar dados/camadas.json — verifique a publicação";
   console.error(e);
+});
+
+indiceEstudos.then(estudos => {
+  estudosDoPortal = estudos;
+  if (camadas.length) renderLista();
+});
+window.addEventListener("DOMContentLoaded", () => {
+  if (parametrosPortal.get("painel") === "camadas") abrirPainel();
+  if (parametrosPortal.get("painel") === "perguntar") qaAbrir();
 });

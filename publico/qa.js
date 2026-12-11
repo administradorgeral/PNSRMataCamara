@@ -225,7 +225,7 @@ function qaSecaoResposta(pac) {
   }
   if (pac.achados.length) {
     html += `<div class="qa-resposta"><strong>O que o julgamento curado diz</strong><ul>`
-      + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${QA_REPO}eixos/analises/${a.analise}.md" target="_blank" rel="noopener">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
+      + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${urlEstudo(a.analise)}#achados">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
       + `</ul></div>`;
   }
   for (const [titulo, lista] of [["Normas para conferir", pac.normas], ["Histórico legislativo e documental", pac.historico], ["Estudos e referências técnicas", pac.referenciais]]) {
@@ -250,7 +250,7 @@ const QA_COR_TERMO = { harmonia: "#2e7d32", complementaridade: "#1565c0", "tens�
 function qaSecaoRelacoes(pac) {
   if (!pac.relacoes.length) return "";
   return `<div class="qa-resposta"><strong>Relações entre eixos</strong>`
-    + pac.relacoes.map((r) => `<p class="qa-rel">${r.termo ? `<span class="qa-termo" style="background:${QA_COR_TERMO[r.termo] || "#666"}">${esc(r.termo)}</span> ` : ""}${esc(r.fato)}${r.a ? ` — ${esc(r.a)} ↔ ${esc(r.b)}` : ""} <a class="qa-md" href="${QA_REPO}eixos/analises/${r.analise}.md" target="_blank" rel="noopener">análise</a><br><small>${esc(r.detalhe)}</small></p>`).join("")
+    + pac.relacoes.map((r) => `<p class="qa-rel">${r.termo ? `<span class="qa-termo" style="background:${QA_COR_TERMO[r.termo] || "#666"}">${esc(r.termo)}</span> ` : ""}${esc(r.fato)}${r.a ? ` — ${esc(r.a)} ↔ ${esc(r.b)}` : ""} <a class="qa-md" href="${urlEstudo(r.analise)}#relacoes-entre-eixos">análise</a><br><small>${esc(r.detalhe)}</small></p>`).join("")
     + `</div>`;
 }
 
@@ -268,8 +268,8 @@ function qaSecaoEvidencias(pac, consulta) {
       const trecho = item.t.slice(0, 240);
       let cit, extra = "";
       if (item.s.startsWith("analise:")) {
-        const caminho = "eixos/analises/" + item.s.slice(8) + ".md";
-        cit = `<a href="${QA_REPO + caminho}" target="_blank" rel="noopener">${esc(item.s.slice(8))}</a>`;
+        const caminho = urlEstudo(item.s.slice(8));
+        cit = `<a href="${caminho}">${esc(item.s.slice(8))}</a>`;
         extra = " <small>(análise curada do repositório)</small>";
       } else {
         const doc = qaTitulo(item.s);

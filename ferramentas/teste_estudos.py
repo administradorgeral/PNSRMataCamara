@@ -1,0 +1,99 @@
+"""Percursos públicos entre estudo, achado, fonte, camada e consulta livre."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+from urllib.parse import urljoin, urlsplit
+
+from playwright.sync_api import expect, sync_playwright
+
+from teste_leitor import PUBLICO, servir
+
+
+def verificar(browser, base, largura, captura):
+    indice = json.loads((PUBLICO / "dados/estudos.json").read_text("utf-8"))
+    pack = json.loads((PUBLICO / "dados/qa/pack.json").read_text("utf-8"))
+    vp = {"width": largura, "height": 820}
+    contexto = browser.new_context(viewport=vp, has_touch=True)
+    page = contexto.new_page()
+    erros = []
+    page.on("pageerror", lambda exc: erros.append(str(exc)))
+    page.goto(base)
+    expect(page.locator(".cartao")).to_have_count(len(indice))
+    assert page.locator(".carta img").evaluate("async i => { await i.decode(); return i.naturalWidth > 500 }")
+    if captura:
+        page.screenshot(path=captura)
+    achados = 0
+    for id_estudo, estudo in indice.items():
+        page.goto(base)
+        page.locator(".cartao h3").get_by_text(estudo["titulo"], exact=True).click()
+        expect(page.locator("h1")).to_have_text(estudo["titulo"])
+        itens = page.locator('[id^="achado-"]')
+        achados += itens.count()
+        assert itens.count() > 0
+        assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+        assert page.locator(".sumario nav a").evaluate_all("as => as.every(a => document.getElementById(a.hash.slice(1)))")
+        assert "[[p." not in page.locator(".texto").inner_text()
+        link = page.locator('article a[href*="achado="]').first
+        origem = link.get_attribute("href")
+        link.click()
+        expect(page.locator("#voltar-estudo")).to_have_accessible_name("Voltar ao estudo · " + estudo["titulo"])
+        page.locator("#voltar-estudo").click()
+        assert urlsplit(page.url).fragment == "achado-" + origem.split("achado=")[1]
+        if estudo["camada"]:
+            page.locator(".recurso .acao").click()
+            page.wait_for_function("typeof camadas !== 'undefined' && camadas.some(c => c.visivel)")
+            assert page.evaluate("camadas.filter(c=>c.visivel).map(c=>c.cfg.id)") == [estudo["camada"]]
+            page.locator("#btn-camadas").click()
+            li = page.locator(".camada").filter(has=page.locator('.bt-vis[aria-pressed="true"]'))
+            li.locator("summary").click()
+            expect(li.get_by_text("Ler o estudo · " + estudo["titulo"])).to_have_attribute("href", "estudos/" + id_estudo + ".html")
+        else:
+            assert page.locator('a[href*="camada="]').count() == 0
+    assert achados == sum(len(a["achados"]) for a in pack["analises_estruturadas"])
+
+    page.goto(urljoin(base, "mapa.html?camada=proposta-rejeitada"))
+    expect(page.locator("#dica-geo")).to_contain_text("Camada indisponível")
+    page.locator("#btn-camadas").click()
+    vetor = page.locator(".camada").filter(has_text="Zoneamento vigente (LC 40/2006)")
+    vetor.locator(".bt-vis").click()
+    page.wait_for_function("porId('zoneamento-vigente-lc40-2006').overlay.getLayers().length > 0")
+    page.locator("#chk-osm").check()
+    assert page.evaluate("mapa.hasLayer(baseOsm)")
+    page.locator("#chk-osm").uncheck()
+    page.locator("#btn-comparar").click()
+    page.locator("#btn-comparar").click()
+    expect(vetor.locator(".bt-vis")).to_have_attribute("aria-pressed", "true")
+    page.goto(urljoin(base, "mapa.html?painel=perguntar"))
+    page.locator("#qa-input").fill("Qual é a área da zona de amortecimento?")
+    page.locator("#qa-btn").click()
+    page.locator('#qa-resultados a[href^="estudos/"]').first.click()
+    expect(page.locator("#achados")).to_be_visible()
+    assert not erros, erros
+    contexto.close()
+
+    sem_js = browser.new_context(java_script_enabled=False, viewport=vp)
+    leitura = sem_js.new_page()
+    leitura.goto(base)
+    leitura.locator(".link-achados").first.click()
+    expect(leitura.locator("#achados")).to_be_visible()
+    sem_js.close()
+    return len(indice), achados
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--base-url")
+    parser.add_argument("--largura", type=int, default=390)
+    parser.add_argument("--canal")
+    parser.add_argument("--captura", type=Path)
+    args = parser.parse_args()
+    pasta = PUBLICO / "fontes/referencias"
+    for pdf in pasta.rglob("*.pdf"):
+        origem = PUBLICO.parent / "fontes_externas" / pdf.relative_to(pasta)
+        assert hashlib.sha256(pdf.read_bytes()).digest() == hashlib.sha256(origem.read_bytes()).digest()
+    with servir(args.base_url) as url, sync_playwright() as pw:
+        navegador = pw.chromium.launch(channel=args.canal)
+        estudos, achados = verificar(navegador, url, args.largura, args.captura)
+        navegador.close()
+    print(f"OK · {args.largura}px · {estudos} estudos, {achados} achados, retorno à leitura, mapa, perguntas e leitura sem JS.")

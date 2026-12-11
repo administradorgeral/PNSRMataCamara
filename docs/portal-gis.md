@@ -1,32 +1,22 @@
-# Portal GIS móvel — estudo e especificação
+# Portal de estudos e mapas da Mata da Câmara
 
-Versão: 1.1 — implementado em `publico/` (gerado por `ferramentas/05_gis.py`).
+O morador pode começar por uma pergunta investigada ou abrir diretamente a consulta em camadas. A entrada mostra a investigação em destaque, seus próximos passos e a coleção de estudos. Os endereços são relativos à raiz de publicação do GitHub Pages.
 
-## Objetivo
+## Publicação e navegação
 
-Apresentar as cartas do Plano de Manejo de forma **mobile-first e ergonômica**,
-hospedada no GitHub Pages (hospedagem estática, sem servidor), com GIS de
-sobreposição: comparar mapas, reorganizar camadas, controlar transparência e
-ver as legendas — tudo leve o bastante para qualquer celular.
+| Destino | Fonte e comportamento |
+|---|---|
+| `index.html` e `estudos/<nome>.html` | As análises em `eixos/analises/` fornecem os achados, as relações, as lacunas e as conclusões. A ordem, os títulos de leitura e a seleção de camadas ficam em `eixos/portal.yaml`. A leitura funciona com JavaScript desativado. |
+| `fontes/ver.html?doc=<slug>&p=<n>` | Citação no acervo. Os parâmetros opcionais `estudo` e `achado` permitem retornar ao item consultado. O documento preserva a paginação de origem. |
+| `fontes/referencias/` | Cópias integrais dos PDFs externos citados nas análises. O gerador usa o manifesto do projeto e preserva os bytes originais. O fragmento `#page=N` indica a página ao leitor de PDF do aparelho. |
+| `mapa.html?camada=<id>&estudo=<nome>` | O Leaflet abre a camada existente no catálogo de publicação. Para um vetor municipal, a vista inicial conserva o entorno do parque. A legenda leva aos estudos relacionados. A consulta livre aceita `?painel=camadas` e `?painel=perguntar`. |
+| `dados/estudos.json` | Índice pequeno para os vínculos entre fonte, estudo e mapa. A cartografia e a leitura documental continuam disponíveis se a busca ou o índice editorial falharem. |
 
-## Arquitetura
+O CIM usa capítulos com vistas configuradas em `scripts/gerar_mapas_3d_e_storymap.py`. Aqui cada capítulo aproveita um identificador de camada do PNMSR e acrescenta a volta à leitura. As pranchas da revisão rejeitada permanecem no leitor documental com a votação. O estudo social remete às fontes da escuta. A cartografia e a procedência das geometrias continuam sob responsabilidade de `05_gis.py`.
 
-```
-publico/
-  index.html / app.js / estilo.css   aplicação única, sem build, JS puro
-  leaflet/                           Leaflet 1.9.4 vendido (sem CDN)
-  mapas/*.webp                       cartas em WebP ≤2048px (leves)
-  dados/camadas.json                 índice gerado: camadas, georef, legendas, metadados
-  fontes/                            cópia dos markdown/CSV citados (site autossuficiente)
-```
+A geometria municipal usa grupos GeoJSON, o fundo OSM usa mosaicos e as cartas usam imagens. A transparência, a ordem e a comparação respeitam os tipos do Leaflet. Os controles de navegação identificam a fonte ou o estudo de destino. [Leaflet 1.9.4](https://leafletjs.com/reference-1.9.4.html) · [W3C, propósito dos links](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html)
 
-- **Sem build, sem framework**: 3 arquivos de aplicação (~11 KB) + Leaflet
-  (147 KB). Carga inicial ≈ 200 KB + 1 imagem; o acervo inteiro de camadas tem
-  tamanho variável conforme o conjunto de mapas, vetores e fontes publicado.
-- **Autossuficiência**: o portal não referencia nada fora da sua pasta —
-  markdowns e CSVs citados são copiados para `fontes/` pelo gerador. Assim
-  funciona igual em GitHub Pages, em pendrive ou em qualquer subpasta.
-- **Preload zero**: cada carta só baixa quando o usuário liga a camada.
+Com o Python do projeto, `ferramentas/09_qa.py` regenera o pacote de busca e o portal de estudos. `ferramentas/portal_estudos.py` também pode ser executado sozinho depois da geração do catálogo de camadas. Os testes `ferramentas/teste_estudos.py` e `ferramentas/teste_leitor.py` aceitam `--largura`, `--canal` e `--base-url` para conferir ambiente local ou publicado.
 
 ## Posição das cartas no mapa
 

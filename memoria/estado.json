@@ -1,16 +1,17 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-11T18:33:30-03:00",
+  "atualizado_em": "2026-12-11T18:50:23-03:00",
   "atualizado_por": "Codex",
-  "fase_atual": "D18 e D19 publicadas e verificadas em navegador móvel emulado",
-  "tarefa_atual": "Conferência da área do entorno. Tabelas 7.3-1, 7.3-2 e 7.4-1 recuperadas com imagem e CSV. Há divergência de 265,29 ha entre texto e tabelas. A amostra de quatro classes da carta de 2021 supera 165,03 ha.",
-  "proxima_acao": "Obter da documentação técnica municipal as geometrias originais de 165,03 e 430,32 ha, com máscara e critério de inclusão/exclusão do parque. Localizar a matriz de fragilidade por trecho, o traçado assimétrico do GT e a devolutiva que fundamenta os 500 m (lac-15). Verificar ato, memorial e precisão antes de consultar por imóvel. Testar em celular físico.",
+  "fase_atual": "D20. Entrada editorial, estudos, fontes e mapa integrados. Verificação local concluída.",
+  "tarefa_atual": "Quatro estudos publicados pelo gerador, com 32 achados, retorno da fonte ao item e ligação entre estudo e camada. Corrigidas afirmações sobre o alcance de uma consulta urbanística e a proteção da Mata Atlântica.",
+  "proxima_acao": "Verificar D20 após a implantação. Obter da documentação técnica municipal as geometrias originais de 165,03 e 430,32 ha, com máscara e critério de inclusão/exclusão do parque. Localizar a matriz de fragilidade por trecho, o traçado assimétrico do GT e a devolutiva que fundamenta os 500 m (lac-15). Verificar ato, memorial e precisão antes de consultar por imóvel. Testar em celular físico.",
   "bloqueios": [
     "Ato e cartografia correspondente da ZA sem verificação. Os GPTS de sete pranchas são incompatíveis com a área local.",
     "Faltam desenho georreferenciado da alternativa da oficina e motivação por setor para testar a influência da revisão urbana.",
     "ADB sem aparelho físico para homologação."
   ],
   "notas": [
+    "D20: eixos/portal.yaml e ferramentas/portal_estudos.py; regenerar por 09_qa.py. Testar com ferramentas/teste_estudos.py e ferramentas/teste_leitor.py. PDFs externos citados são publicados com os bytes das fontes arquivadas. O CIM foi referência de navegação por capítulo.",
     "Portal em produção no commit 5b63907. As nove pranchas, p.10, três tabelas, pergunta por área e 248 destinos passaram em Chromium 320 px e Edge 390 px. Implantação https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48828072938.",
     "Consultar D18/D19 em memoria/decisoes.md e eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Reproduzir com ferramentas/conferir_area_entorno.py e ferramentas/teste_leitor.py. Page complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393.",
     "As votações nominais de 08/12 foram 9 × 5 em cada projeto. O material da revisão p.100 registra a reunião de 13/01 sobre o parque e a ZA. O nome de chácaras tem antecedente nas leis de 2006.",

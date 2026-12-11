@@ -4,3 +4,4 @@ pdfplumber
 pillow
 pyyaml
 pyproj
+Markdown==3.10

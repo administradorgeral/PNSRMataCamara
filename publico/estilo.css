@@ -24,6 +24,11 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 #titulo { display: flex; flex-direction: column; line-height: 1.15; }
 #titulo span { font-size: 12px; opacity: .85; }
+#voltar-estudo { display: inline-flex; align-items: center; min-height: 44px; color: white; }
+@media (max-width: 520px) {
+  #barra { gap: 4px; padding-inline: 7px; }
+  #barra #titulo { display: none; }
+}
 #btn-camadas, .acao, #btn-fechar {
   min-height: 44px; border: 0; border-radius: 10px; cursor: pointer;
   font-size: 15px; padding: 0 16px;

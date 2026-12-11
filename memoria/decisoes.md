@@ -188,3 +188,7 @@ Conservar as pranchas integrais e a votação. Nas p.8–9 do Anexo III, a consu
 ## D19 [2026-12-11] Tabelas em imagem e alcance das áreas calculadas
 
 Transcrever tabelas raster conferidas por página e por hash, com original gráfico e CSV acessíveis na citação. A interpretação conserva os números divergentes no relatório. Os 430,32 ha são o denominador das tabelas e os 165,03 ha são a área indicada no texto da p.154. A carta temática permite testar a compatibilidade desses números com a superfície desenhada. A incidência por imóvel continua dependente de ato, memorial e cartografia. Ver `docs/formato-de-conversao.md`, lac-15 e `ferramentas/conferir_area_entorno.py`.
+
+## D20 [2026-12-11] Estudos, fontes e cartografia no mesmo portal
+
+Publicar os julgamentos canônicos em HTML estático. O vínculo entre leitura e mapa usa a identificação de uma camada do catálogo do parque. Do CIM foi adaptada a navegação por capítulo e vista. A revisão urbana rejeitada conserva seu lugar de fonte histórica. A consulta livre, o leitor por página e o motor D16 continuam com endereços próprios no mesmo site. Conferir eixos/portal.yaml, docs/portal-gis.md e ferramentas/teste_estudos.py.
