@@ -1,21 +1,19 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-11T18:50:23-03:00",
+  "atualizado_em": "2026-12-11T23:39:30-03:00",
   "atualizado_por": "Codex",
-  "fase_atual": "D20. Entrada editorial, estudos, fontes e mapa integrados. Verificação local concluída.",
-  "tarefa_atual": "Quatro estudos publicados pelo gerador, com 32 achados, retorno da fonte ao item e ligação entre estudo e camada. Corrigidas afirmações sobre o alcance de uma consulta urbanística e a proteção da Mata Atlântica.",
-  "proxima_acao": "Verificar D20 após a implantação. Obter da documentação técnica municipal as geometrias originais de 165,03 e 430,32 ha, com máscara e critério de inclusão/exclusão do parque. Localizar a matriz de fragilidade por trecho, o traçado assimétrico do GT e a devolutiva que fundamenta os 500 m (lac-15). Verificar ato, memorial e precisão antes de consultar por imóvel. Testar em celular físico.",
+  "fase_atual": "D20 em produção. Investigação sobre a suficiência ambiental dos 500 m e as alternativas da oficina.",
+  "tarefa_atual": "O relatório adotou 500 m. A oficina propôs também um desenho assimétrico de até 3 km. No registro de 15 lacunas, 6 fechadas e 9 abertas, incluindo lac-15. Foi identificado o processo de financiamento e definido o método de comparação por setor.",
+  "proxima_acao": "Localizar entre os produtos, pareceres e anexos do empreendimento 2018-SMT_COB-245 (FEHIDRO 166/2019, Prefeitura de São Roque) as máscaras de 165,03 e 430,32 ha, o traçado do GT, a matriz de fragilidade e a devolutiva. Conferir documentos disponibilizados após a audiência convocada para 16/12/2026. Comparar alternativas com os mesmos dados sobre conectividade, drenagem, ameaças e usos, registrando incerteza e ato aplicável.",
   "bloqueios": [
     "Ato e cartografia correspondente da ZA sem verificação. Os GPTS de sete pranchas são incompatíveis com a área local.",
     "Faltam desenho georreferenciado da alternativa da oficina e motivação por setor para testar a influência da revisão urbana.",
     "ADB sem aparelho físico para homologação."
   ],
   "notas": [
-    "D20: eixos/portal.yaml e ferramentas/portal_estudos.py; regenerar por 09_qa.py. Testar com ferramentas/teste_estudos.py e ferramentas/teste_leitor.py. PDFs externos citados são publicados com os bytes das fontes arquivadas. O CIM foi referência de navegação por capítulo.",
-    "Portal em produção no commit 5b63907. As nove pranchas, p.10, três tabelas, pergunta por área e 248 destinos passaram em Chromium 320 px e Edge 390 px. Implantação https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48828072938.",
-    "Consultar D18/D19 em memoria/decisoes.md e eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Reproduzir com ferramentas/conferir_area_entorno.py e ferramentas/teste_leitor.py. Page complementar https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393.",
-    "As votações nominais de 08/12 foram 9 × 5 em cada projeto. O material da revisão p.100 registra a reunião de 13/01 sobre o parque e a ZA. O nome de chácaras tem antecedente nas leis de 2006.",
-    "Ganem 2015 é referência técnica. A IN 1/2007 citada na p.235 foi revogada pelo art. 15 da IN 7/2017. A IN 22/2026 disciplina as UCs federais. A LC 103/2020, art. 12, I, identifica a subzona da Mata da Câmara no PDA.",
-    "Acompanhar eixos/lacunas.yaml, em especial lac-04 (cartas oficiais), lac-10 (arquivar LC 103) e lac-15. O teste físico com BYOK e cota 429 também permanece pendente."
+    "D20 em produção: consulta livre em mapa.html, estudos/ e fontes/ver.html. 4 estudos, 32 achados e 18 PDFs externos. Implantação db3b665: https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48883733791. Testar com ferramentas/teste_estudos.py e ferramentas/teste_leitor.py.",
+    "Estudo canônico: eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. O SNUC requer a ZA para o parque. Não há metragem federal automática para ele. A p.225 registra a alternativa assimétrica, a p.236 a escolha da equipe. A Prefeitura publicou material para debate; não foi identificado o ato final correspondente ao traçado.",
+    "Leite e Rodrigues estudaram parcelas internas à floresta. O relatório municipal p.63 registra ajuste da drenagem em campo e p.155 descreve fragmentos do entorno. Esses dados orientam o levantamento e não determinam a largura. Pranchas 8 e 9 são históricas. Ver decisões D18–D20 e lacunas 04, 10 e 15.",
+    "Memória complementar: https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393. ADB sem aparelho conectado. Testes físicos de leitura e IA BYOK ainda pendentes."
   ]
 }
