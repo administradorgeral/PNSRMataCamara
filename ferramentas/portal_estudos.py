@@ -10,6 +10,8 @@ from urllib.parse import quote, urlencode
 import markdown
 import yaml
 
+from referencias_pdf import padrao_pdf, validar_intervalo
+
 RAIZ = Path(__file__).resolve().parents[1]
 PUBLICO = RAIZ / "publico"
 SITE = "https://administradorgeral.github.io/PNSRMataCamara/"
@@ -36,7 +38,7 @@ def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
     referencia = re.compile(
         r"(?P<link>\[[^\]\n]+\]\([^)\n]+\)|`[^`\n]+`)"
         r"|(?:(?P<slug>[a-z0-9-]+)\s+)?\[\[p\.(?P<pag>\d+)\]\]"
-        r"|(?P<pdf>[a-z0-9-]+\.pdf)(?:,?\s+p\.(?P<inicio>\d+)(?:[-–](?P<fim>\d+))?)?"
+        + "|" + padrao_pdf(externos)
     )
     secao, numero = "", 0
     linhas = []
@@ -45,7 +47,7 @@ def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
         if not (RAIZ / "fontes_externas" / rel).is_file():
             raise ValueError(f"Fonte externa ausente: {rel}")
         publicados.add(rel)
-        return "../fontes/referencias/" + quote(rel)
+        return "../fontes/referencias/" + quote(rel, safe="/")
 
     for linha in texto.splitlines():
         ultimo = None
@@ -62,6 +64,14 @@ def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
             nonlocal ultimo
             if m["link"]:
                 link = m["link"]
+                if link.startswith("`") and link.endswith("`"):
+                    rel = link[1:-1]
+                    if rel.startswith("fontes_externas/") and rel.endswith(".pdf"):
+                        rel_fonte = rel.removeprefix("fontes_externas/")
+                        return f"[{escape(Path(rel).name)}]({pdf(rel_fonte)}#page=1)"
+                    if (RAIZ / rel).is_file():
+                        return f"[{escape(Path(rel).name)}]({REPO}{quote(rel)})"
+                    return link
                 if "](../../../" in link:
                     rel = link.split("](../../../", 1)[1][:-1]
                     if not (RAIZ / rel).is_file():
@@ -74,11 +84,12 @@ def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
                     return link[:-1] + "&" + urlencode(retorno) + ")"
                 return link
             if m["pdf"]:
-                arq = externos[m["pdf"]]
-                pag = int(m["inicio"] or 1)
-                if not 1 <= pag <= int(m["fim"] or pag) <= arq["paginas"]:
-                    raise ValueError(f"Página externa inválida: {m[0]}")
-                return f"[{m[0]}]({pdf(arq['arquivo'])}#page={pag})"
+                arq = externos.get(m["pdf"])
+                if not arq:
+                    raise ValueError(f"Fonte externa sem correspondência em {estudo}: {m['pdf']!r}")
+                pag = validar_intervalo(m, arq["paginas"])
+                rotulo = m[0][m.start("pdf")-m.start():]
+                return f"[{rotulo}]({pdf(arq['arquivo'])}#page={pag})"
             prefixo = ""
             if m["slug"] in catalogo:
                 ultimo = m["slug"]

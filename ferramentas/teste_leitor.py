@@ -95,6 +95,11 @@ def verificar(page, base, capturas):
     page.locator("#qa-btn").tap()
     expect(page.locator("#qa-resultados")).to_contain_text("265,29 ha")
     assert page.evaluate("QAIA.blocosDe(QA.ultimoPacote).some(b => b.includes('430,32 ha') && b.includes('165,03 ha'))")
+    assert page.evaluate("""() => {
+        const consultas = ['500 m ou 3 km?', '500m ou 3km?', 'quinhentos metros ou três quilômetros?'];
+        return consultas.every(q => qaPacote(q).achados[0]?.texto.includes('até 3 km'))
+          && qaPacote('fragilidade potencial do meu bairro').achados[0]?.texto.includes('54,55%');
+    }""")
     page.locator("#qa-input").fill("Plano Diretor 2026 proposta rejeitada")
     page.locator("#qa-btn").tap()
     historico = page.locator(".qa-resposta").filter(has=page.get_by_text("Histórico legislativo e documental", exact=True))

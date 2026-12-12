@@ -1,19 +1,19 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-11T23:41:40-03:00",
+  "atualizado_em": "2026-12-12",
   "atualizado_por": "Codex",
-  "fase_atual": "D20 em produção. Investigação sobre a suficiência ambiental dos 500 m e as alternativas da oficina.",
-  "tarefa_atual": "O relatório adotou 500 m. A oficina propôs também um desenho assimétrico de até 3 km. No registro de 15 lacunas, 6 fechadas e 9 abertas, incluindo lac-15. Foi identificado o processo de financiamento e definido o método de comparação por setor.",
-  "proxima_acao": "Localizar entre os produtos, pareceres e anexos do empreendimento 2018-SMT_COB-245 (FEHIDRO 166/2019, Prefeitura de São Roque) as máscaras de 165,03 e 430,32 ha, o traçado do GT, a matriz de fragilidade e a devolutiva. Conferir documentos disponibilizados após a audiência convocada para 16/12/2026. Comparar alternativas com os mesmos dados sobre conectividade, drenagem, ameaças e usos, registrando incerteza e ato aplicável.",
+  "fase_atual": "D20. Lac-15 aberta. Reproduzidos os 430,32 ha do entorno e identificadas divergências entre mapa, quadro e regra de APP no PDA. Portal regenerado com 4 estudos e 33 achados.",
+  "tarefa_atual": "A faixa externa de 500 m no CNUC 5060.35.3845 (SHP 2025-08) mede 430,32 ha e coincide em 99,68% por interseção/união com a pintura de 2021 (431,73 ha). Teste de forma e área, sem conclusão sobre suficiência ecológica ou imóveis.",
+  "proxima_acao": "Obter a Lei 2.499/1999 com memorial, SHP CNUC mais recente e perímetro usado pela equipe. Conferir 127,89 ha no campo do ato contra 120,05 ha calculados. Localizar a origem dos 165,03 ha, os arquivos das alternativas e a pontuação por trecho. Conferir a chave de classes do PDA. Após 16/12/2026 buscar ata e devolutiva. Consultar as diligências de lac-15 em eixos/lacunas.yaml.",
   "bloqueios": [
-    "Ato e cartografia correspondente da ZA sem verificação. Os GPTS de sete pranchas são incompatíveis com a área local.",
-    "Faltam desenho georreferenciado da alternativa da oficina e motivação por setor para testar a influência da revisão urbana.",
-    "ADB sem aparelho físico para homologação."
+    "CNUC de julho de 2026 disponível como tabela. Link do vetor retornou 403. Ato da ZA e cartografia ainda por verificar. GPTS de sete pranchas incompatível com a área local.",
+    "Faltam geometria da alternativa assimétrica e notas da oficina por trecho. A reprodução dos 430,32 ha não resolve os 165,03 ha da p.154.",
+    "PDA, folha 7.3.1-1, SIRGAS 2000 UTM 23S confirmado. Quatro cores divergem do quadro. A classe média ocupa 54,57% da pintura, o quadro informa 19,10%. Não usar classes por setor sem chave verificada. PDF p.112 confunde 45% e 45 graus.",
+    "Audiência anunciada para 16/12/2026. Sem aparelho físico para homologação do leitor."
   ],
   "notas": [
-    "Portal publicado em c8ac915, implantação https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48920593691. Quatro estudos, 32 achados, 18 PDFs externos. D20 validada em 320, 390 e 1280 px. O estudo e a pergunta sobre 500 m ou 3 km devolvem a incerteza e as fontes em produção. Reproduzir com ferramentas/teste_estudos.py e ferramentas/teste_leitor.py.",
-    "Estudo canônico: eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. O SNUC requer a ZA para o parque. Não há metragem federal automática para ele. A p.225 registra a alternativa assimétrica, a p.236 a escolha da equipe. A Prefeitura publicou material para debate; não foi identificado o ato final correspondente ao traçado.",
-    "Leite e Rodrigues estudaram parcelas internas à floresta. O relatório municipal p.63 registra ajuste da drenagem em campo e p.155 descreve fragmentos do entorno. Esses dados orientam o levantamento e não determinam a largura. Pranchas 8 e 9 são históricas. Ver decisões D18–D20 e lacunas 04, 10 e 15.",
-    "Memória complementar: https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393. ADB sem aparelho conectado. Testes físicos de leitura e IA BYOK ainda pendentes."
+    "Estudo em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Oficina p.225 e decisão p.236. Projetos de 2026 rejeitados são históricos. Ver docs/fontes-externas.md e D18–D20.",
+    "Rodar com .venv os scripts conferir_cnuc.py, conferir_fragilidade_pda.py e conferir_area_entorno.py. Manifesto com 102 arquivos, 07_fontes_externas.py --manifesto --versionados. Não incluir .kilo/ ou o TCC local como legislação.",
+    "Integridade 28/28. Citações 58 pares do acervo e 28 externas. Nove lacunas abertas e seis fechadas."
   ]
 }

@@ -283,3 +283,8 @@ corpo, thought filtrado, validador, reset) + regressão 13 + 9 = **56 verdes**.
 Os projetos de lei do caderno entram no histórico. O campo opcional `uso: historico` identifica atos revogados ou anulados e entradas bibliográficas históricas. Estudos de `tipo: referencial` ou `uso: referencial` têm seção própria. O motor transporta essas distinções até os blocos da IA. A validação de páginas usa os documentos correspondentes aos blocos efetivamente enviados. As consultas por coordenada continuam restritas aos vetores selecionados no gerador do portal.
 
 Uma análise que abranja vários eixos pode declarar `eixos_complementares` no cabeçalho. A consulta sobre a área da zona de amortecimento recupera a divergência entre texto e tabelas também pela lente de gestão. O índice de busca usa como delimitador apenas um marcador de página isolado.
+
+
+## Medidas na busca em 2026-12-12
+
+O índice e as perguntas usam a mesma normalização de distâncias. A consulta “500 m ou 3 km?” preserva as duas medidas, inclusive se o visitante escrever “500m ou 3km” ou “quinhentos metros ou três quilômetros”. Antes, o filtro de palavras curtas descartava o algarismo 3 e a unidade km. A busca continua lexical e local. O teste do leitor confere o primeiro achado, a alternativa da oficina e o aviso de que a fragilidade potencial do bairro depende da classificação original. Os textos verbatim e as evidências disponíveis para a IA permanecem separados da normalização de busca.

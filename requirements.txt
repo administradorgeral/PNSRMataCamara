@@ -5,3 +5,7 @@ pillow
 pyyaml
 pyproj
 Markdown==3.10
+numpy
+scipy
+pyshp>=3.0
+shapely>=2.1

@@ -293,6 +293,11 @@ h3 {
   overflow-x: auto;
   border-collapse: collapse;
 }
+.texto img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
 .texto th,
 .texto td {
   border: 1px solid var(--linha);

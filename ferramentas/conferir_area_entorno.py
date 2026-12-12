@@ -1,12 +1,15 @@
-"""Confere as tabelas de uso do solo e uma amostra da carta 5.4.3-1, sem gerar perímetros."""
+"""Confere as tabelas e a superfície impressa da carta 5.4.3-1. Não exporta geometrias."""
+import argparse
 import csv
 import hashlib
 import json
 from decimal import Decimal
 from pathlib import Path
 
+import numpy as np
 import pymupdf
-from PIL import Image
+from PIL import Image, ImageDraw, ImageFont
+from scipy import ndimage
 
 RAIZ = Path(__file__).resolve().parents[1]
 PROC = RAIZ / "documentos_processados"
@@ -26,7 +29,99 @@ def conferir_tabela(pagina, colunas, cabecalhos):
             raise ValueError(f"p.{pagina}: soma diferente do total impresso")
 
 
-def conferir_carta():
+def mascara_da_impressao(pagina):
+    # A carta distribui a pintura temática em tiras; grade, rios, legenda e logotipos
+    # são desenhados separadamente. Decodificar os pixels evita contar esses elementos.
+    tiras = [i for i in pagina.get_image_info(xrefs=True) if i["width"] == 11337]
+    if len(tiras) != 140:
+        raise ValueError("Rever a composição raster da carta")
+    primeira = tiras[0]
+    origem_x, origem_y = primeira["bbox"][:2]
+    sx = primeira["transform"][0] / primeira["width"]
+    sy = -primeira["transform"][3] / primeira["height"]
+    altura = round((tiras[-1]["bbox"][3] - origem_y) / sy)
+    mascara = np.zeros((altura, primeira["width"]), dtype=bool)
+    fim = 0
+    for i, tira in enumerate(tiras):
+        a, b, c, d, x, _ = tira["transform"]
+        if (b or c or abs(x - origem_x) > .001 or abs(a / tira["width"] - sx) > .00001
+                or abs(-d / tira["height"] - sy) > .00001 or tira["has-mask"]):
+            raise ValueError("Escala, orientação ou transparência inesperada")
+        linha = round((tira["bbox"][1] - origem_y) / sy)
+        if linha != (fim - 1 if i else 0):
+            raise ValueError("Tiras desalinhadas ou incompletas")
+        pix = pymupdf.Pixmap(pagina.parent, tira["xref"])
+        rgb = np.frombuffer(pix.samples_mv, np.uint8).reshape(pix.height, pix.width, 3)
+        fim = linha + pix.height
+        # A matriz PDF inverte as linhas. A tira pintada depois cobre uma linha da anterior.
+        mascara[linha:fim] = np.any(rgb[::-1] != 255, axis=2)
+    return mascara, sx, sy
+
+
+def regioes_da_carta(pintura, vizinhanca):
+    conexao = ndimage.generate_binary_structure(2, vizinhanca)
+    regioes, _ = ndimage.label(~pintura, structure=conexao)
+    h, w = pintura.shape
+    fundo, miolo = regioes[0, 0], regioes[h // 2, w // 2]
+    if (not fundo or not miolo or miolo == fundo
+            or not np.all(regioes[[0, -1], :] == fundo) or not np.all(regioes[:, [0, -1]] == fundo)):
+        raise ValueError("O quadro precisa conter o anel inteiro e um miolo fechado")
+    interior = regioes == miolo
+    # Buracos brancos pequenos dentro de polígonos hachurados pertencem à faixa.
+    return interior, (regioes != fundo) & ~interior
+
+
+def desenhar_figura(interno, faixa, dx):
+    cor_faixa, cor_miolo = "#43754e", "#f0d69f"
+    amostra = (faixa[::8, ::8].astype(np.uint8) + 2 * interno[::8, ::8]).astype(np.uint8)
+    img = Image.fromarray(amostra).convert("P")
+    img.putpalette([250, 249, 244, 67, 117, 78, 240, 214, 159] + [0] * 759)
+    img = img.convert("RGB")
+    largura = 1080
+    altura = round(largura * img.height / img.width)
+    figura = Image.new("RGB", (largura, altura + 174), "#faf9f4")
+    figura.paste(img.resize((largura, altura), Image.Resampling.LANCZOS), (0, 62))
+    desenho = ImageDraw.Draw(figura)
+    fonte = ImageFont.load_default(size=24)
+    pequeno = ImageFont.load_default(size=18)
+    desenho.text((22, 16), "Faixa desenhada na carta de uso do solo de 2021", font=fonte, fill="#203e31")
+    y = altura + 74
+    for x, cor, rotulo in [(22, cor_faixa, "Faixa externa"), (275, cor_miolo, "Interior sem classes de uso")]:
+        desenho.rectangle((x, y + 2, x + 26, y + 24), fill=cor)
+        desenho.text((x + 36, y), rotulo, font=fonte, fill="#203e31")
+    escala = round(500 / dx * largura / faixa.shape[1])
+    x = largura - escala - 25
+    desenho.line((x, y + 25, x + escala, y + 25), fill="#203e31", width=4)
+    desenho.text((x, y - 2), "500 m", font=pequeno, fill="#203e31")
+    desenho.text((22, y + 51), "Anexo 5.4.3-1 do plano de manejo. Medida sobre a carta municipal.", font=pequeno, fill="#344c3c")
+    saida = RAIZ / "publico/estudos/figuras/carta-2021-faixa.png"
+    saida.parent.mkdir(parents=True, exist_ok=True)
+    figura.save(saida, optimize=True)
+
+
+def conferir_faixa(pagina, metros_x, metros_y, figura):
+    pintura, sx, sy = mascara_da_impressao(pagina)
+    dx, dy = metros_x * sx, metros_y * sy
+    ha = dx * dy / 10_000
+    for viz in (1, 2):
+        interno, faixa = regioes_da_carta(pintura, viz)
+        print(f"{4 * viz} vizinhos: miolo {interno.sum() * ha:.5f} ha; faixa {faixa.sum() * ha:.5f} ha")
+    if figura:
+        desenhar_figura(interno, faixa, dx)
+    for passo in (8, 4, 2):
+        for origem in (0, passo // 2):
+            amostra = np.s_[origem::passo, origem::passo]
+            miolo, anel = interno[amostra], faixa[amostra]
+            dist = ndimage.distance_transform_edt(~miolo, sampling=(dy * passo, dx * passo))
+            if min(dist[0].min(), dist[-1].min(), dist[:, 0].min(), dist[:, -1].min()) <= 500:
+                raise ValueError("A simulação da faixa extrapola o quadro da carta")
+            simulado = (dist <= 500) & ~miolo
+            comum = (simulado & anel).sum() / (simulado | anel).sum()
+            print(f"Passo {passo}, origem {origem}, célula {dx * passo:.3f} m: faixa simulada "
+                  f"{simulado.sum() * ha * passo**2:.2f} ha; interseção/união {100 * comum:.3f}%")
+
+
+def conferir_carta(figura=False):
     catalogo = json.loads((PROC / "catalogo.json").read_text(encoding="utf-8"))
     entrada = catalogo["documentos"][CARTA]
     pdf = RAIZ / entrada["arquivo_origem"]
@@ -56,10 +151,14 @@ def conferir_carta():
             pixels = sum(n for n, rgb in contagens if rgb in cores)
             hectares = pixels * metros_x * metros_y / (zoom ** 2 * 10_000)
             print(f"{zoom * 72} dpi: quatro classes no recorte da carta = {hectares:.2f} ha")
+        conferir_faixa(pagina, metros_x, metros_y, figura)
 
 
 if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--figura", action="store_true", help="Regenera a figura de leitura do estudo.")
+    args = cli.parse_args()
     conferir_tabela(153, [1], 1)
     conferir_tabela(155, [1], 1)
     conferir_tabela(156, [1, 3], 2)
-    conferir_carta()
+    conferir_carta(args.figura)

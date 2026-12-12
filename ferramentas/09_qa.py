@@ -21,6 +21,7 @@ import shutil
 import sys
 from datetime import date
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import yaml
 from portal_estudos import publicar
@@ -310,11 +311,16 @@ def main():
 
     SAIDA.parent.mkdir(parents=True, exist_ok=True)
     conteudo = json.dumps(pack, ensure_ascii=False, separators=(",", ":"))
-    SAIDA.write_text(conteudo, encoding="utf-8")
     tamanho = len(conteudo.encode("utf-8"))
     if tamanho > TAM_MAX_BYTES:
         print(f"ERRO: pack com {tamanho/1e6:.2f} MB (orçamento {TAM_MAX_BYTES/1e6:.0f} MB)")
         sys.exit(1)
+
+    # Só substituir o pacote anterior depois da gravação completa e da validação.
+    with TemporaryDirectory(dir=SAIDA.parent) as pasta:
+        temporario = Path(pasta) / SAIDA.name
+        temporario.write_text(conteudo, encoding="utf-8")
+        temporario.replace(SAIDA)
 
     abertas = sum(1 for l in pack["lacunas"] if l.get("status") == "aberta")
     n_achados = sum(len(a["achados"]) for a in analises)

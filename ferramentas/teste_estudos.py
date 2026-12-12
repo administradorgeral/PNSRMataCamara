@@ -34,6 +34,15 @@ def verificar(browser, base, largura, captura):
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
         assert page.locator(".sumario nav a").evaluate_all("as => as.every(a => document.getElementById(a.hash.slice(1)))")
         assert "[[p." not in page.locator(".texto").inner_text()
+        if id_estudo == "zona-de-amortecimento-e-revisao-rejeitada":
+            artigo = page.locator(".texto")
+            expect(artigo).to_contain_text("99,68%")
+            expect(artigo).to_contain_text("45 graus")
+            expect(artigo.locator("tr").filter(has_text="Média").filter(has_text="19,10%")).to_contain_text("54,57%")
+            expect(artigo.locator('a[href$="Mapa%20Fragilidade%20Potencial.pdf#page=1"]').first).to_be_visible()
+            expect(artigo.locator('a[href$="pda-2019-texto-integral.pdf#page=111"]').first).to_contain_text("111–113")
+            expect(artigo.locator('a[href$="Hidro%20.pdf"]').first).to_be_visible()
+            assert artigo.locator("img").evaluate_all("imgs => Promise.all(imgs.map(i => i.decode())).then(() => imgs.length > 0)")
         link = page.locator('article a[href*="achado="]').first
         origem = link.get_attribute("href")
         link.click()

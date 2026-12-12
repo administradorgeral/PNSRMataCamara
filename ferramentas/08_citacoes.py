@@ -17,18 +17,17 @@ from pathlib import Path
 
 import pymupdf
 
+from referencias_pdf import padrao_pdf, validar_intervalo
+
 RAIZ = Path(__file__).resolve().parent.parent
 MD = RAIZ / "documentos_processados" / "markdown"
 FONTE_EXT = RAIZ / "fontes_externas"
 ANALISES = RAIZ / "eixos" / "analises"
 CATALOGO = RAIZ / "documentos_processados" / "catalogo.json"
 
-RX_ACERVO = re.compile(r"([a-z0-9][a-z0-9\-]{3,})\s+\[\[p\.(\d+)\]\]")
-RX_EXTERNO = re.compile(r"([a-z0-9][a-z0-9\-]*\.pdf),?\s+p\.(\d+)(?:\s*-\s*(\d+))?")
-
-
 def main():
     catalogo = json.loads(CATALOGO.read_text(encoding="utf-8"))["documentos"]
+    externos = re.compile(padrao_pdf(f.name for f in FONTE_EXT.rglob("*.pdf")))
     erros = []
     n_pares = n_ext = 0
     for md in sorted(ANALISES.rglob("*.md")):
@@ -39,15 +38,22 @@ def main():
         rel = "/".join(partes)
 
         vistos = set()
-        for slug, p in RX_ACERVO.findall(texto):
+        referencias = []
+        for linha in texto.splitlines():
+            slug = None
+            for item in re.finditer(r"(?:([a-z0-9-]+)\s+)?\[\[p\.(\d+)\]\]", linha):
+                if item[1] in catalogo:
+                    slug = item[1]
+                if not slug:
+                    erros.append(f"{rel}: citação sem documento reconhecido: {item[0]}")
+                    continue
+                referencias.append((slug, item[2]))
+        for slug, p in referencias:
             chave = (slug, int(p))
             if chave in vistos:
                 continue
             vistos.add(chave)
             n_pares += 1
-            if slug not in catalogo:
-                erros.append(f"{rel}: slug fora do catálogo: {slug} [[p.{p}]]")
-                continue
             arquivo = MD / f"{slug}.md"
             if not arquivo.exists():
                 erros.append(f"{rel}: markdown ausente para {slug}")
@@ -63,21 +69,27 @@ def main():
                 erros.append(f"{rel}: página fora do documento: {slug} [[p.{p}]]")
 
         vistos_ext = set()
-        for nome, p1, p2 in RX_EXTERNO.findall(texto):
+        for m in externos.finditer(texto):
+            nome, p1, p2 = m["pdf"], m["inicio"], m["fim"]
+            if not p1:
+                continue
             chave = (nome, int(p1), int(p2) if p2 else None)
             if chave in vistos_ext:
                 continue
             vistos_ext.add(chave)
             n_ext += 1
             encontrados = list(FONTE_EXT.rglob(nome))
-            if not encontrados:
-                erros.append(f"{rel}: fonte externa ausente: {nome}")
+            if len(encontrados) != 1:
+                erros.append(f"{rel}: fonte externa ausente ou ambígua: {nome}")
                 continue
             with pymupdf.open(encontrados[0]) as doc:
                 total = doc.page_count
-            for p in [int(p1), int(p2)] if p2 else [int(p1)]:
-                if not (1 <= p <= total):
-                    erros.append(f"{rel}: página {p} fora do PDF {nome} ({total} p.)")
+            try:
+                validar_intervalo(m, total)
+            except ValueError as erro:
+                erros.append(f"{rel}: {erro} ({total} p.)")
+
+        print(f"{rel}: {len(vistos)} citações do acervo, {len(vistos_ext)} externas")
 
     print(f"citações checadas — acervo: {n_pares} pares slug×página | externas: {n_ext}")
     if erros:

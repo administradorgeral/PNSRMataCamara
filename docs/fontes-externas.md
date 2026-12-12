@@ -122,6 +122,19 @@ Tentativa documentada: série climática INMET (apitempo.inmet.gov.br) — rotas
 lac-11 segue aberta com os caminhos restantes anotados (CDA/CETESB, BDMEP
 manual, IAG-USP).
 
+## Resposta oficial SEMIL à ALESP — FEHIDRO 166/2019 (12/12/2026)
+
+O PDF integral do Requerimento de Informação ALESP nº 246/2025 e resposta da SEMIL foi arquivado em `fehidro/ri-246-2025-resposta-semil-contrato-166-2019.pdf` (230 páginas; 19,6 MB), obtido do [Sistema Sem Papel da ALESP](https://sempapel.al.sp.gov.br/Arquivo/Documents/RI/RI2462025/624781-202506181503511222476YVKYD.pdf?identificador=3200300038003900390037003A00540052004100). A resposta trata do Processo SEI 001.00006578/2025-16 e incorpora pareceres de liberação de parcelas, o relatório municipal da 2ª etapa e parecer consolidado FEHIDRO.
+
+Achados relevantes para lac-15, com data de referência explicitada (parecer consolidado de 03/06/2025):
+- a Fundação Florestal acompanhou o contrato até agosto de 2024; depois, o Agente Técnico passou ao Consórcio LBR-COBRAPE-MMP;
+- três parcelas FEHIDRO, total de R$ 268.200, foram pagas; a prestação de contas da terceira (R$ 40.660, recebida em 2022) permanecia pendente e condicionava a quarta parcela;
+- o contrato da FEPAF foi interrompido sem produto final. O parecer registra falta de comprovação de uso de ao menos 80% da terceira parcela e indeferimento de pedido de dispensa para nova contratação;
+- o parecer FEHIDRO de 2022 já apontava insuficiência da justificativa técnica dos 500 m. A avaliação de 2025 repete a pendência junto com correções do relatório e incorporação de anexos;
+- o Relatório da 2ª Etapa anexado informa, nas páginas impressas 158–164 (pp. 160–166 do PDF completo), uso do solo com base em ortofotos de 2011 e 2021, total de 430,32 ha, descrição de quatro fragmentos e problemas ambientais. Não traz a geometria por setor da alternativa assimétrica, matriz de fragilidade e devolutiva da oficina, nem reconcilia o texto “165,03 ha”.
+
+A convocação municipal anuncia audiência para 16/12/2026, mas convocação não comprova realização. Na consulta desta data não foi localizada ata/devolutiva pós-audiência. A análise canônica está em `eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md`; a lacuna permanece aberta. A fonte e seu hash são geridos pelo `07_fontes_externas.py`.
+
 ## Lacunas que este material COBRE
 
 1. **Texto integral da LC 40/2006** — a norma mais citada pelo acervo agora
@@ -164,3 +177,34 @@ manual, IAG-USP).
   **nunca são tratadas como norma vigente**.
 - Qualquer arquivo novo em `fontes_externas/` exige regenerar
   `MANIFESTO.json` (`07_fontes_externas.py`) — nada entra sem hash.
+
+
+## Cartas ambientais municipais conferidas em 2026-12-12
+
+Há 29 PDFs em `lakehouse/bronze/temas_ambientais_pda2019` no repositório local Plano Diretor. Por SHA-256, 19 têm cópia com o nome de origem em `fontes_externas/pda-2019/`. Três desses 19 também existiam sob nomes canônicos (texto integral, zoneamento e RBCV). São 22 arquivos e 19 conteúdos distintos na pasta do projeto. Os outros dez do bronze ficaram fora da seleção. O manifesto de distribuição é gerado com `07_fontes_externas.py --manifesto --versionados` após incluir as fontes no índice do Git. Sem esse parâmetro o inventário inclui também os arquivos locais. O campo `sha256` guarda a assinatura inteira e `sha256_12` permite as buscas anteriores.
+
+### Fragilidade potencial, Anexo 7.3.1-1
+
+Executar `ferramentas/conferir_fragilidade_pda.py` no ambiente do projeto. A folha única de `Mapa Fragilidade Potencial.pdf` tem escala 1:50.000 e cita uma base do IGC a 1:10.000. O enquadramento principal contém WKT de SIRGAS 2000 UTM 23S (EPSG 31983). O segundo enquadramento localiza o município no estado. O ajuste linear das seis linhas de leste e cinco de norte e o confronto com os cantos do primeiro enquadramento deram diferença máxima interna de 2,74 m. Isso testa a coerência do documento, sem atestar precisão no terreno.
+
+O quadro da carta e o relatório do PDA, PDF p.112 (impressa 107), trazem os mesmos valores. A coluna recalculada divide as áreas publicadas por 30.709,52 ha. A última coluna conta os pixels que têm exatamente as cores da legenda a 288 dpi, sobre o total das cinco cores.
+
+| Classe | ha publicados | % impresso | % recalculado | % pela cor |
+|---|---:|---:|---:|---:|
+| Muito fraca | 3.292,23 | 10,72 | 10,72 | 10,72 |
+| Fraca | 3,57 | 0,02 | 0,01 | 19,08 |
+| Média | 5.862,86 | 19,10 | 19,09 | 54,57 |
+| Forte | 16.754,37 | 54,55 | 54,56 | 15,62 |
+| Muito forte | 4.796,49 | 15,61 | 15,62 | 0,01 |
+
+Os percentuais impressos somam 100,00%. O teste desliga a suavização, amostra os cinco símbolos na mesma renderização e exclui as margens e o mapa de localização. Os pixels reconhecidos equivalem a aproximadamente 30.485, 30.596 e 30.651 ha a 72, 144 e 288 dpi. Traços e grade encobrem parte da pintura. A cor de média responde por 54,57% a 54,61% do total identificado. A discrepância com o quadro persiste nas três resoluções. A hipótese de associação incorreta entre rótulos e valores exige conferir o projeto GIS, os códigos de classe, a tabela de atributos, a simbologia e a tabulação de origem. Até lá, não inverter rótulos, atribuir restrições, extrapolar por setor ou usar esta carta como matriz da oficina.
+
+Ainda na página 112, a associação de declives acima de 45% a APP de encosta requer ressalva. O [art. 4º, V, da Lei 12.651/2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm) estabelece declividade superior a 45 graus (100% na linha de maior declive). A conversão de 45% é arctan(0,45) ≈ 24,2 graus. Verificar os demais critérios de APP de modo independente.
+
+### Parque e entorno de 500 m
+
+As duas distribuições do MMA em `fontes_externas/cnuc/` têm licença de atribuição e originais identificados no manifesto. Reproduzir em `ferramentas/conferir_cnuc.py`. O [SHP de agosto de 2025](https://dados.mma.gov.br/pt_BR/dataset/unidadesdeconservacao/resource/6ba9a557-87e8-4882-acb7-b3e0f0ea192d) traz o registro 5060.35.3845, WDPA 555682157. É polígono da unidade, qualificado no cadastro como correspondente ao memorial descritivo. O campo ha_ato indica 127,89 ha e ha_total indica 120 ha. O [CSV de julho de 2026](https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379) tem 128 ha no campo do ato e 120 ha na soma dos biomas, fonte SHP. Apenas o arquivo de 2025 forneceu coordenadas nesta conferência. O [link da geometria de julho de 2026](https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/36b75f55-1c9d-43df-97eb-cbbc9bf3dddb) retornou HTTP 403 no destino. Confrontar com a versão mais recente, a Lei municipal 2.499/1999, o memorial e a base de trabalho da equipe.
+
+O arquivo PRJ define SIRGAS 2000 geográfico (EPSG 4674). A transformação para UTM 23S (EPSG 31983) preserva a validade do polígono. A área plana mede 120,04635 ha e o perímetro 8.601,06 m. A faixa externa de 500 m resulta da expansão com junções circulares e subtração do parque. O refinamento de 32 a 1.024 segmentos por quadrante evita depender da aproximação padrão. Os três últimos ensaios deram 430,32198, 430,32282 e 430,32303 ha, todos 430,32 ha na precisão da tabela 6.3-2.
+
+A grade da carta 5.4.3-1 de 2021 foi ajustada pelos centros de sete rótulos de leste e nove de norte, com resíduo máximo de 0,17 m nos próprios rótulos. As regiões impressas foram recuperadas das 140 tiras por `conferir_area_entorno.py`. Com duas origens em cada passo (8, 4 e 2 pixels, cerca de 2,85, 1,43 e 0,71 m), a razão entre interseção e união ficou em 99,38–99,39% para o parque e 99,68% para a faixa. Não houve ajuste do parque ao desenho ou ao total da tabela. A proximidade geométrica não identifica autoria, arquivo efetivamente usado, acurácia cadastral ou eficácia ambiental. Permanecem as pendências da lac-15, inclusive a explicação dos 165,03 ha.

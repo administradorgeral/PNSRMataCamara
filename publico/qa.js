@@ -12,8 +12,15 @@ const QA = { pack: null, carregando: null, indice: null, vetores: null, marcador
 const QA_STOP = new Set(("a o e de da do das dos em no na nos nas um uma uns umas por para com que se ao aos à às ou mas como mais ser é são sua seu suas seus esta este isso tudo toda todos onde entre sobre pela pelo das isto aquilo dos das pela pelas pelo pelos qual quais quando onde sendo dado dados frente após até desde muito muitos").split(/\s+/));
 
 function qaTokenizar(s) {
-  return s.toLowerCase().normalize("NFC").replace(/[^\p{L}\p{N} ]+/gu, " ")
-    .split(/\s+/).filter((w) => w.length > 2 && !QA_STOP.has(w));
+  // A unidade integra a medida. Separados, tanto "3" quanto "km" seriam descartados.
+  return s.toLowerCase().normalize("NFC")
+    .replace(/\b(tr[eê]s|quinhentos|\d+(?:[.,]\d+)?)\s*(km|quil[oô]metros?|metros?|m)\b/gu,
+      (_, valor, unidade) => {
+        const n = valor === "quinhentos" ? "500" : valor.startsWith("tr") ? "3" : valor.replace(/[.,]/, "d");
+        return n + (unidade.startsWith("m") ? "m" : "km");
+      })
+    .replace(/[^\p{L}\p{N} ]+/gu, " ")
+    .split(/\s+/).filter((w) => (w.length > 2 || /^\dm$/.test(w)) && !QA_STOP.has(w));
 }
 
 /* ---------- carregamento do pack + índice BM25 (uma passada) ---------- */
@@ -314,12 +321,21 @@ function qaGeoVetores() {
 }
 
 /* extrai a lista de polígonos de qualquer geometria — os vetores do acervo
-   têm Polygon, MultiPolygon E GeometryCollection (zoneamento PDA 2019, RBCV) */
+   têm Polygon, MultiPolygon E GeometryCollection (zoneamento PDA 2019, RBCV).
+   Cada polígono = array de anéis [exterior, hole1, hole2...]. */
 function qaPoligonosDe(g) {
   if (!g) return [];
   if (g.type === "Polygon") return [g.coordinates];
   if (g.type === "MultiPolygon") return g.coordinates;
-  if (g.type === "GeometryCollection") return g.geometries.flatMap(qaPoligonosDe);
+  if (g.type === "GeometryCollection") {
+    const polys = [];
+    for (const geom of g.geometries) {
+      if (geom.type === "Polygon") polys.push(geom.coordinates);
+      else if (geom.type === "MultiPolygon") polys.push(...geom.coordinates);
+      else if (geom.type === "GeometryCollection") polys.push(...qaPoligonosDe(geom));
+    }
+    return polys;
+  }
   return [];
 }
 
