@@ -1,6 +1,6 @@
 {
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
-  "atualizado_em": "2026-12-11T23:39:30-03:00",
+  "atualizado_em": "2026-12-11T23:41:40-03:00",
   "atualizado_por": "Codex",
   "fase_atual": "D20 em produção. Investigação sobre a suficiência ambiental dos 500 m e as alternativas da oficina.",
   "tarefa_atual": "O relatório adotou 500 m. A oficina propôs também um desenho assimétrico de até 3 km. No registro de 15 lacunas, 6 fechadas e 9 abertas, incluindo lac-15. Foi identificado o processo de financiamento e definido o método de comparação por setor.",
@@ -11,7 +11,7 @@
     "ADB sem aparelho físico para homologação."
   ],
   "notas": [
-    "D20 em produção: consulta livre em mapa.html, estudos/ e fontes/ver.html. 4 estudos, 32 achados e 18 PDFs externos. Implantação db3b665: https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48883733791. Testar com ferramentas/teste_estudos.py e ferramentas/teste_leitor.py.",
+    "Portal publicado em c8ac915, implantação https://github.com/administradorgeral/PNSRMataCamara/actions/runs/48920593691. Quatro estudos, 32 achados, 18 PDFs externos. D20 validada em 320, 390 e 1280 px. O estudo e a pergunta sobre 500 m ou 3 km devolvem a incerteza e as fontes em produção. Reproduzir com ferramentas/teste_estudos.py e ferramentas/teste_leitor.py.",
     "Estudo canônico: eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. O SNUC requer a ZA para o parque. Não há metragem federal automática para ele. A p.225 registra a alternativa assimétrica, a p.236 a escolha da equipe. A Prefeitura publicou material para debate; não foi identificado o ato final correspondente ao traçado.",
     "Leite e Rodrigues estudaram parcelas internas à floresta. O relatório municipal p.63 registra ajuste da drenagem em campo e p.155 descreve fragmentos do entorno. Esses dados orientam o levantamento e não determinam a largura. Pranchas 8 e 9 são históricas. Ver decisões D18–D20 e lacunas 04, 10 e 15.",
     "Memória complementar: https://chatgpt.com/space/page_5167459a7dd88191801f21744d5d8393. ADB sem aparelho conectado. Testes físicos de leitura e IA BYOK ainda pendentes."

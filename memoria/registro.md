@@ -53,3 +53,4 @@ Formato de cada entrada:
 - [2026-12-11T18:53:21.0124760-03:00] Codex — Implantação 48883317073: 18 PDFs externos conferidos em produção por SHA-256 e leitor verificado. O teste de navegação revelou pergunta enviada antes de concluir a carga do pacote. A busca agora aguarda a carga e permite tentar novamente após falha de rede.
 
 - [2026-12-11T23:39:30-03:00] Codex — D20 homologada no Pages em 320, 390 e 1280 px, inclusive em falha/repetição de busca. Pesquisa sobre a ZA: validado no SinFEHIDRO o empreendimento 2018-SMT_COB-245, contrato 166/2019; cotejados estudo local de 42 parcelas, roteiro paulista e pp.63, 155, 224–236 do diagnóstico. A lac-15 segue aberta.
+- [2026-12-11T23:41:40-03:00] Codex — Estudo atualizado publicado em c8ac915 (48920593691). Conferidos em Edge móvel o destino da comparação e a resposta à pergunta sobre 500 m ou 3 km. Memória compartilhada sincronizada e relida.
