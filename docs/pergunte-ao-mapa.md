@@ -288,3 +288,7 @@ Uma análise que abranja vários eixos pode declarar `eixos_complementares` no c
 ## Medidas na busca em 2026-12-12
 
 O índice e as perguntas usam a mesma normalização de distâncias. A consulta “500 m ou 3 km?” preserva as duas medidas, inclusive se o visitante escrever “500m ou 3km” ou “quinhentos metros ou três quilômetros”. Antes, o filtro de palavras curtas descartava o algarismo 3 e a unidade km. A busca continua lexical e local. O teste do leitor confere o primeiro achado, a alternativa da oficina e o aviso de que a fragilidade potencial do bairro depende da classificação original. Os textos verbatim e as evidências disponíveis para a IA permanecem separados da normalização de busca.
+
+### Simulação com dados externos
+
+Os achados classificados exatamente como `simulação do projeto com fontes externas` pelo estudo geram o indicador `simulacao`. O motor determinístico remete ao mapa e ao cálculo. No achado de vegetação, a p. 225 sustenta só a proposta da oficina. O adaptador de IA omite esse achado para evitar que a metragem calculada apareça como citação da página. O teste do leitor verifica a separação. Nenhuma camada de triagem participa da classificação por ponto.

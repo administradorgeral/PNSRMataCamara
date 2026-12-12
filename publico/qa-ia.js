@@ -60,7 +60,8 @@ QAIA.blocosDe = function (pac, mapaPaginas = {}) {
       for (const pagina of e.paginas || []) mapaPaginas[pagina] ??= e.slug;
     }
   };
-  (pac.achados || []).slice(0, 3).forEach((a) => {
+  // A página da oficina não sustenta os hectares de uma simulação externa.
+  (pac.achados || []).filter(a => !a.simulacao).slice(0, 3).forEach((a) => {
     const cit = (a.evidencias || []).map((e) => (e.paginas || []).map((p) => `[[p.${p}]]`).join(" ")).filter(Boolean).join(" ");
     add(`Julgamento curado do plano ${cit}`, a.texto, a.evidencias);
   });

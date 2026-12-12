@@ -40,6 +40,26 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 /* mapa */
 #area-mapa { position: fixed; inset: calc(var(--altura-barra) + env(safe-area-inset-top, 0px)) 0 0 0; }
 #mapa { width: 100%; height: 100%; background: #dfe7df; }
+#controle-matas { border: 1px solid var(--linha); border-radius: 10px; padding: 4px 10px 10px; margin: 10px 0; }
+#controle-matas label { min-height: 44px; font-weight: 650; cursor: pointer; }
+#legenda-matas {
+  position: absolute; z-index: 1112; top: 9px; left: 8px; width: min(310px, calc(100% - 63px));
+  color: #173328; background: #fffefa; font-size: 14px; padding: 0 11px; border-radius: 10px;
+  box-shadow: 0 1px 7px #192a2638; max-height: calc(100% - 30px); overflow: auto;
+}
+#legenda-matas summary { cursor: pointer; padding: .75rem 0; font-weight: 650; }
+#legenda-matas div { margin-bottom: 6px; }
+#legenda-matas p { margin: .6rem 0; }
+#legenda-matas a { display: inline-block; color: #195334; padding-bottom: 12px; }
+#legenda-matas i { display: inline-block; width: 15px; height: 11px; vertical-align: middle; margin-right: 5px; }
+#legenda-matas .limite500, #legenda-matas .limite1000, #legenda-matas .rios { height: 0; border-top: 3px solid #9c400d; }
+#legenda-matas .limite1000 { border-top: 3px dashed #47365d; }
+#legenda-matas .rios { border-color: #167ab4; }
+#legenda-matas .nucleo { background: #d4e2ca; border: 2px solid #254931; }
+#legenda-matas .interna { background: #6eb39b; }
+#legenda-matas .conexa { background: #006647; }
+#legenda-matas .outras { background: #a0c88a; }
+#area-mapa:has(#legenda-matas:not([hidden])) #dica-geo { top: auto; bottom: 42px; }
 #dica-geo {
   position: absolute; left: 50%; transform: translateX(-50%); bottom: 45px; z-index: 1110;
   background: rgba(29,43,34,.93); color: #fff; font-size: 13px;

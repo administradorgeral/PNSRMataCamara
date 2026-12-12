@@ -1,0 +1,112 @@
+{
+  "unidade": "CNUC 5060.35.3845",
+  "base": "SIRGAS 2000 / UTM 23S, EPSG:31983",
+  "natureza": "Simulação histórica. Não delimita a zona, imóveis ou corredores funcionais.",
+  "sha256": {
+    "inventario-sp/inventario-florestal-2020-entorno.geojson": "9b4b1ea12409ca194a205a6933b9db04bb8b2c1f92dbe41d636d3f7ed83fb81a",
+    "geodados/geojson/vegetacao-arborea-municipal.geojson": "4f162fce34b9f96d84874113694b8ff0a4d248f92370bfa4abeb948362d6e23c",
+    "geodados/geojson/hidrografia-municipal.geojson": "8c377307fb761320df02a868cc09fc7d4b13a39cda90d34022f6cc55f2fab8ad",
+    "geodados/geojson/territorio-municipal.geojson": "674cabb96786402179f2cf59307144eb40b2defc5ce8e800197a2b157eca5193"
+  },
+  "centroide_utm_m": [
+    284843.24,
+    7396293.71
+  ],
+  "faixas": [
+    {
+      "faixa_ha": 430.32,
+      "inventario_ha": 230.5,
+      "municipal_ha": 250.45,
+      "comum_ha": 209.51,
+      "so_inventario_ha": 20.99,
+      "so_municipal_ha": 40.93,
+      "drenagens_em_comum_km": 5.77,
+      "de_m": 0,
+      "ate_m": 500,
+      "continua_ha": 187.0
+    },
+    {
+      "faixa_ha": 551.53,
+      "inventario_ha": 251.92,
+      "municipal_ha": 271.29,
+      "comum_ha": 214.08,
+      "so_inventario_ha": 37.84,
+      "so_municipal_ha": 57.22,
+      "drenagens_em_comum_km": 8.46,
+      "de_m": 500,
+      "ate_m": 1000,
+      "continua_ha": 101.31
+    },
+    {
+      "faixa_ha": 1559.55,
+      "inventario_ha": 485.31,
+      "municipal_ha": 542.97,
+      "comum_ha": 381.6,
+      "so_inventario_ha": 103.71,
+      "so_municipal_ha": 161.37,
+      "drenagens_em_comum_km": 8.93,
+      "de_m": 1000,
+      "ate_m": 2000,
+      "continua_ha": 29.56
+    },
+    {
+      "faixa_ha": 2180.03,
+      "inventario_ha": 875.34,
+      "municipal_ha": 984.12,
+      "comum_ha": 741.91,
+      "so_inventario_ha": 133.43,
+      "so_municipal_ha": 242.21,
+      "drenagens_em_comum_km": 27.08,
+      "de_m": 2000,
+      "ate_m": 3000,
+      "continua_ha": 0.0
+    }
+  ],
+  "quadrantes_500_1000": {
+    "NO": {
+      "faixa_ha": 141.26,
+      "inventario_ha": 71.52,
+      "municipal_ha": 77.43,
+      "comum_ha": 65.98,
+      "so_inventario_ha": 5.53,
+      "so_municipal_ha": 11.44,
+      "drenagens_em_comum_km": 1.88,
+      "continua_ha": 37.43
+    },
+    "NE": {
+      "faixa_ha": 117.59,
+      "inventario_ha": 62.53,
+      "municipal_ha": 50.27,
+      "comum_ha": 39.79,
+      "so_inventario_ha": 22.74,
+      "so_municipal_ha": 10.48,
+      "drenagens_em_comum_km": 0.98,
+      "continua_ha": 0.45
+    },
+    "SO": {
+      "faixa_ha": 156.19,
+      "inventario_ha": 63.01,
+      "municipal_ha": 77.08,
+      "comum_ha": 57.11,
+      "so_inventario_ha": 5.91,
+      "so_municipal_ha": 19.98,
+      "drenagens_em_comum_km": 2.94,
+      "continua_ha": 46.54
+    },
+    "SE": {
+      "faixa_ha": 136.49,
+      "inventario_ha": 54.86,
+      "municipal_ha": 66.51,
+      "comum_ha": 51.19,
+      "so_inventario_ha": 3.67,
+      "so_municipal_ha": 15.32,
+      "drenagens_em_comum_km": 2.66,
+      "continua_ha": 16.89
+    }
+  },
+  "retracao_m_continua_ha": {
+    "5": 91.99,
+    "10": 29.85,
+    "20": 24.21
+  }
+}

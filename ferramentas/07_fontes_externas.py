@@ -30,6 +30,7 @@ MANIFESTO = FONTE / "MANIFESTO.json"
 NS = {"k": "http://www.opengis.net/kml/2.2"}
 
 ORIGINAIS = {
+    "inventario-sp/inventario-florestal-2020-entorno.geojson": ("Instituto Florestal de São Paulo, Inventário Florestal 2020, DataGEO. Resposta WFS em EPSG:4326. Recorte por janela, sem editar as feições.", "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:InventarioFlorestal2020&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44,EPSG:4326"),
     "cnuc/shp_cnuc_2025_08.zip": ("MMA, Cadastro Nacional de Unidades de Conservação, agosto de 2025 (polígonos e pontos)", "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/6ba9a557-87e8-4882-acb7-b3e0f0ea192d"),
     "cnuc/cnuc_2026_07.csv": ("MMA, Cadastro Nacional de Unidades de Conservação, julho de 2026 (tabela)", "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379"),
     "fehidro/ri-246-2025-resposta-semil-contrato-166-2019.pdf": ("Assembleia Legislativa do Estado de São Paulo / SEMIL — resposta oficial ao RI 246/2025, Processo SEI 001.00006578/2025-16", "https://sempapel.al.sp.gov.br/Arquivo/Documents/RI/RI2462025/624781-202506181503511222476YVKYD.pdf?identificador=3200300038003900390037003A00540052004100"),
@@ -202,6 +203,9 @@ def main():
                     print(f"ERRO convertendo {origem}: {e}")
 
     entradas = []
+    indice = RAIZ / "territorio/fontes-za.json"
+    catalogo = json.loads(indice.read_text("utf8"))
+    apoio = {a["arquivo"]: a for a in catalogo["arquivos"] if a["arquivo"].startswith("apoio-za/")}
     versionados = None
     if "--versionados" in sys.argv:
         versionados = set(subprocess.check_output(
@@ -211,6 +215,11 @@ def main():
         if not arquivo.is_file() or arquivo.name == MANIFESTO.name:
             continue  # o manifesto não se descreve (hash de si mesmo seria sempre defasado)
         rel = str(arquivo.relative_to(FONTE)).replace("\\", "/")
+        if rel.startswith("apoio-za/"):
+            # Evitar publicar aberturas com telefones e endereços pessoais.
+            if rel not in apoio or sha256_de(arquivo) != apoio[rel]["sha256"]:
+                raise ValueError(f"Rever catálogo bibliográfico: {rel}")
+            continue
         if versionados is not None and rel not in versionados:
             continue
         assinatura = sha256_de(arquivo)
@@ -234,6 +243,13 @@ def main():
         "origem": "Acervo municipal de apoio e fontes complementares identificadas por arquivo. Os relatórios nominais da 42ª sessão da Câmara registram a rejeição dos PLCs 03 e 04 em 08/12/2026.",
         "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
         "conversoes_kmz": conversoes,
+        "bibliografia_za": {
+            "catalogo": indice.relative_to(RAIZ).as_posix(),
+            "sha256": sha256_de(indice),
+            "referencias": len(catalogo["referencias"]),
+            "copias_locais_catalogadas": len(apoio),
+            "nota": "Arquivos de apoio separados dos versionados. O catálogo informa URLs, edições, tamanho, páginas e SHA-256. Conferir disponibilidade com ferramentas/fontes_za.py."
+        },
         "arquivos": entradas,
     }
     MANIFESTO.write_text(json.dumps(manifesto, ensure_ascii=False, indent=1), encoding="utf-8")

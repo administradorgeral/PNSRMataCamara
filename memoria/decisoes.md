@@ -192,3 +192,7 @@ Transcrever tabelas raster conferidas por página e por hash, com original gráf
 ## D20 [2026-12-11] Estudos, fontes e cartografia no mesmo portal
 
 Publicar os julgamentos canônicos em HTML estático. O vínculo entre leitura e mapa usa a identificação de uma camada do catálogo do parque. Do CIM foi adaptada a navegação por capítulo e vista. A revisão urbana rejeitada conserva seu lugar de fonte histórica. A consulta livre, o leitor por página e o motor D16 continuam com endereços próprios no mesmo site. Conferir eixos/portal.yaml, docs/portal-gis.md e ferramentas/teste_estudos.py.
+
+## D21 [2026-12-12] Originais auxiliares e medição exploratória do entorno
+
+A bibliografia do Word funciona como índice de descoberta. Manter URLs, identificadores e hashes em territorio/fontes-za.json, ligado ao manifesto. Conservar os PDFs de terceiros com dados pessoais em cópias locais recuperáveis. Expor os links aos originais e julgar por página. A resposta WFS estadual é fonte geográfica versionada. O cálculo das faixas fica em comparar_matas.py e a simulação tem legenda própria, fora da consulta por imóvel e das citações da IA. A definição municipal depende de ato, justificativa e cartografia verificados. Ver docs/fontes-externas.md e docs/portal-gis.md.

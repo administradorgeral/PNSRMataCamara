@@ -1,0 +1,183 @@
+"""Triagem de vegetação mapeada além de 500 m. Sem delimitação jurídica."""
+import json
+from pathlib import Path
+
+import shapely as sh
+from shapely.geometry import box, mapping, shape
+from pyproj import Transformer
+
+from conferir_cnuc import carregar_parque, verificar
+
+RAIZ = Path(__file__).resolve().parents[1]
+FONTES = RAIZ / "fontes_externas"
+DADOS = RAIZ / "publico/dados/entorno"
+ARQUIVOS = {
+    "inventario-sp/inventario-florestal-2020-entorno.geojson": "9b4b1ea12409ca194a205a6933b9db04bb8b2c1f92dbe41d636d3f7ed83fb81a",
+    "geodados/geojson/vegetacao-arborea-municipal.geojson": "4f162fce34b9f96d84874113694b8ff0a4d248f92370bfa4abeb948362d6e23c",
+    "geodados/geojson/hidrografia-municipal.geojson": "8c377307fb761320df02a868cc09fc7d4b13a39cda90d34022f6cc55f2fab8ad",
+    "geodados/geojson/territorio-municipal.geojson": "674cabb96786402179f2cf59307144eb40b2defc5ce8e800197a2b157eca5193",
+}
+UTM = Transformer.from_crs(4326, 31983, always_xy=True)
+LL = Transformer.from_crs(31983, 4326, always_xy=True)
+RAIOS = (0, 500, 1000, 2000, 3000)
+
+
+def projetar(geom, t=UTM):
+    return sh.transform(geom, t.transform, interleaved=False)
+
+
+def carregar(nome):
+    arquivo = FONTES / nome
+    verificar(arquivo, ARQUIVOS[nome])
+    return json.loads(arquivo.read_text("utf8"))
+
+
+def recortar(dados, limite, tipo):
+    partes = []
+    for f in dados["features"]:
+        g = shape(f["geometry"])
+        for item in sh.get_parts(g):
+            if item.geom_type != tipo:
+                continue
+            p = projetar(item)
+            if not p.intersects(limite):
+                continue
+            if not p.is_valid:
+                raise ValueError(f"Geometria inválida em {f.get('id')}: {sh.is_valid_reason(p)}")
+            partes.append(p & limite)
+    return sh.union_all(partes)
+
+
+def tocam_parque(geom, parque):
+    # Continuidade da área desenhada, mesmo por uma garganta estreita.
+    # Contato só em ponto ou borda não é interseção de área.
+    return sh.union_all([p for p in sh.get_parts(geom)
+                         if p.geom_type == "Polygon" and (p & parque).area > 0])
+
+
+def area(geom):
+    return round(geom.area / 10000, 2)
+
+
+def medir(anel, estado, municipio, junto, linhas):
+    a, b, ambos = estado & anel, municipio & anel, junto & anel
+    if abs((a & b).area - ambos.area) > .1:
+        raise ValueError("Inconsistência no recorte")
+    return dict(faixa_ha=area(anel), inventario_ha=area(a), municipal_ha=area(b),
+                comum_ha=area(ambos), so_inventario_ha=area(a-b), so_municipal_ha=area(b-a),
+                drenagens_em_comum_km=round((linhas & ambos).length / 1000, 2))
+
+
+def feicao(chave, geom):
+    # Só a visualização é simplificada. Usar a base métrica para medições.
+    g = projetar(geom.simplify(1.5, preserve_topology=True), LL)
+    if not g.is_valid or g.is_empty:
+        raise ValueError(chave)
+    return dict(type="Feature", properties={"classe": chave}, geometry=mapping(g))
+
+
+def calcular():
+    parque = carregar_parque()
+    zonas = [parque]+[parque.buffer(r, quad_segs=512) for r in RAIOS[1:]]
+    limite = zonas[-1]
+    inventario, vegetacao, rios, cidade = map(carregar, ARQUIVOS)
+    if (inventario["crs"]["properties"]["name"] != "urn:ogc:def:crs:EPSG::4326"
+            or inventario["totalFeatures"] != len(inventario["features"])
+            or len({f["id"] for f in inventario["features"]}) != inventario["totalFeatures"]):
+        raise ValueError("Rever CRS ou paginação do WFS")
+    if not box(-47.18, -23.59, -47.04, -23.44).contains(projetar(limite, LL)):
+        raise ValueError("A consulta WFS não cobre a análise")
+    if not projetar(shape(cidade["features"][0]["geometry"])).covers(limite):
+        raise ValueError("Faixa fora do município")
+    # Somente floresta, sem a formação pioneira fluvial. Ignorar linhas na base de árvores.
+    florestas = {"features": [f for f in inventario["features"] if f["properties"]["IBGE"] == "D"]}
+    estado = recortar(florestas, limite, "Polygon")
+    municipio = recortar(vegetacao, limite, "Polygon")
+    linhas = recortar(rios, limite, "LineString")
+    comum = estado & municipio
+    faixas = []
+    for i, (dentro, fora) in enumerate(zip(zonas, zonas[1:])):
+        anel = fora - dentro
+        linha = medir(anel, estado, municipio, comum, linhas)
+        continua = tocam_parque(comum & fora, parque) & anel
+        linha.update(de_m=RAIOS[i], ate_m=RAIOS[i+1], continua_ha=area(continua))
+        if area(continua) > linha["comum_ha"]:
+            raise ValueError("Área contínua fora do total")
+        faixas.append(linha)
+    if abs(sum(l["faixa_ha"] for l in faixas)-area(limite-parque)) > .03:
+        raise ValueError("Faixas sobrepostas ou incompletas")
+
+    # Quadrantes exploratórios a partir do centroide, usando norte da grade UTM.
+    x, y = parque.centroid.coords[0]
+    oeste, sul, leste, norte = limite.bounds
+    quadrantes = {"NO": box(oeste, y, x, norte), "NE": box(x, y, leste, norte),
+                  "SO": box(oeste, sul, x, y), "SE": box(x, sul, leste, y)}
+    adicional = zonas[2] - zonas[1]
+    trecho = comum & adicional
+    ligada = tocam_parque(comum & zonas[2], parque) & adicional
+    setores = {}
+    for nome, parte in quadrantes.items():
+        setores[nome] = medir(adicional & parte, estado, municipio, comum, linhas)
+        setores[nome]["continua_ha"] = area(ligada & parte)
+    for k in setores["NO"]:
+        if abs(sum(d[k] for d in setores.values())-faixas[1][k]) > .03:
+            raise ValueError(f"Rever soma de {k} nos quadrantes")
+    # Retrações deliberadas ilustram a sensibilidade a passagens estreitas.
+    # Não são medidas de erro cartográfico nem distâncias para a fauna.
+    sensibilidade = {}
+    for d in [5, 10, 20]:
+        interior = (comum & zonas[2]).buffer(-d)
+        sensibilidade[d] = area(tocam_parque(interior, parque) & adicional)
+    tabela = dict(unidade="CNUC 5060.35.3845", base="SIRGAS 2000 / UTM 23S, EPSG:31983",
+                  natureza="Simulação histórica. Não delimita a zona, imóveis ou corredores funcionais.",
+                  sha256=ARQUIVOS, centroide_utm_m=[round(x, 2), round(y, 2)],
+                  faixas=faixas, quadrantes_500_1000=setores, retracao_m_continua_ha=sensibilidade)
+    ate_500 = tocam_parque(comum & zonas[2], parque) & (zonas[1] - parque)
+    grupos = [("interior", ate_500), ("outra", trecho - ligada), ("ligada", ligada), ("parque", parque),
+              ("drenagem", linhas & zonas[2]), ("500", zonas[1].boundary), ("1000", zonas[2].boundary)]
+    return tabela, dict(type="FeatureCollection", features=[feicao(k, g) for k, g in grupos]), grupos
+
+
+def desenho(grupos, tabela):
+    """Prévia vetorial na mesma grade métrica. Eixos e barra em metros reais."""
+    x, y = tabela["centroide_utm_m"]
+    a, b, c, d = dict(grupos)["1000"].bounds
+    w, h = round(c-a+390), round(d-b+380)
+    def xy(u, v):
+        return round(u-a+195), round(d-v+190)
+    cx, cy = xy(x, y)
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
+           '<title>Vegetação coincidente entre 500 e 1.000 m do parque. Simulação histórica.</title>',
+           '<rect width="100%" height="100%" fill="#f2f1e9"/>',
+           f'<path d="M0 {cy}h{w} M{cx} 0v{h}" stroke="#888a7a" stroke-dasharray="21 22" stroke-width="7"/>']
+    estilos = {"parque": 'fill="#d4e2ca" stroke="#254931" stroke-width="17"',
+               "interior": 'fill="#6eb39b"',
+               "ligada": 'fill="#006647"', "outra": 'fill="#a0c88a" stroke="#476c34" stroke-width="4"',
+               "drenagem": 'fill="none" stroke="#2482b2" stroke-width="9"',
+               "500": 'fill="none" stroke="#9c400d" stroke-width="20"',
+               "1000": 'fill="none" stroke="#47365d" stroke-width="17" stroke-dasharray="51 31"'}
+    for chave, g in grupos:
+        for parte in sh.get_parts(g.simplify(2)):
+            pol = parte.geom_type == "Polygon"
+            aneis = [parte.exterior, *parte.interiors] if pol else [parte]
+            paths = ["M"+" ".join("%d,%d" % xy(*p) for p in anel.coords)+("Z" if pol else "")
+                     for anel in aneis]
+            svg.append(f'<path fill-rule="evenodd" {estilos[chave]} d="{" ".join(paths)}"/>')
+    svg.append('<g font-family="sans-serif" font-size="156" font-weight="bold" fill="#1d3023" '
+               'stroke="#f2f1e9" stroke-width="26" paint-order="stroke">')
+    for nome, u, v in [("NO", 75, 192), ("NE", w-302, 192), ("SO", 75, h-70),
+                       ("SE", w-302, h-70), ("Parque", cx-380, cy+80)]:
+        svg.append(f'<text x="{u}" y="{v}">{nome}</text>')
+    svg += [f'<text x="{w-1095}" y="{h-210}" font-size="130">500 m</text></g>',
+            f'<path d="M{w-1120} {h-203}v70h500v-70" fill="none" stroke="#172f28" stroke-width="22"/>',
+            '</svg>']
+    return "\n".join(svg)
+
+
+if __name__ == "__main__":
+    tabela, geo, grupos = calcular()
+    DADOS.mkdir(exist_ok=True, parents=True)
+    (DADOS/"faixas.json").write_text(json.dumps(tabela, indent=2, ensure_ascii=False)+"\n", "utf8")
+    (DADOS/"triagem.geojson").write_text(json.dumps(geo, separators=(",", ":"))+"\n", "utf8")
+    (DADOS/"matas.svg").write_text(desenho(grupos, tabela)+"\n", "utf8")
+    print(json.dumps(tabela, ensure_ascii=False))

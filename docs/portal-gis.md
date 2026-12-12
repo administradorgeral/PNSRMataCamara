@@ -152,3 +152,16 @@ Regenerar com `05_gis.py`, `04_eixos.py`, `08_citacoes.py` e `09_qa.py`. O teste
 O bloco de citação antes de `<!-- baixar-contribuicao -->` no estudo é a fonte da fala e do pedido em TXT. O modelo de endereçamento fica em `ferramentas/modelos-portal/contribuicao.txt`. O site oferece o download sem formulário ou envio. Ao revisar o estudo, conservar as âncoras de entrada e conferir a agenda das duas audiências. O teste de estudos compara o texto baixado com os parágrafos exibidos.
 
 Links Markdown relativos de PDFs em `fontes_externas/` aceitam `#page=N`. O verificador abre o PDF e o gerador compara com o número de páginas do manifesto. O fragmento pertence ao endereço público e fica fora do caminho do arquivo. A busca do mapa reconhece a sigla isolada ZA como zona de amortecimento.
+
+### Matas além dos 500 metros
+
+Gerar o SVG, a tabela e a sobreposição em `publico/dados/entorno/` com `comparar_matas.py`. A primeira vista `mapa.html?matas=1` mostra a simulação isolada. Combinar com `&camada=pda-uso`, por exemplo. O controle continua acessível no painel de camadas e só busca o arquivo quando solicitado. Em falha, a simulação é desmarcada e uma nova tentativa é possível. A geometria simplificada não entra no dossiê por imóvel. As cores distinguem a vegetação coincidente com e sem contato geométrico dentro do recorte. A grade de quadrantes só aparece no esquema do estudo.
+
+| Conjunto do portal | Uso no estudo |
+|---|---|
+| 10 cartas do parque | Apoio visual de relevo, solos, APP, vegetação, parcelas, propriedades e carta de 2021. Conferir cobertura espacial e georreferência antes de medir. |
+| 18 folhas ambientais do PDA | Todas em PDF. Seis ajustadas pela grade e disponíveis para sobreposição. Vegetação, drenagem, sensibilidade hídrica, uso do solo, uso em APP e declividade orientam vistorias. A divergência da fragilidade continua aberta. |
+| 4 vetores de contexto | Conferir usos e restrições separadamente. A reconstrução do PDA precisa de validação jurídica. Não extrair autorização de uso da simulação. |
+| 9 pranchas do Anexo III e 2 documentos de zoneamento sem ajuste confiável | Consulta documental por página. Ficam fora das operações métricas. As pranchas da revisão rejeitada só documentam a comparação histórica. |
+
+O marcador `<!-- biblioteca-za -->` cria a lista pública do grupo de campo com links aos editores e tamanhos informados. O endereço do PDF é o da fonte externa. Não há espelhamento público automático dos PDFs dessa lista. Em caso de mudança de edição, conferir a ficha, o hash e o número de páginas em `territorio/fontes-za.json`. Atualizar o estudo e regenerar os artefatos antes de publicar novas medidas.

@@ -9,3 +9,7 @@ documentos_processados/
 # PDFs-fonte permanecem apenas locais (140 MB; contêm dados pessoais de
 # certidões e questionários - não versionar sem decisão registrada)
 documentos_iniciais/
+
+# Originais bibliográficos obtidos nos editores, incluindo documentos com dados pessoais.
+# Inventário, URLs e assinaturas em territorio/fontes-za.json.
+fontes_externas/apoio-za/

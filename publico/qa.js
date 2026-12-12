@@ -234,7 +234,9 @@ function qaSecaoResposta(pac) {
   }
   if (pac.achados.length) {
     html += `<div class="qa-resposta"><strong>O que o julgamento curado diz</strong><ul>`
-      + pac.achados.map((a) => `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${urlEstudo(a.analise)}#achados">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
+      + pac.achados.map((a) => a.simulacao
+        ? `<li>${esc(a.texto)} <a class="qa-md" href="${urlEstudo(a.analise)}#matas-alem-dos-500-metros">Mapa e cálculo do projeto</a> · Proposta da oficina em ${qaCitacoesDoc(a.evidencias)}</li>`
+        : `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${urlEstudo(a.analise)}#achados">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
       + `</ul></div>`;
   }
   for (const [titulo, lista] of [["Normas para conferir", pac.normas], ["Histórico legislativo e documental", pac.historico], ["Estudos e referências técnicas", pac.referenciais]]) {

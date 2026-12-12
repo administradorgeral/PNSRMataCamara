@@ -39,6 +39,40 @@ def verificar(browser, base, largura, captura):
     pedido = arquivo.value.path().read_text("utf-8")
     assert "\n\n".join(fala.locator("p").all_text_contents()) in pedido
     assert "511/2026" in pedido and "Lei municipal 5.053/2019" in pedido
+    assert "214 hectares" in pedido
+    page.goto(base)
+    page.get_by_role("link", name="Ver o mapa e as medidas", exact=False).click()
+    expect(page.locator("#matas-alem-dos-500-metros")).to_be_in_viewport()
+    assert page.locator('img[src$="entorno/matas.svg"]').evaluate("async i => { await i.decode(); return i.naturalWidth > 0 }")
+    biblioteca = page.locator(".biblioteca-za")
+    biblioteca.locator("summary").click()
+    expect(biblioteca.locator('a[href^="https://"]')).to_have_count(27)
+    expect(biblioteca.locator('a[href$="v5n18.pdf#page=33"]')).to_be_visible()
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    medicoes = json.loads((PUBLICO / "dados/entorno/faixas.json").read_text("utf-8"))
+    for nome, valores in medicoes["quadrantes_500_1000"].items():
+        rotulo = {"NO": "Noroeste", "SO": "Sudoeste", "SE": "Sudeste", "NE": "Nordeste"}[nome]
+        linha = page.locator("tr").filter(has_text=rotulo).first
+        for campo in ["comum_ha", "continua_ha", "drenagens_em_comum_km"]:
+            expect(linha).to_contain_text(f"{valores[campo]:.2f}".replace(".", ","))
+    page.get_by_role("link", name="Explorar a simulação no mapa").click()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(7)
+    expect(page.locator("#ver-matas")).to_be_checked()
+    page.locator("#legenda-matas summary").click()
+    expect(page.locator("#legenda-matas")).to_contain_text("não delimita a zona legal")
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    page.locator("#voltar-estudo").click()
+    assert urlsplit(page.url).fragment == "matas-alem-dos-500-metros"
+    page.route("**/dados/entorno/triagem.geojson", lambda rota: rota.abort(), times=1)
+    page.get_by_text("Comparar com o uso do solo", exact=True).first.click()
+    expect(page.locator("#estado-matas")).to_contain_text("indisponível")
+    page.locator(".leaflet-image-layer").evaluate("i=>i.decode()")
+    page.locator("#btn-camadas").click()
+    page.locator("#ver-matas").check()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(7)
+    page.locator("#ver-matas").uncheck()
+    expect(page.locator("#legenda-matas")).to_be_hidden()
+    assert page.evaluate("porId('pda-uso').visivel")
     achados = 0
     for id_estudo, estudo in indice.items():
         page.goto(base)

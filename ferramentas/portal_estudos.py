@@ -1,4 +1,5 @@
 """Publica os estudos canônicos e seus vínculos com o leitor e o mapa estático."""
+import filecmp
 import json
 import re
 import shutil
@@ -142,6 +143,22 @@ def galeria_pda(cartas, estudo, publicados):
             f'<div class="cartas-pda">{"".join(documentos)}</div></details></div>')
 
 
+def biblioteca_za():
+    inventario = carregar_json("territorio/fontes-za.json")
+    itens = []
+    for fonte in inventario["arquivos"]:
+        if fonte["grupo"] != "campo":
+            continue
+        if not fonte["origem"].startswith("https://"):
+            raise ValueError("Verificar URL bibliográfica")
+        url = escape(fonte["origem"]) + ("#page=33" if fonte["id"] == "73_19" else "")
+        itens.append(f'<li><a href="{url}">{escape(fonte["rotulo"])}</a> '
+                     f'<small>PDF · {fonte["paginas"]} p. · {fonte["bytes"]/1e6:.1f} MB</small></li>')
+    return (f'<details class="biblioteca-za"><summary>Consultar {len(itens)} pesquisas e guias da Mata da Câmara e região</summary>'
+            '<p>Os links abrem os documentos nas fontes de origem. Há artigos, relatórios, guias e versões do mesmo levantamento. '
+            'Nem todos estudam a área externa ao parque.</p><ul>' + "".join(itens) + '</ul></details>')
+
+
 def publicar():
     catalogo = carregar_json("documentos_processados/catalogo.json")["documentos"]
     camadas = carregar_json("publico/dados/camadas.json")
@@ -180,6 +197,8 @@ def publicar():
 
         md = markdown.Markdown(extensions=["tables", "toc"])
         artigo = md.convert(texto_citado)
+        if "<!-- biblioteca-za -->" in artigo:
+            artigo = artigo.replace("<!-- biblioteca-za -->", biblioteca_za())
         if "<!-- baixar-contribuicao -->" in artigo:
             bloco = re.search(r"^((?:>[^\n]*\n)+)\n<!-- baixar-contribuicao -->", corpo, re.M)
             if not bloco or artigo.count("<!-- baixar-contribuicao -->") != 1:
@@ -218,7 +237,8 @@ def publicar():
     destino = f"estudos/{Path(destaque).name}.html"
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
     if Path(destaque).name in pedidos:
-        ler = f'<a href="{destino}#sugestao-de-fala-e-pedido-escrito">Ver sugestão para a audiência →</a>'
+        ler = (f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
+               f'<a href="{destino}#sugestao-de-fala-e-pedido-escrito">Ver sugestão para a audiência →</a>')
     else:
         ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente
                else f'<a href="{destino}#achados">Consultar os achados →</a>')
@@ -234,7 +254,10 @@ def publicar():
     for rel in sorted(publicados):
         destino = PUBLICO / "fontes/referencias" / rel
         destino.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(RAIZ / "fontes_externas" / rel, destino)
+        origem = RAIZ / "fontes_externas" / rel
+        # Um PDF aberto no leitor pode estar bloqueado contra escrita no Windows.
+        if not destino.is_file() or not filecmp.cmp(origem, destino, shallow=False):
+            shutil.copyfile(origem, destino)
     for nome, html in paginas.items():
         (saida / f"{nome}.html").write_text(html, encoding="utf-8")
     for antigo in saida.glob("*.html"):

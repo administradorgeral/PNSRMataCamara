@@ -1,0 +1,1417 @@
+{
+  "data": "2026-12-12",
+  "origem_sha256": "367da3469be8b1145018c4126e7b7a9d8e4d89628db026697053f9ad6b339118",
+  "criterio": "Numeração da bibliografia auxiliar. Abertura e integridade do arquivo não atestam conteúdo ou vigência. A análise identifica as páginas efetivamente usadas. Caminhos relativos a fontes_externas/.",
+  "referencias": [
+    {
+      "n": 1,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei ordinária nº 2.499/1999 – São Roque/SP - Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999",
+      "nota": "Lei 2.499/1999. Falta íntegra conferida e memorial."
+    },
+    {
+      "n": 2,
+      "situacao": "arquivo",
+      "titulo_indice": "diagnóstico e sugestões de monitoramento da trilha principal da",
+      "url_indicada": "https://fernandosantiago.com.br/tccescanhoela.pdf",
+      "nota": "SHA idêntico ao TCC local. É pesquisa, não legislação."
+    },
+    {
+      "n": 3,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "CBH-SMT - SigRH",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation/CBH-SMT/13912/deliberacao-cbhsmt-n-380.pdf"
+    },
+    {
+      "n": 4,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "DECRETO N.° 9.139",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=128516"
+    },
+    {
+      "n": 5,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=351231"
+    },
+    {
+      "n": 6,
+      "situacao": "outra-origem",
+      "titulo_indice": "Lei ordinária nº 5.053/2019 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5053-2019",
+      "nota": "Texto da lei na reprodução da Câmara, expediente 204719, pp. 13–16."
+    },
+    {
+      "n": 7,
+      "situacao": "excluida",
+      "titulo_indice": "176 – São Paulo, 133 (43) Diário Oficial Caderno Executivo",
+      "url_indicada": "https://www.imprensaoficial.com.br/DO/GatewayPDF.aspx?pagina=176&caderno=executivo%20secao%20iii&data=28/07/2023&link=/2023/executivo%20secao%20iii/julho/28/pag_0176_267f0a09d63e580dea46c0f74ecf9c1b.pdf&paginaordenacao=100176"
+    },
+    {
+      "n": 8,
+      "situacao": "excluida",
+      "titulo_indice": "Cód. Município - Cadernos de Saúde Pública",
+      "url_indicada": "https://cadernos.ensp.fiocruz.br/static/arquivo/supl-e00280221_6945.pdf"
+    },
+    {
+      "n": 9,
+      "situacao": "excluida",
+      "titulo_indice": "Balanço"
+    },
+    {
+      "n": 10,
+      "situacao": "excluida",
+      "titulo_indice": "Diário Oficial do Estado de São Paulo",
+      "url_indicada": "https://www.doe.sp.gov.br/executivo/secretaria-de-ciencia-tecnologia-e-inovacao/concurso-n-0801-de-1-de-setembro-de-2026-202609011314172742094746"
+    },
+    {
+      "n": 11,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Requerimento Câmara Municipal",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=269075"
+    },
+    {
+      "n": 12,
+      "situacao": "arquivo",
+      "titulo_indice": "Ato que autoriza a Contratação Direta nº 20 | Processo 511/2026",
+      "url_indicada": "https://pncp.gov.br/app/editais/70946009000175/2026/218",
+      "nota": "Ato da compra e contrato no PNCP, sem presumir entrega ou aceitação."
+    },
+    {
+      "n": 13,
+      "situacao": "pista",
+      "titulo_indice": "São Roque realiza audiências públicas para discutir Plano de",
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara"
+    },
+    {
+      "n": 14,
+      "situacao": "pista",
+      "titulo_indice": "Plano de Manejo - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo"
+    },
+    {
+      "n": 15,
+      "situacao": "outra-origem",
+      "titulo_indice": "“Vertebrados da Mata da Câmara: Guia Visual e Fotográfico”",
+      "url_indicada": "https://www.informasaoroque.com.br/informasaoroque/2023/08/06/vertebrados-da-mata-da-camara-guia-visual-e-fotografico-uma-obra-produzida-por-alunos-e-professores-do-ifsp-sao-roque/",
+      "nota": "O guia foi obtido no catálogo 73, item 73_14."
+    },
+    {
+      "n": 16,
+      "situacao": "pista",
+      "titulo_indice": "Unidade de conservação no licenciamento: Lei 15.190/2025",
+      "url_indicada": "https://www.anjosbrandao.eco.br/blog/unidade-conservacao-zona-amortecimento-licenciamento"
+    },
+    {
+      "n": 17,
+      "situacao": "pista",
+      "titulo_indice": "CONAMA Reforça Proteção às Unidades de Conservação - Biotera",
+      "url_indicada": "https://biotera.com.br/conama-reforca-protecao-as-unidades-de-conservacao/"
+    },
+    {
+      "n": 18,
+      "situacao": "pista",
+      "titulo_indice": "BREVES COMENTÁRIOS ACERCA DA RESOLUÇÃO 508/2025 DO",
+      "url_indicada": "https://buzaglodantas.adv.br/2025/10/16/breves-comentarios-acerca-da-resolucao-508-2025-do-conama/"
+    },
+    {
+      "n": 19,
+      "situacao": "pista",
+      "titulo_indice": "Câmara de São Roque rejeita projeto ligado à revisão do Plano",
+      "url_indicada": "https://www.odemocrata.com.br/camara-de-sao-roque-rejeita-projeto-ligado-a-revisao-do-plano-diretor-prefeitura-podera-reapresenta-lo-em-2027/"
+    },
+    {
+      "n": 20,
+      "situacao": "pista",
+      "titulo_indice": "Vereador Julio Mariano apoia Projeto que visa reativar Mata da",
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-julio-mariano-apoia-projeto-que-visa-reativar-mata-da-camara"
+    },
+    {
+      "n": 21,
+      "situacao": "pista",
+      "titulo_indice": "- Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP?Pagina=1&Pesquisa=Simples&ClassificacaoId=0&TipoId=23&Ano=1982&AnoFinal=&Ordernacao=DataDecrescente&SituacaoId=0"
+    },
+    {
+      "n": 22,
+      "situacao": "arquivo",
+      "titulo_indice": "Fitossociologia e caracterização sucessional de um fragmento de",
+      "url_indicada": "https://www.researchgate.net/publication/237586757_Fitossociologia_e_caracterizacao_sucessional_de_um_fragmento_de_floresta_estacional_no_sudeste_do_Brasil",
+      "nota": "Artigo científico obtido diretamente no SciELO."
+    },
+    {
+      "n": 23,
+      "situacao": "pista",
+      "titulo_indice": "Documentos - Pesquisa - Câmara Municipal de São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Pesquisa/81?Pesquisa=Avancada&Pagina=5&Modulo=8&Classificacao=358"
+    },
+    {
+      "n": 24,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei ordinária nº 1.801/1990 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990"
+    },
+    {
+      "n": 25,
+      "situacao": "pista",
+      "titulo_indice": "Projetos e Atividades - Memórias do Instituto Florestal",
+      "url_indicada": "https://www.infraestruturameioambiente.sp.gov.br/institutoflorestal/o-instituto/rbcv/projetos-e-atividades/"
+    },
+    {
+      "n": 26,
+      "situacao": "arquivo",
+      "titulo_indice": "PLANO DE MANEJO DO PARQUE NATURAL MUNICIPAL DO",
+      "url_indicada": "https://portais.santoandre.sp.gov.br/semasa/wp-content/uploads/sites/13/2024/08/Plano-de-Manejo-Pedroso_Diagnostico_Dez-2016-altElena-destacado-5.pdf"
+    },
+    {
+      "n": 27,
+      "situacao": "arquivo",
+      "titulo_indice": "Base_dados_complet_atualizada - SOS Mata Atlântica",
+      "url_indicada": "https://cms.sosma.org.br/wp-content/uploads/2023/08/Base-de-Dados_UCs-municipais_2022.xlsx"
+    },
+    {
+      "n": 28,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei ordinária nº 2.499/1999 - Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999/19-03-1999",
+      "nota": "Outra rota para a lei da ref. 1."
+    },
+    {
+      "n": 29,
+      "situacao": "arquivo",
+      "titulo_indice": "elaboração de carpoteca e sementoteca com frutos e sementes",
+      "url_indicada": "https://fernandosantiago.com.br/tcc_susi.pdf"
+    },
+    {
+      "n": 30,
+      "situacao": "arquivo",
+      "titulo_indice": "brioflora epifítica e rupícola da mata da câmara, são roque – sp",
+      "url_indicada": "https://fernandosantiago.com.br/tcc_leticia.pdf"
+    },
+    {
+      "n": 31,
+      "situacao": "pista",
+      "titulo_indice": "Aspecto geral da área de estudo-Mata da Câmara (São Roque, SP).",
+      "url_indicada": "https://www.researchgate.net/figure/Figura-1-Aspecto-geral-da-area-de-estudo-Mata-da-Camara-Sao-Roque-SP_fig1_330727133"
+    },
+    {
+      "n": 32,
+      "situacao": "pista",
+      "titulo_indice": "Mata da Câmara de São Roque entra no Cadastro Nacional de",
+      "url_indicada": "https://jeonline.com.br/noticia/22758/mata-da-camara-de-sao-roque-entra-no-cadastro-nacional-de-unidade-de-conservacao"
+    },
+    {
+      "n": 33,
+      "situacao": "arquivo",
+      "titulo_indice": "Aranhas da Mata da Câmara -.: Fernando Santiago dos Santos :.",
+      "url_indicada": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf"
+    },
+    {
+      "n": 34,
+      "situacao": "pista",
+      "titulo_indice": "Parque Natural Municipal de São Roque - “Mata da Câmara”",
+      "url_indicada": "https://pt.wikipedia.org/wiki/Parque_Natural_Municipal_de_S%C3%A3o_Roque_-_%E2%80%9CMata_da_C%C3%A2mara%E2%80%9D"
+    },
+    {
+      "n": 35,
+      "situacao": "excluida",
+      "titulo_indice": "Conheça a Reserva Mata da Câmara",
+      "url_indicada": "https://residencialviladamata.com.br/conheca-reserva-mata-da-camara/"
+    },
+    {
+      "n": 36,
+      "situacao": "pista",
+      "titulo_indice": "São Roque - SP - Guia do Viajante",
+      "url_indicada": "https://guiadoviajante.com/2671/sao-roque-sp/"
+    },
+    {
+      "n": 37,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Relatório de Situação 2019 - SigRH",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation/CBH-SMT/17500/relatorio-situacao-cbh-smt-2019-2018_versao_final.pdf"
+    },
+    {
+      "n": 38,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Anexo 6 4.3.1 e 4.3.2 .Definição das Metas e Ações para Gestão",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation//CBH-SMT/13812/plano-de-ac-a-o-e-investimentoos-smt-2018.pdf"
+    },
+    {
+      "n": 39,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "SEMIL Coordenadoria de Recursos Hídricos - CRHI Secretaria",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/ckfinder/files/ativos%20fehidro(1).pdf"
+    },
+    {
+      "n": 40,
+      "situacao": "pista",
+      "titulo_indice": "Documento Final ou Protocolo ... - Câmara Municipal de São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/191041"
+    },
+    {
+      "n": 41,
+      "situacao": "pista",
+      "titulo_indice": "Edital Nº 56/2023 - Câmara Municipal de São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/190827"
+    },
+    {
+      "n": 42,
+      "situacao": "arquivo",
+      "titulo_indice": "Câmara Municipal da Estância Turística de São Roque",
+      "url_indicada": "http://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/01/Ata-29a-Sessao-Ordinaria-de-2023-ata-29a-SO-12.09.2023.pdf",
+      "nota": "A ata registra o requerimento 116 na p. 2. Buscar a resposta."
+    },
+    {
+      "n": 43,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "RESUMO EXECUTIVO DA ATA 1 83ª Reunião Ordinária da CT",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/records/CBH-SMT/23546/ata-83-reuniao-ordinaria-da-ct-plagrhi.pdf"
+    },
+    {
+      "n": 44,
+      "situacao": "arquivo",
+      "titulo_indice": "Tomador Projeto Valor Pleiteado FEHIDRO Valor oferecido",
+      "url_indicada": "https://www.agenciasmt.com.br/userfiles/files/FEHIDRO/FEHIDRO_2021/Protocolos-FEHIDRO-2021.pdf"
+    },
+    {
+      "n": 45,
+      "situacao": "arquivo",
+      "titulo_indice": "PARECER TÉCNICO REFERENTE À ETAPA DE PRÉ",
+      "url_indicada": "https://www.agenciasmt.com.br/userfiles/files/FEHIDRO/FEHIDRO_2021/Parecer-prequal-2021/15-Sao_Roque-Programa.pdf",
+      "nota": "Educação ambiental. Distinguir do contrato do plano."
+    },
+    {
+      "n": 46,
+      "situacao": "pista",
+      "titulo_indice": "Mata da Câmara torna-se Unidade de Conservação com",
+      "url_indicada": "https://www.odemocrata.com.br/mata-da-camara-torna-se-unidade-de-conservacao-com-reconhecimento-nacional/"
+    },
+    {
+      "n": 47,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Decreto Municipal nº 10.329/2024 - Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10329-2024"
+    },
+    {
+      "n": 48,
+      "situacao": "arquivo",
+      "titulo_indice": "ata 52ª assembleia geral comdema",
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/01/ATA-52a-ASSEMBLEIA-GERAL-COMDEMA.pdf",
+      "nota": "Digitalização. Confirmar composição atual por ato de nomeação."
+    },
+    {
+      "n": 49,
+      "situacao": "pista",
+      "titulo_indice": "São Roque - Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP?Pagina=1&Pesquisa=Simples&SituacaoId=260&TipoId=26&Ano=2022&AnoFinal=&Ordernacao=MenosRelevante&ClassificacaoId=2641"
+    },
+    {
+      "n": 50,
+      "situacao": "pista",
+      "titulo_indice": "Plano de Manejo da Mata da Câmara avança com oficinas",
+      "url_indicada": "https://www.odemocrata.com.br/plano-de-manejo-da-mata-da-camara-avanca-com-oficinas-participativas-em-sao-roque/"
+    },
+    {
+      "n": 51,
+      "situacao": "pista",
+      "titulo_indice": "Projeto de Lei Complementar Nº ... - Câmara Municipal de São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171"
+    },
+    {
+      "n": 52,
+      "situacao": "pista",
+      "titulo_indice": "Resumo do Expediente - 29ª Sessão Ordinária de 2019",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Sessoes/Documento/116178"
+    },
+    {
+      "n": 53,
+      "situacao": "arquivo",
+      "titulo_indice": "Plano Diretor Ambiental e Sistema WebGis de Gestão Ambiental do",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf",
+      "nota": "Minuta de junho de 2019, sem valor de lei."
+    },
+    {
+      "n": 54,
+      "situacao": "pista",
+      "titulo_indice": "Roberta Averna Valente - UFSCar",
+      "url_indicada": "https://web-01.ufscar.br/spdi/Scriptlattes/DCA-So-CCTS/membro-1582627535733911.html"
+    },
+    {
+      "n": 55,
+      "situacao": "excluida",
+      "titulo_indice": "Cadastro individual ou agregador sem função probatória para a ZA"
+    },
+    {
+      "n": 56,
+      "situacao": "pista",
+      "titulo_indice": "Relatório de produção acadêmica da Universidade Federal de São",
+      "url_indicada": "https://web-01.ufscar.br/spdi/Scriptlattes/DCA-So-CCTS/OC6-0.html"
+    },
+    {
+      "n": 57,
+      "situacao": "excluida",
+      "titulo_indice": "UNIVERSIDADE FEDERAL DE SÃO CARLOS - PPGSGA",
+      "url_indicada": "https://www.ppgsga.ufscar.br/pt-br/assets/arquivos/alunos/banco-de-dissertacoes/Dissertacao_SuelenRodriguesAbr2018.pdf",
+      "nota": "O PDF trata de dois campi universitários. Excluído da evidência local."
+    },
+    {
+      "n": 58,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei complementar nº 103/2020 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020"
+    },
+    {
+      "n": 59,
+      "situacao": "arquivo",
+      "titulo_indice": "universidade de são paulo - Teses USP",
+      "url_indicada": "https://teses.usp.br/teses/disponiveis/8/8135/tde-04032020-155055/publico/2020_LucasGonzagaSantos_VCorr.pdf"
+    },
+    {
+      "n": 60,
+      "situacao": "arquivo",
+      "titulo_indice": "geomorfologia e fragilidade geoambiental da ugrh paranapanema",
+      "url_indicada": "http://observatoriodageografia.uepg.br/files/original/2d7aac1554c9170e4ad5a117d383c8c7383718db.pdf",
+      "nota": "UGRH Paranapanema. Uso apenas metodológico. Espelho da USP idêntico por SHA-256."
+    },
+    {
+      "n": 61,
+      "situacao": "arquivo",
+      "titulo_indice": "Plano de Manejo Refúgio de Vida Silvestre Anhanguera - IPT",
+      "url_indicada": "https://ipt.br/wp-content/uploads/2026/06/PM-RVS-Anhanguera-Plano-de-Manejo-%E2%80%93-Refugio-da-Vida-Silvestre-Anhanguera-Volume-II.pdf"
+    },
+    {
+      "n": 62,
+      "situacao": "arquivo",
+      "titulo_indice": "Relatório Técnico no 143.347-205 - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v2_07051433.pdf"
+    },
+    {
+      "n": 63,
+      "situacao": "arquivo",
+      "titulo_indice": "ATLAS PLUVIOMÉTRICO DO BRASIL - Rigeo, do SGB",
+      "url_indicada": "https://rigeo.sgb.gov.br/bitstream/doc/22154/1/SP_Sao_Roque_Relatorio_IDF_2019.pdf"
+    },
+    {
+      "n": 64,
+      "situacao": "excluida",
+      "titulo_indice": "Convenções Cartográficas Legenda:",
+      "url_indicada": "https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/meio_ambiente/arquivos/EIA_Capitulo_II_MeioFisico_parte2.pdf"
+    },
+    {
+      "n": 65,
+      "situacao": "excluida",
+      "titulo_indice": "geodiversidade da - RIGeo - SGB",
+      "url_indicada": "https://rigeo.sgb.gov.br/bitstream/doc/21511/8/NOTA%20EXPLICATIVA_GEODIVERSIDADE_RMSP.pdf",
+      "nota": "Sub-região leste da RMSP. Fora do município estudado."
+    },
+    {
+      "n": 66,
+      "situacao": "excluida",
+      "titulo_indice": "Plano Municipal de Saneamento Básico - Francisco Morato",
+      "url_indicada": "https://www.franciscomorato.sp.gov.br/arquivos/planos_municipais/plano_saneamento_basico_p2.pdf"
+    },
+    {
+      "n": 67,
+      "situacao": "pista",
+      "titulo_indice": "Meio Ambiente - CAU/SP",
+      "url_indicada": "https://causp.gov.br/wp-content/uploads/2023/03/Meio-Ambiente-2022.pdf"
+    },
+    {
+      "n": 68,
+      "situacao": "excluida",
+      "titulo_indice": "DINÂMICAS DA PAISAGEM E GOVERNANÇA COSTEIRA",
+      "url_indicada": "https://www.ige.unicamp.br/neal/wp-content/uploads/sites/10/2026/08/dinamicas-da-paisagem-e-governanca-costeira.pdf"
+    },
+    {
+      "n": 69,
+      "situacao": "arquivo",
+      "titulo_indice": "ETAPA 2 - PARTE 3/4 - Diagnóstico físico-territorial",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/diagnostico_fisico_territorial_24101544.pdf"
+    },
+    {
+      "n": 70,
+      "situacao": "arquivo",
+      "titulo_indice": "Composição florística de fragmentos de Floresta Estacional",
+      "url_indicada": "https://www.scielo.br/j/cflo/a/YnRZggbf9bJMNdz77X4qL3N/?format=pdf&lang=pt"
+    },
+    {
+      "n": 71,
+      "situacao": "arquivo",
+      "titulo_indice": "Estrutura e composição do componente arbóreo na Reserva",
+      "url_indicada": "https://www.scielo.br/j/abb/a/GpbgMkMbJJjbYvWSyspxtwx/?format=pdf&lang=pt"
+    },
+    {
+      "n": 72,
+      "situacao": "pista",
+      "titulo_indice": "Brasil - Composição florística de fragmentos de Floresta Estacional",
+      "url_indicada": "https://www.scielo.br/j/cflo/a/YnRZggbf9bJMNdz77X4qL3N/abstract/?lang=pt"
+    },
+    {
+      "n": 73,
+      "situacao": "arquivo",
+      "titulo_indice": "Fernando Santiago dos Santos/Mata da Câmara",
+      "url_indicada": "https://fernandosantiago.com.br/pubmataca.htm",
+      "nota": "Coleção de origem de trabalhos locais. Não somar estudos e guias como observações independentes."
+    },
+    {
+      "n": 74,
+      "situacao": "arquivo",
+      "titulo_indice": "Levantamento da anurofauna do Parque Natural Municipal Mata da",
+      "url_indicada": "https://fernandosantiago.com.br/icsapos.pdf",
+      "nota": "P. 5 registra oito e cinco famílias. Não consolidar o número de famílias."
+    },
+    {
+      "n": 75,
+      "situacao": "excluida",
+      "titulo_indice": "universidade federal de sergipe - RI/UFS",
+      "url_indicada": "https://ri.ufs.br/bitstream/riufs/4468/1/JACIELE_OLIVEIRA_DANTAS.pdf"
+    },
+    {
+      "n": 76,
+      "situacao": "arquivo",
+      "titulo_indice": "levantamento da anurofauna do parque natural municipal mata da",
+      "url_indicada": "https://ocs.ifsp.edu.br/conict/xconict/paper/downloadSuppFile/5753/1394",
+      "nota": "Congresso de 2019 com 12 espécies. Não somar ao relatório 74."
+    },
+    {
+      "n": 77,
+      "situacao": "arquivo",
+      "titulo_indice": "Levantamento preliminar dos miriápodes ocorrentes na ser",
+      "url_indicada": "https://www.revistaifspsr.com/sv_v1_n2_2.pdf"
+    },
+    {
+      "n": 78,
+      "situacao": "outra-origem",
+      "titulo_indice": "estudo preliminar da interação inseto-planta na Mata da Câmara",
+      "url_indicada": "https://www.researchgate.net/publication/336146207_Lepidopteros_e_suas_plantas_hospedeiras_estudo_preliminar_da_interacao_inseto-planta_na_Mata_da_Camara_Sao_Roque_SP_Brasil",
+      "nota": "Artigo localizado na ref. 73, PDF 73_19, p. 33. Trabalho de conclusão correlato em 73_20."
+    },
+    {
+      "n": 79,
+      "situacao": "pista",
+      "titulo_indice": "Lista de aves da Mata da Câmara, São Roque-SP",
+      "url_indicada": "http://www.aultimaarcadenoe.com.br/lista-de-aves-da-mata-da-camara/"
+    },
+    {
+      "n": 80,
+      "situacao": "arquivo",
+      "titulo_indice": "ETAPA 5 – Consolidação da proposta - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf"
+    },
+    {
+      "n": 81,
+      "situacao": "arquivo",
+      "titulo_indice": "ETAPA 2 – Parte 4/4 Plano de Diretrizes - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/plano_de_diretrizes_10045403.pdf"
+    },
+    {
+      "n": 82,
+      "situacao": "pista",
+      "titulo_indice": "Revisão do Plano Diretor de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/apresentacao_6_audiencia_centro_03042339.pdf"
+    },
+    {
+      "n": 83,
+      "situacao": "arquivo",
+      "titulo_indice": "Evandro Nogueira Kaam.pdf - TEDE",
+      "url_indicada": "https://bibliotecatede.uninove.br/bitstream/tede/3142/2/Evandro%20Nogueira%20Kaam.pdf"
+    },
+    {
+      "n": 84,
+      "situacao": "pista",
+      "titulo_indice": "Áreas verdes nas bordas das cidades encolhem - Revista Fapesp",
+      "url_indicada": "https://revistapesquisa.fapesp.br/areas-verdes-nas-bordas-das-cidades-encolhem/"
+    },
+    {
+      "n": 85,
+      "situacao": "outra-origem",
+      "titulo_indice": "Lei complementar nº 39/2006 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/39-2006",
+      "nota": "Texto da LC 39 já arquivado no projeto. Conferir alterações."
+    },
+    {
+      "n": 86,
+      "situacao": "arquivo",
+      "titulo_indice": "a m b i e n t e u r b a n o - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+      "nota": "Carta VIII. Conferir edição aplicável antes de associar à LC 39."
+    },
+    {
+      "n": 87,
+      "situacao": "pista",
+      "titulo_indice": "Secretaria da Divisão de Meio Ambiente - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/secretarias/divisao-de-meio-ambiente"
+    },
+    {
+      "n": 88,
+      "situacao": "arquivo",
+      "titulo_indice": "ETAPA 2 - PARTE 1/4 - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf"
+    },
+    {
+      "n": 89,
+      "situacao": "arquivo",
+      "titulo_indice": "prefeitura da estância turística de são roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf"
+    },
+    {
+      "n": 90,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "conflitos normativos entre planos diretores municipais e plano de",
+      "url_indicada": "https://revistas.rcaap.pt/finisterra/article/view/42541/32309"
+    },
+    {
+      "n": 91,
+      "situacao": "pista",
+      "titulo_indice": "Pedro Bandeira faz apelo ambiental contra mudança em São Roque",
+      "url_indicada": "https://jornalggn.com.br/politica/escritor-pedro-bandeira-faz-apelo-contra-mudanca-em-sao-roque-que-devasta-a-mata-atlantica/"
+    },
+    {
+      "n": 92,
+      "situacao": "arquivo",
+      "titulo_indice": "caderno final de propostas pdui rms 2022",
+      "url_indicada": "https://www.agemsorocaba.sp.gov.br/dx/api/dam/v1/collections/f9df0770-e0f9-4c84-a8fa-4428ba45c3ba/items/34896a80-58af-4765-a83c-03ac78f82eb8/renditions/9ecb03f3-d23c-45b6-b203-61ec7f433db4?binary=true"
+    },
+    {
+      "n": 93,
+      "situacao": "arquivo",
+      "titulo_indice": "Panorama Regional",
+      "url_indicada": "https://planejamento.sorocaba.sp.gov.br/wp-content/uploads/2024/04/panorama-regional-v512jun2017.pdf"
+    },
+    {
+      "n": 94,
+      "situacao": "arquivo",
+      "titulo_indice": "zee-sp zoneamento e diretrizes aplicáveis",
+      "url_indicada": "https://smastr16.blob.core.windows.net/portalzee/sites/83/2023/01/2_zoneamento_diretrizes_aplicaveis.pdf"
+    },
+    {
+      "n": 95,
+      "situacao": "pista",
+      "titulo_indice": "Decreto nº 67.430, de 30 de dezembro de 2022",
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2022/decreto-67430-30.12.2022.html"
+    },
+    {
+      "n": 96,
+      "situacao": "pista",
+      "titulo_indice": "Municípios paulistas são reconhecidos por ações ambientais no",
+      "url_indicada": "https://www.agenciasp.sp.gov.br/meio-ambiente/municipios-paulistas-sao-reconhecidos-por-acoes-ambientais-no-premio-municipio-verdeazul-2025-2026/"
+    },
+    {
+      "n": 97,
+      "situacao": "pista",
+      "titulo_indice": "Cotia fica fora, de novo, de ranking das cidades que cuidam do",
+      "url_indicada": "https://jornalcotiaagora.com.br/cotia-fica-fora-de-novo-de-ranking-das-cidades-que-cuidam-do-meio-ambiente/"
+    },
+    {
+      "n": 98,
+      "situacao": "arquivo",
+      "titulo_indice": "ADI-do-licenciamento-VF.pdf - Observatório do Clima",
+      "url_indicada": "https://www.oc.eco.br/wp-content/uploads/2025/12/ADI-do-licenciamento-VF.pdf",
+      "nota": "Petição, sem tratar como decisão."
+    },
+    {
+      "n": 99,
+      "situacao": "pista",
+      "titulo_indice": "TiaaS - TerraLab • % - Terraplanner",
+      "url_indicada": "https://terralab.terraplanner.org/terraplanner/"
+    },
+    {
+      "n": 100,
+      "situacao": "pista",
+      "titulo_indice": "Arts. 67 a 69 da Resolução SIMA 05/2021: unidade de conservação",
+      "url_indicada": "https://advambiental.com.br/resolucao-sima-05-sp/art-69-unidade-de-conservacao/"
+    },
+    {
+      "n": 101,
+      "situacao": "pista",
+      "titulo_indice": "Conceitos e Definições — Instituto Chico Mendes de Conservação",
+      "url_indicada": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/manejo-de-especies-exoticas-invasoras/conceitos-e-definicoes-1/copy_of_conceitos-e-definicoes"
+    },
+    {
+      "n": 102,
+      "situacao": "pista",
+      "titulo_indice": "“Continuamos resistindo” - FUNBIO",
+      "url_indicada": "https://www.funbio.org.br/wp-content/uploads/2026/11/cadernodesaberes2026web__compressed.pdf"
+    },
+    {
+      "n": 103,
+      "situacao": "arquivo",
+      "titulo_indice": "ROTEIRO METODOLÓGICO PARA PLANOS DE MANEJO DAS",
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2018/12/roteiro-metodologico.pdf",
+      "nota": "Arquivo datado de setembro de 2021. Distinguir do roteiro de 2022."
+    },
+    {
+      "n": 104,
+      "situacao": "arquivo",
+      "titulo_indice": "secretaria de meio ambiente, infraestrutura e logística – semil",
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2026/04/Relatorio_CTBio_RDS-Itapanhapima-1.pdf"
+    },
+    {
+      "n": 105,
+      "situacao": "arquivo",
+      "titulo_indice": "Deliberação Normativa CONSEMA nº 01/2024 De 08 de fevereiro",
+      "url_indicada": "https://prefeitura.sp.gov.br/documents/d/meio_ambiente/deliberacao_normativa_consema_01_2024-pdf-2-pdf"
+    },
+    {
+      "n": 106,
+      "situacao": "arquivo",
+      "titulo_indice": "Deliberação Normativa CONSEMA nº 02, de 18 de dezembro de 2024",
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2025/04/Deliberacao-CONSEMA-no-02.pdf"
+    },
+    {
+      "n": 107,
+      "situacao": "pista",
+      "titulo_indice": "REGULARIZAÇÃO DAS UNIDADES DE CONSERVAÇÃO: | abrampa",
+      "url_indicada": "https://abrampa.org.br/wp-content/uploads/2025/04/diretrizes_regularizacao_Unidades-de-Conservacao.pdf"
+    },
+    {
+      "n": 108,
+      "situacao": "arquivo",
+      "titulo_indice": "1017994-07.2025.4.01.4002 - AÇÃO CIVIL PÚBLICA - MPF",
+      "url_indicada": "https://www.mpf.mp.br/o-mpf/unidades/pr-pi/noticias/justica-atende-pedido-do-mpf-e-suspende-lei-estadual-que-reduzia-protecao-ambiental-no-litoral-do-piaui/liminarmonumentonaturaldasitans-pdf-ab98ac8b/@@download/file/LiminarMonumentoNaturaldasItans.pdf"
+    },
+    {
+      "n": 109,
+      "situacao": "pista",
+      "titulo_indice": "Embargo do ICMBio em unidade de conservação sem limites",
+      "url_indicada": "https://diovanefranco.com.br/embargo-do-icmbio-em-unidade-de-conservacao-sem-limites/"
+    },
+    {
+      "n": 110,
+      "situacao": "pista",
+      "titulo_indice": "Dano em unidade de conservação exige laudo pericial",
+      "url_indicada": "https://advambiental.com.br/artigo/dano-em-unidade-de-conservacao-exige-laudo-pericial/"
+    },
+    {
+      "n": 111,
+      "situacao": "arquivo",
+      "titulo_indice": "9 Critérios de controle judicial da participação democrática no",
+      "url_indicada": "https://www.tjsp.jus.br/download/EPM/Publicacoes/CadernosJuridicos/cj_n62_01_crit%C3%A9rios%20de%20controle%20judicial.pdf?d=637968716216906663"
+    },
+    {
+      "n": 112,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "TRIBUNAL DE JUSTIÇA ÓRGÃO ESPECIAL PODER JUDICIÁRIO",
+      "url_indicada": "https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=16872404&cdForo=0"
+    },
+    {
+      "n": 113,
+      "situacao": "pista",
+      "titulo_indice": "TJ-SP bloqueia revisão da Lei de Zoneamento que permitia novos",
+      "url_indicada": "https://www.tribunadosertao.com.br/geral/2026/08/26/967807-tj-sp-bloqueia-revisao-da-lei-de-zoneamento-que-permitia-novos-predios-na-cidade-jardim"
+    },
+    {
+      "n": 114,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Registro: 2026.0000060800 - E-SAJ - Tribunal de Justiça",
+      "url_indicada": "https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=20123468&cdForo=0"
+    },
+    {
+      "n": 115,
+      "situacao": "arquivo",
+      "titulo_indice": "INVENTÁRIO FLORESTAL DO ESTADO DE SÃO PAULO",
+      "url_indicada": "https://smastr16.blob.core.windows.net/portaleducacaoambiental/sites/11/2025/01/INVENTARIOflorestal_livroFINAL_compressed.pdf",
+      "nota": "Tabela 82, p. 128 do livro. Geometria separada no DataGEO."
+    },
+    {
+      "n": 116,
+      "situacao": "pista",
+      "titulo_indice": "Inventário Florestal SP 2020 | PDF | Ecologia de sistemas - Scribd",
+      "url_indicada": "https://pt.scribd.com/document/626051711/tabela-municipio-inventario-florestal-if-2020-1"
+    },
+    {
+      "n": 117,
+      "situacao": "arquivo",
+      "titulo_indice": "RESOLUÇÃO SMA nº , de de dezembro de 2008",
+      "url_indicada": "https://smastr16.blob.core.windows.net/legislacao/sites/262/2022/07/2017resolucao_sma_007_2017.pdf",
+      "nota": "O cabeçalho do PDF indica SMA 7/2017, divergente do rótulo de busca."
+    },
+    {
+      "n": 118,
+      "situacao": "pista",
+      "titulo_indice": "Decisão de Diretoria CETESB Nº 25 DE 29/01/2014 - LegisWeb",
+      "url_indicada": "https://www.legisweb.com.br/legislacao/?id=265104"
+    },
+    {
+      "n": 119,
+      "situacao": "excluida",
+      "titulo_indice": "Cadastro individual ou agregador sem função probatória para a ZA"
+    },
+    {
+      "n": 120,
+      "situacao": "excluida",
+      "titulo_indice": "Calendário de Plantio de São Roque (SP) 2026/2027",
+      "url_indicada": "https://calculadorarural.com.br/agro/sp/sao-roque"
+    },
+    {
+      "n": 121,
+      "situacao": "excluida",
+      "titulo_indice": "Cadastro individual ou agregador sem função probatória para a ZA"
+    },
+    {
+      "n": 122,
+      "situacao": "excluida",
+      "titulo_indice": "Cadastro individual ou agregador sem função probatória para a ZA"
+    }
+  ],
+  "arquivos": [
+    {
+      "id": "2",
+      "ref": 2,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/002-trilha-escanhoela.pdf",
+      "origem": "https://fernandosantiago.com.br/tccescanhoela.pdf",
+      "bytes": 5771599,
+      "sha256": "c6c01b0bf3e0d63287d4c0318b4eb78034d13beafcfccf041f51bfcbacf0f0ac",
+      "paginas": 93,
+      "rotulo": "Trilha principal e monitoramento · TCC de Escanhoela"
+    },
+    {
+      "id": "12b",
+      "ref": 12,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/12b-contrato-fepaf-074-2026.pdf",
+      "origem": "https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/contratos/2026/302/arquivos/1",
+      "bytes": 210759,
+      "sha256": "4ecb1eb41463a3f77e33ac2d60ebca6fed7d1417c8bc9acbe40c0418e484d7ad",
+      "paginas": 15
+    },
+    {
+      "id": "12c",
+      "ref": 12,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/12c-autorizacao-contratacao-plano.pdf",
+      "origem": "https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/compras/2026/218/arquivos/1",
+      "bytes": 196129,
+      "sha256": "062d47da70c0027f311cc6ca92de6f3fedd3cee7e405dbef79ed8ff46c4a46bb",
+      "paginas": 2
+    },
+    {
+      "id": "22b",
+      "ref": 22,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/22b-leite-rodrigues-fitossociologia-2008.pdf",
+      "origem": "https://www.scielo.br/j/rarv/a/gwxqjdnrn7VxtfvHtKscxCK/?lang=pt&format=pdf",
+      "bytes": 376174,
+      "sha256": "aa8c87a8ef78f81f04b43af779b278c82ae2129e44e5ee01c20a8d6ddab3b184",
+      "paginas": 13,
+      "rotulo": "Estrutura e sucessão da floresta · Leite e Rodrigues"
+    },
+    {
+      "id": "26",
+      "ref": 26,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/026-diagnostico-parque-pedroso.pdf",
+      "origem": "https://portais.santoandre.sp.gov.br/semasa/wp-content/uploads/sites/13/2024/08/Plano-de-Manejo-Pedroso_Diagnostico_Dez-2016-altElena-destacado-5.pdf",
+      "bytes": 6755734,
+      "sha256": "7302d514cef8d2c5bc2e92e9d3e128a686c7080afcab03e6777220880fc79e48",
+      "paginas": 333
+    },
+    {
+      "id": "27",
+      "ref": 27,
+      "grupo": "regional",
+      "arquivo": "apoio-za/regional/027-sos-mata-atlantica-ucs-municipais.xlsx",
+      "origem": "https://cms.sosma.org.br/wp-content/uploads/2023/08/Base-de-Dados_UCs-municipais_2022.xlsx",
+      "bytes": 226187,
+      "sha256": "49b77ef16adfa4d24918ddf99f07f60b53b9807c35cfc439336a0cef4e9a3e69"
+    },
+    {
+      "id": "29",
+      "ref": 29,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/029-frutos-sementes-moura.pdf",
+      "origem": "https://fernandosantiago.com.br/tcc_susi.pdf",
+      "bytes": 2644957,
+      "sha256": "7d45b9ad6cd1267254e0cc6f1cc23f6c410543d68ba9eba247d6f40434a5c593",
+      "paginas": 47,
+      "rotulo": "Coleta de frutos e sementes · Moura"
+    },
+    {
+      "id": "30",
+      "ref": 30,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/030-brioflora-correia.pdf",
+      "origem": "https://fernandosantiago.com.br/tcc_leticia.pdf",
+      "bytes": 2274977,
+      "sha256": "5d013482c6014097ba0fd4c949af50808e51f3ea22204e74bf2b3d4e66849e41",
+      "paginas": 47,
+      "rotulo": "Briófitas sobre árvores e rochas · Correia"
+    },
+    {
+      "id": "33",
+      "ref": 33,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/033-aranhas-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf",
+      "bytes": 4489691,
+      "sha256": "da6fe9a0d3c1a8d25a99be9e5eeb9d19782b2bbea822d3cf7a32f29e38313771",
+      "paginas": 48,
+      "rotulo": "Aranhas da Mata da Câmara · guia ilustrado"
+    },
+    {
+      "id": "42",
+      "ref": 42,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/042-camara-ata-requerimento-116.pdf",
+      "origem": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/01/Ata-29a-Sessao-Ordinaria-de-2023-ata-29a-SO-12.09.2023.pdf",
+      "bytes": 357971,
+      "sha256": "fd6bc655df29736918df366c9c3b1d00694f6f6ac09c4fd62a7e51e55b6a185d",
+      "paginas": 10
+    },
+    {
+      "id": "44",
+      "ref": 44,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/044-fehidro-protocolos-2021.pdf",
+      "origem": "https://www.agenciasmt.com.br/userfiles/files/FEHIDRO/FEHIDRO_2021/Protocolos-FEHIDRO-2021.pdf",
+      "bytes": 137331,
+      "sha256": "81a54dc9badba283180438ab83b7ee516e9d93723ac47a5d9911b15ad27b50f3",
+      "paginas": 3
+    },
+    {
+      "id": "45",
+      "ref": 45,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/045-fehidro-educacao-ambiental-parque.pdf",
+      "origem": "https://www.agenciasmt.com.br/userfiles/files/FEHIDRO/FEHIDRO_2021/Parecer-prequal-2021/15-Sao_Roque-Programa.pdf",
+      "bytes": 426906,
+      "sha256": "e6c8987f76967ceb8e53625d5d1e3afc0fe49f10fcb22fa8fee3814fd981c984",
+      "paginas": 5
+    },
+    {
+      "id": "48",
+      "ref": 48,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/048-comdema-ata-52.pdf",
+      "origem": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/01/ATA-52a-ASSEMBLEIA-GERAL-COMDEMA.pdf",
+      "bytes": 2408177,
+      "sha256": "43da26cffd41fa3ee42522d0f0f2c72bad9294aea070a8c77351a8420968138e",
+      "paginas": 4
+    },
+    {
+      "id": "53",
+      "ref": 53,
+      "grupo": "processo",
+      "arquivo": "apoio-za/processo/053-pda-minuta-2019.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf",
+      "bytes": 986304,
+      "sha256": "1f390b51d7ca1e2656feb4ac1552879168f34aabedf05ffc65c621b44e5c3ef0",
+      "paginas": 44
+    },
+    {
+      "id": "59",
+      "ref": 59,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/059-usp-diagnostico-meio-fisico-ucs.pdf",
+      "origem": "https://teses.usp.br/teses/disponiveis/8/8135/tde-04032020-155055/publico/2020_LucasGonzagaSantos_VCorr.pdf",
+      "bytes": 17715661,
+      "sha256": "a225ec62787b5a099f0a36e40e08b1f2b73152c04d9dfd56ccf5f3b71de60ce9",
+      "paginas": 102
+    },
+    {
+      "id": "60",
+      "ref": 60,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/regional/060-geomorfologia-fragilidade-ugrhi.pdf",
+      "origem": "https://revistas.usp.br/rdg/article/download/85431/88250",
+      "bytes": 1787469,
+      "sha256": "1f80529f90b279c93d03476cb207fb4d2444901fb85d2250ead3f1c821805db7",
+      "paginas": 26
+    },
+    {
+      "id": "61",
+      "ref": 61,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/061-refugio-anhanguera.pdf",
+      "origem": "https://ipt.br/wp-content/uploads/2026/06/PM-RVS-Anhanguera-Plano-de-Manejo-%E2%80%93-Refugio-da-Vida-Silvestre-Anhanguera-Volume-II.pdf",
+      "bytes": 15124167,
+      "sha256": "7b4e35634546613186266432e78f000899f6a38844d5dc02a331472d23c66bd0",
+      "paginas": 455
+    },
+    {
+      "id": "62",
+      "ref": 62,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/fisico/062-sao-roque-ipt-riscos-volume-2.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v2_07051433.pdf",
+      "bytes": 21806121,
+      "sha256": "9dce9b2332dc43909a64df763a26ad4143a0a6e25e1722d513b136687d3ca609",
+      "paginas": 137
+    },
+    {
+      "id": "63",
+      "ref": 63,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/fisico/063-sao-roque-chuvas-idf.pdf",
+      "origem": "https://rigeo.sgb.gov.br/bitstream/doc/22154/1/SP_Sao_Roque_Relatorio_IDF_2019.pdf",
+      "bytes": 5007657,
+      "sha256": "8464ee042779613cc7ba7a8150f22a95c76a9ec300730523bd78db735b06be16",
+      "paginas": 14
+    },
+    {
+      "id": "69",
+      "ref": 69,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/historico-urbano/069-diagnostico-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/diagnostico_fisico_territorial_24101544.pdf",
+      "bytes": 61610285,
+      "sha256": "7ec235bf04719724958207ca48d50f70bc702dd55317614804b9020bf14588b5",
+      "paginas": 153
+    },
+    {
+      "id": "70",
+      "ref": 70,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/070-flora-boituva.pdf",
+      "origem": "https://www.scielo.br/j/cflo/a/YnRZggbf9bJMNdz77X4qL3N/?format=pdf&lang=pt",
+      "bytes": 1080092,
+      "sha256": "f455a177b5268ccb35d12b3e4a08815bbbb6c68da6d5ff13f0b8dd65213b916e",
+      "paginas": 21
+    },
+    {
+      "id": "71",
+      "ref": 71,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/071-trabiju-pindamonhangaba.pdf",
+      "origem": "https://www.scielo.br/j/abb/a/GpbgMkMbJJjbYvWSyspxtwx/?format=pdf&lang=pt",
+      "bytes": 112877,
+      "sha256": "bcebe136bd3887b0ee9b8c8d2df0cc141059331e5daa7f94793882d634876f85",
+      "paginas": 14
+    },
+    {
+      "id": "73_2",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_2-biodiversidade-mata-da-camara.pdf",
+      "origem": "https://fernandosantiago.com.br/biodivmataca.pdf",
+      "bytes": 9377824,
+      "sha256": "d39a1b31747531bafe6cd109bc9c9bccfbc1208e51c18a550cfd798a3dfd7f78",
+      "paginas": 94,
+      "rotulo": "Biodiversidade da Mata da Câmara"
+    },
+    {
+      "id": "73_3",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_3-liquens.pdf",
+      "origem": "https://fernandosantiago.com.br/sv_v1_n3_9.pdf",
+      "bytes": 1061916,
+      "sha256": "335bbc8f3b7d9720a29c6c8504767cefc6b97aa7b1b313a1305f15f71959f739",
+      "paginas": 8,
+      "rotulo": "Líquens em três microambientes"
+    },
+    {
+      "id": "73_4",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_4-basidiomicetos.pdf",
+      "origem": "https://fernandosantiago.com.br/TCC_final_bruna.pdf",
+      "bytes": 3230810,
+      "sha256": "97af54a3158288aff1b0ca2e63e2c2b57b391859ea3414efb226e867349cdcdd",
+      "paginas": 55,
+      "rotulo": "Diversidade de fungos macroscópicos em São Roque"
+    },
+    {
+      "id": "73_5",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_5-fungos.pdf",
+      "origem": "https://fernandosantiago.com.br/tcccarinathais.pdf",
+      "bytes": 1413589,
+      "sha256": "3411cc093988030864c0b1f15b538dee918f998e3a758bba9acc674cd2c0eebc",
+      "paginas": 48,
+      "rotulo": "Fungos basidiomicetos da Mata da Câmara"
+    },
+    {
+      "id": "73_6",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_6-micoteca.pdf",
+      "origem": "https://fernandosantiago.com.br/relatorio_ic_bruna.pdf",
+      "bytes": 315529,
+      "sha256": "ccb084dd021de496dde88384959d0ace94e19ae24bfb6cb114fe79e6845a7185",
+      "paginas": 14,
+      "rotulo": "Coleção de cogumelos decompositores de madeira"
+    },
+    {
+      "id": "73_7",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_7-serapilheira.pdf",
+      "origem": "https://fernandosantiago.com.br/cipatec_serapilheira.pdf",
+      "bytes": 1035172,
+      "sha256": "5b24704b8b8a3bfc52cf64e3201c7be729d0b67c60aec050ce6b68f1599bd6a0",
+      "paginas": 8,
+      "rotulo": "Cultivo de cogumelos em serrapilheira e resíduos · pesquisa experimental"
+    },
+    {
+      "id": "73_8",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_8-briofitas-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/ebook_briofitas_matacamara.pdf",
+      "bytes": 5150142,
+      "sha256": "3cf68c26d2fd87b0e9b8f42a98c9a2cacc1a3e50224e09fb2ed504e689b343f3",
+      "paginas": 51,
+      "rotulo": "Briófitas da Mata da Câmara · guia"
+    },
+    {
+      "id": "73_9",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_9-criptogamas.pdf",
+      "origem": "https://fernandosantiago.com.br/relatorio_ic_cisco.pdf",
+      "bytes": 2533944,
+      "sha256": "0ff7158932f0fa3ca20d7ed178d7870bc5bde0b80ff34b0cfb16aa2da882221f",
+      "paginas": 19,
+      "rotulo": "Plantas vasculares sem sementes na trilha e adjacências"
+    },
+    {
+      "id": "73_10",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_10-pteridoflora.pdf",
+      "origem": "https://fernandosantiago.com.br/EBOOK_PTERIDOFLORA_HIPOTESE.pdf",
+      "bytes": 8560346,
+      "sha256": "12d794827c3659fd5ddf6f68e6a6a211630e09c76133566ca02142b26b739f70",
+      "paginas": 50,
+      "rotulo": "Pteridófitas · guia de identificação"
+    },
+    {
+      "id": "73_11",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_11-frutos-sementes-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/guia_frutos_sementes_matacarmara.pdf",
+      "bytes": 2615650,
+      "sha256": "39c26d5e62329be9a1b1588a9de55429d36de34fdb265d839a19fa0854f3fcdb",
+      "paginas": 53,
+      "rotulo": "Frutos e sementes · guia de identificação"
+    },
+    {
+      "id": "73_13",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_13-exoticas.pdf",
+      "origem": "https://fernandosantiago.com.br/relatorio_ic_bia.pdf",
+      "bytes": 2557432,
+      "sha256": "226460729d82a2e7e35e1c3a21ca87d9050c482181ede73e8b7b3b08f2577f5a",
+      "paginas": 22,
+      "rotulo": "Espécies exóticas na Mata da Câmara"
+    },
+    {
+      "id": "73_14",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_14-vertebrados-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/GUIA_VERTEBRADOS_FINAL.pdf",
+      "bytes": 3889103,
+      "sha256": "ea0d46900451ea18b4bf47859f4989a7113b066eab0406d9fb89b9386d7a2726",
+      "paginas": 50,
+      "rotulo": "Vertebrados · guia visual e fotográfico"
+    },
+    {
+      "id": "73_15",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_15-trilha-monitoramento.pdf",
+      "origem": "https://fernandosantiago.com.br/v12artigo8.pdf",
+      "bytes": 2198485,
+      "sha256": "2200d12081171829277a831aad24b3d48d4c9953b82399d999eb796160b6ca42",
+      "paginas": 20,
+      "rotulo": "Monitoramento da trilha principal · artigo"
+    },
+    {
+      "id": "73_16",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_16-borboletas.pdf",
+      "origem": "https://fernandosantiago.com.br/borboletas_MATACAMARA.pdf",
+      "bytes": 2969326,
+      "sha256": "a103e54d90474b81df08391561896c14dbce145e0dd79c61d2cda1407d17f277",
+      "paginas": 35,
+      "rotulo": "Borboletas do parque"
+    },
+    {
+      "id": "73_18",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_18-anfibios-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/guia_especies_matacamara.pdf",
+      "bytes": 54348227,
+      "sha256": "ffdd82fdadb8a22389139a816236d0ef81c1bd4c07b9af4e92eb04926f424187",
+      "paginas": 6,
+      "rotulo": "Anfíbios · guia de observação"
+    },
+    {
+      "id": "73_19",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_19-revista-ifsp-v5-n18.pdf",
+      "origem": "https://fernandosantiago.com.br/v5n18.pdf",
+      "bytes": 3717244,
+      "sha256": "61051d84b6dcb67d796cd8edcc53508858b87cf3f14a9659b665a82477a16fd8",
+      "paginas": 56,
+      "rotulo": "Lepidópteros e plantas hospedeiras · artigo, p. 33 do PDF"
+    },
+    {
+      "id": "73_20",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_20-lepidopteros-plantas-hospedeiras.pdf",
+      "origem": "https://fernandosantiago.com.br/iomine.pdf",
+      "bytes": 1930863,
+      "sha256": "ec6e5554c4c5532d154e8cdc3f003c64c629423e297c146483431d935c950cc9",
+      "paginas": 39,
+      "rotulo": "Lepidópteros e plantas hospedeiras · trabalho de conclusão"
+    },
+    {
+      "id": "73_21",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_21-herbivoria-plantulas.pdf",
+      "origem": "https://fernandosantiago.com.br/tcc_vasquinho_final.pdf",
+      "bytes": 10284844,
+      "sha256": "e17869cdb276792a852d4f5a7b0f48757eb70ae75c731c5a61194578f1fd07fb",
+      "paginas": 72,
+      "rotulo": "Herbivoria em plântulas"
+    },
+    {
+      "id": "73_23",
+      "ref": 73,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/73_23-avifauna.pdf",
+      "origem": "https://fernandosantiago.com.br/relatorio_ic_ramon.pdf",
+      "bytes": 1415193,
+      "sha256": "bdbbe3559a953f4e11ce714a89f848b9915b92cf47b612eb0ca3141005ed938d",
+      "paginas": 9,
+      "rotulo": "Avifauna · relatório de iniciação científica"
+    },
+    {
+      "id": "74",
+      "ref": 74,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/074-anurofauna-relatorio-final.pdf",
+      "origem": "https://fernandosantiago.com.br/icsapos.pdf",
+      "bytes": 230733,
+      "sha256": "8cb7982568fce63068e178a1bfaa093fb0a096012f1e47f3fe396ad2b6a101d3",
+      "paginas": 7,
+      "rotulo": "Anuros · relatório final do IFSP"
+    },
+    {
+      "id": "76",
+      "ref": 76,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/076-anurofauna-congresso.pdf",
+      "origem": "https://ocs.ifsp.edu.br/conict/xconict/paper/downloadSuppFile/5753/1394",
+      "bytes": 330779,
+      "sha256": "2cee7f3ff4f0d2944ae84c1d168e87521e250c43939f3c11150c9044818ddc29",
+      "paginas": 5,
+      "espelho_identico": "https://ocs.ifsp.edu.br/conict/xconict/paper/download/5753/1393",
+      "rotulo": "Anuros · congresso do IFSP de 2019"
+    },
+    {
+      "id": "80",
+      "ref": 80,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/historico-urbano/080-sugestoes-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf",
+      "bytes": 51335866,
+      "sha256": "58f1c0b6096880190287d44e446c67bc6db99582ebb90695f80a1370dcca355e",
+      "paginas": 1724
+    },
+    {
+      "id": "81",
+      "ref": 81,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/historico-urbano/081-diretrizes-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/plano_de_diretrizes_10045403.pdf",
+      "bytes": 46502936,
+      "sha256": "5d7da41469c3847eedfcb7884d184f4fbc724081de6705fcf1386a3e091f9eda",
+      "paginas": 596
+    },
+    {
+      "id": "83",
+      "ref": 83,
+      "grupo": "regional",
+      "arquivo": "apoio-za/regional/083-brasital-servicos-ecossistemicos.pdf",
+      "origem": "https://bibliotecatede.uninove.br/bitstream/tede/3142/2/Evandro%20Nogueira%20Kaam.pdf",
+      "bytes": 3095844,
+      "sha256": "de426357be5346ef2501a6c8a36df7addb071a62a023b5aa9e8853d4a34374d6",
+      "paginas": 82
+    },
+    {
+      "id": "86",
+      "ref": 86,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/fisico/086-carta-viii-areas-especiais.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+      "bytes": 742313,
+      "sha256": "c4ac87d5e7daedf91b831a85b5593f3e58e1a24a31b51c1e8afa87907cc9dd22",
+      "paginas": 1
+    },
+    {
+      "id": "89",
+      "ref": 89,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/historico-urbano/089-minuta-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf",
+      "bytes": 507563,
+      "sha256": "7c9872e2dfe8ffd7fad18658f3b1e1eeaf95772ddce779fa04752e474178a9bd",
+      "paginas": 48
+    },
+    {
+      "id": "92",
+      "ref": 92,
+      "grupo": "regional",
+      "arquivo": "apoio-za/regional/092-pdui-sorocaba.pdf",
+      "origem": "https://www.agemsorocaba.sp.gov.br/dx/api/dam/v1/collections/f9df0770-e0f9-4c84-a8fa-4428ba45c3ba/items/34896a80-58af-4765-a83c-03ac78f82eb8/renditions/9ecb03f3-d23c-45b6-b203-61ec7f433db4?binary=true",
+      "bytes": 1928125,
+      "sha256": "fc388e2e1f10d79a34e05a74d182f95827d20b917c2775303b1eb05772ac3ddb",
+      "paginas": 55
+    },
+    {
+      "id": "93",
+      "ref": 93,
+      "grupo": "regional",
+      "arquivo": "apoio-za/regional/093-panorama-regional.pdf",
+      "origem": "https://planejamento.sorocaba.sp.gov.br/wp-content/uploads/2024/04/panorama-regional-v512jun2017.pdf",
+      "bytes": 5937112,
+      "sha256": "1babd7fc3586e39aecfd158e0ca3cdcdebf64f7fb2820ea82f240ee6808a077c",
+      "paginas": 84
+    },
+    {
+      "id": "94",
+      "ref": 94,
+      "grupo": "regional",
+      "arquivo": "apoio-za/regional/094-zee-sp-diretrizes.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/portalzee/sites/83/2023/01/2_zoneamento_diretrizes_aplicaveis.pdf",
+      "bytes": 3103348,
+      "sha256": "e89e1889b4d714978c3647ddd5fa16ce61228dd7a9cf42d7af086fe5bcf7b11f",
+      "paginas": 149
+    },
+    {
+      "id": "98",
+      "ref": 98,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/098-peticao-adi-licenciamento.pdf",
+      "origem": "https://www.oc.eco.br/wp-content/uploads/2025/12/ADI-do-licenciamento-VF.pdf",
+      "bytes": 2158651,
+      "sha256": "65ce0b417d6cfe33100e21f552e8b0efdcbe6bf4f99d952b8e43e9ad21b5da43",
+      "paginas": 221
+    },
+    {
+      "id": "103",
+      "ref": 103,
+      "grupo": "normativo-metodo",
+      "arquivo": "apoio-za/normativo-metodo/103-roteiro-sp-setembro-2021.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2018/12/roteiro-metodologico.pdf",
+      "bytes": 15963580,
+      "sha256": "106d852e8aaf4d81ed525d75239ebc7f6af8f823eb012878b269bf57a7ff5c41",
+      "paginas": 73
+    },
+    {
+      "id": "104",
+      "ref": 104,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/104-ctbio-rds-itapanhapima.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2026/04/Relatorio_CTBio_RDS-Itapanhapima-1.pdf",
+      "bytes": 2002376,
+      "sha256": "c9bdf2467219ae536892c730628251304c35004ce97bc6288c7b8da7882a0d22",
+      "paginas": 41
+    },
+    {
+      "id": "105",
+      "ref": 105,
+      "grupo": "normativo-metodo",
+      "arquivo": "apoio-za/normativo-metodo/105-consema-01-2024.pdf",
+      "origem": "https://prefeitura.sp.gov.br/documents/d/meio_ambiente/deliberacao_normativa_consema_01_2024-pdf-2-pdf",
+      "bytes": 347754,
+      "sha256": "ec06e06cbb85e4f891896d619efedacc623c0de4dde2668368ba4fb88b952eb8",
+      "paginas": 29
+    },
+    {
+      "id": "106",
+      "ref": 106,
+      "grupo": "normativo-metodo",
+      "arquivo": "apoio-za/normativo-metodo/106-consema-02-2024.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2025/04/Deliberacao-CONSEMA-no-02.pdf",
+      "bytes": 209401,
+      "sha256": "2357b6d9c5ee76d38d09c9dfc31977c20f24bdffb78aaa126a19a12e88e20ff0",
+      "paginas": 2
+    },
+    {
+      "id": "108",
+      "ref": 108,
+      "grupo": "comparacao",
+      "arquivo": "apoio-za/comparacao/108-acao-civil-piaui.pdf",
+      "origem": "https://www.mpf.mp.br/o-mpf/unidades/pr-pi/noticias/justica-atende-pedido-do-mpf-e-suspende-lei-estadual-que-reduzia-protecao-ambiental-no-litoral-do-piaui/liminarmonumentonaturaldasitans-pdf-ab98ac8b/@@download/file/LiminarMonumentoNaturaldasItans.pdf",
+      "bytes": 163134,
+      "sha256": "b85402c4c511ecc154d2790178f15b80010d76232d3971e068d2e3616e0e4e50",
+      "paginas": 39
+    },
+    {
+      "id": "111b",
+      "ref": 111,
+      "grupo": "normativo-metodo",
+      "arquivo": "apoio-za/normativo-metodo/111b-epm-participacao.pdf",
+      "origem": "https://www.tjsp.jus.br/download/EPM/Publicacoes/CadernosJuridicos/cj_n62_01_crit%C3%A9rios%20de%20controle%20judicial.pdf?d=637968716216906663",
+      "bytes": 411992,
+      "sha256": "4551f205ea5999f42e7ea3b62c4bb36971347c7a2d60efb82b387bffacabc27a",
+      "paginas": 16
+    },
+    {
+      "id": "115",
+      "ref": 115,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/fisico/115-inventario-florestal-livro.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/portaleducacaoambiental/sites/11/2025/01/INVENTARIOflorestal_livroFINAL_compressed.pdf",
+      "bytes": 49555682,
+      "sha256": "89159c78c97d3227839510270c6dedf63181bc006ca7d234f91ad0262192e64a",
+      "paginas": 242
+    },
+    {
+      "id": "115b",
+      "ref": 115,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/fisico/115b-inventario-florestal-sintese.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2020/07/inventarioflorestal2020.pdf",
+      "bytes": 36056840,
+      "sha256": "1159a22f302fed1578129d2ff102d42c0c4ab31382f0551abb12fec70e817262",
+      "paginas": 40
+    },
+    {
+      "id": "117",
+      "ref": 117,
+      "grupo": "normativo-metodo",
+      "arquivo": "apoio-za/normativo-metodo/117-sma-07-2017.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/legislacao/sites/262/2022/07/2017resolucao_sma_007_2017.pdf",
+      "bytes": 905260,
+      "sha256": "8d5339875cb83f245fd2f5a75030b15396e58c34774d66589f89c278c8cebfe4",
+      "paginas": 23
+    },
+    {
+      "id": "88",
+      "ref": 88,
+      "grupo": "historico-urbano",
+      "arquivo": "estudos-pdm-2026/estudos-preliminares.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf",
+      "bytes": 17698912,
+      "sha256": "4d037abbca862ae36febfca75274c758f6ac02c9df1b38237d1350f80e6df9b3",
+      "paginas": 183
+    },
+    {
+      "id": "77",
+      "ref": 77,
+      "grupo": "campo",
+      "arquivo": "apoio-za/campo/077-miriapodes.pdf",
+      "origem": "https://www.revistaifspsr.com/sv_v1_n2_2.pdf",
+      "bytes": 1103797,
+      "sha256": "c81bf18a96dc253238d0d6dee0c510dc8c59bccf55658b65c9af6d57907c9f2f",
+      "paginas": 8,
+      "rotulo": "Miriápodes · levantamento preliminar"
+    }
+  ]
+}

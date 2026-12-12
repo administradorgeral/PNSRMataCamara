@@ -33,7 +33,7 @@ function focarEntorno() {
 }
 function sinalizarParque() {
   const visiveis = camadas.filter(c => c.visivel && ehPda(c));
-  if (visiveis.length) localizador.addTo(mapa);
+  if (visiveis.length && el("legenda-matas").hidden) localizador.addTo(mapa);
   else localizador.remove();
   if (!modoComparar && visiveis.length) el("dica-geo").textContent = visiveis.map(c => c.cfg.nome).join(" · ") + " · PDA 2019";
 }
@@ -320,7 +320,7 @@ ligarArrasto(el("alca"));
 ligarArrasto(el("painel-cabeca"));
 
 /* ---------- montagem ---------- */
-fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
+const mapaPronto = fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   mapa.createPane("vetores").style.zIndex = 390;   // entre o fundo (200) e as cartas (400)
   camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
   (dados.vetores || []).forEach((cfg) => camadas.push({ cfg, overlay: null, visivel: false, opacidade: 0.6 }));
@@ -365,7 +365,7 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
 
   const pedida = porId(parametrosPortal.get("camada"));
   const inicial = pedida || camadas.find((c) => c.cfg.id.includes("3-3-6-1")) || camadas[0];
-  inicial.visivel = true;
+  inicial.visivel = parametrosPortal.has("camada") || parametrosPortal.get("matas") !== "1";
   renderLista();
   camadas.forEach(atualizarCamada);
   enquadrarTudo();

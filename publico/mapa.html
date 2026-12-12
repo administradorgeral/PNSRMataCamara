@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261212.4">
+  <link rel="stylesheet" href="estilo.css?v=20261212.6">
 </head>
 <body>
 <header id="barra">
@@ -20,6 +20,16 @@
   <div id="mapa"></div>
   <div id="divisor" tabindex="0" role="slider" aria-label="Divisor entre mapas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden><span></span></div>
   <div id="dica-geo">Cartas do Plano de Manejo</div>
+  <details id="legenda-matas" hidden>
+    <summary>Simulação de 500 m a 1 km · legenda</summary>
+    <div><i class="limite500"></i>500 m <i class="limite1000"></i>1 km <i class="rios"></i>Drenagem</div>
+    <div><i class="nucleo"></i>Parque no CNUC</div>
+    <div><i class="interna"></i>Continuidade até 500 m</div>
+    <div><i class="conexa"></i>Continuidade além de 500 m</div>
+    <div><i class="outras"></i>Outras matas entre 500 m e 1 km</div>
+    <p>Coincidência de duas bases históricas. A linha não delimita a zona legal.</p>
+    <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#matas-alem-dos-500-metros">Medidas, fontes e limites</a>
+  </details>
 </div>
 
 <div id="scrim" hidden></div>
@@ -37,6 +47,10 @@
       <label class="acao toggle"><input type="checkbox" id="chk-osm"> Base OSM <small>(datum aproximado)</small></label>
     </div>
 
+    <div id="controle-matas">
+      <label class="toggle"><input id="ver-matas" type="checkbox"> Matas além dos 500 m · simulação</label>
+      <small id="estado-matas" role="status">Compare com as cartas e use a legenda no mapa.</small>
+    </div>
     <div id="comparar">
       <strong>Comparar A/B</strong>
       <div class="linha-comparar">
@@ -97,9 +111,10 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261212.4"></script>
-<script src="app.js?v=20261212.4"></script>
-<script src="qa.js?v=20261212.5"></script>
-<script src="qa-ia.js?v=20261212"></script>
+<script src="navegacao.js?v=20261212.6"></script>
+<script src="app.js?v=20261212.6"></script>
+<script src="matas.js?v=20261212.1"></script>
+<script src="qa.js?v=20261212.6"></script>
+<script src="qa-ia.js?v=20261212.6"></script>
 </body>
 </html>

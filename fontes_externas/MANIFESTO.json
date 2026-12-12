@@ -12,6 +12,13 @@
    "saida": "fontes_externas\\geodados\\geojson\\zoneamento-pmd2006-do-kmz.geojson"
   }
  },
+ "bibliografia_za": {
+  "catalogo": "territorio/fontes-za.json",
+  "sha256": "cd71520276c88e738a486da2dce47fdfd7a54e102ea09683c87f23b15a7b8603",
+  "referencias": 122,
+  "copias_locais_catalogadas": 62,
+  "nota": "Arquivos de apoio separados dos versionados. O catálogo informa URLs, edições, tamanho, páginas e SHA-256. Conferir disponibilidade com ferramentas/fontes_za.py."
+ },
  "arquivos": [
   {
    "arquivo": "cnuc/cnuc_2026_07.csv",
@@ -341,6 +348,16 @@
    "sha256": "66908ef3a4df5ffa7a7177d5344cced9d4e787a39d4c93afc74c6af9f144b177",
    "proveniencia": "Originais oficiais (KMZ) — hub sao-roque-gis-hub / pd2",
    "nota": "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
+  },
+  {
+   "arquivo": "inventario-sp/inventario-florestal-2020-entorno.geojson",
+   "bytes": 6394469,
+   "sha256_12": "9b4b1ea12409",
+   "sha256": "9b4b1ea12409ca194a205a6933b9db04bb8b2c1f92dbe41d636d3f7ed83fb81a",
+   "proveniencia": "Instituto Florestal de São Paulo, Inventário Florestal 2020, DataGEO. Resposta WFS em EPSG:4326. Recorte por janela, sem editar as feições.",
+   "url": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:InventarioFlorestal2020&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44,EPSG:4326",
+   "feicoes": 407,
+   "crs": "urn:ogc:def:crs:EPSG::4326"
   },
   {
    "arquivo": "legislacao/deliberacao-consema-apa-itupararanga.pdf",

@@ -96,6 +96,12 @@ def verificar(page, base, capturas):
     expect(page.locator("#qa-resultados")).to_contain_text("265,29 ha")
     assert page.evaluate("QAIA.blocosDe(QA.ultimoPacote).some(b => b.includes('430,32 ha') && b.includes('165,03 ha'))")
     assert page.evaluate("""() => {
+        const pac = qaPacote("vegetação continuidade geométrica além dos 500 metros");
+        return pac.achados.some(a => a.simulacao && a.texto.includes('214,08 ha'))
+          && qaSecaoResposta(pac).includes('#matas-alem-dos-500-metros')
+          && !QAIA.blocosDe(pac).some(b => b.includes('214,08 ha'));
+    }""")
+    assert page.evaluate("""() => {
         const consultas = ['Como ampliar a zona de amortecimento?', 'Onde ampliar a ZA?',
                            'Quais as bases legais para garantir uma zona de amortecimento maior?'];
         return consultas.map(q => qaPacote(q)).every(pacote =>

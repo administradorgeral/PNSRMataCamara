@@ -140,7 +140,10 @@ def parse_achado(linha, slugs_validos):
         if mtipo:
             qualidade = mtipo.group(1).strip()
             ev = ev[: mtipo.start()]
-    return {"texto": texto, "evidencias": parse_evidencias(ev, slugs_validos), "qualidade": qualidade}
+    achado = {"texto": texto, "evidencias": parse_evidencias(ev, slugs_validos), "qualidade": qualidade}
+    if qualidade == "simulação do projeto com fontes externas":
+        achado["simulacao"] = True
+    return achado
 
 
 RE_RELACAO = re.compile(
