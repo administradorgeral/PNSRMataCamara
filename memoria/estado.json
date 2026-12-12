@@ -2,9 +2,9 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
   "atualizado_em": "2026-12-12",
   "atualizado_por": "Codex",
-  "fase_atual": "D20. Lac-15 aberta. Reproduzidos os 430,32 ha do entorno e identificadas divergências entre mapa, quadro e regra de APP no PDA. Portal publicado (4ea7d34, GitHub Pages 48986797706) com 4 estudos e 33 achados.",
-  "tarefa_atual": "A faixa externa de 500 m no CNUC 5060.35.3845 (SHP 2025-08) mede 430,32 ha e coincide em 99,68% por interseção/união com a pintura de 2021 (431,73 ha). Teste de forma e área, sem conclusão sobre suficiência ecológica ou imóveis.",
-  "proxima_acao": "Obter a Lei 2.499/1999 com memorial, SHP CNUC mais recente e perímetro usado pela equipe. Conferir 127,89 ha no campo do ato contra 120,05 ha calculados. Localizar a origem dos 165,03 ha, os arquivos das alternativas e a pontuação por trecho. Conferir a chave de classes do PDA. Após 16/12/2026 buscar ata e devolutiva. Consultar as diligências de lac-15 em eixos/lacunas.yaml.",
+  "fase_atual": "D20. Publicado em c484d8b (Pages 48988594555). Quatro estudos, 33 achados. As 18 cartas avulsas do PDA 2019 podem ser abertas no estudo da ZA. Seis também estão no mapa. Lac-15 aberta.",
+  "tarefa_atual": "Vegetação, hidrografia, sensibilidade hídrica, uso do solo, uso em APP e declividade são contexto municipal. Evitar classificação por imóvel. As bases incluem 2016 e 2017. No CNUC 2025-08, 500 m externos reproduzem 430,32 ha, com interseção/união de 99,68% em relação à impressão de 2021 (431,73 ha).",
+  "proxima_acao": "Comparar o que existe além dos 500 m com cobertura atual, conectividade, microbacias e vistorias. Conferir Lei 2.499/1999, memorial, vetor atualizado e arquivo da equipe. Localizar origem dos 165,03 ha, desenhos das alternativas e notas do GT por trecho. Obter códigos e simbologia do PDA. Após 16/12/2026 verificar ata e devolutiva. Ver eixos/lacunas.yaml, lac-15.",
   "bloqueios": [
     "CNUC de julho de 2026 disponível como tabela. Link do vetor retornou 403. Ato da ZA e cartografia ainda por verificar. GPTS de sete pranchas incompatível com a área local.",
     "Faltam geometria da alternativa assimétrica e notas da oficina por trecho. A reprodução dos 430,32 ha não resolve os 165,03 ha da p.154.",
@@ -15,6 +15,6 @@
     "Ambos os valores do entorno já aparecem em agosto de 2021 (resposta SEMIL pp.15, 160, 163–165). Nas duas tabelas repetem-se as 15 classes e totais. Conferida a transcrição de Solo exposto, p.156, última coluna −1%. Anexo VI p.10 e histórico SEMIL p.170 usam 127,89 ha. Relatório pp.11 e 28 usa 120,05 ha. P.26 reproduz só o início da lei.",
     "Estudo em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Oficina p.225 e decisão p.236. Projetos de 2026 rejeitados são históricos. Ver docs/fontes-externas.md e D18–D20.",
     "Rodar com .venv os scripts conferir_cnuc.py, conferir_fragilidade_pda.py e conferir_area_entorno.py. Manifesto com 102 arquivos, 07_fontes_externas.py --manifesto --versionados. Não incluir .kilo/ ou o TCC local como legislação.",
-    "Integridade 28/28. Citações 61 pares do acervo e 33 externas. Nove lacunas abertas e seis fechadas. Estudo e leitor testados em 320 e 390 px, estudos também em 1280 px. No portal publicado passaram estudos em 320 px e leitor em 390 px. 21 PDFs verificados por SHA-256. Memória do Space sincronizada."
+    "Integridade 28/28. Citações 61 pares do acervo e 34 externas. Nove lacunas abertas e seis fechadas. Catálogo em territorio/cartas-pda.yaml, scripts 05_gis.py e cartas_pda.py. Ver docs/portal-gis.md. Leitor e estudos testados localmente a 320 e 390 px, estudos também a 1280 px. No site publicado, 18/18 PDFs confirmados por SHA-256, seis temas e legendas aprovados em 320 e 390 px emulados. Space sincronizado."
   ]
 }
