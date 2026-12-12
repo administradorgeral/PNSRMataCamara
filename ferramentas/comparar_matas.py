@@ -28,7 +28,12 @@ def projetar(geom, t=UTM):
 
 def carregar(nome):
     arquivo = FONTES / nome
-    verificar(arquivo, ARQUIVOS[nome])
+    esperado = ARQUIVOS[nome]
+    # Este GeoJSON já estava no Git com LF e no acervo de origem com CRLF.
+    # Aceitar exclusivamente as duas assinaturas verificadas, sem regravar a fonte.
+    if nome == "geodados/geojson/territorio-municipal.geojson" and b"\r\n" not in arquivo.read_bytes():
+        esperado = "16fa8446c679e34a774494914737243fb7fb9e5f2b0d5e160666a81f36890f63"
+    verificar(arquivo, esperado)
     return json.loads(arquivo.read_text("utf8"))
 
 

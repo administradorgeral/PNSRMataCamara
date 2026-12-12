@@ -2,7 +2,7 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
   "atualizado_em": "2026-12-12",
   "atualizado_por": "Codex",
-  "fase_atual": "D21. Publicação em verificação. Quatro estudos, 36 achados e 43 normas. A lac-15 segue aberta para demonstrar benefícios adicionais por trecho além da proposta de 500 m.",
+  "fase_atual": "D21. Portal publicado em 2c523b9 (Pages 49023585866). Space sincronizado. Quatro estudos, 36 achados e 43 normas. A lac-15 segue aberta para demonstrar benefícios adicionais por trecho além da proposta de 500 m.",
   "tarefa_atual": "Entre 500 e 1.000 m do CNUC, 214,08 ha de vegetação coincidente (vetor municipal associado ao PDA e Inventário Florestal 2020), 8,46 km de drenagens nesses polígonos. 101,31 ha com continuidade geométrica, caem a 29,85 ha ao erodir a sobreposição em 10 m. Simulação histórica, sem confirmação de campo, delimitação legal ou movimento da fauna.",
   "proxima_acao": "Priorizar cobertura recente e passagens no SO e NO, conferir o SE com os quatro fragmentos da p.155 e revisar divergências no NE. Validar sentido do fluxo e sazonalidade com moradores e vistorias. Obter matriz, geometrias da oficina (p.225) e equipe (p.236), Lei 2.499/1999, memorial, ato competente e nomeação do Conselho. Ver processo 511/2026, registros de 09/12 e, após 16/12, da segunda audiência. Documentar respostas, custos e benefício de cada medida. Ver lac-15.",
   "bloqueios": [
@@ -15,6 +15,6 @@
     "Ambos os valores do entorno já aparecem em agosto de 2021 (resposta SEMIL pp.15, 160, 163–165). Nas duas tabelas repetem-se as 15 classes e totais. Conferida a transcrição de Solo exposto, p.156, última coluna −1%. Anexo VI p.10 e histórico SEMIL p.170 usam 127,89 ha. Relatório pp.11 e 28 usa 120,05 ha. P.26 reproduz só o início da lei.",
     "Estudo em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Consultar docs/fontes-externas.md e D18–D21. Revisão de 2026 rejeitada apenas histórica. SNUC sem metragem universal. Modelo de contribuição disponível, nenhum envio.",
     "122 referências triadas. 62 PDFs (5.963 páginas) e uma planilha, 62 cópias locais em fontes_externas/apoio-za/ e ref. 88 já versionada. Usar .venv e ferramentas/fontes_za.py para verificar, --obter para ausentes e --ref 74 76 --buscar riacho para localizar páginas. O relatório IFSP p.5 diverge sobre famílias. Não somar listas de anuros.",
-    "Manifesto 103 arquivos versionados, 07_fontes_externas.py --manifesto --versionados. Não incluir .kilo/ ou o TCC avulso como legislação. Rodar comparar_matas.py para os produtos em publico/dados/entorno/, depois 04, 08 e 09. Citações 68 internas e 35 externas. Testes locais dos estudos 320, 390 e 1280 px e leitor 320 e 390 px."
+    "Manifesto 103 arquivos versionados, 07_fontes_externas.py --manifesto --versionados. Não incluir .kilo/ ou o TCC avulso como legislação. Rodar comparar_matas.py para os produtos em publico/dados/entorno/, depois 04, 08 e 09. Citações 68 internas e 35 externas. Testes locais dos estudos 320, 390 e 1280 px e leitor 320 e 390 px. Site aprovado em Chromium 320 e Edge 390 emulados. A tabela, o SVG e as geometrias foram reproduzidos com os arquivos do Git."
   ]
 }
