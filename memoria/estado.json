@@ -2,7 +2,7 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — conversão fiel de PDFs para IA",
   "atualizado_em": "2026-12-12",
   "atualizado_por": "Codex",
-  "fase_atual": "D20. Estudo e portal preparados para publicação. Quatro estudos, 34 achados e 43 normas. A pergunta é como ampliar a zona de amortecimento além dos 500 m propostos. Lac-15 aberta.",
+  "fase_atual": "D20. Publicado em 6a4f72f (Pages 49021103049), memória no Space sincronizada. Quatro estudos, 34 achados e 43 normas. A pergunta é como ampliar a zona de amortecimento além dos 500 m propostos. Lac-15 aberta.",
   "tarefa_atual": "O relatório p.236 propõe 500 m. A oficina p.225 sugeriu até 3 km em pontos específicos. O SNUC exige zona sem metragem universal. Há modelo de contribuição no estudo, sem envio. Conselho consultivo da Lei 5.053/2019 pode recomendar medidas em ata. Distinguir protocolo e e-SIC.",
   "proxima_acao": "Conferir registros de 09/12/2026, nomeação e agenda atual do Conselho, eventual ato anterior e autoridade competente. Após 16/12, verificar registros da segunda audiência e respostas às duas. Buscar processo 511/2026, memorial, arquivos da equipe, notas e desenho da oficina. Comparar por trecho os quatro fragmentos da p.155, microbacias, usos, AEIA 4, PDA, perímetro urbano e art. 49 do SNUC. Ver eixos/lacunas.yaml, lac-15.",
   "bloqueios": [
@@ -15,6 +15,6 @@
     "Ambos os valores do entorno já aparecem em agosto de 2021 (resposta SEMIL pp.15, 160, 163–165). Nas duas tabelas repetem-se as 15 classes e totais. Conferida a transcrição de Solo exposto, p.156, última coluna −1%. Anexo VI p.10 e histórico SEMIL p.170 usam 127,89 ha. Relatório pp.11 e 28 usa 120,05 ha. P.26 reproduz só o início da lei.",
     "Fonte canônica em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. DOCX auxiliar usado como pista. Ver docs/fontes-externas.md, D18–D20 e registro. Projetos de 2026 rejeitados apenas históricos. CONAMA 428/508 é sobre licenciamento.",
     "Rodar com .venv os scripts conferir_cnuc.py, conferir_fragilidade_pda.py e conferir_area_entorno.py. Manifesto com 102 arquivos, 07_fontes_externas.py --manifesto --versionados. Não incluir .kilo/ ou o TCC local como legislação.",
-    "28 documentos, 62 pares de citações internas e 35 referências externas validadas. 9 lacunas abertas e 6 fechadas. 18 cartas do PDA, 6 temas no mapa. Regenerar com 04, 08 e 09. Estudos testados localmente a 320, 390 e 1280 px, leitor a 320 e 390 px, com TXT, 9 pranchas e 248 destinos."
+    "28 documentos, 62 pares de citações internas e 35 referências externas validadas. 9 lacunas abertas e 6 fechadas. 18 cartas do PDA, 6 temas no mapa. Regenerar com 04, 08 e 09. Estudos testados localmente a 320, 390 e 1280 px, leitor a 320 e 390 px, com TXT, 9 pranchas e 248 destinos. Site público aprovado em Chromium 320 e Edge 390 emulados."
   ]
 }
