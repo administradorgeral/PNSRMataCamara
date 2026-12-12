@@ -172,6 +172,8 @@ def verificar(page, base, capturas):
                 if numero == 155:
                     assert len(linhas[1:-1]) == 15
                     assert sum(Decimal(r[1].replace(",", ".")) for r in linhas[1:-1]) == Decimal("430.32")
+                if numero == 156:
+                    assert ["Solo exposto", "10,56", "2%", "6,19", "1%", "-1%"] in linhas
             page.locator('.p-anc[href="#p-13"]').first.tap()
             expect(page.locator("#p-13")).to_be_in_viewport()
             assert page.locator("#p-13").bounding_box()["y"] >= page.locator("header").bounding_box()["height"]

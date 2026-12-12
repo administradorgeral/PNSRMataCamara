@@ -12,8 +12,9 @@
     "Audiência anunciada para 16/12/2026. Sem aparelho físico para homologação do leitor."
   ],
   "notas": [
+    "Ambos os valores do entorno já aparecem em agosto de 2021 (resposta SEMIL pp.15, 160, 163–165). Nas duas tabelas repetem-se as 15 classes e totais. Conferida a transcrição de Solo exposto, p.156, última coluna −1%. Anexo VI p.10 e histórico SEMIL p.170 usam 127,89 ha. Relatório pp.11 e 28 usa 120,05 ha. P.26 reproduz só o início da lei.",
     "Estudo em eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md. Oficina p.225 e decisão p.236. Projetos de 2026 rejeitados são históricos. Ver docs/fontes-externas.md e D18–D20.",
     "Rodar com .venv os scripts conferir_cnuc.py, conferir_fragilidade_pda.py e conferir_area_entorno.py. Manifesto com 102 arquivos, 07_fontes_externas.py --manifesto --versionados. Não incluir .kilo/ ou o TCC local como legislação.",
-    "Integridade 28/28. Citações 58 pares do acervo e 28 externas. Nove lacunas abertas e seis fechadas."
+    "Integridade 28/28. Citações 61 pares do acervo e 33 externas. Nove lacunas abertas e seis fechadas. Estudo e leitor testados em 320 e 390 px, estudos também em 1280 px."
   ]
 }

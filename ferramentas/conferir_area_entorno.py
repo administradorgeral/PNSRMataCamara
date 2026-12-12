@@ -17,6 +17,28 @@ CARTA = "anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-50
 EDICAO = "ae27e4a8545ebd82f658bf20ac9c179132257cd4261e2ca1810e0d78b5b5d2af"
 
 
+def conferir_versao_2021():
+    """Confronta as duas transcrições raster com as tabelas nativas da 2ª etapa."""
+    arquivo = RAIZ / "fontes_externas/fehidro/ri-246-2025-resposta-semil-contrato-166-2019.pdf"
+    if hashlib.sha256(arquivo.read_bytes()).hexdigest() != "be14e1538c8e82f75cde76d3ab8336046c385a5db109163ed029f2765e5d1784":
+        raise ValueError("Rever a paginação do processo SEI 001.00006578/2025-16")
+    with pymupdf.open(arquivo) as doc:
+        for n, esperado in [(15, "Agosto de 2021"), (160, "430,32 hectares"), (163, "165,03 hectares")]:
+            if esperado not in " ".join(doc[n-1].get_text().split()):
+                raise ValueError(f"Rever a referência ao relatório parcial, PDF p.{n}")
+        for anterior, atual, cabecalhos in [(164, 155, 1), (165, 156, 2)]:
+            texto = " ".join(doc[anterior-1].get_text().split())
+            # A primeira coluna quebra 'sub-bosque' em duas linhas na p.165.
+            corpo = texto.split("Relatório 2 etapa PM_PNMSR")[0]
+            corpo = corpo[corpo.rindex("Agricultura"):].strip().replace("sub- bosque", "sub-bosque")
+            tabela = PROC / "tabelas" / f"relatorio-tecnico__p{atual}__tr1.csv"
+            with tabela.open(encoding="utf-8-sig", newline="") as f:
+                linhas = list(csv.reader(f))[cabecalhos:]
+            if len(linhas) != 16 or corpo != " ".join(" ".join(linha) for linha in linhas).strip():
+                raise ValueError(f"Comparar os originais das pp.{anterior} e {atual} antes de interpretar a diferença")
+            print(f"Parcial p.{anterior} e relatório p.{atual}: coincidem as 15 classes e o total, em todas as colunas.")
+
+
 def conferir_tabela(pagina, colunas, cabecalhos):
     arquivo = PROC / "tabelas" / f"relatorio-tecnico__p{pagina}__tr1.csv"
     with arquivo.open(encoding="utf-8-sig", newline="") as f:
@@ -158,6 +180,7 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--figura", action="store_true", help="Regenera a figura de leitura do estudo.")
     args = cli.parse_args()
+    conferir_versao_2021()
     conferir_tabela(153, [1], 1)
     conferir_tabela(155, [1], 1)
     conferir_tabela(156, [1, 3], 2)

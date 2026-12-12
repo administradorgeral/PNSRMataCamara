@@ -7,7 +7,7 @@ sha256_12: 7ad2c3dccb11
 paginas: 248
 tipo: nativo
 metodo: texto-nativo
-extraido_em: '2026-12-11'
+extraido_em: '2026-12-12'
 ferramentas: pymupdf 2.2; pymupdf4llm 2.2; pdfplumber 0.11
 ---
 
@@ -3326,7 +3326,7 @@ A classe de ocupação do solo referente a construção apresentou um cresciment
 | Pastagem suja | 52,55 | 12% | 76,54 | 18% | 6% |
 | Pinus/Eucalipto | 18,88 | 4% | 16,68 | 4% | -1% |
 | Rodovia | 4,37 | 1% | 4,37 | 1% | 0% |
-| Solo exposto | 10,56 | 2% | 6,19 | 1% | 0% |
+| Solo exposto | 10,56 | 2% | 6,19 | 1% | -1% |
 | Uso florestal diversificado | 36,60 | 9% | 38,30 | 9% | 0% |
 | Total | 430,32 | 100% | 430,32 | 100% |  |
 
