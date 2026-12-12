@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11",
+ "gerado_em": "2026-12-12",
  "origem": "Acervo municipal de apoio e fontes complementares identificadas por arquivo. Os relatórios nominais da 42ª sessão da Câmara registram a rejeição dos PLCs 03 e 04 em 08/12/2026.",
  "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
  "conversoes_kmz": {
@@ -14,9 +14,26 @@
  },
  "arquivos": [
   {
+   "arquivo": "cnuc/cnuc_2026_07.csv",
+   "bytes": 1394424,
+   "sha256_12": "fe04bb6cafdf",
+   "sha256": "fe04bb6cafdfb5ef1dd98c8c4bf755cdd58ca8817981d1ce58119b7df4de61f1",
+   "proveniencia": "MMA, Cadastro Nacional de Unidades de Conservação, julho de 2026 (tabela)",
+   "url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379"
+  },
+  {
+   "arquivo": "cnuc/shp_cnuc_2025_08.zip",
+   "bytes": 45856979,
+   "sha256_12": "97d754c1e018",
+   "sha256": "97d754c1e01881d5f94e2f9e465fa95fe37b58c24a3df46989c7b30a9bb93fc6",
+   "proveniencia": "MMA, Cadastro Nacional de Unidades de Conservação, agosto de 2025 (polígonos e pontos)",
+   "url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/6ba9a557-87e8-4882-acb7-b3e0f0ea192d"
+  },
+  {
    "arquivo": "estudos-pdm-2026/ata-audiencia-canguera.pdf",
    "bytes": 296418,
    "sha256_12": "750c605bfd3e",
+   "sha256": "750c605bfd3e06b1fa157b9c8e1550f3d008764ca9db22a43abfd20c062e3917",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 29,
    "abertura": "1 ATA DA QUARTA AUDIÊNCIA PÚBLICA – REVISÃO DO PLANO DIRETOR MUNICIPAL 1. IDENTIFICAÇÃO Local: EMEF Prof° Euclides de Oliveira Endereço: Rua Amaro Godinho da Silva, 1505, Bairro de Canguera, São Roque"
@@ -25,6 +42,7 @@
    "arquivo": "estudos-pdm-2026/ata-audiencia-carmo.pdf",
    "bytes": 295846,
    "sha256_12": "180881fe0a52",
+   "sha256": "180881fe0a521f9ad837598c76d4e1978e7940f5303f6b1f47c811c1bad5c6c5",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 17,
    "abertura": "1 ATA DA SEGUNDA AUDIÊNCIA PÚBLICA – REVISÃO DO PLANO DIRETOR MUNICIPAL 1. IDENTIFICAÇÃO Local: EMEF Tagore Endereço: Rua Nossa Senhora do Carmo, 80, Bairro do Carmo, São Roque - SP Data: 09 de fevere"
@@ -33,6 +51,7 @@
    "arquivo": "estudos-pdm-2026/ata-audiencia-centro.pdf",
    "bytes": 260864,
    "sha256_12": "69a559818d3a",
+   "sha256": "69a559818d3ab42bb41fcdecb3a111b4d6ca8f791bcf4d3c33fb5c0ccd36a49d",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 22,
    "abertura": "1 ATA DA SEXTA AUDIÊNCIA PÚBLICA – REVISÃO DO PLANO DIRETOR MUNICIPAL 1. IDENTIFICAÇÃO Local: Centro Cultural BRASITAL Endereço: Avenida Aracaí, 250, Centro, São Roque - SP Data: 28 de fevereiro de 20"
@@ -41,6 +60,7 @@
    "arquivo": "estudos-pdm-2026/ata-audiencia-quilombo.pdf",
    "bytes": 141726,
    "sha256_12": "31bfdf1b9e1f",
+   "sha256": "31bfdf1b9e1f02977bb9c29164b53eb54d4cb2186bb796e7aa1afe08d2316fb6",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 10,
    "abertura": "ATA DA CONSULTA PRÉVIA LIVRE E INFORMADA (CLPI) AO QUILOMBO DO CARMO Proposta de Revisão do Plano Diretor Municipal de São Roque – Território do Quilombo do Carmo 1. Dados Gerais Data: 07 de março de "
@@ -49,6 +69,7 @@
    "arquivo": "estudos-pdm-2026/ata-audiencia-saboo.pdf",
    "bytes": 169088,
    "sha256_12": "55040aa89cea",
+   "sha256": "55040aa89cea7697d85f6dbeb6c86be101f1f7ff5661dd4bb3ece824ff40f8f8",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 11,
    "abertura": "1 ATA DE AUDIÊNCIA PÚBLICA – REVISÃO DO PLANO DIRETOR MUNICIPAL 1. IDENTIFICAÇÃO Local: EMEIF Prof. Leônidas Antônio de Moraes Endereço: Travessa Macieira, 170, Saboó, São Roque - SP Data: 04 de fever"
@@ -57,6 +78,7 @@
    "arquivo": "estudos-pdm-2026/ata-contribuicoes-acia.pdf",
    "bytes": 430958,
    "sha256_12": "7228e691eb92",
+   "sha256": "7228e691eb92336143242363b6c71c627beac0124457afae71c533eed01f3ea6",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 7,
    "abertura": ""
@@ -65,6 +87,7 @@
    "arquivo": "estudos-pdm-2026/ata-nucleo-gestor-10a.pdf",
    "bytes": 736283,
    "sha256_12": "5fe1f8fdb029",
+   "sha256": "5fe1f8fdb029dff87dd7b2a690672955faea4c450da26f60527f2b966a70dd47",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 4,
    "abertura": "NÚCLEO GESTOR PARTICIPATIVO Rua Duque de Caxias, 146 – São Roque/SP – CEP:18.130-150 CASA DOS CONSELHOS Página 1 de 3 ATA DA 10ª REUNIÃO DO NÚCLEO GESTOR PARTICIPATIVO DE REVISÃO DO PLANO DIRETOR DA E"
@@ -73,6 +96,7 @@
    "arquivo": "estudos-pdm-2026/ata-nucleo-gestor-7a.pdf",
    "bytes": 92637,
    "sha256_12": "95ea4c9d7389",
+   "sha256": "95ea4c9d73898950196ec2830d5518b6828097fa812ad196720ca248189a5907",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 4,
    "abertura": ""
@@ -81,6 +105,7 @@
    "arquivo": "estudos-pdm-2026/ata-nucleo-gestor-9a.pdf",
    "bytes": 738064,
    "sha256_12": "58300e5ffce9",
+   "sha256": "58300e5ffce997799b5df0d21c661f1f6ecb92ab02d3a04d11245450c3f29adf",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 5,
    "abertura": "NÚCLEO GESTOR PARTICIPATIVO Rua Duque de Caxias, 146 – São Roque/SP – CEP:18.130-150 CASA DOS CONSELHOS Página 1 de 4 ATA DA 9ª REUNIÃO DO NÚCLEO GESTOR PARTICIPATIVO DE REVISÃO DO PLANO DIRETOR DA ES"
@@ -89,6 +114,7 @@
    "arquivo": "estudos-pdm-2026/complemento-eixo-ambiental-oficina-2.pdf",
    "bytes": 314159,
    "sha256_12": "0dbfde8d5268",
+   "sha256": "0dbfde8d526814a55948941d8a897c674fa69f8f4870936c71f7ba44cbccf6b5",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": ""
@@ -97,6 +123,7 @@
    "arquivo": "estudos-pdm-2026/consolidacao-da-proposta.pdf",
    "bytes": 17050351,
    "sha256_12": "c628b0a9a5e1",
+   "sha256": "c628b0a9a5e12d2bffc1adfe56f7ee4e4eddf242fe96601aab0efbd10e5a74e5",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 140,
    "abertura": "ETAPA 5 Consolidação da Proposta Agosto/2026"
@@ -105,6 +132,7 @@
    "arquivo": "estudos-pdm-2026/contribuicoes-oab.pdf",
    "bytes": 71776,
    "sha256_12": "bb416ee39380",
+   "sha256": "bb416ee393807de384963268a415b3aee811420c937eec989297e1a1774be4b6",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": ""
@@ -113,6 +141,7 @@
    "arquivo": "estudos-pdm-2026/criterios.pdf",
    "bytes": 1274166,
    "sha256_12": "eea931e41dfa",
+   "sha256": "eea931e41dfa544f3ff549b2735d0afa9e838ecfd3cf2e72e464c0f9d9436fc2",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 4,
    "abertura": "ETAPA 3 Minutas Normativas Janeiro/2026"
@@ -121,6 +150,7 @@
    "arquivo": "estudos-pdm-2026/estudos-preliminares.pdf",
    "bytes": 17698912,
    "sha256_12": "4d037abbca86",
+   "sha256": "4d037abbca862ae36febfca75274c758f6ac02c9df1b38237d1350f80e6df9b3",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 183,
    "abertura": "ETAPA 2 - PARTE 1/4 Estudos Preliminares"
@@ -129,6 +159,7 @@
    "arquivo": "estudos-pdm-2026/exame-da-legislacao-vigente.pdf",
    "bytes": 5552801,
    "sha256_12": "7fc1921dae0e",
+   "sha256": "7fc1921dae0eb38db379eee15cb7c26de7b9d7e18387b1e8c08a6cc82bd262df",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 116,
    "abertura": "ETAPA 2 - PARTE 2/4 Exame da legislação vigente"
@@ -137,6 +168,7 @@
    "arquivo": "estudos-pdm-2026/plano-de-trabalho-e-metodologia.pdf",
    "bytes": 61702,
    "sha256_12": "0c954b7a7554",
+   "sha256": "0c954b7a7554156997e52eda89a3a22fe052808e894fec7177d043b2c9a0aa78",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "Plano de trabalho e metodologia Como plano de trabalho, serão seguidas as seguintes etapas: Etapa 1: Constituição das equipes de trabalho e dos canais de divulgação e comunicação; Etapa 2: Estudos téc"
@@ -145,6 +177,7 @@
    "arquivo": "estudos-pdm-2026/relatorio-de-demandas.pdf",
    "bytes": 450715,
    "sha256_12": "01417f688177",
+   "sha256": "01417f688177d24d886694475abaf72f62e70cba47b737a5f87984a71ced5c74",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "1 Rever referências para delimitação de zoneamentos CONCIDADE 2019 USO E OCUPAÇÃO DO SOLO 2 Estradas Turísticas com capacidade saturada CONCIDADE 2019 INFRAESTRUTURA 3 Aumento do escoamento superficia"
@@ -153,6 +186,7 @@
    "arquivo": "estudos-pdm-2026/relatorio-visita-eta.pdf",
    "bytes": 204189,
    "sha256_12": "958064a51003",
+   "sha256": "958064a51003598b30fb68e6f79b4d2f4d4e4b16ef90877ea5d815190319dc84",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 5,
    "abertura": ""
@@ -161,6 +195,7 @@
    "arquivo": "estudos-pdm-2026/sugestoes-comentadas.pdf",
    "bytes": 724255,
    "sha256_12": "0be4ef3541cb",
+   "sha256": "0be4ef3541cbaac1f0b981d6996aa26aa9000df88e147f2bf69cf3ee38959a64",
    "proveniencia": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
    "paginas": 24,
    "abertura": "ETAPA 3 Minutas Normativas Janeiro/2026"
@@ -169,6 +204,7 @@
    "arquivo": "geodados/geojson/apa-itupararanga-sao-roque.geojson",
    "bytes": 42848,
    "sha256_12": "a13ac1544298",
+   "sha256": "a13ac1544298362e3ec977a4e5ccb08c8809a1b6ce7bcfc012e8ba4eaa08391d",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 2,
    "crs": "CRS84 (lon/lat)"
@@ -177,6 +213,7 @@
    "arquivo": "geodados/geojson/distritos.geojson",
    "bytes": 273088,
    "sha256_12": "6618115b3e72",
+   "sha256": "6618115b3e724321508b077b4fe2ba512f5217e439ccb001492a462c4f9677dd",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 4,
    "crs": "CRS84 (lon/lat)"
@@ -185,6 +222,7 @@
    "arquivo": "geodados/geojson/hidrografia-municipal.geojson",
    "bytes": 2178146,
    "sha256_12": "8c377307fb76",
+   "sha256": "8c377307fb761320df02a868cc09fc7d4b13a39cda90d34022f6cc55f2fab8ad",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 4727,
    "crs": "CRS84 (lon/lat)"
@@ -193,6 +231,7 @@
    "arquivo": "geodados/geojson/minuta-zoneamento-pmd2006.geojson",
    "bytes": 337803,
    "sha256_12": "84708f98b818",
+   "sha256": "84708f98b8188a6de186c20b1482ec7c2dd33462f79d559a7b970a00d762bf78",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 33,
    "crs": "CRS84 (lon/lat)"
@@ -201,6 +240,7 @@
    "arquivo": "geodados/geojson/rbcv-cinturao-verde.geojson",
    "bytes": 657268,
    "sha256_12": "cfa149ed3196",
+   "sha256": "cfa149ed3196e81e74a29c0c2950cc3990b07fb28c6a36cec86fe97c533a2512",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 2,
    "crs": "urn:ogc:def:crs:OGC:1.3:CRS84"
@@ -209,6 +249,7 @@
    "arquivo": "geodados/geojson/setores-censitarios-cd2022.geojson",
    "bytes": 529139,
    "sha256_12": "17444b36e10d",
+   "sha256": "17444b36e10d87ecf06493c242b11bb41e1db9b58ab3e345bedc823c18dc9bb1",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 188,
    "crs": "CRS84 (lon/lat)"
@@ -217,6 +258,7 @@
    "arquivo": "geodados/geojson/territorio-municipal.geojson",
    "bytes": 261263,
    "sha256_12": "674cabb96786",
+   "sha256": "674cabb96786402179f2cf59307144eb40b2defc5ce8e800197a2b157eca5193",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 1,
    "crs": "CRS84 (lon/lat)"
@@ -225,6 +267,7 @@
    "arquivo": "geodados/geojson/vegetacao-arborea-municipal.geojson",
    "bytes": 2512058,
    "sha256_12": "4f162fce34b9",
+   "sha256": "4f162fce34b9f96d84874113694b8ff0a4d248f92370bfa4abeb948362d6e23c",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 2,
    "crs": "CRS84 (lon/lat)"
@@ -233,6 +276,7 @@
    "arquivo": "geodados/geojson/zoneamento-ambiental-pda2019.geojson",
    "bytes": 409979,
    "sha256_12": "9de636f044f2",
+   "sha256": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 9,
    "crs": "CRS84 (lon/lat)"
@@ -241,6 +285,7 @@
    "arquivo": "geodados/geojson/zoneamento-pmd2006-do-kmz.geojson",
    "bytes": 630184,
    "sha256_12": "3bdf4c109c59",
+   "sha256": "3bdf4c109c5967b0c2dd2ba64e060cdacb0ccf421f1e59a3bd3f71c274d53dac",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 30,
    "crs": "CRS84 (lon/lat WGS84)"
@@ -249,6 +294,7 @@
    "arquivo": "geodados/geojson/zoneamento-pmd2006-vigente.geojson",
    "bytes": 259111,
    "sha256_12": "803f6bbcfa9b",
+   "sha256": "803f6bbcfa9bbb180b98bf20678f84d98353f75aaa618c7837c58c9db8c10143",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 31,
    "crs": "CRS84 (lon/lat)"
@@ -257,6 +303,7 @@
    "arquivo": "geodados/geojson/zoneamentos-pl-2026-rejeitado.geojson",
    "bytes": 631837,
    "sha256_12": "4de6c40754f0",
+   "sha256": "4de6c40754f0011414d43385c81bd2feec4213700896fbbc56f5fec654f09326",
    "proveniencia": "Hub sao-roque-gis-hub / pd2 (integração ou reconstrução documentada nas propriedades)",
    "feicoes": 33,
    "crs": "CRS84 (lon/lat WGS84)"
@@ -265,6 +312,7 @@
    "arquivo": "geodados/kmz/setores-censitarios-ibge-cd2022.kmz",
    "bytes": 360835,
    "sha256_12": "5975cb08de5e",
+   "sha256": "5975cb08de5ee9424466d1fae23828e23eff210373e838aa7d437346b3f6a30c",
    "proveniencia": "Originais oficiais (KMZ) — hub sao-roque-gis-hub / pd2",
    "nota": "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
   },
@@ -272,6 +320,7 @@
    "arquivo": "geodados/kmz/zoneamento-pmd2006-vigente.kmz",
    "bytes": 220404,
    "sha256_12": "627bd2b87b11",
+   "sha256": "627bd2b87b1138987fd1a1e0c210e6d01619b3a3e2fadc4044b4e100e19183ae",
    "proveniencia": "Originais oficiais (KMZ) — hub sao-roque-gis-hub / pd2",
    "nota": "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
   },
@@ -279,6 +328,7 @@
    "arquivo": "geodados/kmz/zoneamentos-pl-2026-rejeitado.kmz",
    "bytes": 211619,
    "sha256_12": "66908ef3a4df",
+   "sha256": "66908ef3a4df5ffa7a7177d5344cced9d4e787a39d4c93afc74c6af9f144b177",
    "proveniencia": "Originais oficiais (KMZ) — hub sao-roque-gis-hub / pd2",
    "nota": "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
   },
@@ -286,6 +336,7 @@
    "arquivo": "legislacao/deliberacao-consema-apa-itupararanga.pdf",
    "bytes": 175473,
    "sha256_12": "d8a70f17b67c",
+   "sha256": "d8a70f17b67c5ea3e8b7c460724b063cf096d0a81e1e23a4ef3e4ae0b8467268",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 18,
    "abertura": "GOVERNO DO ESTADO DE SÃO PAULO Secretaria de Estado do Meio Ambiente Conselho Estadual do Meio Ambiente – CONSEMA 1 Av. Prof. Frederico Hermann Jr., 345 – Prédio 6, 1ºAndar CEP 05459-010 São Paulo – S"
@@ -294,6 +345,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-01.pdf",
    "bytes": 341283,
    "sha256_12": "74ebb7b790f1",
+   "sha256": "74ebb7b790f1f5913e0f102944fa67a11e0b815d12e342794f64b5f79a631705",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -302,6 +354,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-02.pdf",
    "bytes": 360293,
    "sha256_12": "235fcdc6a22a",
+   "sha256": "235fcdc6a22a627e57760ae79851f55dcb78dcb63c62e09c05fa07026257b63f",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -310,6 +363,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-03.pdf",
    "bytes": 351681,
    "sha256_12": "3cb3daceecc7",
+   "sha256": "3cb3daceecc7ef868634a5c02b52de8d044eb8664ec5042c26cd91606a3ff763",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -318,6 +372,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-04.pdf",
    "bytes": 404052,
    "sha256_12": "aca29632b4cb",
+   "sha256": "aca29632b4cb76b5cea00b4b4e9285ef02e1ef2c4b68d18953db31a2c932af11",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 7,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -326,6 +381,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-05.pdf",
    "bytes": 341147,
    "sha256_12": "c77c835106a9",
+   "sha256": "c77c835106a9fbe2c5f5a00b4b6ea392529b35376e1bee56b11a8e14d01b60b5",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -334,6 +390,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-06.pdf",
    "bytes": 454060,
    "sha256_12": "ce1123ab8ede",
+   "sha256": "ce1123ab8edec6aaaa1bba06fc441fd88435d202b59dd0b1d3aa0fb4ea1dd2c8",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 10,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -342,6 +399,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-07.pdf",
    "bytes": 354624,
    "sha256_12": "44ba2d131e3c",
+   "sha256": "44ba2d131e3c79589561007801a5760d83110cc6b51f811a70369329d8c3435b",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -350,6 +408,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-08.pdf",
    "bytes": 475510,
    "sha256_12": "983a74c61a16",
+   "sha256": "983a74c61a16c725415a12a45549d159a6cedf2061f155e474c4320406826a10",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 11,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -358,6 +417,7 @@
    "arquivo": "legislacao/emendas/pl-03-2026-emenda-09.pdf",
    "bytes": 346253,
    "sha256_12": "4601a25aea98",
+   "sha256": "4601a25aea98a1c194e44a4b8213ae1aa58c4cad996330e72ddcbf2848faaaa2",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -366,6 +426,7 @@
    "arquivo": "legislacao/emendas/pl-04-2026-emenda-01.pdf",
    "bytes": 348382,
    "sha256_12": "20c4e38f16ba",
+   "sha256": "20c4e38f16baa2a0c7429daa7bd9a12940ed821057522b519e7069b70c1b4883",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -374,6 +435,7 @@
    "arquivo": "legislacao/emendas/pl-04-2026-emenda-02.pdf",
    "bytes": 339186,
    "sha256_12": "d7a5e623e318",
+   "sha256": "d7a5e623e318de07c794dd4f0d3d22c29788aa88e06cb6a71b5b6860d49e9253",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -382,6 +444,7 @@
    "arquivo": "legislacao/emendas/pl-04-2026-emenda-03.pdf",
    "bytes": 355869,
    "sha256_12": "145f91acc426",
+   "sha256": "145f91acc42618f8da9878d63efa7f14000e1f3635d1e86201728ed74bce1cfd",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -390,6 +453,7 @@
    "arquivo": "legislacao/emendas/pl-04-2026-emenda-04.pdf",
    "bytes": 352984,
    "sha256_12": "b3e0d76134f1",
+   "sha256": "b3e0d76134f16217610d9d0b4084fd16286af723dc49b39481a222142424fd11",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -398,6 +462,7 @@
    "arquivo": "legislacao/emendas/pl-04-2026-emenda-05.pdf",
    "bytes": 461555,
    "sha256_12": "827080f25804",
+   "sha256": "827080f2580483191f294c403b671023151e4c6774390568c69482bb301fb81c",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 10,
    "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
@@ -406,9 +471,9 @@
    "arquivo": "legislacao/in-icmbio-07-2017-planos-de-manejo.pdf",
    "bytes": 264051,
    "sha256_12": "d1a230f934ae",
+   "sha256": "d1a230f934aec4443ba8bba3ba584616153b59c0eaacee6f91a72bb666dc2b80",
    "proveniencia": "ICMBio",
    "url": "https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/legislacao/instrucoes-normativas/arquivos/intrucao_normativa_07_2017.pdf",
-   "sha256": "d1a230f934aec4443ba8bba3ba584616153b59c0eaacee6f91a72bb666dc2b80",
    "paginas": 8,
    "abertura": "02070.003748/2013-99 Número Sei:2311141 MINISTÉRIO DO MEIO AMBIENTE INSTITUTO CHICO MENDES DE CONSERVAÇÃO DA BIODIVERSIDADE GABINETE DA PRESIDÊNCIA EQSW 103/104, Bloco “C”, Complexo Administrativo - B"
   },
@@ -416,6 +481,7 @@
    "arquivo": "legislacao/lc-102-2020-altera-art-58-lc-39-vigente.pdf",
    "bytes": 46213,
    "sha256_12": "5929559e08cc",
+   "sha256": "5929559e08ccc41d06620cf2db42abb9da901dd5df61380e713c05ca824eaf08",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": ""
@@ -424,6 +490,7 @@
    "arquivo": "legislacao/lc-125-2022-desafetacao-anulada-tjsp.pdf",
    "bytes": 1780217,
    "sha256_12": "fccb11f58ba0",
+   "sha256": "fccb11f58ba09b9fffb314d6d95b23e66dc45d32fcb6f8ffc063ad6ce4f0b49a",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "1 PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE E S T A D O D E S Ã O P A U L O Lei Complementar n.º 125 De 13 de dezembro de 2022 PROJETO DE LEI COMPLEMENTAR Nº 011/2022-E, De 12 de dezembro de 2022 "
@@ -432,6 +499,7 @@
    "arquivo": "legislacao/lc-39-2006-plano-diretor-vigente.pdf",
    "bytes": 600274,
    "sha256_12": "fe75465598ce",
+   "sha256": "fe75465598ce9b7c8c06ccc3a4a6ac94672d7f6cb41ea59b2dab9efbddf7680a",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 43,
    "abertura": "LEI COMPLEMENTAR N° 39, DE 8 DE NOVEMBRO DE 2006 (Vide Lei complementar n° 82, de 2015) (Vide Lei n° 4.988, de 2019) (Vide Decreto n° 9.059, de 2019) Institui o Plano Diretor do Município da Estância "
@@ -440,6 +508,7 @@
    "arquivo": "legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf",
    "bytes": 1042942,
    "sha256_12": "952a7fb18ddf",
+   "sha256": "952a7fb18ddf4de5e70421a92fcd6b148ff39087da28d7686c8f72f40c375351",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 75,
    "abertura": "LEI COMPLEMENTAR N° 40, DE 8 DE NOVEMBRO DE 2006 (Vide Lei complementar n° 40, de 2006) (Vide Lei complementar n° 82, de 2015) Projeto de Lei Complementar n° 04, de 31/7/2006. Autógrafo n° 2904, de 4/"
@@ -448,6 +517,7 @@
    "arquivo": "legislacao/lc-41-2006-codigo-obras-vigente.pdf",
    "bytes": 293675,
    "sha256_12": "5901998c7b3f",
+   "sha256": "5901998c7b3fa3549bd5083a74a3e5657c648f6b386b9938032a59db6a0ee906",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 51,
    "abertura": "Lei Complementar n.º 41 De 22 de novembro de 2006 PROJETO DE LEI COMPLEMENTAR N.º 05, de 15/09/2006 AUTÓGRAFO N.º 2914, de 14/11/2006 Institui o Código de Obras e Edificações do Município da Estância "
@@ -456,6 +526,7 @@
    "arquivo": "legislacao/lc-65-2008-modifica-zoneamento-lc-40-vigente.pdf",
    "bytes": 275682,
    "sha256_12": "5ff43bb1b616",
+   "sha256": "5ff43bb1b6160eaa9b94d508b247ae07dced8eff68fd5a36cda2a02baf1d5d5a",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 12,
    "abertura": ""
@@ -464,6 +535,7 @@
    "arquivo": "legislacao/lc-66-2012-cria-zucaer-vigente.pdf",
    "bytes": 351465,
    "sha256_12": "0da29b3e6601",
+   "sha256": "0da29b3e6601e3edfa587aba9f1e54cc6e76003c1749ce2b79a1f14e2ff65975",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 12,
    "abertura": ""
@@ -472,6 +544,7 @@
    "arquivo": "legislacao/lei-5496-2022-desafetacao-quadra-marginal-centro.pdf",
    "bytes": 1774744,
    "sha256_12": "8489330bd037",
+   "sha256": "8489330bd03780604a63d6de637647299fc9ba788ed4858f543a0bc543859ec8",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "1 PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE E S T A D O D E S Ã O P A U L O - São Roque – Terra do Vinho, Bonita por Natureza – LEI 5.496 De 19 de agosto de 2022 PROJETO DE LEI Nº 81/2022 - E De 1"
@@ -480,6 +553,7 @@
    "arquivo": "legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf",
    "bytes": 86757,
    "sha256_12": "674803e394ed",
+   "sha256": "674803e394ed5659c2250fdc3afa67aa2334a7c21b7c1dbed69d92ff1e576e73",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "A Ficha informativa LEI Nº 11.579, DE 02 DE DEZEMBRO DE 2003 (PL 381/2001 - Hamilton Pereira) Altera a Lei n. 10.100, de 1.º de dezembro de 1998. O GOVERNADOR DO ESTADO DE SÃO PAULO: Faço saber que a "
@@ -488,6 +562,7 @@
    "arquivo": "legislacao/lei-estadual-9866-1997-apm-mananciais.pdf",
    "bytes": 62217,
    "sha256_12": "d1f74a459fbe",
+   "sha256": "d1f74a459fbe8445e3fd1649fc5d549b817d06c97687e6ede9dc89dce919366d",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 10,
    "abertura": "LEI ESTADUAL Nº 9.866, DE 28 DE NOVEMBRO DE 1997 Dispõe sobre diretrizes e normas para a proteção e recuperação das bacias hidrográficas dos mananciais de interesse regional do Estado de São Paulo e d"
@@ -496,6 +571,7 @@
    "arquivo": "legislacao/lei-federal-11428-2006-mata-atlantica.pdf",
    "bytes": 43180,
    "sha256_12": "add32fd66ae0",
+   "sha256": "add32fd66ae063230b9f1238b4d6c980f17db4ec10013f53a87c144cf481bcc5",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 11,
    "abertura": "LEI No- 11.428, DE 22 DE DEZEMBRO DE 2006 Dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica, e dá outras providências. O P R E S I D E N T E D A R E P Ú B L I C A Faço s"
@@ -504,6 +580,7 @@
    "arquivo": "legislacao/lei-federal-12651-2012-codigo-florestal.pdf",
    "bytes": 837463,
    "sha256_12": "b70392920b27",
+   "sha256": "b70392920b277372a551cbecadf90ae9f9628a05369cac381e85191a601d5e93",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 30,
    "abertura": "21/03/2024, 11:37 L12651compilado https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/L12651compilado.htm 1/30 Presidência da República Casa Civil Subchefia para Assuntos Jurídicos LEI Nº 12."
@@ -512,6 +589,7 @@
    "arquivo": "legislacao/mapa-ibge-area-lei-11428-mata-atlantica.pdf",
    "bytes": 4215856,
    "sha256_12": "b298e7647edc",
+   "sha256": "b298e7647edcb41455f28ba3a6fb5db89832634b39ee775659cc2be03fe16be1",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "F F M D D F C C C E C P C E C F C A r F F F S P C F SO C F D S C F E r NM F r C F P C F F F F F E F P C M C F F E F E F A C OM F F A A F EM E A P S TN P F C C F F D r P F C S P SN S OM C F C F F E SM "
@@ -520,6 +598,7 @@
    "arquivo": "legislacao/pl-complementar-03-2026-altera-lc-39-rejeitado.pdf",
    "bytes": 373063,
    "sha256_12": "3781cf46f663",
+   "sha256": "3781cf46f6631222baf4d11a1af6ecd4c3742a60a9d715b989bc2aa78c616ad8",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 52,
    "abertura": "1 PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE E S T A D O D E S Ã O P A U L O MENSAGEM DE PROJETO DE LEI COMPLEMENTAR Nº 3/2026 De 14 de outubro de 2026 Excelentíssimo Senhor Presidente, Tenho a hon"
@@ -528,6 +607,7 @@
    "arquivo": "legislacao/pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf",
    "bytes": 191134,
    "sha256_12": "e49115c8b322",
+   "sha256": "e49115c8b322906ce4fd1ac38e2b1279c72d9f4d086a0a15c3ccdd03b955a0aa",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "CÂMARA MUNICIPAL DE RUA SÃO PAULO - DE 251/252 AO FIM, 355 - 18135-125 Relatório de Votação SÃO ROQUE 50.804.079/0001-81 - (11) 4784-8444 Voto Data/Hora Parlamentar Partido SESSÃO ORDINÁRIA - Nº 42 do"
@@ -536,6 +616,7 @@
    "arquivo": "legislacao/pl-complementar-04-2026-altera-lc-40-rejeitado.pdf",
    "bytes": 458055,
    "sha256_12": "f4923ecd2ab1",
+   "sha256": "f4923ecd2ab1d90a56ffd1ce927a5e777daeab1202b4a3340937cc203e837c24",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 66,
    "abertura": "1 PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE E S T A D O D E S Ã O P A U L O MENSAGEM DE PROJETO DE LEI COMPLEMENTAR Nº 4/2026 De 14 de outubro de 2026 Excelentíssimo Senhor Presidente, Tenho a hon"
@@ -544,6 +625,7 @@
    "arquivo": "legislacao/pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf",
    "bytes": 191020,
    "sha256_12": "14dd3378ce5c",
+   "sha256": "14dd3378ce5cb72096243ec87759b7971873e6fe8aef11c5c5e7a846a4bca104",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "CÂMARA MUNICIPAL DE RUA SÃO PAULO - DE 251/252 AO FIM, 355 - 18135-125 Relatório de Votação SÃO ROQUE 50.804.079/0001-81 - (11) 4784-8444 Voto Data/Hora Parlamentar Partido SESSÃO ORDINÁRIA - Nº 42 do"
@@ -552,6 +634,7 @@
    "arquivo": "legislacao/resolucao-conama-303-2002.pdf",
    "bytes": 111492,
    "sha256_12": "4862f3c6538b",
+   "sha256": "4862f3c6538b6763be194f9c168a3683986dfa61077ea0e24ae75763e41f0433",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 3,
    "abertura": "RESOLUÇÃO CONAMA nº 303, de 20 de março de 2002 Dispõe sobre parâmetros, definições e limites de Áreas de Preservação Permanente. O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências q"
@@ -560,6 +643,7 @@
    "arquivo": "legislacao/resolucao-conama-428-2010.pdf",
    "bytes": 62708,
    "sha256_12": "a181b8616088",
+   "sha256": "a181b86160883a0ccdf7f45ca8f45218c0810379da27dedd37e8895a7d866c0c",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 9,
    "abertura": "Resolução CONAMA nº 428, de 17 de Dezembro de 2010. Dispõe, no âmbito do licenciamento ambiental, sobre a autorização do órgão responsável pela administração da Unidade de Conservação (UC), de que tra"
@@ -568,9 +652,9 @@
    "arquivo": "legislacao/resolucao-conama-428-redacao-508-2025.pdf",
    "bytes": 185715,
    "sha256_12": "a691d47119b5",
+   "sha256": "a691d47119b59e9681b1b25bdd7d70394fdb9a82b5d66dbd2bf596269ecad6ef",
    "proveniencia": "CONAMA, texto com alterações até a Resolução 508/2025",
    "url": "https://conama.mma.gov.br/?id=622&option=com_sisconama&task=arquivo.download",
-   "sha256": "a691d47119b59e9681b1b25bdd7d70394fdb9a82b5d66dbd2bf596269ecad6ef",
    "paginas": 5,
    "abertura": "MINISTÉRIO DO MEIO AMBIENTE CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA RESOLUÇÃO N° 428, DE 17 DE DEZEMBRO DE 2010 Correlações: • Alterada pela Resolução nº 473/2015 (altera o §2º do art. 1º e o inciso"
   },
@@ -578,6 +662,7 @@
    "arquivo": "legislacao/tabela-historica-indices-lc-40-2006-ate-2020.pdf",
    "bytes": 183314,
    "sha256_12": "a6715571561f",
+   "sha256": "a6715571561fd1f56610428b7219e5c8529ecad0fe7e26d44f72b2e2bd6ac3a7",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 2,
    "abertura": "QUADRO RESUMO DE ÍNDICES URBANÍSTICOS ZONAS USOS PERMITIDOS Lote mínimo (m²) Coef. de Aproveitamen to Taxa de Ocupação Taxa de Permea bilidade Altura Max. (m) Recuo Frontal (m) Recuo Lateral (m) Recuo"
@@ -586,6 +671,7 @@
    "arquivo": "legislacao/tjsp-acordao-adi-2048131-35-2024-anula-lc-125-2022.pdf",
    "bytes": 139120,
    "sha256_12": "dfe56d7ca316",
+   "sha256": "dfe56d7ca316aaa3acb81e8b38635342c5787d412ee63824340126cea043c86b",
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 1,
    "abertura": "Página 1 de 1 TRIBUNAL DE JUSTIÇA DO ESTADO DE SÃO PAULO Órgão Especial · Secretaria Judiciária · Comunicado Oficial nº 44545 AÇÃO DIRETA PROCEDENTE · V.U. PROCESSO DE ORIGEM: Ação Direta de Inconstit"
@@ -594,7 +680,8 @@
    "arquivo": "pda-2019/mapa-anexo-8-3-1-1-zoneamento-2019.pdf",
    "bytes": 1155186,
    "sha256_12": "04b392e5b315",
-   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "sha256": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
+   "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
    "paginas": 1,
    "abertura": "Subz. Desenv. Socioeconômico Castelo Branco Subz. Desenv. Sociambiental Nordeste Subz. Desenv. Socioambiental Morro do Saboó Subz.Desenv. Socioambiental Canguera Subz.Desenv. Socioambiental Canguera 2"
   },
@@ -602,7 +689,8 @@
    "arquivo": "pda-2019/mapa-rbcv-2019-oficial.pdf",
    "bytes": 2120988,
    "sha256_12": "719d998bd773",
-   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "sha256": "719d998bd773e68a501f611c8fc994716ccf7e136eebc04f9f48988d1dc34f8d",
+   "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
    "paginas": 1,
    "abertura": "46°0'0\"O 46°0'0\"O 47°0'0\"O 47°0'0\"O 23°0'0\"S 23°0'0\"S 24°0'0\"S 24°0'0\"S 25°0'0\"S 25°0'0\"S Legenda Limite RBCV Zona Núcleo Zona de amortecimento e conectividade Zona de transição e cooperação Mancha Ur"
   },
@@ -610,7 +698,8 @@
    "arquivo": "pda-2019/pda-2019-texto-integral.pdf",
    "bytes": 9214147,
    "sha256_12": "d5166087672f",
-   "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
+   "sha256": "d5166087672f342e8ba9f50a10414c8328efb715345d435e29a2ae876dd29e46",
+   "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
    "paginas": 144,
    "abertura": "Plano Diretor Ambiental e Sistema WebGis de Gestão Ambiental do Município de São Roque, SP. RELATÓRIO FINAL No SINFEHIDRO: 2013 – SMT_COB-64 CONTRATO FEHIDRO NO: 255/2014 São Roque, junho de 2019."
   },
@@ -618,9 +707,9 @@
    "arquivo": "referenciais/ganem-2015-zonas-de-amortecimento.pdf",
    "bytes": 416079,
    "sha256_12": "a89fc8c8a638",
+   "sha256": "a89fc8c8a638fa706695fcd12955833f539d1361a6b326ad5d06a223b59bd0c0",
    "proveniencia": "Consultoria Legislativa da Câmara dos Deputados, Roseli Senna Ganem",
    "url": "https://bd.camara.leg.br/bd/items/58f69aa4-4fd6-447b-a3eb-11b9cd2c94c7",
-   "sha256": "a89fc8c8a638fa706695fcd12955833f539d1361a6b326ad5d06a223b59bd0c0",
    "paginas": 22,
    "abertura": "ESTUDO Câmara dos Deputados Praça dos Três Poderes Consultoria Legislativa Anexo III - Térreo Brasília - DF ZONAS DE AMORTECIMENTO DE UNIDADES DE CONSERVAÇÃO Roseli Senna Ganem Consultor Legislativo d"
   },
@@ -628,6 +717,7 @@
    "arquivo": "referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf",
    "bytes": 2970092,
    "sha256_12": "ac928662f5e6",
+   "sha256": "ac928662f5e647b79346ddf3855b757f1270ebe10782d51aee31fdb79dd4e9c3",
    "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
    "paginas": 103,
    "abertura": "Plano de Manejo da APA Itupararanga 1 1. INTRODUÇÃO 1.1. Unidades de Conservação e Importância para a Conservação da Biodiversidade As Unidades de Conservação (UCs) são áreas geográficas destinadas à "
@@ -636,6 +726,7 @@
    "arquivo": "referenciais/roteiro-metodologico-icmbio-2018-planos-de-manejo-ucs-federais.pdf",
    "bytes": 12599989,
    "sha256_12": "b2db1949aec9",
+   "sha256": "b2db1949aec9b4b234a0457bccdf064f0a279f13d631279cab86f22e425085c6",
    "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
    "paginas": 212,
    "abertura": "PARA ELABORAÇÃO E REVISÃO DE PLANOS DE MANEJO DAS UNIDADES DE CONSERVAÇÃO FEDERAIS ROTEIRO METODOLÓGICO Instituto Chico Mendes de Conservação da Biodiversidade - ICMBio"
@@ -644,6 +735,7 @@
    "arquivo": "referenciais/roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf",
    "bytes": 10703027,
    "sha256_12": "dc340536ed47",
+   "sha256": "dc340536ed473aa7a7b1153494699277f0557ba30b7acab58d61a80ff14f67f1",
    "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
    "paginas": 94,
    "abertura": "ROTEIRO METODOLÓGICO PARA PLANOS DE MANEJO DAS UNIDADES DE CONSERVAÇÃO DO ESTADO DE SÃO PAULO"
@@ -652,6 +744,7 @@
    "arquivo": "referenciais/roteiro-mma-giz-criacao-ucs-municipais.pdf",
    "bytes": 6969306,
    "sha256_12": "619d617cfb85",
+   "sha256": "619d617cfb85696475920d395a54616929e773fdf9711a14aecf0b4c3ee0e53d",
    "proveniencia": "pd2 (repositório de estudo do PDM/LUOS de São Roque)",
    "paginas": 88,
    "abertura": "MINISTÉRIO DO MEIO AMBIENTE SECRETARIA DE BIODIVERSIDADE DEPARTAMENTO DE ÁREAS PROTEGIDAS 2ª edição Roteiro para Criação de Unidades de Conservação Municipais"

@@ -11,10 +11,12 @@ Papéis:
      terceiros (hub pd2), que podem ser reprocessadas de versões antigas.
 Uso: python 07_fontes_externas.py             (manifesto + conversões)
      python 07_fontes_externas.py --manifesto (só manifesto)
+     --versionados restringe o manifesto às fontes já no índice do Git.
 """
 import hashlib
 import json
 import re
+import subprocess
 import sys
 import xml.etree.ElementTree as ET
 import zipfile
@@ -28,12 +30,16 @@ MANIFESTO = FONTE / "MANIFESTO.json"
 NS = {"k": "http://www.opengis.net/kml/2.2"}
 
 ORIGINAIS = {
+    "cnuc/shp_cnuc_2025_08.zip": ("MMA, Cadastro Nacional de Unidades de Conservação, agosto de 2025 (polígonos e pontos)", "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/6ba9a557-87e8-4882-acb7-b3e0f0ea192d"),
+    "cnuc/cnuc_2026_07.csv": ("MMA, Cadastro Nacional de Unidades de Conservação, julho de 2026 (tabela)", "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/72dd3d2d-3cca-4b97-b382-a1c90531e379"),
+    "fehidro/ri-246-2025-resposta-semil-contrato-166-2019.pdf": ("Assembleia Legislativa do Estado de São Paulo / SEMIL — resposta oficial ao RI 246/2025, Processo SEI 001.00006578/2025-16", "https://sempapel.al.sp.gov.br/Arquivo/Documents/RI/RI2462025/624781-202506181503511222476YVKYD.pdf?identificador=3200300038003900390037003A00540052004100"),
     "referenciais/ganem-2015-zonas-de-amortecimento.pdf": ("Consultoria Legislativa da Câmara dos Deputados, Roseli Senna Ganem", "https://bd.camara.leg.br/bd/items/58f69aa4-4fd6-447b-a3eb-11b9cd2c94c7"),
     "legislacao/in-icmbio-07-2017-planos-de-manejo.pdf": ("ICMBio", "https://www.gov.br/icmbio/pt-br/acesso-a-informacao/institucional/legislacao/instrucoes-normativas/arquivos/intrucao_normativa_07_2017.pdf"),
     "legislacao/resolucao-conama-428-redacao-508-2025.pdf": ("CONAMA, texto com alterações até a Resolução 508/2025", "https://conama.mma.gov.br/?id=622&option=com_sisconama&task=arquivo.download"),
 }
 
 PROVENIENCIA = {
+    "pda-2019": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
     "estudos-pdm-2026": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
     "geodados/kmz": "Originais oficiais (KMZ) — hub sao-roque-gis-hub / pd2",
@@ -196,17 +202,25 @@ def main():
                     print(f"ERRO convertendo {origem}: {e}")
 
     entradas = []
+    versionados = None
+    if "--versionados" in sys.argv:
+        versionados = set(subprocess.check_output(
+            ["git", "ls-files", "-z", "--", "."], cwd=FONTE
+        ).decode("utf-8").split("\0"))
     for arquivo in sorted(FONTE.rglob("*")):
         if not arquivo.is_file() or arquivo.name == MANIFESTO.name:
             continue  # o manifesto não se descreve (hash de si mesmo seria sempre defasado)
         rel = str(arquivo.relative_to(FONTE)).replace("\\", "/")
+        if versionados is not None and rel not in versionados:
+            continue
         assinatura = sha256_de(arquivo)
-        item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": assinatura[:12]}
+        item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": assinatura[:12], "sha256": assinatura}
         sub = rel.split("/")[0] if "/" in rel else ""
         item["proveniencia"] = PROVENIENCIA.get("/".join(rel.split("/")[:2]) if rel.startswith("geodados") else sub, "pd2 (repositório de estudo do PDM/LUOS de São Roque)")
         if rel in ORIGINAIS:
             item["proveniencia"], item["url"] = ORIGINAIS[rel]
-            item["sha256"] = assinatura
+        if rel == "legislacao/tccescanhoela.pdf":
+            item["proveniencia"] = "IFSP São Roque, TCC de Cristiane Zamperin Escanhoela (2014), trabalho acadêmico sem natureza normativa"
         if arquivo.suffix.lower() == ".pdf":
             item.update(info_pdf(arquivo))
         elif arquivo.suffix.lower() == ".geojson":

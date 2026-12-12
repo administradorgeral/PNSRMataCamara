@@ -1,0 +1,3 @@
+# Fontes documentais preservadas byte a byte, inclusive quebras de linha.
+*.pdf binary
+fontes_externas/cnuc/*.csv binary
