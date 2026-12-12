@@ -25,6 +25,8 @@ from pdfminer.pdftypes import dict_value, list_value
 from PIL import Image
 from pyproj import Transformer
 
+from cartas_pda import gerar_cartas_pda
+
 RAIZ = Path(__file__).resolve().parent.parent
 PROC = RAIZ / "documentos_processados"
 PUBLICO = RAIZ / "publico"
@@ -332,6 +334,7 @@ def main():
                     "servem como referências para consulta visual.",
         "camadas": camadas,
         "vetores": gerar_vetores(),
+        "cartas_pda": gerar_cartas_pda(),
         "sem_georef": sem_georef,
     }
     (D_DADOS / "camadas.json").write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")

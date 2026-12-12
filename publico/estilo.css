@@ -29,7 +29,7 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   #barra { gap: 4px; padding-inline: 7px; }
   #barra #titulo { display: none; }
 }
-#btn-camadas, .acao, #btn-fechar {
+#btn-camadas, #btn-perguntar, .acao, #btn-fechar {
   min-height: 44px; border: 0; border-radius: 10px; cursor: pointer;
   font-size: 15px; padding: 0 16px;
 }
@@ -41,8 +41,8 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 #area-mapa { position: fixed; inset: calc(var(--altura-barra) + env(safe-area-inset-top, 0px)) 0 0 0; }
 #mapa { width: 100%; height: 100%; background: #dfe7df; }
 #dica-geo {
-  position: absolute; left: 50%; transform: translateX(-50%); bottom: 10px;
-  background: rgba(29,43,34,.88); color: #fff; font-size: 11.5px;
+  position: absolute; left: 50%; transform: translateX(-50%); bottom: 45px; z-index: 1110;
+  background: rgba(29,43,34,.93); color: #fff; font-size: 13px;
   padding: 6px 12px; border-radius: 999px; pointer-events: none; white-space: nowrap;
 }
 #divisor {
@@ -54,7 +54,7 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   box-shadow: 0 0 0 1px rgba(0,0,0,.35);
 }
 #divisor span::after {
-  content: "⇄"; position: absolute; top: 50%; left: 50%; transform: translate(-50%,-50%);
+  content: "⇄"; position: absolute; top: 32%; left: 50%; transform: translate(-50%,-50%);
   background: var(--verde); color: #fff; border-radius: 50%;
   width: 34px; height: 34px; display: grid; place-items: center; font-size: 16px;
 }
@@ -223,3 +223,13 @@ button.link { background: none; border: none; color: #1a5632; text-decoration: u
 /* fluxo da chave BYOK (higienização de colagem, prévia mascarada, troca) */
 .qa-ia-linha { margin-top: 4px; text-align: right; }
 .qa-previa { font-size: 12px; color: #55584f; margin: 2px 0 6px; }
+
+/* Contexto ambiental municipal */
+#dica-geo { max-width: 92%; width: max-content; white-space: normal; text-align: center; }
+.linha-comparar select { min-width: 0; max-width: 100%; }
+.legenda-pda { max-height: none; }
+.legenda-pda .links-doc a { font-size: 14px; min-height: 44px; }
+.legenda-pda img { width: 100%; max-width: 410px; height: auto; display: block; }
+.legenda-pda p { line-height: 1.45; font-size: 15px; }
+#btn-pda { color: var(--verde); font-weight: bold; }
+#divisor:focus-visible span::after { outline: 3px solid #bf612c; }

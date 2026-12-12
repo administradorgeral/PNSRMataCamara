@@ -108,6 +108,34 @@ def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
     return "\n".join(linhas), numero
 
 
+def galeria_pda(cartas, estudo, publicados):
+    """Mantém a seleção cartográfica na mesma fonte do mapa. Funciona sem JS."""
+    abertas, documentos = [], []
+    for c in cartas:
+        publicados.add(c["arquivo"])
+        nome = escape(c["nome"])
+        pdf = escape(c["pdf"])
+        mb = f"{c['bytes']/1e6:.1f}".replace(".", ",")
+        ref = "Anexo " + c["anexo"] if c.get("anexo") else "Mapa regional"
+        nota = c.get("leitura", c.get("aviso", ""))
+        mapa = ""
+        if c.get("georef"):
+            href = "../" + link_mapa(c["id"], estudo)
+            mapa = f'<a class="ver-camada" href="{href}">Ver no mapa<span> · {nome}</span></a>'
+        cartao = (f'<div class="folha-pda"><img loading="lazy" src="../{c["folha"]}" alt="">'
+                  f'<small>{ref}</small><h3>{nome}</h3>'
+                  + (f'<p>{escape(nota)}</p>' if nota else "")
+                  + f'<div>{mapa}<a href="../{pdf}">PDF · {mb} MB<span> · {nome}</span></a></div></div>')
+        (abertas if mapa else documentos).append(cartao)
+    if not abertas or not documentos:
+        raise ValueError("Regenerar o catálogo com 05_gis.py")
+    comparar = "../" + link_mapa("pda-vegetacao", estudo) + "&amp;comparar=pda-hidrografia"
+    return (f'<div class="guia-pda"><a class="acao" href="{comparar}">Comparar vegetação e hidrografia →</a>'
+            f'<div class="cartas-pda">{"".join(abertas)}</div>'
+            f'<details><summary>Consultar as outras {len(documentos)} cartas em PDF</summary>'
+            f'<div class="cartas-pda">{"".join(documentos)}</div></details></div>')
+
+
 def publicar():
     catalogo = carregar_json("documentos_processados/catalogo.json")["documentos"]
     camadas = carregar_json("publico/dados/camadas.json")
@@ -126,6 +154,7 @@ def publicar():
                   "anexo-iii": "Anexo III", "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr": "Questionário de percepção"})
     cartoes, paginas, navegacao = [], {}, {}
     total = 0
+    guia = ""
     for chave, ed in editoria.items():
         caminho = analises[chave]
         estudo = caminho.stem
@@ -144,6 +173,10 @@ def publicar():
 
         md = markdown.Markdown(extensions=["tables", "toc"])
         artigo = md.convert(texto_citado)
+        if "<!-- cartas-pda -->" in artigo:
+            guia = (f'<a href="{url}#mapas-ambientais-de-sao-roque">'
+                    f'Consultar os {len(camadas["cartas_pda"])} mapas ambientais do PDA →</a>')
+            artigo = artigo.replace("<!-- cartas-pda -->", galeria_pda(camadas["cartas_pda"], estudo, publicados))
         indice = "".join(f'<a href="#{escape(h["id"])}">{escape(h["name"])}</a>' for h in md.toc_tokens)
         camada = ed.get("camada")
         navegacao[estudo] = {"titulo": ed["titulo"], "camada": camada}
@@ -171,7 +204,7 @@ def publicar():
     ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente
            else f'<a href="{destino}#achados">Consultar os achados →</a>')
     inicio = modelo("inicio.html", titulo=escape(primeiro["titulo"]), resumo=escape(primeiro["resumo"]),
-                    estudo=destino, ler=ler, imagem=escape(carta["imagem"]),
+                    estudo=destino, ler=ler, guia=guia, imagem=escape(carta["imagem"]),
                     legenda=escape(capa["legenda"]), referencia=escape(capa["referencia"]),
                     vista="mapa.html?" + urlencode({"camada": carta["id"]}), cartoes="".join(cartoes),
                     quantidade=len(paginas), total=total)

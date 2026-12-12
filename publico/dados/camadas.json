@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-11",
+ "gerado_em": "2026-12-12",
  "nota_crs": "Consulte o método de cada carta. A grade UTM impressa usa SIRGAS 2000, fuso 23S. A carta de parcelas usa GPTS com baixa confiança. O ajuste à grade e a base OSM servem como referências para consulta visual.",
  "camadas": [
   {
@@ -1018,6 +1018,334 @@
     "leste": -45.318976,
     "norte": -22.760997
    }
+  }
+ ],
+ "cartas_pda": [
+  {
+   "nome": "Vegetação florestal nativa",
+   "anexo": "5.3.2.1-1",
+   "escala": "1:35.000",
+   "leitura": "Onde as manchas de mata continuam além do parque? O rosa indica áreas de interesse para conservação. A carta cita imagem de fevereiro de 2016.",
+   "id": "pda-vegetacao",
+   "arquivo": "pda-2019/34218_5_3_2_1_1 Vegetação Nativa arbórea.pdf",
+   "bytes": 2607071,
+   "sha256": "2ca62094468dc07213148013adb2021425bb22002244c98af355be38224f2211",
+   "pdf": "fontes/referencias/pda-2019/34218_5_3_2_1_1%20Vegeta%C3%A7%C3%A3o%20Nativa%20arb%C3%B3rea.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-vegetacao-folha.webp",
+   "imagem": "mapas/pda-2019/pda-vegetacao.webp",
+   "simbolos": "mapas/pda-2019/pda-vegetacao-legenda.webp",
+   "titulo": "PDA 2019 · Anexo 5.3.2.1-1 · 1:35.000",
+   "georef": {
+    "latlon": {
+     "oeste": -47.25216690007831,
+     "sul": -23.665647855319637,
+     "leste": -46.927914543365716,
+     "norte": -23.4046918049507
+    },
+    "metodo": "grade-utm-impressa",
+    "controle": {
+     "leste": 3,
+     "norte": 2,
+     "residuo_m": 0.0,
+     "cantos_m": 4.76
+    },
+    "confianca": "contexto municipal"
+   }
+  },
+  {
+   "nome": "Hidrografia corrigida",
+   "anexo": "4.3.7-1",
+   "escala": "1:50.000",
+   "leitura": "Siga os cursos de água e procure ligações com o entorno. Há referência a campo em 2017. Confirme nascentes e sentido de escoamento.",
+   "id": "pda-hidrografia",
+   "arquivo": "pda-2019/Hidro .pdf",
+   "bytes": 1686092,
+   "sha256": "3fc4d52fac39e5f0578c8e4331c95f2c8d825ff2ce5827d60d293ac53b9cd55c",
+   "pdf": "fontes/referencias/pda-2019/Hidro%20.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-hidrografia-folha.webp",
+   "imagem": "mapas/pda-2019/pda-hidrografia.webp",
+   "simbolos": "mapas/pda-2019/pda-hidrografia-legenda.webp",
+   "titulo": "PDA 2019 · Anexo 4.3.7-1 · 1:50.000",
+   "georef": {
+    "latlon": {
+     "oeste": -47.25877408814955,
+     "sul": -23.662637621777705,
+     "leste": -46.966956875005025,
+     "norte": -23.402140256550574
+    },
+    "metodo": "grade-utm-impressa",
+    "controle": {
+     "leste": 6,
+     "norte": 6,
+     "residuo_m": 2.02,
+     "cantos_m": 5.46
+    },
+    "confianca": "contexto municipal"
+   }
+  },
+  {
+   "nome": "Áreas hidrologicamente sensíveis",
+   "anexo": "4.2.5.1-1",
+   "escala": "1:35.000",
+   "leitura": "Compare as áreas em roxo com os cursos de água e a ocupação. A carta cita imagem de fevereiro de 2016.",
+   "id": "pda-sensibilidade-hidrica",
+   "arquivo": "pda-2019/34229_4.2.5.1-1 AHS.pdf",
+   "bytes": 2314169,
+   "sha256": "0737a5a898dca1fe5aa4e154df73b868faa76dbb77e093fb17234f3480596da1",
+   "pdf": "fontes/referencias/pda-2019/34229_4.2.5.1-1%20AHS.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-sensibilidade-hidrica-folha.webp",
+   "imagem": "mapas/pda-2019/pda-sensibilidade-hidrica.webp",
+   "simbolos": "mapas/pda-2019/pda-sensibilidade-hidrica-legenda.webp",
+   "titulo": "PDA 2019 · Anexo 4.2.5.1-1 · 1:35.000",
+   "georef": {
+    "latlon": {
+     "oeste": -47.25677276942468,
+     "sul": -23.665365416994874,
+     "leste": -46.94190492603848,
+     "norte": -23.404518584638193
+    },
+    "metodo": "grade-utm-impressa",
+    "controle": {
+     "leste": 4,
+     "norte": 2,
+     "residuo_m": 1.18,
+     "cantos_m": 4.19
+    },
+    "confianca": "contexto municipal"
+   }
+  },
+  {
+   "nome": "Uso do solo",
+   "anexo": "5.3.1-2",
+   "escala": "1:35.000",
+   "leitura": "Observe o contato da mata com a cidade, as pastagens e os cultivos. A carta cita imagem de fevereiro de 2016. Verifique o que mudou desde então.",
+   "id": "pda-uso",
+   "arquivo": "pda-2019/47034_5_3_1_2 Uso Solo corrigido.pdf",
+   "bytes": 69043192,
+   "sha256": "d46bba4c80900aa92234fe19771779397376150b211f47d77fe1aa0500a1bf04",
+   "pdf": "fontes/referencias/pda-2019/47034_5_3_1_2%20Uso%20Solo%20corrigido.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-uso-folha.webp",
+   "imagem": "mapas/pda-2019/pda-uso.webp",
+   "simbolos": "mapas/pda-2019/pda-uso-legenda.webp",
+   "titulo": "PDA 2019 · Anexo 5.3.1-2 · 1:35.000",
+   "georef": {
+    "latlon": {
+     "oeste": -47.21136643677628,
+     "sul": -23.66393075274149,
+     "leste": -46.88718926073642,
+     "norte": -23.40305215532688
+    },
+    "metodo": "grade-utm-impressa",
+    "controle": {
+     "leste": 3,
+     "norte": 3,
+     "residuo_m": 0.0,
+     "cantos_m": 5.31
+    },
+    "confianca": "contexto municipal"
+   }
+  },
+  {
+   "nome": "Uso do solo em APP",
+   "anexo": "5.3.2.1-2",
+   "escala": "1:35.000",
+   "leitura": "Localize trechos de margem para vistoria. A classe de uso desenhada não comprova infração nem delimita a APP de um imóvel.",
+   "id": "pda-uso-app",
+   "arquivo": "pda-2019/53406_5.3.2.1-2 Uso em APP.pdf",
+   "bytes": 2368142,
+   "sha256": "00dbd6d914a3f257dc1873bd6a270cc038b20bc1072291bef730d04b96f38187",
+   "pdf": "fontes/referencias/pda-2019/53406_5.3.2.1-2%20Uso%20em%20APP.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-uso-app-folha.webp",
+   "imagem": "mapas/pda-2019/pda-uso-app.webp",
+   "simbolos": "mapas/pda-2019/pda-uso-app-legenda.webp",
+   "titulo": "PDA 2019 · Anexo 5.3.2.1-2 · 1:35.000",
+   "georef": {
+    "latlon": {
+     "oeste": -47.27597574959896,
+     "sul": -23.663813409332448,
+     "leste": -46.94933640905096,
+     "norte": -23.402576158606063
+    },
+    "metodo": "grade-utm-impressa",
+    "controle": {
+     "leste": 5,
+     "norte": 6,
+     "residuo_m": 1.16,
+     "cantos_m": 4.34
+    },
+    "confianca": "contexto municipal"
+   }
+  },
+  {
+   "nome": "Declividade",
+   "anexo": "4.3.3-1",
+   "escala": "1:50.000",
+   "leitura": "Observe encostas próximas a cursos de água. Declividade em porcentagem e inclinação em graus são medidas diferentes.",
+   "id": "pda-declividade",
+   "arquivo": "pda-2019/40537_4_3_3_1 Declividade.pdf",
+   "bytes": 10438610,
+   "sha256": "65a02e2bd61174b7ec9430b73aac5ea5bb1e054626e8d5d213acee5bd203f1c7",
+   "pdf": "fontes/referencias/pda-2019/40537_4_3_3_1%20Declividade.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-declividade-folha.webp",
+   "imagem": "mapas/pda-2019/pda-declividade.webp",
+   "simbolos": "mapas/pda-2019/pda-declividade-legenda.webp",
+   "titulo": "PDA 2019 · Anexo 4.3.3-1 · 1:50.000",
+   "georef": {
+    "latlon": {
+     "oeste": -47.25174344173897,
+     "sul": -23.658020810850896,
+     "leste": -46.964452551813054,
+     "norte": -23.40219552853925
+    },
+    "metodo": "grade-utm-impressa",
+    "controle": {
+     "leste": 7,
+     "norte": 6,
+     "residuo_m": 1.89,
+     "cantos_m": 6.61
+    },
+    "confianca": "contexto municipal"
+   }
+  },
+  {
+   "nome": "Altimetria e hidrografia",
+   "anexo": "4.3.2-1",
+   "id": "pda-altimetria",
+   "arquivo": "pda-2019/21640_4_3_2_1 Altimetria.pdf",
+   "bytes": 2877210,
+   "sha256": "c8537cc4bb0170f32e42b74683129d7e4a8587f2da445ef281bbc08dbf27ce89",
+   "pdf": "fontes/referencias/pda-2019/21640_4_3_2_1%20Altimetria.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-altimetria-folha.webp"
+  },
+  {
+   "nome": "Modelo digital de terreno classificado",
+   "anexo": "4.3.2-2",
+   "id": "pda-terreno",
+   "arquivo": "pda-2019/47531_4_2_3_2 MDT.pdf",
+   "bytes": 1507379,
+   "sha256": "794c253caf1096b021920bb7a28d566cfb823116177f43c022eb5a7df067754a",
+   "pdf": "fontes/referencias/pda-2019/47531_4_2_3_2%20MDT.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-terreno-folha.webp"
+  },
+  {
+   "nome": "Geomorfologia",
+   "anexo": "4.3.4-1",
+   "id": "pda-relevo",
+   "arquivo": "pda-2019/52226_4_3_4_1 Geomorfológico.pdf",
+   "bytes": 884640,
+   "sha256": "7930558612126350a9037a836c8126fbbfc512cb909fa8acf58fa64b813f2554",
+   "pdf": "fontes/referencias/pda-2019/52226_4_3_4_1%20Geomorfol%C3%B3gico.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-relevo-folha.webp"
+  },
+  {
+   "nome": "Geologia",
+   "anexo": "4.3.5-1",
+   "id": "pda-geologia",
+   "arquivo": "pda-2019/75631_4_3_5_1 Geologia.pdf",
+   "bytes": 917728,
+   "sha256": "c390fc8b4794d4c140d613bd9ffff63b85a7ddb6dcbf0369c8a1ddf4f18638ce",
+   "pdf": "fontes/referencias/pda-2019/75631_4_3_5_1%20Geologia.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-geologia-folha.webp"
+  },
+  {
+   "nome": "Pedologia",
+   "anexo": "4.3.6-1",
+   "id": "pda-solos",
+   "arquivo": "pda-2019/1835_4_3_6_1 Pedológico.pdf",
+   "bytes": 888656,
+   "sha256": "8cdf2fc9c62359a967630db9deb9fab5aaf573051a07cdce08396700941afdaa",
+   "pdf": "fontes/referencias/pda-2019/1835_4_3_6_1%20Pedol%C3%B3gico.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-solos-folha.webp"
+  },
+  {
+   "nome": "Uso do solo por classificação supervisionada",
+   "anexo": "5.3.1-1",
+   "id": "pda-classificacao",
+   "arquivo": "pda-2019/71158_5_3_1_1 Uso Classificação Supervisionada.pdf",
+   "bytes": 3354607,
+   "sha256": "6e18fe73666e0720c3d5cb93f3c03ea82eca90287a3b4f0812d58fcfd4803a7a",
+   "pdf": "fontes/referencias/pda-2019/71158_5_3_1_1%20Uso%20Classifica%C3%A7%C3%A3o%20Supervisionada.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-classificacao-folha.webp"
+  },
+  {
+   "nome": "Uso florestal",
+   "anexo": "5.3.1-3",
+   "id": "pda-florestal",
+   "arquivo": "pda-2019/59301_5_3_1_3 Uso Florestal.pdf",
+   "bytes": 2828168,
+   "sha256": "7f61dc5b0c0246c04048c4fe7a0910052fb285cd41ee76ac937b2f9a07e458dd",
+   "pdf": "fontes/referencias/pda-2019/59301_5_3_1_3%20Uso%20Florestal.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-florestal-folha.webp"
+  },
+  {
+   "nome": "Uso agrícola",
+   "anexo": "5.3.1-4",
+   "id": "pda-agricola",
+   "arquivo": "pda-2019/14558_5_3_1_4 Uso Agrícola.pdf",
+   "bytes": 1883331,
+   "sha256": "824c419de3710a89b9752f0985a134e46fce6a48946626ed81f340a5c38104a0",
+   "pdf": "fontes/referencias/pda-2019/14558_5_3_1_4%20Uso%20Agr%C3%ADcola.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-agricola-folha.webp"
+  },
+  {
+   "nome": "Uso intensivo",
+   "anexo": "5.3.1-5",
+   "id": "pda-intensivo",
+   "arquivo": "pda-2019/73007_5_3_1_5 Uso Intensivo.pdf",
+   "bytes": 1683217,
+   "sha256": "c80fe6605f45d01db91f3cbecaa96b2226c0703dede09fdee178d6780b242aa3",
+   "pdf": "fontes/referencias/pda-2019/73007_5_3_1_5%20Uso%20Intensivo.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-intensivo-folha.webp"
+  },
+  {
+   "nome": "Fragilidade potencial",
+   "anexo": "7.3.1-1",
+   "aviso": "Quatro cores divergem do quadro de áreas. Evite classificar trechos pela legenda até conferir a base original.",
+   "id": "pda-fragilidade",
+   "arquivo": "pda-2019/Mapa Fragilidade Potencial.pdf",
+   "bytes": 6196115,
+   "sha256": "fb117ea8195fadf37ae6f8cfd6905a9e92cd6a721081cee31e1bd1159e50e75a",
+   "pdf": "fontes/referencias/pda-2019/Mapa%20Fragilidade%20Potencial.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-fragilidade-folha.webp"
+  },
+  {
+   "nome": "Zoneamento ambiental",
+   "anexo": "8.3.1-1",
+   "aviso": "Consulte a carta do PDA de 2019 para conferir a reconstrução vetorial do portal.",
+   "id": "pda-zoneamento",
+   "arquivo": "pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf",
+   "bytes": 1155186,
+   "sha256": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
+   "pdf": "fontes/referencias/pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-zoneamento-folha.webp"
+  },
+  {
+   "nome": "Reserva da Biosfera do Cinturão Verde",
+   "aviso": "A zona de amortecimento da reserva tem finalidade e limites próprios. Ela não define a zona do parque municipal.",
+   "id": "pda-cinturao-verde",
+   "arquivo": "pda-2019/zoneamento_rbcv_2019.pdf",
+   "bytes": 2120988,
+   "sha256": "719d998bd773e68a501f611c8fc994716ccf7e136eebc04f9f48988d1dc34f8d",
+   "pdf": "fontes/referencias/pda-2019/zoneamento_rbcv_2019.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-cinturao-verde-folha.webp"
   }
  ],
  "sem_georef": [

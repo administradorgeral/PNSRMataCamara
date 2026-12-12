@@ -35,6 +35,16 @@ referencias_externas:
 - Destino da proposta da oficina — social ↔ gestao: tensão — a oficina discutiu proteger os remanescentes além dos 500 m e reconhecer a contribuição dos vizinhos (relatorio-tecnico [[p.225]]). A redação final escolheu 500 m (relatorio-tecnico [[p.236]]). Uma devolutiva por setor permitiria aos participantes reconhecer o destino de suas contribuições.
 - Cobertura real do solo e classificação legal — ambiental ↔ juridico-territorial: complementaridade — o diagnóstico identifica vegetação e usos no entorno (relatorio-tecnico [[p.154]]). O Anexo III compara cenários urbanísticos (anexo-iii [[p.8]]). Para avaliar cada área, cruzar cobertura observada na data da imagem, lei vigente naquela data e conexão ecológica com o parque.
 
+## Mapas ambientais de São Roque
+
+**Onde vale investigar além dos 500 metros?** Comece pela vegetação. Procure manchas que liguem a mata do parque a outros fragmentos. Depois acompanhe os cursos de água e observe as encostas e os usos do solo. Um local distante pode contribuir com água ou sedimentos. Confirmar essa ligação exige conhecer a direção do escoamento e verificar as condições em campo. — evidência: relatorio-tecnico [[p.63]], [[p.155]], [[p.224]], [[p.225]].
+
+As 18 cartas reunidas aqui pertencem ao acervo do Plano Diretor Ambiental de 2019. Seis permitem comparação no mapa. O ponto de referência identifica o parque. Abra **Camadas** para ver a legenda, alternar os temas ou voltar à vista municipal. As imagens são históricas e as datas das bases variam. Para decidir por trecho, confira a cobertura atual, os riscos, o uso pelos moradores e o que mudaria com cada alternativa. O roteiro paulista orienta essa análise em roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf, pp.49–51.
+
+A carta de fragilidade potencial fica disponível como documento. Há divergência entre as cores e o quadro de áreas, detalhada adiante. Nenhuma dessas cartas traça a zona de amortecimento da Mata da Câmara.
+
+<!-- cartas-pda -->
+
 ## Como os 500 metros se traduzem em área
 
 Imagine acompanhar a divisa por fora, mantendo uma distância de até 500 m. **Sem contar o interior do parque, essa faixa mede 430,32 ha** sobre o polígono cadastral federal. O parque mede 120,05 ha pelo mesmo cálculo. Somar o parque ao entorno também não reproduz os 165,03 ha do texto. A resposta ao requerimento da Assembleia traz o relatório da segunda etapa, que já indicava 430,32 ha para o entorno. — evidência: relatorio-tecnico [[p.11]], [[p.154]], [[p.155]], [[p.156]], ri-246-2025-resposta-semil-contrato-166-2019.pdf, p.160.

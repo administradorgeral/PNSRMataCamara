@@ -446,7 +446,7 @@ function qaDossie(latlng) {
     const achados = qaIntersecao(lat, lon);
     QA.ponto = { lat, lon, porVetor: achados };  // alimenta a lente de julgamento (D16)
     const cartas = (typeof camadas !== "undefined" ? camadas : [])
-      .filter((c) => c.cfg.tipo !== "vetor")
+      .filter((c) => c.cfg.tipo !== "vetor" && c.cfg.tipo !== "carta-pda")
       .filter((c) => { const b = boundsDe(c.cfg); return lat <= b[1][0] && lat >= b[0][0] && lon <= b[1][1] && lon >= b[0][1]; });
 
     const linha = (rotulo, corpo) => corpo ? `<div class="qa-linha"><strong>${rotulo}</strong>${corpo}</div>` : "";

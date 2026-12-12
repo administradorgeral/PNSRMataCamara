@@ -214,3 +214,18 @@ A grade da carta 5.4.3-1 de 2021 foi ajustada pelos centros de sete rótulos de 
 O processo SEI 001.00006578/2025-16 inclui o relatório parcial de agosto de 2021 (capa na p.15 da resposta). O histórico da p.170 menciona 127,89 ha para a época da estação ecológica. A p.26 trabalha com 120,05 ha. Na versão em consulta, o Anexo VI p.10 traz os 127,89 ha no texto de divulgação e o relatório técnico pp.11 e 28 usa 120,05 ha. A p.26 deste último mostra o cabeçalho e a ementa da Lei 2.499/1999. Confrontar o inteiro teor, o memorial e os levantamentos antes de atribuir a diferença a mudança física ou jurídica.
 
 A resposta à ALESP, pp.160 e 163–165, mostra que a divergência de 430,32 e 165,03 ha já estava no relatório parcial de 2021. A função `conferir_versao_2021` em `conferir_area_entorno.py` compara o corpo das tabelas das pp.164 e 165, inclusive os totais, com os CSV das pp.155 e 156 do relatório técnico. Ignora a disposição dos cabeçalhos, normaliza espaços e recompõe a quebra de linha em “sub-bosque”. A checagem permitiu corrigir uma transcrição do projeto na p.156. Na linha “Solo exposto” a última coluna imprime −1% em ambas as versões. O PDF e o formato de conversão permanecem intactos.
+
+### Uso das cartas do PDA no estudo do entorno
+
+Em 2026-12-12, os 18 mapas avulsos do bronze e o relatório de 144 páginas foram novamente confrontados por SHA-256 com o manifesto. Os documentos auxiliares da pasta de origem (cartilhas, boletins, inventário estadual e atos) não são cartas municipais avulsas do PDA. O portal oferece os 18 originais em PDF e seis temas também no mapa. O ano do plano não é a data de todos os levantamentos.
+
+| Anexo do PDA | Pergunta de triagem | Escala | Maior diferença interna nos cantos |
+|---|---|---|---:|
+| 5.3.2.1-1 | Quais fragmentos podem manter ligações com a mata? | 1:35.000 | 4,76 m |
+| 4.3.7-1 | Onde é preciso verificar o sentido da drenagem? | 1:50.000 | 5,46 m |
+| 4.2.5.1-1 | Quais áreas sensíveis coincidem com usos intensivos? | 1:35.000 | 4,19 m |
+| 5.3.1-2 | Onde mudaram os contatos entre mata, pasto e ocupação? | 1:35.000 | 5,31 m |
+| 5.3.2.1-2 | Que margens merecem vistoria? | 1:35.000 | 4,34 m |
+| 4.3.3-1 | Em quais encostas verificar erosão e transporte de sedimentos? | 1:50.000 | 6,61 m |
+
+Os valores são a distância máxima entre as coordenadas da grade ajustada e as do GeoPDF nos quatro cantos. A posição real precisa de verificação independente. As cartas de vegetação, áreas hidrologicamente sensíveis e uso do solo citam uma ortoimagem SPOT de 15/02/2016. A hidrográfica registra levantamentos em 2017. Antes de inferir mudança desde então, conferir o método, as datas, a escala, a cobertura recente e o campo. A carta de APP é uma representação temática daquela época. A unidade do cinturão verde e a zona do parque municipal têm delimitações distintas. A fragilidade segue documental devido à divergência das classes. A comparação de alternativas por setor continua na lac-15.

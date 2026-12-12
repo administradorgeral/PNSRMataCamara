@@ -15,6 +15,9 @@ indiceEstudos.then(estudos => {
   if (volta && Object.hasOwn(estudos, id)) {
     const achado = parametrosPortal.get("achado");
     volta.href = urlEstudo(id, volta.dataset.prefixo || "") + (/^[1-9]\d*$/.test(achado) ? "#achado-" + achado : "");
+    if (!achado && parametrosPortal.get("camada")?.startsWith("pda-") && id === "zona-de-amortecimento-e-revisao-rejeitada") {
+      volta.href += "#mapas-ambientais-de-sao-roque";
+    }
     volta.textContent = "← Estudo";
     volta.setAttribute("aria-label", "Voltar ao estudo · " + estudos[id].titulo);
   }

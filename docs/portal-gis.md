@@ -134,3 +134,15 @@ A conferência cadastral e a leitura da legenda municipal estão em `docs/fontes
   se a base OSM passar a ser usada para leitura posicional.
 - Novas cartas: converter (`02_converter.py`) → regerar portal
   (`05_gis.py`) → camada entra automaticamente se tiver GPTS válido.
+
+## Contexto municipal do PDA de 2019
+
+A página inicial remete à seção “Mapas ambientais de São Roque” no estudo da zona de amortecimento. Há 18 folhas com miniatura e PDF integral. Seis aparecem também no seletor e na comparação do mapa. Os vínculos usam `mapa.html?camada=pda-vegetacao&comparar=pda-hidrografia&estudo=zona-de-amortecimento-e-revisao-rejeitada`. A seleção de tema sem comparação aceita somente o parâmetro `camada`. No painel, “PDA 2019 e legendas” leva às cartas e expande a legenda das que estão ativas. “Ver o município” usa o enquadramento da carta municipal e “Ver o parque” retorna ao entorno. O divisor calcula o corte em função da posição de cada imagem na tela, inclusive ao mover ou ampliar a vista. Com foco no divisor, as setas ajustam a posição.
+
+O inventário editorial é `territorio/cartas-pda.yaml`. O gerador `05_gis.py` chama `cartas_pda.py` e grava `cartas_pda` em `dados/camadas.json`, separado das cartas do plano de manejo e dos vetores consultáveis. O editor estático monta os cartões onde o estudo contém o marcador `<!-- cartas-pda -->`. As imagens WebP são derivadas do PDF cuja assinatura completa consta do manifesto. Há uma prévia integral por folha, uma imagem do tema e um recorte da legenda nas seis cartas selecionadas. Os PDFs são copiados por `portal_estudos.py`. O leitor e o dossiê não recebem novas inferências de área por imóvel.
+
+A grade UTM do quadro principal orienta o ajuste em SIRGAS 2000, fuso 23S. O script separa os rótulos da margem do mapa estadual de localização, testa escala e orientação, e compara os quatro cantos com o primeiro enquadramento GeoPDF. Exige dois ou mais valores distintos em cada eixo, erro interno de até 10 m nos rótulos e 15 m nos cantos, e escala a menos de 1% da nominal. São controles técnicos para esta edição, sem tolerância jurídica. Dois rótulos determinam uma reta e, isoladamente, não permitem estimar a acurácia. A reprojeção para o plano Web Mercator do Leaflet usa células de até 64 px na imagem de saída. A margem branca é conservada e o lado maior mede 2.048 px.
+
+O ponto de referência (-23,529, -47,113) vem de `carregar_parque().representative_point()` em `conferir_cnuc.py`, transformado para latitude e longitude e arredondado a três casas. Conferido dentro do polígono federal de agosto de 2025 após arredondar. Não representa portaria, centro oficial, perímetro ou zona de amortecimento. O enquadramento da tela é uma escolha de visualização. Os critérios de leitura das cartas e as limitações de escala e data estão em `docs/fontes-externas.md`.
+
+Regenerar com `05_gis.py`, `04_eixos.py`, `08_citacoes.py` e `09_qa.py`. O teste de estudos abre os seis temas e suas legendas, decodifica as 18 prévias, confere o corte após zoom e deslocamento e volta ao trecho de origem.

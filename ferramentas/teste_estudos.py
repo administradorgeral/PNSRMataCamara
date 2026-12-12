@@ -42,7 +42,7 @@ def verificar(browser, base, largura, captura):
             expect(artigo.locator('a[href$="Mapa%20Fragilidade%20Potencial.pdf#page=1"]').first).to_be_visible()
             expect(artigo.locator('a[href$="pda-2019-texto-integral.pdf#page=111"]').first).to_contain_text("111–113")
             expect(artigo.locator('a[href$="Hidro%20.pdf"]').first).to_be_visible()
-            assert artigo.locator("img").evaluate_all("imgs => Promise.all(imgs.map(i => i.decode())).then(() => imgs.length > 0)")
+            assert artigo.locator('img[src$="carta-2021-faixa.png"]').evaluate_all("imgs => Promise.all(imgs.map(i => i.decode())).then(() => imgs.length > 0)")
         link = page.locator('article a[href*="achado="]').first
         origem = link.get_attribute("href")
         link.click()
@@ -61,6 +61,55 @@ def verificar(browser, base, largura, captura):
             assert page.locator('a[href*="camada="]').count() == 0
     assert achados == sum(len(a["achados"]) for a in pack["analises_estruturadas"])
 
+    page.goto(base)
+    page.get_by_role("link", name="Consultar os 18 mapas ambientais", exact=False).click()
+    guia = page.locator(".guia-pda")
+    expect(guia.locator(".folha-pda")).to_have_count(18)
+    expect(guia.locator(".ver-camada")).to_have_count(6)
+    guia.locator("summary").click()
+    expect(guia).to_contain_text("Quatro cores divergem")
+    assert guia.locator(".folha-pda img").evaluate_all(
+        "ls => Promise.all(ls.map(i => {i.loading='eager'; return i.decode()})).then(()=>true)")
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    guia.locator("a.acao").click()
+    page.wait_for_function("typeof modoComparar !== 'undefined' && modoComparar?.b === 'pda-hidrografia'")
+    assert page.evaluate("modoComparar.a === 'pda-vegetacao' && mapa.hasLayer(localizador)")
+    page.locator(".leaflet-image-layer").evaluate_all("imgs=>Promise.all(imgs.map(i=>i.decode()))")
+    page.locator("#divisor").press("ArrowLeft")
+    page.evaluate("mapa.zoomIn(1, {animate:false}); mapa.panBy([45, 8], {animate:false})")
+    # Os recortes dos dois rasters devem coincidir com o divisor no espaço da tela.
+    assert page.evaluate("""() => {
+      const eixo = divisor.getBoundingClientRect().left + divisor.offsetWidth/2;
+      return ["a","b"].every(lado => {
+        const img = porId(modoComparar[lado]).overlay.getElement();
+        const caixa = img.getBoundingClientRect();
+        const fracao = parseFloat(img.style.clipPath.match(/[0-9.]+%/)[0])/100;
+        const borda = lado === "a" ? caixa.right-fracao*caixa.width : caixa.left+fracao*caixa.width;
+        return Math.abs(borda-eixo) < 1;
+      });
+    }""")
+    page.locator("#btn-camadas").click()
+    page.locator("#btn-pda").click()
+    expect(page.locator("details[open] .legenda-pda")).to_have_count(2)
+    page.locator("#btn-fechar").click()
+    page.locator("#voltar-estudo").click()
+    expect(page.locator("#mapas-ambientais-de-sao-roque")).to_be_in_viewport()
+
+    links = guia.locator(".ver-camada").evaluate_all("as => as.map(a => a.href)")
+    for url in links:
+        page.goto(url)
+        page.wait_for_function("typeof camadas !== 'undefined' && camadas.some(c => c.visivel)")
+        assert page.evaluate("""() => {
+          const ativas = camadas.filter(c => c.visivel);
+          return ativas.length === 1 && ativas[0].cfg.id === parametrosPortal.get("camada")
+            && mapa.hasLayer(localizador) && mapa.getBounds().contains(pontoParque);
+        }""")
+        page.locator(".leaflet-image-layer").evaluate("i=>i.decode()")
+        page.locator("#btn-camadas").click()
+        page.locator("#btn-pda").click()
+        legenda = page.locator("details[open] .legenda-pda img")
+        legenda.scroll_into_view_if_needed()
+        assert legenda.evaluate("async i => {await i.decode(); return i.naturalWidth >= 750}")
     page.goto(urljoin(base, "mapa.html?camada=proposta-rejeitada"))
     expect(page.locator("#dica-geo")).to_contain_text("Camada indisponível")
     page.locator("#btn-camadas").click()

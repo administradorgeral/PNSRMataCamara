@@ -11,7 +11,7 @@ function linkPagina(slug, pagina) {
 const mapa = L.map("mapa", { zoomControl: false, attributionControl: false });
 L.control.zoom({ position: "topright" }).addTo(mapa);
 L.control.attribution({ position: "bottomleft", prefix: false })
-  .addAttribution("Cartas: Plano de Manejo PNMSR · Zoneamentos: Prefeitura de São Roque · Base © OpenStreetMap").addTo(mapa);
+  .addAttribution("PNMSR · PDA 2019 · Prefeitura de São Roque · MMA/CNUC · Base © OpenStreetMap").addTo(mapa);
 
 let camadas = [];          // {cfg, overlay, visivel, opacidade}
 let baseOsm = null;
@@ -20,6 +20,23 @@ let estudosDoPortal = {};
 
 const el = (id) => document.getElementById(id);
 const lista = el("lista-camadas");
+const ehPda = c => c.cfg.tipo === "carta-pda";
+// Ponto representativo arredondado e verificado dentro do CNUC 5060.35.3845 (08/2025).
+const pontoParque = L.latLng(-23.529, -47.113);
+const localizador = L.circleMarker(pontoParque, {
+  radius: 6, pane: "markerPane", interactive: false, weight: 3, color: "#fff",
+  fillColor: "#1f2b38", fillOpacity: 1,
+}).bindTooltip("Mata da Câmara", { permanent: true, direction: "bottom", offset: [0, 7] });
+
+function focarEntorno() {
+  mapa.fitBounds(pontoParque.toBounds(8200), { padding: [10, 10], animate: false });
+}
+function sinalizarParque() {
+  const visiveis = camadas.filter(c => c.visivel && ehPda(c));
+  if (visiveis.length) localizador.addTo(mapa);
+  else localizador.remove();
+  if (!modoComparar && visiveis.length) el("dica-geo").textContent = visiveis.map(c => c.cfg.nome).join(" · ") + " · PDA 2019";
+}
 
 function boundsDe(cfg) {
   const ll = cfg.georef ? cfg.georef.latlon : cfg.bbox;
@@ -62,6 +79,9 @@ function criarOverlay(c) {
   c.overlay = L.imageOverlay(c.cfg.imagem, boundsDe(c.cfg), {
     opacity: c.opacidade, interactive: false, alt: c.cfg.titulo,
   });
+  if (ehPda(c)) c.overlay.on("error", () => {
+    el("dica-geo").textContent = "Não foi possível abrir a camada. Consulte o PDF em Camadas.";
+  });
   return c.overlay;
 }
 
@@ -91,13 +111,20 @@ function atualizarCamada(c) {
 
 function enquadrarTudo() {
   // vetores municipais têm abrangência maior que as cartas: enquadra só as cartas
-  const b = L.latLngBounds(camadas.filter((c) => c.cfg.tipo !== "vetor").map((c) => boundsDe(c.cfg)));
+  const b = L.latLngBounds(camadas.filter((c) => c.cfg.tipo !== "vetor" && !ehPda(c)).map((c) => boundsDe(c.cfg)));
   mapa.fitBounds(b, { padding: [16, 16] });
 }
 
 /* ---------- legenda ---------- */
 const SEM_META = /^(Escala|Proje|Datum|Fuso|Respons|Desenho|Analista|Metros|Meters)/i;
 function legendaHtml(cfg) {
+  if (cfg.tipo === "carta-pda") {
+    return `<div class="legenda legenda-pda"><p>${esc(cfg.leitura)}</p>
+      <a href="${esc(cfg.simbolos)}"><img alt="Ampliar a legenda original de ${esc(cfg.nome)}" loading="lazy" src="${esc(cfg.simbolos)}"></a>
+      <p>${esc(cfg.titulo)}. O ponto indica o parque no cadastro do MMA de 2025. Leitura municipal, sem delimitação por imóvel.</p>
+      <div class="links-doc"><a href="${esc(cfg.pdf)}">PDF original · ${(cfg.bytes/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})} MB</a>
+      <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#mapas-ambientais-de-sao-roque">Ver as 18 cartas</a></div></div>`;
+  }
   if (cfg.tipo === "vetor") {
     const chips = (cfg.legenda_cores || [])
       .map((l) => `<p><span class="cor-chip" style="background:${l.cor}"></span>${esc(l.texto)}</p>`)
@@ -134,6 +161,7 @@ function renderLista() {
   camadas.forEach((c, i) => {
     const li = document.createElement("li");
     li.className = "camada";
+    li.dataset.camada = c.cfg.id;
     li.innerHTML = `
       <div class="camada-topo">
         <button class="btn-icone bt-vis" aria-pressed="${c.visivel}" title="mostrar/ocultar">${c.visivel ? "●" : "○"}</button>
@@ -154,7 +182,16 @@ function renderLista() {
       a.textContent = "Ler o estudo · " + estudo.titulo;
       li.querySelector("details").append(a);
     }
-    li.querySelector(".bt-vis").onclick = () => { c.visivel = !c.visivel; renderLista(); atualizarCamada(c); };
+    const botao = li.querySelector(".bt-vis");
+    botao.setAttribute("aria-label", (c.visivel ? "Ocultar " : "Mostrar ") + c.cfg.nome);
+    botao.onclick = () => {
+      if (modoComparar) desativarComparar();
+      c.visivel = !c.visivel;
+      renderLista();
+      atualizarCamada(c);
+      if (!camadas.some(v => v.visivel && ehPda(v))) el("dica-geo").textContent = "Mapa do parque";
+      sinalizarParque();
+    };
     li.querySelector(".bt-cima").onclick = () => { [camadas[i - 1], camadas[i]] = [camadas[i], camadas[i - 1]]; renderLista(); camadas.forEach(atualizarCamada); };
     li.querySelector(".bt-baixo").onclick = () => { [camadas[i + 1], camadas[i]] = [camadas[i], camadas[i + 1]]; renderLista(); camadas.forEach(atualizarCamada); };
     li.querySelector(".bt-fit").onclick = () => mapa.fitBounds(boundsDe(c.cfg), { padding: [10, 10] });
@@ -175,13 +212,16 @@ function porId(id) { return camadas.find((c) => c.cfg.id === id); }
 function ativarComparar() {
   const a = porId(el("sel-a").value), b = porId(el("sel-b").value);
   if (!a || !b || a === b) return;
-  modoComparar = { a: a.cfg.id, b: b.cfg.id, estados: new Map(camadas.map(c => [c.cfg.id, c.visivel])) };
+  modoComparar = { a: a.cfg.id, b: b.cfg.id, pct: 50, dica: el("dica-geo").textContent, estados: new Map(camadas.map(c => [c.cfg.id, c.visivel])) };
   camadas.forEach((c) => { c.visivel = c === a || c === b; atualizarCamada(c); });
   divisor.hidden = false;
-  posDivisor(50);
   el("nota-comparar").hidden = false;
   el("btn-comparar").textContent = "Desativar";
-  mapa.fitBounds(boundsDe(a.cfg).concat(boundsDe(b.cfg)), { padding: [12, 12] });
+  if (ehPda(a) || ehPda(b)) focarEntorno();
+  else mapa.fitBounds(boundsDe(a.cfg).concat(boundsDe(b.cfg)), { padding: [12, 12] });
+  sinalizarParque();
+  el("dica-geo").textContent = "← " + a.cfg.nome + "   |   " + b.cfg.nome + " →";
+  posDivisor(ehPda(a) || ehPda(b) ? 63 : 50);
   renderLista();
 }
 
@@ -193,7 +233,9 @@ function desativarComparar() {
     if (imagem) imagem.style.clipPath = "";
     atualizarCamada(c);
   });
+  el("dica-geo").textContent = modoComparar.dica;
   modoComparar = null;
+  sinalizarParque();
   divisor.hidden = true;
   el("nota-comparar").hidden = true;
   el("btn-comparar").textContent = "Ativar";
@@ -203,12 +245,27 @@ function desativarComparar() {
 function posDivisor(pct) {
   const r = el("area-mapa").getBoundingClientRect();
   divisor.style.left = `${(pct / 100) * r.width}px`;
-  const b = porId(modoComparar.b);
-  if (b && b.overlay && b.overlay.getElement()) {
-    b.overlay.getElement().style.zIndex = 12 + camadas.length;
-    b.overlay.getElement().style.clipPath = `inset(0 0 0 ${pct}%)`;
+  modoComparar.pct = pct;
+  divisor.setAttribute("aria-valuenow", Math.round(pct));
+  const corte = r.left + pct * r.width / 100;
+  // O divisor é relativo à tela. As imagens podem ter extensões e zoom diferentes.
+  for (const lado of ["a", "b"]) {
+    const img = porId(modoComparar[lado]).overlay?.getElement();
+    if (!img) continue;
+    const caixa = img.getBoundingClientRect();
+    if (!caixa.width) continue;
+    const x = Math.min(100, Math.max(0, (corte - caixa.left) * 100 / caixa.width));
+    img.style.clipPath = lado === "a" ? `inset(0 ${100 - x}% 0 0)` : `inset(0 0 0 ${x}%)`;
   }
 }
+mapa.on("move zoom resize zoomend", () => {
+  if (modoComparar) posDivisor(modoComparar.pct);
+});
+divisor.addEventListener("keydown", ev => {
+  if (!modoComparar || !["ArrowRight", "ArrowLeft"].includes(ev.key)) return;
+  ev.preventDefault();
+  posDivisor(Math.max(0, Math.min(100, modoComparar.pct + (ev.key === "ArrowRight" ? 5 : -5))));
+});
 divisor.addEventListener("pointerdown", (ev) => divisor.setPointerCapture(ev.pointerId));
 divisor.addEventListener("pointermove", (ev) => {
   if (!modoComparar || !divisor.hasPointerCapture(ev.pointerId)) return;
@@ -267,17 +324,30 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   mapa.createPane("vetores").style.zIndex = 390;   // entre o fundo (200) e as cartas (400)
   camadas = dados.camadas.map((cfg) => ({ cfg, overlay: null, visivel: false, opacidade: 0.75 }));
   (dados.vetores || []).forEach((cfg) => camadas.push({ cfg, overlay: null, visivel: false, opacidade: 0.6 }));
+  const pda = (dados.cartas_pda || []).filter(c => c.georef);
+  pda.forEach(cfg => camadas.push({ cfg, overlay: null, visivel: false, opacidade: 1 }));
+  el("btn-pda").hidden = !pda.length;
+  el("btn-pda").onclick = () => {
+    const ativa = camadas.find(c => ehPda(c) && c.visivel);
+    const alvo = lista.querySelector('[data-camada="' + (ativa?.cfg.id || pda[0].id) + '"]');
+    for (const c of camadas.filter(c => c.visivel && ehPda(c))) {
+      lista.querySelector('[data-camada="' + c.cfg.id + '"] details').open = true;
+    }
+    alvo.scrollIntoView({ block: "start" });
+    alvo.querySelector("button").focus({ preventScroll: true });
+  };
   const nV = (dados.vetores || []).length;
   el("dica-geo").textContent = `${camadas.length - nV} cartas georreferenciadas` + (nV ? ` + ${nV} camadas de contexto municipal` : "");
 
   const selA = el("sel-a"), selB = el("sel-b");
   const rasters = camadas.filter((c) => c.cfg.tipo !== "vetor");
   rasters.forEach((c) => {
-    selA.add(new Option(c.cfg.nome, c.cfg.id));
-    selB.add(new Option(c.cfg.nome, c.cfg.id));
+    const nome = (ehPda(c) ? "PDA · " : "") + c.cfg.nome;
+    selA.add(new Option(nome, c.cfg.id));
+    selB.add(new Option(nome, c.cfg.id));
   });
   selA.value = rasters[0].cfg.id;
-  selB.value = rasters[rasters.length - 1].cfg.id;
+  selB.value = rasters.filter(c => !ehPda(c)).at(-1).cfg.id;
   const reaplicarComparar = () => { if (modoComparar) { desativarComparar(); ativarComparar(); } };
   selA.onchange = reaplicarComparar;
   selB.onchange = reaplicarComparar;
@@ -300,13 +370,29 @@ fetch("dados/camadas.json").then((r) => r.json()).then((dados) => {
   camadas.forEach(atualizarCamada);
   enquadrarTudo();
   if (pedida) {
-    if (pedida.cfg.tipo !== "vetor") mapa.fitBounds(boundsDe(pedida.cfg), { padding: [12, 12] });
+    if (ehPda(pedida)) focarEntorno();
+    else if (pedida.cfg.tipo !== "vetor") mapa.fitBounds(boundsDe(pedida.cfg), { padding: [12, 12] });
     el("dica-geo").textContent = pedida.cfg.nome;
+    if (ehPda(pedida)) {
+      selA.value = pedida.cfg.id;
+      const outra = porId(parametrosPortal.get("comparar"));
+      sinalizarParque();
+      if (outra && ehPda(outra) && outra !== pedida) {
+        selB.value = outra.cfg.id;
+        ativarComparar();
+      }
+    }
   } else if (parametrosPortal.has("camada")) {
     el("dica-geo").textContent = "Camada indisponível. Consulte as camadas do catálogo.";
   }
 
-  el("btn-enquadrar").onclick = enquadrarTudo;
+  el("btn-enquadrar").onclick = () => { enquadrarTudo(); fecharPainel(); };
+  el("btn-municipio").onclick = () => {
+    const tema = camadas.find(c => ehPda(c) && c.visivel);
+    const referencia = tema || porId("zoneamento-vigente-lc40-2006");
+    if (referencia) mapa.fitBounds(boundsDe(referencia.cfg), { padding: [12, 12] });
+    fecharPainel();
+  };
   el("chk-osm").onchange = (ev) => {
     if (ev.target.checked && !baseOsm) {
       baseOsm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19 }).addTo(mapa);

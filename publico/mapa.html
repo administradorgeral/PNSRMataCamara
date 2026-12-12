@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261212">
+  <link rel="stylesheet" href="estilo.css?v=20261212.4">
 </head>
 <body>
 <header id="barra">
@@ -18,7 +18,7 @@
 
 <div id="area-mapa">
   <div id="mapa"></div>
-  <div id="divisor" hidden><span></span></div>
+  <div id="divisor" tabindex="0" role="slider" aria-label="Divisor entre mapas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" hidden><span></span></div>
   <div id="dica-geo">Cartas do Plano de Manejo</div>
 </div>
 
@@ -31,7 +31,9 @@
   </div>
   <div id="painel-corpo">
     <div id="acoes-gerais">
-      <button id="btn-enquadrar" class="acao">Enquadrar tudo</button>
+      <button id="btn-enquadrar" class="acao">Ver o parque</button>
+      <button id="btn-municipio" class="acao">Ver o município</button>
+      <button id="btn-pda" class="acao" hidden>PDA 2019 e legendas</button>
       <label class="acao toggle"><input type="checkbox" id="chk-osm"> Base OSM <small>(datum aproximado)</small></label>
     </div>
 
@@ -95,9 +97,9 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261212"></script>
-<script src="app.js?v=20261212"></script>
-<script src="qa.js?v=20261212.2"></script>
+<script src="navegacao.js?v=20261212.4"></script>
+<script src="app.js?v=20261212.4"></script>
+<script src="qa.js?v=20261212.4"></script>
 <script src="qa-ia.js?v=20261212"></script>
 </body>
 </html>
