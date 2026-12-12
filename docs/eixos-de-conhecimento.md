@@ -103,3 +103,7 @@ curado e **justificado**; a máquina valida integridade, nunca decidirá o
 mérito. Se o acervo crescer a centenas de documentos, o caminho é IA
 sugerindo vínculo em lote com justificativa, sempre revisável por dif em git —
 a arquitetura já suporta isso sem mudança de formato.
+
+### Direito de participação
+
+O caderno de normas aceita o tipo `constituicao` para a Constituição de 1988. Ao registrar um instrumento de participação, apontar a regra de competência, a fonte e o alcance da medida. Conferir nomeações e recomendações separadamente da lei que criou o conselho.

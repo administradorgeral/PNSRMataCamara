@@ -10,7 +10,7 @@ from urllib.parse import quote, urlencode
 import markdown
 import yaml
 
-from referencias_pdf import padrao_pdf, validar_intervalo
+from referencias_pdf import padrao_pdf, pagina_do_link, validar_intervalo
 
 RAIZ = Path(__file__).resolve().parents[1]
 PUBLICO = RAIZ / "publico"
@@ -73,11 +73,17 @@ def fontes_do_estudo(texto, estudo, catalogo, nomes, externos, publicados):
                         return f"[{escape(Path(rel).name)}]({REPO}{quote(rel)})"
                     return link
                 if "](../../../" in link:
-                    rel = link.split("](../../../", 1)[1][:-1]
+                    alvo = link.split("](../../../", 1)[1][:-1]
+                    rel = alvo.partition("#")[0]
                     if not (RAIZ / rel).is_file():
                         raise ValueError(f"Arquivo ausente em {estudo}: {rel}")
                     if rel.startswith("fontes_externas/") and rel.endswith(".pdf"):
-                        return link.split("](", 1)[0] + "](" + pdf(rel.removeprefix("fontes_externas/")) + ")"
+                        caminho = rel.removeprefix("fontes_externas/")
+                        arq = externos.get(Path(caminho).name)
+                        if not arq or arq["arquivo"] != caminho:
+                            raise ValueError(f"PDF ausente no manifesto: {caminho}")
+                        pag = pagina_do_link(alvo, arq["paginas"])
+                        return f'{link.split("](", 1)[0]}]({pdf(caminho)}#page={pag})'
                     return link.replace("](../../../", "](" + REPO)
                 link = link.replace("](" + SITE, "](../")
                 if "](../fontes/ver.html?" in link:
@@ -153,6 +159,7 @@ def publicar():
     nomes.update({"relatorio-tecnico": "Relatório técnico", "anexo-i": "Anexo I",
                   "anexo-iii": "Anexo III", "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr": "Questionário de percepção"})
     cartoes, paginas, navegacao = [], {}, {}
+    pedidos = {}
     total = 0
     guia = ""
     for chave, ed in editoria.items():
@@ -173,6 +180,15 @@ def publicar():
 
         md = markdown.Markdown(extensions=["tables", "toc"])
         artigo = md.convert(texto_citado)
+        if "<!-- baixar-contribuicao -->" in artigo:
+            bloco = re.search(r"^((?:>[^\n]*\n)+)\n<!-- baixar-contribuicao -->", corpo, re.M)
+            if not bloco or artigo.count("<!-- baixar-contribuicao -->") != 1:
+                raise ValueError(f"Esperado um modelo de contribuição em citação simples: {estudo}")
+            pedido = "\n".join(l[1:].lstrip() for l in bloco[1].splitlines())
+            pedidos[estudo] = modelo("contribuicao.txt", pedido=pedido, estudo=SITE + url)
+            artigo = artigo.replace("<!-- baixar-contribuicao -->", (
+                f'<p><a href="contribuicao-{escape(estudo)}.txt" download>'
+                'Baixar o pedido para adaptar (TXT)</a></p>'))
         if "<!-- cartas-pda -->" in artigo:
             guia = (f'<a href="{url}#mapas-ambientais-de-sao-roque">'
                     f'Consultar os {len(camadas["cartas_pda"])} mapas ambientais do PDA →</a>')
@@ -201,8 +217,11 @@ def publicar():
     carta = mapas[capa["camada"]]
     destino = f"estudos/{Path(destaque).name}.html"
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
-    ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente
-           else f'<a href="{destino}#achados">Consultar os achados →</a>')
+    if Path(destaque).name in pedidos:
+        ler = f'<a href="{destino}#sugestao-de-fala-e-pedido-escrito">Ver sugestão para a audiência →</a>'
+    else:
+        ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente
+               else f'<a href="{destino}#achados">Consultar os achados →</a>')
     inicio = modelo("inicio.html", titulo=escape(primeiro["titulo"]), resumo=escape(primeiro["resumo"]),
                     estudo=destino, ler=ler, guia=guia, imagem=escape(carta["imagem"]),
                     legenda=escape(capa["legenda"]), referencia=escape(capa["referencia"]),
@@ -210,6 +229,8 @@ def publicar():
                     quantidade=len(paginas), total=total)
     saida = PUBLICO / "estudos"
     saida.mkdir(exist_ok=True)
+    for nome, pedido in pedidos.items():
+        (saida / f"contribuicao-{nome}.txt").write_text(pedido, encoding="utf-8")
     for rel in sorted(publicados):
         destino = PUBLICO / "fontes/referencias" / rel
         destino.parent.mkdir(parents=True, exist_ok=True)

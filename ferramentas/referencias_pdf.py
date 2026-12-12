@@ -20,3 +20,14 @@ def validar_intervalo(m, total):
     if not 1 <= primeira <= int(m["fim"] or primeira) <= total:
         raise ValueError(f"Página externa inválida: {m[0]}")
     return primeira
+
+
+def pagina_do_link(destino, total):
+    """Valida o fragmento do link Markdown de uma cópia local do PDF."""
+    _, separador, fragmento = destino.partition("#")
+    if not separador:
+        return 1
+    pagina = re.fullmatch(r"page=([0-9]+)", fragmento)
+    if not pagina or not 1 <= int(pagina[1]) <= total:
+        raise ValueError(f"Página externa inválida: {destino} ({total} p.)")
+    return int(pagina[1])

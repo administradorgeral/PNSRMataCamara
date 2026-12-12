@@ -146,3 +146,9 @@ A grade UTM do quadro principal orienta o ajuste em SIRGAS 2000, fuso 23S. O scr
 O ponto de referência (-23,529, -47,113) vem de `carregar_parque().representative_point()` em `conferir_cnuc.py`, transformado para latitude e longitude e arredondado a três casas. Conferido dentro do polígono federal de agosto de 2025 após arredondar. Não representa portaria, centro oficial, perímetro ou zona de amortecimento. O enquadramento da tela é uma escolha de visualização. Os critérios de leitura das cartas e as limitações de escala e data estão em `docs/fontes-externas.md`.
 
 Regenerar com `05_gis.py`, `04_eixos.py`, `08_citacoes.py` e `09_qa.py`. O teste de estudos abre os seis temas e suas legendas, decodifica as 18 prévias, confere o corte após zoom e deslocamento e volta ao trecho de origem.
+
+### Contribuição sobre a zona de amortecimento
+
+O bloco de citação antes de `<!-- baixar-contribuicao -->` no estudo é a fonte da fala e do pedido em TXT. O modelo de endereçamento fica em `ferramentas/modelos-portal/contribuicao.txt`. O site oferece o download sem formulário ou envio. Ao revisar o estudo, conservar as âncoras de entrada e conferir a agenda das duas audiências. O teste de estudos compara o texto baixado com os parágrafos exibidos.
+
+Links Markdown relativos de PDFs em `fontes_externas/` aceitam `#page=N`. O verificador abre o PDF e o gerador compara com o número de páginas do manifesto. O fragmento pertence ao endereço público e fica fora do caminho do arquivo. A busca do mapa reconhece a sigla isolada ZA como zona de amortecimento.

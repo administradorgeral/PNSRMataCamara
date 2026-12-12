@@ -17,7 +17,7 @@ from pathlib import Path
 
 import pymupdf
 
-from referencias_pdf import padrao_pdf, validar_intervalo
+from referencias_pdf import padrao_pdf, pagina_do_link, validar_intervalo
 
 RAIZ = Path(__file__).resolve().parent.parent
 MD = RAIZ / "documentos_processados" / "markdown"
@@ -69,6 +69,20 @@ def main():
                 erros.append(f"{rel}: página fora do documento: {slug} [[p.{p}]]")
 
         vistos_ext = set()
+        for alvo in re.findall(r"\]\(\.\./\.\./\.\./fontes_externas/([^)\n]+\.pdf#[^)\n]*)\)", texto):
+            pdf = FONTE_EXT / alvo.partition("#")[0]
+            if not pdf.is_file() or not pdf.resolve().is_relative_to(FONTE_EXT.resolve()):
+                erros.append(f"{rel}: PDF local ausente ou fora do acervo: {alvo}")
+                continue
+            try:
+                with pymupdf.open(pdf) as doc:
+                    pagina = pagina_do_link(alvo, doc.page_count)
+                chave = (pdf.name, pagina, None)
+                if chave not in vistos_ext:
+                    vistos_ext.add(chave)
+                    n_ext += 1
+            except ValueError as erro:
+                erros.append(f"{rel}: {erro}")
         for m in externos.finditer(texto):
             nome, p1, p2 = m["pdf"], m["inicio"], m["fim"]
             if not p1:

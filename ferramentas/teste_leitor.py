@@ -96,6 +96,14 @@ def verificar(page, base, capturas):
     expect(page.locator("#qa-resultados")).to_contain_text("265,29 ha")
     assert page.evaluate("QAIA.blocosDe(QA.ultimoPacote).some(b => b.includes('430,32 ha') && b.includes('165,03 ha'))")
     assert page.evaluate("""() => {
+        const consultas = ['Como ampliar a zona de amortecimento?', 'Onde ampliar a ZA?',
+                           'Quais as bases legais para garantir uma zona de amortecimento maior?'];
+        return consultas.map(q => qaPacote(q)).every(pacote =>
+            pacote.achados[0]?.texto.includes("Conselho Gestor")
+            && pacote.normas.some(n => n.id === 'lei-municipal-5053-2019')
+            && pacote.normas.some(n => n.id === 'lei-federal-9985-2000'));
+    }""")
+    assert page.evaluate("""() => {
         const consultas = ['500 m ou 3 km?', '500m ou 3km?', 'quinhentos metros ou três quilômetros?'];
         return consultas.every(q => qaPacote(q).achados[0]?.texto.includes('até 3 km'))
           && qaPacote('fragilidade potencial do meu bairro').achados[0]?.texto.includes('54,55%');

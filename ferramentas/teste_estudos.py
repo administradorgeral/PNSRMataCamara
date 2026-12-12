@@ -8,6 +8,7 @@ from urllib.parse import urljoin, urlsplit
 from playwright.sync_api import expect, sync_playwright
 
 from teste_leitor import PUBLICO, servir
+from referencias_pdf import pagina_do_link
 
 
 def verificar(browser, base, largura, captura):
@@ -23,6 +24,21 @@ def verificar(browser, base, largura, captura):
     assert page.locator(".carta img").evaluate("async i => { await i.decode(); return i.naturalWidth > 500 }")
     if captura:
         page.screenshot(path=captura)
+    expect(page.locator(".destaque h2")).to_contain_text("Como ampliar a zona de amortecimento")
+    page.get_by_role("link", name="Ver sugestão para a audiência", exact=False).click()
+    expect(page.locator("#sugestao-de-fala-e-pedido-escrito")).to_be_in_viewport()
+    fala = page.locator(".texto blockquote")
+    expect(fala).to_contain_text("Conselho Gestor")
+    expect(page.locator(".texto")).to_contain_text("16/12/2026")
+    expect(page.locator('a[href$="Id=204719#page=13"]').first).to_be_visible()
+    expect(page.get_by_role("link", name="Critérios do roteiro paulista")).to_have_attribute(
+        "href", "../fontes/referencias/referenciais/roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf#page=49")
+    expect(page.locator('a[href$="lc-39-2006-plano-diretor-vigente.pdf#page=14"]').first).to_be_visible()
+    with page.expect_download() as arquivo:
+        page.get_by_role("link", name="Baixar o pedido", exact=False).click()
+    pedido = arquivo.value.path().read_text("utf-8")
+    assert "\n\n".join(fala.locator("p").all_text_contents()) in pedido
+    assert "511/2026" in pedido and "Lei municipal 5.053/2019" in pedido
     achados = 0
     for id_estudo, estudo in indice.items():
         page.goto(base)
@@ -149,6 +165,13 @@ def verificar(browser, base, largura, captura):
 
 
 if __name__ == "__main__":
+    assert pagina_do_link("arquivo.pdf#page=9", 9) == 9
+    for fragmento in ("page=10", "page=0", "page=x", "page=-1"):
+        try:
+            pagina_do_link("arquivo.pdf#" + fragmento, 9)
+        except ValueError:
+            continue
+        raise AssertionError(f"Página inválida aceita: {fragmento}")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--base-url")
     parser.add_argument("--largura", type=int, default=390)

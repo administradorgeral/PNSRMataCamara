@@ -259,10 +259,11 @@ normas:
     tipo: lei
     esfera: federal
     numero: "11.428"
-    data: "14/12/2006"
+    data: "22/12/2006"
     assunto: >-
       dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata
-      Atlântica — vale por bioma, independe de recorte municipal ou APA
+      Atlântica. Art. 11, I, b a d, protege, nas condições do artigo, vegetação
+      que conserva mananciais, controla erosão, forma corredores ou protege o entorno de UCs.
     citacoes: []
     eixos: [ambiental, juridico-territorial]
     base: o PNMSR é remanescente de Mata Atlântica; o regime do bioma é restrição "fora do mapa" que alcança o parque mesmo fora da APA (ver eixos/contexto-territorial.yaml)
@@ -290,12 +291,50 @@ normas:
     tipo: lei
     esfera: municipal
     numero: "5.053/2019"
-    data: "2019"
-    assunto: inicia o processo de criação do Conselho Gestor do PNMSR
+    data: "20/11/2019"
+    assunto: >-
+      Cria o Conselho Gestor consultivo da Mata da Câmara. Pode acompanhar o plano
+      de manejo, propor ações na zona de amortecimento e encaminhar recomendações
+      e moções registradas em ata (arts. 1º e 2º, II a V e VII).
     citacoes:
       - {slug: anexo-vi, p: 12}
     eixos: [juridico-territorial, gestao]
-    base: instrumento de governança da UC
+    base: via de participação para propor e avaliar a ampliação da zona de amortecimento
+    fonte_externa: https://saoroque.siscam.com.br/arquivo?Id=204719#page=13
+    observacoes: Lei reproduzida nas pp.13–16 do expediente da Câmara. Verificar a composição atual em ato de nomeação.
+
+  - id: constituicao-federal-1988
+    tipo: constituicao
+    esfera: federal
+    numero: "CF/1988"
+    data: "05/10/1988"
+    assunto: Direito de petição aos poderes públicos sem pagamento de taxas (art. 5º, XXXIV, a) e proteção do meio ambiente (art. 225).
+    citacoes: []
+    eixos: [juridico-territorial, gestao, social]
+    base: participação do cidadão na defesa do parque e de seu entorno
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm
+
+  - id: lei-federal-12527-2011
+    tipo: lei
+    esfera: federal
+    numero: "12.527/2011"
+    data: "18/11/2011"
+    assunto: Lei de Acesso à Informação, arts. 10 e 11, pedido de acesso a informações existentes e resposta do poder público.
+    citacoes: []
+    eixos: [juridico-territorial, gestao, social]
+    base: consultar atas, mapas e pareceres do processo de elaboração do plano
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm
+
+  - id: decreto-federal-4340-2002
+    tipo: decreto
+    esfera: federal
+    numero: "4.340/2002"
+    data: "22/08/2002"
+    assunto: Regulamenta o SNUC. Aprovação do plano de manejo, reunião pública e acompanhamento participativo pelo conselho (arts. 12, I, 18 e 20, II e IX).
+    citacoes: []
+    eixos: [juridico-territorial, gestao, social]
+    base: distinguir a atribuição consultiva do Conselho da aprovação pelo órgão executor
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/decreto/2002/d4340.htm
 
   - id: lei-federal-9985-2000
     tipo: lei
@@ -303,8 +342,11 @@ normas:
     numero: "9.985"
     data: "18/07/2000"
     assunto: >-
-      institui o SNUC; define Unidade de Conservação e Zona de Amortecimento
-      (art. 2º, XVIII) e exige Plano de Manejo (art. 41 citado no anexo-vi)
+      SNUC. Para o parque, exige zona de amortecimento, com limites e normas na criação ou depois,
+      e plano de manejo que abranja o entorno protegido (arts. 2º, XVIII, 11, 25 e 27).
+      O art. 49, parágrafo único, trata da transformação em zona urbana após a definição formal.
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l9985.htm
+    observacoes: O art. 41 trata de Reserva da Biosfera. A obrigação de elaborar plano de manejo decorre do art. 27.
     citacoes:
       - {slug: relatorio-tecnico, p: 16}
       - {slug: relatorio-tecnico, p: 18}

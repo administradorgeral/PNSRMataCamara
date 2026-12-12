@@ -113,6 +113,9 @@
         "lei-federal-11428-2006-mata-atlantica",
         "lei-complementar-103-2020-pda",
         "lei-municipal-5053-2019",
+        "constituicao-federal-1988",
+        "lei-federal-12527-2011",
+        "decreto-federal-4340-2002",
         "lei-federal-9985-2000",
         "lei-federal-6902-1981",
         "decreto-federal-6101-2007",
@@ -255,6 +258,9 @@
         }
       ],
       "normas": [
+        "constituicao-federal-1988",
+        "lei-federal-12527-2011",
+        "decreto-federal-4340-2002",
         "lei-estadual-12780-2007",
         "roteiro-metodologico-sp-2022",
         "roteiro-metodologico-icmbio-2018"
@@ -300,6 +306,9 @@
         "lei-complementar-39-2006",
         "lei-complementar-103-2020-pda",
         "lei-municipal-5053-2019",
+        "constituicao-federal-1988",
+        "lei-federal-12527-2011",
+        "decreto-federal-4340-2002",
         "lei-federal-9985-2000",
         "decreto-federal-6101-2007",
         "lei-estadual-12780-2007",
@@ -321,6 +330,19 @@
     }
   },
   "normas": [
+    {
+      "id": "constituicao-federal-1988",
+      "tipo": "constituicao",
+      "esfera": "federal",
+      "data": "05/10/1988",
+      "assunto": "Direito de petição aos poderes públicos sem pagamento de taxas (art. 5º, XXXIV, a) e proteção do meio ambiente (art. 225).",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao",
+        "social"
+      ]
+    },
     {
       "id": "decreto-estadual-60133-2014",
       "tipo": "decreto",
@@ -359,6 +381,19 @@
       ],
       "eixos": [
         "ambiental"
+      ]
+    },
+    {
+      "id": "decreto-federal-4340-2002",
+      "tipo": "decreto",
+      "esfera": "federal",
+      "data": "22/08/2002",
+      "assunto": "Regulamenta o SNUC. Aprovação do plano de manejo, reunião pública e acompanhamento participativo pelo conselho (arts. 12, I, 18 e 20, II e IX).",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao",
+        "social"
       ]
     },
     {
@@ -572,12 +607,25 @@
       "id": "lei-federal-11428-2006-mata-atlantica",
       "tipo": "lei",
       "esfera": "federal",
-      "data": "14/12/2006",
-      "assunto": "dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica — vale por bioma, independe de recorte municipal ou APA",
+      "data": "22/12/2006",
+      "assunto": "dispõe sobre a utilização e proteção da vegetação nativa do Bioma Mata Atlântica. Art. 11, I, b a d, protege, nas condições do artigo, vegetação que conserva mananciais, controla erosão, forma corredores ou protege o entorno de UCs.",
       "citacoes": [],
       "eixos": [
         "ambiental",
         "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-federal-12527-2011",
+      "tipo": "lei",
+      "esfera": "federal",
+      "data": "18/11/2011",
+      "assunto": "Lei de Acesso à Informação, arts. 10 e 11, pedido de acesso a informações existentes e resposta do poder público.",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao",
+        "social"
       ]
     },
     {
@@ -613,7 +661,7 @@
       "tipo": "lei",
       "esfera": "federal",
       "data": "18/07/2000",
-      "assunto": "institui o SNUC; define Unidade de Conservação e Zona de Amortecimento (art. 2º, XVIII) e exige Plano de Manejo (art. 41 citado no anexo-vi)",
+      "assunto": "SNUC. Para o parque, exige zona de amortecimento, com limites e normas na criação ou depois, e plano de manejo que abranja o entorno protegido (arts. 2º, XVIII, 11, 25 e 27). O art. 49, parágrafo único, trata da transformação em zona urbana após a definição formal.",
       "citacoes": [
         {
           "slug": "relatorio-tecnico",
@@ -746,8 +794,8 @@
       "id": "lei-municipal-5053-2019",
       "tipo": "lei",
       "esfera": "municipal",
-      "data": "2019",
-      "assunto": "inicia o processo de criação do Conselho Gestor do PNMSR",
+      "data": "20/11/2019",
+      "assunto": "Cria o Conselho Gestor consultivo da Mata da Câmara. Pode acompanhar o plano de manejo, propor ações na zona de amortecimento e encaminhar recomendações e moções registradas em ata (arts. 1º e 2º, II a V e VII).",
       "citacoes": [
         {
           "slug": "anexo-vi",

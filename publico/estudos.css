@@ -272,6 +272,13 @@ h3 {
   max-width: 75ch;
   overflow-wrap: anywhere;
 }
+.texto blockquote {
+  margin: 1rem 0;
+  border-left: 4px solid var(--verde);
+  padding: 0.1rem clamp(0.85rem, 3vw, 1.6rem);
+  background: #e9efe4;
+  color: var(--tinta);
+}
 .texto h2 {
   font-size: 2rem;
   margin: 2.25rem 0 0.8rem;
