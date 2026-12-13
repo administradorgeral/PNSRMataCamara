@@ -882,6 +882,63 @@
    ]
   },
   {
+   "arquivo": "patrimonio/carta-viii-2006-emenda-09.pdf",
+   "bytes": 742313,
+   "sha256_12": "c4ac87d5e7da",
+   "sha256": "c4ac87d5e7daedf91b831a85b5593f3e58e1a24a31b51c1e8afa87907cc9dd22",
+   "proveniencia": "Prefeitura de São Roque. Carta VIII, datada de 2006. Mesmo original da referência 86 de fontes-za. Conferir edição promulgada.",
+   "url": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+   "paginas": 1,
+   "abertura": "N= 7.384.000 N= 7.386.000 N= 7.388.000 N= 7.390.000 N= 7.392.000 N= 7.394.000 N= 7.396.000 N= 7.398.000 N= 7.400.000 N= 7.402.000 N= 7.404.000 N= 7.406.000 N= 7.408.000 N= 7.410.000 N= 7.412.000 5,%\u0011\u0003"
+  },
+  {
+   "arquivo": "patrimonio/carta-viii-2006-lakehouse.pdf",
+   "bytes": 794949,
+   "sha256_12": "5d760c3fbb8c",
+   "sha256": "5d760c3fbb8ccf37ca71c77c794a73518c724cc07587b165dbd6c5eb151ca192",
+   "proveniencia": "Plano Diretor/lakehouse/bronze/cartas_vigente_2006/cartaVIII.pdf. Cópia de confronto, data impressa 2006, sem certificação da edição promulgada.",
+   "paginas": 1,
+   "abertura": "N.M. 0m 1000m 2000m 5000m ESCALA GRÁFICA CONVENÇÕES CARTOGRÁFICAS Rios, Açudes Arruamento Ferrovia 800 Rodovias Curvas de Nível Divisão de Municípios 500m LEGENDA AEIAs - Áreas de Especial Interesse A"
+  },
+  {
+   "arquivo": "patrimonio/doe-sp-2018-12-20-p52.pdf",
+   "bytes": 125307,
+   "sha256_12": "f9aa2f7e76d3",
+   "sha256": "f9aa2f7e76d33639ecfba0925df1877c0547f4d913bd1e10de3b54fe935819c9",
+   "proveniencia": "Diário Oficial do Estado de São Paulo, Executivo I, 20/12/2018, p. 52. CONDEPHAAT.",
+   "url": "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2018/Dezembro/20/exec1/pdf/pg_0052.pdf",
+   "paginas": 1,
+   "abertura": "52 – São Paulo, 128 (237) Diário Oﬁ cial Poder Executivo - Seção I quinta-feira, 20 de dezembro de 2018 Contratante: Fundação de Amparo à Pesquisa do Estado de São Paulo – FAPESP / CNPJ: 43.828.151/00"
+  },
+  {
+   "arquivo": "patrimonio/doe-sp-2020-03-04-p32.pdf",
+   "bytes": 120961,
+   "sha256_12": "d4aa769e3214",
+   "sha256": "d4aa769e321497000b7ffdbeba2f17f6da13818155b103d7a66f397a57cd9758",
+   "proveniencia": "Diário Oficial do Estado de São Paulo, Executivo I, 04/03/2020, p. 32. CONDEPHAAT.",
+   "url": "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2020/Mar%C3%A7o/04/exec1/pdf/pg_0032.pdf",
+   "paginas": 1,
+   "abertura": "32 – São Paulo, 130 (43) Diário Oﬁ cial Poder Executivo - Seção I quarta-feira, 4 de março de 2020 Roberto Monteiro de Andrade, Maria Encarnação Beltrão Sposito, Claudia Regina Plens, Paulo Vicelli e "
+  },
+  {
+   "arquivo": "patrimonio/doe-sp-2023-10-25-p37.pdf",
+   "bytes": 67808,
+   "sha256_12": "c4c3c1cbea33",
+   "sha256": "c4c3c1cbea33d4f9dca845d87766fa2f8dd7d2bd241ba376d10e06e03195aee8",
+   "proveniencia": "Diário Oficial do Estado de São Paulo, Executivo I, 25/10/2023, p. 37. CONDEPHAAT.",
+   "url": "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2023/Outubro/25/exec1/pdf/pg_0037.pdf",
+   "paginas": 1,
+   "abertura": "quarta-feira, 25 de outubro de 2023 Diário Oﬁ cial Caderno Executivo - Seção I São Paulo, 133 (102) – 37 Processo 87863/2021 Int.: ESTUDIO SARASA O Egrégio Colegiado deliberou aprovar, por unanimidade"
+  },
+  {
+   "arquivo": "patrimonio/iphan-t-2026-05.xlsx",
+   "bytes": 375886,
+   "sha256_12": "869d684316c5",
+   "sha256": "869d684316c5046e7dfb7085fb2ae9b0d86da66de064b757dac360c2e32f52d9",
+   "proveniencia": "IPHAN. Bens tombados e processos abertos, lista T de maio de 2026.",
+   "url": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file"
+  },
+  {
    "arquivo": "pda-2019/14558_5_3_1_4 Uso Agrícola.pdf",
    "bytes": 1883331,
    "sha256_12": "824c419de371",

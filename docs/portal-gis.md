@@ -179,3 +179,7 @@ O marcador `<!-- passagens-no -->` inclui o comparador vetorial gerado pelo mesm
 ## Ligações de mata e faces de logradouros
 
 O endereço `mapa.html?matas=1&alcance=1500&vias=1&estudo=zona-de-amortecimento-e-revisao-rejeitada` abre a sobreposição das faces IBGE na legenda da simulação ampliada. Sem `vias=1` a camada pode ser ligada na legenda. A lista aproxima 13 grupos de faces e destaca em amarelo apenas os trechos a até 25 m da mata com caminho comum. A consulta por ponto não usa esses resultados. O modo anterior de 1 km conserva seus links. [Medidas e reprodução](alcance-matas.md). A ficha e o modelo de contribuição são documentos de arquivo. A verificação atual depende apenas de mapas.
+
+## Patrimônio e mata
+
+Em `mapa.html?matas=1&patrimonio=brasital&estudo=zona-de-amortecimento-e-revisao-rejeitada` a legenda permite mudar para `sitio`, comparar as duas bases e sua interseção, alternar três raios e enquadrar o conjunto. O retorno vai a `#patrimonio-e-mata`. O módulo `patrimonio.js` reutiliza o mapa e o controle de matas. A área em verde escuro já está na vegetação representada em verde claro. O usuário pode desmarcar essa simulação e usar as cartas livremente. Nenhum ponto ou círculo constitui cadastro do bem ou resposta para imóvel. Ver [fontes e reprodução](patrimonio-e-mata.md).

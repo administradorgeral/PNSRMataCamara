@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261213.4">
+  <link rel="stylesheet" href="estilo.css?v=20261213.5">
 </head>
 <body>
 <header id="barra">
@@ -44,6 +44,30 @@
   </details>
 </div>
 
+<template id="patrimonio-opcoes">
+  <summary>Comparar a vegetação</summary>
+  <p id="pat-distancia"></p>
+  <label>Endereço
+    <select id="pat-local"><option value="brasital">Brasital</option><option value="sitio">Sítio Santo Antônio</option></select>
+  </label>
+  <label>Vegetação
+    <select id="pat-base"><option value="comum">Coincidência</option><option value="municipal">Municipal</option><option value="estadual">Inventário SP</option></select>
+  </label>
+  <label>Janela
+    <select id="pat-raio"><option>100</option><option selected>250</option><option>500</option></select> m
+  </label>
+  <p id="pat-conta" role="status"></p>
+  <button type="button" id="pat-geral">Ver conjunto</button>
+  <button type="button" id="pat-zoom">Ver de perto</button>
+  <div><i class="nucleo"></i>Parque no CNUC</div>
+  <div><i class="conexa"></i>Vegetação ligada ao parque</div>
+  <div><i class="outras"></i>Demais manchas</div>
+  <div><i class="rios"></i>Drenagem municipal</div>
+  <div><i class="limite500"></i>500 m e <i class="limite1000"></i>3 km do parque</div>
+  <div><i class="janela-pat"></i>Janela em torno do endereço</div>
+  <p>O ponto é um endereço do Censo 2022. O círculo não delimita o bem, o tombamento ou a zona de amortecimento.</p>
+  <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#patrimonio-e-mata">Fontes e critérios do estudo</a>
+</template>
 <div id="scrim" hidden></div>
 <section id="painel" hidden aria-label="Camadas e legendas">
   <div id="alca" aria-hidden="true"><span></span></div>
@@ -60,7 +84,7 @@
     </div>
 
     <div id="controle-matas">
-      <label class="toggle"><input id="ver-matas" type="checkbox"> Matas além dos 500 m · simulação</label>
+      <label class="toggle"><input id="ver-matas" type="checkbox"> <span id="nome-simulacao">Matas além dos 500 m · simulação</span></label>
       <small id="estado-matas" role="status">Compare com as cartas e use a legenda no mapa.</small>
     </div>
     <div id="comparar">
@@ -123,9 +147,10 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261213.4"></script>
+<script src="navegacao.js?v=20261213.5"></script>
 <script src="app.js?v=20261213.1"></script>
-<script src="matas.js?v=20261213.4"></script>
+<script src="patrimonio.js?v=20261213.5"></script>
+<script src="matas.js?v=20261213.5"></script>
 <script src="qa.js?v=20261212.6"></script>
 <script src="qa-ia.js?v=20261212.6"></script>
 </body>

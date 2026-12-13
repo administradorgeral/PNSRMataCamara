@@ -45,6 +45,27 @@ for ext in ("cpg", "prj", "shp", "shx", "dbf"):
         "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip",
     )
 
+ORIGINAIS["patrimonio/iphan-t-2026-05.xlsx"] = (
+    "IPHAN. Bens tombados e processos abertos, lista T de maio de 2026.",
+    "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file",
+)
+ORIGINAIS["patrimonio/doe-sp-2018-12-20-p52.pdf"] = (
+    "Diário Oficial do Estado de São Paulo, Executivo I, 20/12/2018, p. 52. CONDEPHAAT.",
+    "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2018/Dezembro/20/exec1/pdf/pg_0052.pdf",
+)
+ORIGINAIS["patrimonio/doe-sp-2020-03-04-p32.pdf"] = (
+    "Diário Oficial do Estado de São Paulo, Executivo I, 04/03/2020, p. 32. CONDEPHAAT.",
+    "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2020/Mar%C3%A7o/04/exec1/pdf/pg_0032.pdf",
+)
+ORIGINAIS["patrimonio/doe-sp-2023-10-25-p37.pdf"] = (
+    "Diário Oficial do Estado de São Paulo, Executivo I, 25/10/2023, p. 37. CONDEPHAAT.",
+    "https://diariooficial.imprensaoficial.com.br/doflash/prototipo/2023/Outubro/25/exec1/pdf/pg_0037.pdf",
+)
+ORIGINAIS["patrimonio/carta-viii-2006-emenda-09.pdf"] = (
+    "Prefeitura de São Roque. Carta VIII, datada de 2006. Mesmo original da referência 86 de fontes-za. Conferir edição promulgada.",
+    "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+)
+
 PROVENIENCIA = {
     "pda-2019": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
@@ -254,6 +275,9 @@ def main():
         item = {"arquivo": rel, "bytes": arquivo.stat().st_size, "sha256_12": assinatura[:12], "sha256": assinatura}
         sub = rel.split("/")[0] if "/" in rel else ""
         item["proveniencia"] = PROVENIENCIA.get("/".join(rel.split("/")[:2]) if rel.startswith("geodados") else sub, "pd2 (repositório de estudo do PDM/LUOS de São Roque)")
+        if rel == "patrimonio/carta-viii-2006-lakehouse.pdf":
+            item["proveniencia"] = ("Plano Diretor/lakehouse/bronze/cartas_vigente_2006/cartaVIII.pdf. "
+                                     "Cópia de confronto, data impressa 2006, sem certificação da edição promulgada.")
         if rel in ORIGINAIS:
             item["proveniencia"], item["url"] = ORIGINAIS[rel]
         if sub == "observacao-no":

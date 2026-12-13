@@ -158,6 +158,11 @@
       el("dica-geo").textContent = "Falha na simulação. Tente de novo em Camadas.";
     }
   }
+  const local = parametrosPortal.get("patrimonio");
+  if (parametrosPortal.get("matas") === "1" && ["brasital","sitio"].includes(local)) {
+    iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local});
+    return;
+  }
   controle.onchange = mudar;
   mapaPronto.then(() => {
     if (parametrosPortal.get("matas") === "1" && camadas.length) {

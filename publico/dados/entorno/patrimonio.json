@@ -1,0 +1,264 @@
+{
+  "consulta": "Pontos do CNEFE, sem perímetro de bem, tombamento, entorno ou ZA.",
+  "cnefe": {
+    "url": "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/35_SP/3550605_SAO_ROQUE.zip",
+    "sha256": "08d919f038c13a0e2cc16d6ef2891e5a858f8f59bbf652bca2ab29e14d16aea5",
+    "campos": [
+      "COD_UNICO_ENDERECO",
+      "DSC_ESTABELECIMENTO",
+      "NOM_SEGLOGR",
+      "NUM_ENDERECO",
+      "LATITUDE",
+      "LONGITUDE",
+      "NV_GEO_COORD"
+    ],
+    "linhas": {
+      "brasital": [
+        "63246789",
+        "CENTRO CULTURAL BRASITAL",
+        "ARACAI",
+        "250",
+        "-23.532551",
+        "-47.130891",
+        "1"
+      ],
+      "parque": [
+        "204678044",
+        "PARQUE MATA DA CAMARA",
+        "MARIO DE ANDRADE",
+        "0",
+        "-23.527760",
+        "-47.113732",
+        "1"
+      ],
+      "sitio": [
+        "63381839",
+        "SITIO SANTO ANTONIO",
+        "MARIO DE ANDRADE",
+        "6500",
+        "-23.501603",
+        "-47.091608",
+        "1"
+      ]
+    }
+  },
+  "iphan": [
+    {
+      "linha": 349,
+      "bem": "Sítio de Santo Antônio: casa e capela",
+      "processo": 214,
+      "abertura": 1939,
+      "situacao": "TOMBADO",
+      "sicg": "SP3550605BICA00001",
+      "historico": null,
+      "belas_artes": "1941-01-22"
+    },
+    {
+      "linha": 497,
+      "bem": "Sitio Querubim: forro da capela",
+      "processo": 346,
+      "abertura": 1941,
+      "situacao": "TOMBADO",
+      "sicg": "SP3550605BIED00001",
+      "historico": "1950-02-15",
+      "belas_artes": null
+    }
+  ],
+  "fontes": {
+    "iphan-t-2026-05.xlsx": "869d684316c5046e7dfb7085fb2ae9b0d86da66de064b757dac360c2e32f52d9",
+    "carta-viii-2006-lakehouse.pdf": "5d760c3fbb8ccf37ca71c77c794a73518c724cc07587b165dbd6c5eb151ca192",
+    "carta-viii-2006-emenda-09.pdf": "c4ac87d5e7daedf91b831a85b5593f3e58e1a24a31b51c1e8afa87907cc9dd22",
+    "doe-sp-2018-12-20-p52.pdf": "f9aa2f7e76d33639ecfba0925df1877c0547f4d913bd1e10de3b54fe935819c9",
+    "doe-sp-2020-03-04-p32.pdf": "d4aa769e321497000b7ffdbeba2f17f6da13818155b103d7a66f397a57cd9758",
+    "doe-sp-2023-10-25-p37.pdf": "c4c3c1cbea33d4f9dca845d87766fa2f8dd7d2bd241ba376d10e06e03195aee8"
+  },
+  "fontes_mapa": {
+    "inventario-sp/inventario-florestal-2020-entorno.geojson": "9b4b1ea12409ca194a205a6933b9db04bb8b2c1f92dbe41d636d3f7ed83fb81a",
+    "geodados/geojson/vegetacao-arborea-municipal.geojson": "4f162fce34b9f96d84874113694b8ff0a4d248f92370bfa4abeb948362d6e23c",
+    "geodados/geojson/hidrografia-municipal.geojson": "8c377307fb761320df02a868cc09fc7d4b13a39cda90d34022f6cc55f2fab8ad",
+    "geodados/geojson/territorio-municipal.geojson": "674cabb96786402179f2cf59307144eb40b2defc5ce8e800197a2b157eca5193"
+  },
+  "epsg": 31983,
+  "limite_m": 3500,
+  "reparos": [
+    {
+      "id": "InventarioFlorestal2020.91153",
+      "motivo": "Ring Self-intersection[285999.584271874 7403533.89035728]",
+      "diferenca_m2": 0.0
+    }
+  ],
+  "toca_limite": {
+    "comum": false,
+    "estadual": true,
+    "municipal": true
+  },
+  "locais": {
+    "brasital": {
+      "distancia_divisa_m": 943,
+      "janelas": {
+        "100": {
+          "area_ha": 3.14,
+          "drenagem_m": 198,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 0.19,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "estadual": {
+              "total_ha": 0.24,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "municipal": {
+              "total_ha": 1.69,
+              "ligada_ha": 1.69,
+              "ligada_recorte_3000_ha": 1.69,
+              "ligada_alem_500_ha": 1.69
+            }
+          }
+        },
+        "250": {
+          "area_ha": 19.63,
+          "drenagem_m": 602,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 3.55,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "estadual": {
+              "total_ha": 3.62,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "municipal": {
+              "total_ha": 7.99,
+              "ligada_ha": 7.43,
+              "ligada_recorte_3000_ha": 7.43,
+              "ligada_alem_500_ha": 7.43
+            }
+          }
+        },
+        "500": {
+          "area_ha": 78.54,
+          "drenagem_m": 1458,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 16.28,
+              "ligada_ha": 3.25,
+              "ligada_recorte_3000_ha": 3.25,
+              "ligada_alem_500_ha": 2.88
+            },
+            "estadual": {
+              "total_ha": 17.4,
+              "ligada_ha": 3.72,
+              "ligada_recorte_3000_ha": 3.72,
+              "ligada_alem_500_ha": 3.17
+            },
+            "municipal": {
+              "total_ha": 23.49,
+              "ligada_ha": 21.74,
+              "ligada_recorte_3000_ha": 21.74,
+              "ligada_alem_500_ha": 21.37
+            }
+          }
+        }
+      }
+    },
+    "sitio": {
+      "distancia_divisa_m": 2864,
+      "janelas": {
+        "100": {
+          "area_ha": 3.14,
+          "drenagem_m": 0,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 0.57,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "estadual": {
+              "total_ha": 0.68,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "municipal": {
+              "total_ha": 1.99,
+              "ligada_ha": 1.05,
+              "ligada_recorte_3000_ha": 1.05,
+              "ligada_alem_500_ha": 1.05
+            }
+          }
+        },
+        "250": {
+          "area_ha": 19.63,
+          "drenagem_m": 1011,
+          "alem_3000_ha": 3.46,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 3.85,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "estadual": {
+              "total_ha": 4.76,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "municipal": {
+              "total_ha": 12.38,
+              "ligada_ha": 5.4,
+              "ligada_recorte_3000_ha": 5.0,
+              "ligada_alem_500_ha": 5.4
+            }
+          }
+        },
+        "500": {
+          "area_ha": 78.54,
+          "drenagem_m": 3939,
+          "alem_3000_ha": 27.07,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 34.63,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "estadual": {
+              "total_ha": 37.48,
+              "ligada_ha": 0.0,
+              "ligada_recorte_3000_ha": 0.0,
+              "ligada_alem_500_ha": 0.0
+            },
+            "municipal": {
+              "total_ha": 54.89,
+              "ligada_ha": 30.9,
+              "ligada_recorte_3000_ha": 23.29,
+              "ligada_alem_500_ha": 30.9
+            }
+          }
+        }
+      }
+    }
+  },
+  "separacao_brasital": {
+    "entre_poligonos_m": 5.89,
+    "ate_endereco_m": 536,
+    "ate_parque_m": 915,
+    "fora_municipal_m": 0.0,
+    "fora_estadual_m": 5.89
+  }
+}

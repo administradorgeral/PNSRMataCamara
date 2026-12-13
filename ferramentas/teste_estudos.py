@@ -25,6 +25,32 @@ def verificar(browser, base, largura, captura):
     if captura:
         page.screenshot(path=captura)
     expect(page.locator(".destaque h2")).to_contain_text("Como ampliar a zona de amortecimento")
+    page.get_by_role("link", name="Brasital e Sítio Santo Antônio").click()
+    expect(page.locator("#patrimonio-e-mata")).to_be_in_viewport()
+    assert page.locator('img[src$="carta-viii-emenda-09.png"]').evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
+    page.get_by_role("link", name="Abrir a Brasital no mapa").click()
+    legenda = page.locator("#legenda-matas summary")
+    expect(legenda).to_contain_text("Brasital", timeout=20000)
+    dados = json.loads((PUBLICO / "dados/entorno/patrimonio.json").read_text("utf8"))
+    for local in ["brasital", "sitio"]:
+        legenda.click()
+        page.locator("#pat-local").select_option(local)
+        for raio in ["100","250","500"]:
+            legenda.click()
+            page.locator("#pat-raio").select_option(raio)
+            for chave in ["estadual","municipal","comum"]:
+                legenda.click()
+                page.locator("#pat-base").select_option(chave)
+                parcela = dados["locais"][local]["janelas"][raio]["vegetacao"][chave]
+                for campo in ["total_ha","ligada_ha"]:
+                    expect(page.locator("#pat-conta")).to_contain_text(f"{parcela[campo]:.2f}".replace(".",",")+" ha")
+        assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    legenda.click()
+    page.locator("#pat-geral").click()
+    expect(page.locator(".leaflet-tooltip")).to_have_count(2)
+    page.locator("#voltar-estudo").click()
+    assert urlsplit(page.url).fragment == "patrimonio-e-mata"
+    page.goto(base)
     page.get_by_role("link", name="Comparar os quatro setores").click()
     inicio = page.locator("#ate-onde-a-mata-continua")
     expect(inicio).to_be_in_viewport()

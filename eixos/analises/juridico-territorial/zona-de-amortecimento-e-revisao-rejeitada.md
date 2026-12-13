@@ -8,6 +8,8 @@ elaborado_em: 2026-12-12
 revisado_em: 2026-12-13
 elaborado_por: Codex
 referencias_externas:
+  - fontes_externas/patrimonio/iphan-t-2026-05.xlsx, linhas 349 e 497
+  - https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/35_SP/3550605_SAO_ROQUE.zip
   - fontes_externas/ibge-faces/3550605_faces_de_logradouros_2022.shp
   - territorio/fontes-lacunas.json, refs. 23a, 23b, 39, 108, 118a, 125a e 145
   - territorio/fontes-za.json, refs. 22, 73, 74, 76 e 115
@@ -83,6 +85,51 @@ Na reconstrução do mapa ambiental de 2019, 79,34 ha entram exclusivamente na c
 **O benefício possível é manter a continuidade da mata e das margens além dos 500 m.** Esses mapas sustentam comparar uma ampliação por trechos. Não determinam largura ideal, circulação de animais, eficácia de uma regra ou perímetro legal. As casas decimais permitem reproduzir a conta. A precisão das fontes é menor.
 
 [Método, fontes e limites](../../../docs/alcance-matas.md) · [Conferir as 33 simulações e os cruzamentos](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json) · [Cálculo reproduzível](../../../ferramentas/alcance_matas.py)
+
+## Patrimônio e mata
+
+**A Brasital e a Mata da Câmara já aparecem juntas no Plano Diretor de 2006.** O [art. 135 da LC 39/2006, pp. 31–32](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=31) prevê um sistema de parques para moradores e turistas. Na Brasital, as diretrizes incluem aproveitar caminhos existentes e privilegiar a flora da região. Na Mata da Câmara, as intervenções devem seguir o plano de manejo. Já o [art. 120, I, p. 26](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=26) destaca o Sítio Santo Antônio e a capela no roteiro turístico do nordeste do município.
+
+[Abrir a Brasital no mapa](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&patrimonio=brasital&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Abrir o Sítio Santo Antônio](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&patrimonio=sitio&estudo=zona-de-amortecimento-e-revisao-rejeitada)
+
+### A mata chega até esses lugares?
+
+Os endereços do [Censo 2022 do IBGE](https://www.ibge.gov.br/estatisticas/sociais/populacao/38734-censo-demografico-2022.html) ficam a aproximadamente **943 m da divisa do parque até a Brasital** e **2.864 m até o Sítio Santo Antônio**, em linha reta. Esses pontos localizam os equipamentos. Não representam a extensão de cada bem, a posição exata da capela ou o entorno de tombamento.
+
+Para comparar áreas de mesmo tamanho, desenhamos um círculo de 250 m de raio em volta de cada endereço. Dentro dos 19,63 ha de cada círculo, medimos a vegetação e a parte que mantém uma ligação desenhada até o parque. No mapa, toque na legenda para alternar as três leituras e testar também 100 e 500 m.
+
+| Vegetação em 250 m | Brasital (ha) | Sítio Santo Antônio (ha) |
+|---|---:|---:|
+| Mapa municipal | 7,99 | 12,38 |
+| Parcela ligada no municipal | **7,43** | **5,40** |
+| Inventário estadual | 3,62 | 4,76 |
+| Parcela ligada no estadual | 0,00 | 0,00 |
+| Área em que os mapas coincidem | 3,55 | 3,85 |
+| Parcela ligada na coincidência | 0,00 | 0,00 |
+
+**Na Brasital**, o menor intervalo entre uma mancha que alcança o círculo de 250 m e a mata ligada ao parque é de cerca de 6 m no desenho coincidente. Esse intervalo aparece a cerca de 536 m do endereço, fora do círculo. A base municipal preenche o intervalo. O Inventário não o preenche. A diferença pode resultar de escala, registro ou classificação. Não identifica uma clareira nem comprova uma barreira.
+
+**No Sítio Santo Antônio**, a mesma leitura mostra mata nas proximidades, sem comprovar uma conexão contínua com o parque. Cerca de 3,46 ha da janela ficam além dos 3 km contados da divisa. Por isso a busca por caminhos foi até 3,5 km. Esse ajuste evita cortar a vizinhança do Sítio. Não é uma proposta de largura para a ZA.
+
+As linhas de drenagem somam cerca de 602 m na janela da Brasital e 1.011 m na do Sítio. Os comprimentos incluem toda a janela. Não indicam direção da água. As bases de vegetação usam imagens de épocas e classes diferentes. O zero na tabela significa que aquele desenho não mostrou caminho contínuo na área pesquisada. As cartas não permitem classificar o estado atual de conservação das matas e edificações.
+
+### O que está protegido
+
+- **Sítio de Santo Antônio.** A lista do IPHAN registra a **casa e a capela** no processo 214 de 1939, com inscrição no Livro do Tombo das Belas Artes em 22/01/1941. O registro consultado não fornece uma poligonal para toda a vegetação vizinha.
+- **Brasital.** O CONDEPHAAT aprovou a [minuta relativa às casas da vila operária em 2018](../../../fontes_externas/patrimonio/doe-sp-2018-12-20-p52.pdf#page=1) e [manteve a decisão de tombamento da fábrica e das unidades residenciais em 2020](../../../fontes_externas/patrimonio/doe-sp-2020-03-04-p32.pdf#page=1), no processo estadual 59254/2009. Uma [publicação estadual de 2023](../../../fontes_externas/patrimonio/doe-sp-2023-10-25-p37.pdf#page=1) ainda descreve a fábrica como bem em estudo. A consulta não confirmou a resolução final, seu perímetro ou um tombamento federal pelo IPHAN.
+- **Sítio Querubim.** A mesma lista federal registra o **forro da capela**, processo 346 de 1941, no Livro do Tombo Histórico em 15/02/1950. É um bem distinto do Sítio Santo Antônio. O objeto da inscrição e a falta de localização documental segura impedem desenhar uma área para ele.
+
+[Cadastro do IPHAN](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados) · [Lista federal de maio de 2026, linhas 349 e 497](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file) · [Resultados das três bases e dos três raios](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json)
+
+### A Brasital e a Mata da Câmara na Carta VIII
+
+A LC 39/2006 identifica duas Áreas de Especial Interesse Ambiental. A **AEIA 4** corresponde à Mata da Câmara e a **AEIA 10** à Brasital e seu entorno. Consulte os [arts. 69, IV e X, 73 e 79, pp. 14–16](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=14) e a [descrição da AEIA 10 na LC 40/2006, pp. 72–73](../../../fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf#page=72). A designação ambiental, o tombamento cultural e a zona de amortecimento são instrumentos diferentes.
+
+![Recorte da Carta VIII com a Brasital na AEIA 10 e a Mata da Câmara na AEIA 4. O norte aponta para a direita.](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/carta-viii-emenda-09.png)
+
+**O norte aponta para a direita na prancha.** As duas cópias consultadas identificam as duas áreas, com diferenças gráficas. Mantivemos a orientação impressa. A grade da carta exige controle de posição antes de qualquer sobreposição por imóvel. [Carta da Prefeitura, arquivo Emenda 09](../../../fontes_externas/patrimonio/carta-viii-2006-emenda-09.pdf#page=1) · [Outra cópia de 2006](../../../fontes_externas/patrimonio/carta-viii-2006-lakehouse.pdf#page=1) · [Mesmo trecho na outra cópia](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/carta-viii-lakehouse.png)
+
+**O que isso muda para a ampliação?** A relação com a Brasital dá motivo para examinar também o lado oeste, onde a continuidade depende da base escolhida. Para o Sítio, conservar a paisagem do roteiro turístico é uma questão própria, mesmo sem ligação de mata confirmada. A simples inclusão de um endereço em uma faixa de 1 ou 3 km não demonstra que ela protege a natureza ou a paisagem. A indicação anterior de sudoeste e sudeste permanece a mais consistente para o critério de continuidade comum das matas. — evidência: relatorio-tecnico [[p.155]], [[p.225]], [[p.236]] para os fragmentos e alternativas, [método e limites](../../../docs/patrimonio-e-mata.md) para os testes do projeto.
 
 ## Vias, turismo e proteção da paisagem
 
@@ -317,6 +364,8 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 - Para ampliar a zona de amortecimento, o morador pode pedir ao Conselho Gestor uma recomendação em ata e à Prefeitura uma comparação dos riscos além da faixa proposta. A base legal está nos arts. 25 e 27 do SNUC e nos arts. 1º e 2º da Lei municipal 5.053/2019. O SNUC exige proteção do entorno do parque sem garantir uma metragem. A oficina já indicou trechos a investigar. — evidência: relatorio-tecnico [[p.225]], [[p.236]], anexo-vi [[p.12]], [SNUC](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm), [Lei 5.053/2019, pp. 1–2](../../../fontes_externas/legislacao/lei-5053-2019-conselho-gestor.pdf#page=1) (interpretação com fontes legais externas)
 - O levantamento de anfíbios do plano informa 18 espécies de anuros e aponta diferenças de amostragem entre setores. Os trabalhos do IFSP registram 12 e 14 espécies em versões diferentes. Não se pode somar essas listas nem atribuir os registros ao entorno sem localizar as observações. — evidência: relatorio-tecnico [[p.124]], [[p.125]], [[p.133]], [congresso do IFSP](https://ocs.ifsp.edu.br/conict/xconict/paper/download/5753/1393#page=1), [relatório do IFSP](https://fernandosantiago.com.br/icsapos.pdf#page=5) (confronto de levantamentos)
 - Há vegetação além dos 500 metros. Na simulação do projeto, entre 500 m e 1 km, as duas bases históricas coincidem em 214,08 ha. No corte de 1 km, 101,31 ha têm continuidade geométrica com a mata do parque. Ao permitir caminhos por fora do corte, a mesma faixa chega a 104,62 ha e a soma com os 29,56 ha mais distantes chega a 134,18 ha. O teste com 33 alinhamentos destaca sudoeste e sudeste. [Resultados por setor](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json). A oficina sugeriu uma alternativa por trecho. — evidência: relatorio-tecnico [[p.225]] para a oficina, [medições do projeto](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/faixas.json) e [método](../../../ferramentas/comparar_matas.py) (simulação do projeto com fontes externas)
+
+- O art. 135 da LC 39/2006 inclui a Brasital e a Mata da Câmara em um sistema de parques. A AEIA 10 da Brasital é distinta da AEIA 4. A proteção ambiental e o processo estadual da fábrica não autorizam presumir tombamento federal ou continuidade de vegetação. O IPHAN registra a casa e a capela do Sítio de Santo Antônio. — evidência: lc-39-2006-plano-diretor-vigente.pdf, pp.14–16 e pp.31–32, doe-sp-2020-03-04-p32.pdf, p.1, doe-sp-2023-10-25-p37.pdf, p.1 e [IPHAN, linha 349](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file) (fontes externas)
 
 ## Relações entre eixos
 

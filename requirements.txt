@@ -12,3 +12,4 @@ shapely>=2.1
 rasterio>=1.4
 tifffile
 reportlab>=4
+openpyxl>=3.1,<4

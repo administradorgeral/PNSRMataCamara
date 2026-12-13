@@ -278,6 +278,7 @@ def publicar():
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
     if Path(destaque).name in pedidos:
         ler = (f'<a href="{destino}#ate-onde-a-mata-continua">Comparar os quatro setores →</a> '
+               f'<a href="{destino}#patrimonio-e-mata">Brasital e Sítio Santo Antônio →</a> '
                f'<a href="{destino}#vias-turismo-e-protecao-da-paisagem">Vias, turismo e paisagem →</a> '
                f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
                f'<a href="{destino}#onde-conferir-as-passagens">Comparar imagens de 2026 →</a> '

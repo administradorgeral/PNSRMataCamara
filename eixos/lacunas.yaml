@@ -208,14 +208,19 @@ lacunas:
       134,18 ha aparecem ligados. Ao exigir um caminho na mesma posição nos
       33 alinhamentos, ficam 65,42 ha, sobretudo a sudoeste e a sudeste.
       A noroeste, a cobertura detectada pelo Sentinel não prova a passagem
-      de fauna. As cartas não fixam a largura ideal, o limite por imóvel
+      de fauna. No oeste, confrontar a descontinuidade entre manchas
+      perto da Brasital. No Sítio Santo Antônio, separar o roteiro turístico
+      da conexão ecológica. A Carta VIII não certifica o perímetro tombado.
+      As cartas não fixam a largura ideal, o limite por imóvel
       nem o desenho da oficina. Essas questões permanecem em aberto.
     # Histórico de lacunas documentais. A etapa atual usa só mapas locais.
     diligencias:
       - Lei 5.053/2019 e Decreto 10.804/2026 (DO 1003, pp.6–7). Obter regimento, convocações, atas, quórum e recomendação sobre a ZA. Verificar a oitiva do COMDEMA separadamente, nos termos do art. 2º da Lei 2.499/1999
       - Portaria 891/2026 (DO 1007, pp.11–12). Pedir à gestão e à fiscalização do contrato 074/2026 os entregáveis e registros de aceite
       - Painel Verde (territorio/fontes-lacunas.json, ref. 39). Conferir a recuperação na ligação a sudoeste e verificar drenagem e cobertura recente no sudeste e nordeste. Não inferir perda, êxito ou infração de um imóvel
-      - Carta VIII da LC 39/2006, AEIA 4, subzona do PDA, perímetro urbano e análise do art. 49 do SNUC por trecho
+      - Carta VIII da LC 39/2006, AEIA 4 e AEIA 10, subzona do PDA, perímetro urbano e análise do art. 49 do SNUC por trecho
+      - Brasital, CONDEPHAAT 59254/2009. Decisão mantida em 2020 e menção a estudo no DOE de 2023. Sem resolução e poligonal final confirmadas. Nenhum raio presumido
+      - IPHAN, lista T de maio de 2026. Casa e capela do Sítio de Santo Antônio e forro da capela do Sítio Querubim. Sem extensão patrimonial presumida a partir de endereço
       - Processo municipal 511/2026, contrato FEPAF 074/2026, Termo de Referência e entregas GIS
       - FEHIDRO 2018-SMT_COB-245/166/2019 e parecer DMI/FF APAs CCJ 01/2022 integral
       - SEI 001.00006578/2025-16 e anexos 0069970676, 0069970735, 0069970787, 0069970943 e 0069970909
