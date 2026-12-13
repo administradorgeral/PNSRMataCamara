@@ -2,7 +2,7 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — Mata da Câmara, São Roque",
   "atualizado_em": "2026-12-12",
   "atualizado_por": "Codex",
-  "fase_atual": "D21. Estudo ampliado com expediente 204719, dois atos municipais de novembro e cruzamento do Painel Verde. Lac-15 aberta. Portal e contribuição regenerados. Quatro estudos, 36 achados, 44 normas. Conferir publicação e sincronizar o Space.",
+  "fase_atual": "D21. Estudo ampliado com expediente 204719, dois atos municipais de novembro e cruzamento do Painel Verde. Lac-15 aberta. Portal e contribuição regenerados. Quatro estudos, 36 achados, 44 normas. Publicado em 6d718d6 (Pages 49051143477). Space sincronizado.",
   "tarefa_atual": "Avaliar por trecho o benefício adicional de ampliar a ZA proposta de 500 m. Na mata histórica das duas bases entre 500 e 1.000 m (214,08 ha), 3.303 m² coincidem com registros do Painel Verde. Cerca de 471 m² a sudoeste coincidem com autuação e reparação em mata ligada no desenho. Não provam perda, recuperação ou situação de imóvel.",
   "proxima_acao": "Obter o mapa anexo à Lei 1.300/1982, memorial e arquivo da equipe. Conferir as geometrias e matriz da oficina (p.225) e equipe (p.236) no processo 511/2026, contrato 074, Portaria 891/2026. Buscar convocação, quórum, ata e recomendação do Conselho nomeado pelo Decreto 10.804/2026, oitiva do COMDEMA e registro de 09/12. Após 16/12 verificar a segunda audiência e respostas. Vistoriar passagens SO e NO, drenagens SE e divergências NE. Conferir imagem recente, direção de fluxo, fauna, barreiras e custos com moradores.",
   "bloqueios": [
@@ -13,6 +13,6 @@
   "notas": [
     "Ler docs/fontes-externas.md. Em territorio/fontes-lacunas.json, 118a traz as três leis, 23a e 23b os decretos de 2024 revogado e 2026, 125a a designação de gestor/fiscal, 39 o Painel Verde e 21b o INMET. 83726 é São Carlos. Não presumir vacância ou oitiva. Nenhuma contribuição enviada.",
     "Usar .venv. ferramentas/fontes_za.py --catalogo lacunas verifica 140 entradas, 58 PDFs, 5.218 páginas. Sem opção, 65 no catálogo anterior. Apoio local não versionado. 07_fontes_externas.py --manifesto --versionados, comparar_matas.py e conferir_painel_verde.py. --consultar refaz online sem gravar. teste_painel_verde.py --acervo reproduz os resultados. Não incluir .kilo/ ou o TCC avulso.",
-    "04, 08 e 09 aprovados. 68 pares internos e 35 referências externas do validador. Estudos em 320, 390 e 1280 px e leitor em 320 e 390 px aprovados localmente."
+    "04, 08 e 09 aprovados. 68 pares internos e 35 referências externas do validador. Estudos em 320, 390 e 1280 px e leitor em 320 e 390 px aprovados localmente. Site verificado no Chromium 320 e Edge 390, leitor em Edge 390. Sete arquivos remotos conferidos. As 40 camadas foram reconsultadas e os agregados reproduzidos."
   ]
 }
