@@ -810,6 +810,26 @@
    "abertura": "MINISTÉRIO DO MEIO AMBIENTE CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA RESOLUÇÃO N° 428, DE 17 DE DEZEMBRO DE 2010 Correlações: • Alterada pela Resolução nº 473/2015 (altera o §2º do art. 1º e o inciso"
   },
   {
+   "arquivo": "legislacao/stf-adpf-747-merito-2021.pdf",
+   "bytes": 655677,
+   "sha256_12": "2b8869d68216",
+   "sha256": "2b8869d68216158f24e89aaa6a3fc1144c952a5274274c3328fb020f9d494df2",
+   "proveniencia": "STF, ADPF 747/DF, Plenário, rel. Rosa Weber. Inteiro teor de mérito, sessão concluída em 13/12/2021. Cópia publicada pela CNI.",
+   "url": "https://static.portaldaindustria.com.br/media/filer_public/27/0f/270f703a-1454-40bb-9d8f-71575fe47f9f/adpf_747_-_decisao_de_julgamento.pdf",
+   "paginas": 46,
+   "abertura": "Ementa e Acórdão 14/12/2021 PLENÁRIO ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL 747 DISTRITO FEDERAL RELATORA : MIN. ROSA WEBER REQTE.(S) :PARTIDO DOS TRABALHADORES ADV.(A/S) :EUGENIO JOSE GUI"
+  },
+  {
+   "arquivo": "legislacao/stf-adpf-749-merito-2021.pdf",
+   "bytes": 671169,
+   "sha256_12": "24cd2e553bf0",
+   "sha256": "24cd2e553bf0d93e39cf2eebf67d083314560592ccf0be9c3bf8a98505cc1121",
+   "proveniencia": "STF, ADPF 749/DF, Plenário, rel. Rosa Weber. Inteiro teor de mérito, sessão concluída em 13/12/2021. Cópia publicada pela CNI.",
+   "url": "https://static.portaldaindustria.com.br/media/filer_public/c4/89/c489ab86-eab6-417f-b503-38f593d74607/adpf_749_-_decisao_de_julgamento.pdf",
+   "paginas": 51,
+   "abertura": "Ementa e Acórdão 14/12/2021 PLENÁRIO ARGUIÇÃO DE DESCUMPRIMENTO DE PRECEITO FUNDAMENTAL 749 DISTRITO FEDERAL RELATORA : MIN. ROSA WEBER REQTE.(S) :REDE SUSTENTABILIDADE ADV.(A/S) :BRUNO LUNARDI GONCAL"
+  },
+  {
    "arquivo": "legislacao/tabela-historica-indices-lc-40-2006-ate-2020.pdf",
    "bytes": 183314,
    "sha256_12": "a6715571561f",
@@ -1171,6 +1191,16 @@
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
    "paginas": 1,
    "abertura": "46°0'0\"O 46°0'0\"O 47°0'0\"O 47°0'0\"O 23°0'0\"S 23°0'0\"S 24°0'0\"S 24°0'0\"S 25°0'0\"S 25°0'0\"S Legenda Limite RBCV Zona Núcleo Zona de amortecimento e conectividade Zona de transição e cooperação Mancha Ur"
+  },
+  {
+   "arquivo": "referenciais/apta-sao-roque-vinhedos-2025.pdf",
+   "bytes": 3085918,
+   "sha256_12": "01dabb225ae8",
+   "sha256": "01dabb225ae8de00a33f7b0e87087b3e203b55de172bd2064f73e3e379bec9df",
+   "proveniencia": "APTA Regional, SAA-SP. Orientações para implantação e manejo de vinhedos e produção de vinhos orgânicos, 2025. PDF p. 9, impressa 3.",
+   "url": "https://storage.googleapis.com/saa-repositorio/prd/saa-sites/apta-regional/documentos/2024-12-20-Boletim-VIDEIRA-ORGANICA.pdf",
+   "paginas": 53,
+   "abertura": "ORIENTAÇÕES PARA IMPLANTAÇÃO E MANEJO DE VINHEDOS E PRODUÇÃO DE VINHOS ORGÂNICOS APTA Regional 2025"
   },
   {
    "arquivo": "referenciais/ganem-2015-zonas-de-amortecimento.pdf",

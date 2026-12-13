@@ -7,7 +7,7 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
   legenda.classList.add("patrimonio");
   const seletor = el("pat-local"), base = el("pat-base"), raio = el("pat-raio");
   seletor.value = local;
-  el("nome-simulacao").textContent = "Patrimônio e mata · simulação";
+  el("nome-simulacao").textContent = "Pesquisa, patrimônio e mata";
   const nome = () => seletor.selectedOptions[0].text;
   const resumo = legenda.querySelector("summary");
   const grupo = L.layerGroup();
@@ -18,7 +18,9 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
     rios: {color: "#167ab4", weight: 1.2, fill: false},
     "500": {color: "#9c400d", weight: 2.4, fill: false},
     "3000": {color: "#47365d", weight: 2.4, dashArray: "7 5", fill: false},
-    janela: {color: "#9b0041", weight: 2.5, dashArray: "4 4", fill: false}
+    tres_maio: {color: "#352539", weight: 2, fill: false},
+    subzona_apta: {color: "#ae145b", weight: 2.5, dashArray:"12 4 3 4", fill:false},
+    janela: {color: "#4c3293", weight: 2.5, dashArray: "4 4", fill: false}
   };
   let dados, tarefa, camadasGeo, pontos, conjunto = false;
   function preparar([info, geo]) {
@@ -30,7 +32,7 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
       layers[chave] = L.geoJSON(f, {style: estilo, interactive: false, pane: "matas", smoothFactor: .1});
     }
     const locais = {};
-    for (const k of ["brasital", "sitio"]) {
+    for (const k of Array.from(seletor.options, o => o.value)) {
       const r = info.cnefe.linhas[k];
       const pos = [+r[4], +r[5]];
       if (!pos.every(Number.isFinite) || !info.locais[k]) throw Error("Rever pontos");
@@ -39,7 +41,7 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
         if (!layers[k+d] || !info.locais[k].janelas[d]) throw Error("Janela ausente");
       }
     }
-    for (const k of ["500","3000","rios","parque","municipal","estadual","comum",
+    for (const k of ["500","3000","tres_maio","subzona_apta","rios","parque","municipal","estadual","comum",
                      "municipal_ligada","estadual_ligada","comum_ligada"]) {
       if (!layers[k]) throw Error("Camada ausente");
     }
@@ -54,12 +56,24 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
     for (const k of [qual, qual+"_ligada", "parque", "rios", "500", "3000", id+d]) {
       grupo.addLayer(camadasGeo[k]);
     }
+    const apta = id === "apta";
+    el("apta-referencias").hidden = !apta;
+    el("pat-fontes").hash = apta ? "apta-regional-de-sao-roque" : "patrimonio-e-mata";
+    if (apta) {
+      grupo.addLayer(camadasGeo.tres_maio);
+      grupo.addLayer(camadasGeo.subzona_apta);
+      const r = dados.confronto.apta.janelas[d];
+      el("apta-teste").textContent = "No cruzamento das duas bases, houve ligação em " +
+        r.com_area + " de " + dados.confronto.apta.alinhamentos + " desenhos. " +
+        (r.trajeto_fixo_m2 === 0 ? "O caminho muda de posição. " : "") +
+        "O mapa não mede a conservação da unidade.";
+    }
     for (const k of [id, ...Object.keys(pontos).filter(k => k !== id)]) {
       const marco = L.circleMarker(pontos[k], {pane:"matas", interactive:false, radius:6,
         weight:2, color:"#fff", fillColor:"#9b0041", fillOpacity:1});
       grupo.addLayer(marco);
-      if (conjunto) marco.bindTooltip(k === "brasital" ? "Brasital" : "Sítio Santo Antônio",
-        {permanent:true, direction:"top", offset:[0,-4]});
+      if (conjunto) marco.bindTooltip(k === "apta" ? "APTA" : k === "brasital" ? "Brasital" : "Sítio Santo Antônio",
+        {permanent:true, direction:k === "brasital" ? "bottom" : "top", offset:[0,k === "brasital" ? 4 : -4]});
     }
     const ha = v => v.toFixed(2).replace(".", ",");
     resumo.textContent = nome() + " · " + d + " m · " + base.selectedOptions[0].text + " · legenda";
@@ -81,6 +95,10 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
     const url = new URL(location.href);
     url.searchParams.set("patrimonio", seletor.value);
     history.replaceState(null, "", url);
+    const volta = el("voltar-estudo");
+    if (volta && ["#patrimonio-e-mata","#apta-regional-de-sao-roque"].includes(volta.hash)) {
+      volta.hash = seletor.value === "apta" ? "apta-regional-de-sao-roque" : "patrimonio-e-mata";
+    }
     ajustar(false);
   }
   seletor.onchange = raio.onchange = selecionar;
@@ -99,7 +117,7 @@ function iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local}) {
     try {
       estado.textContent = "Carregando as cartas de vegetação…";
       tarefa ??= Promise.all(["json","geojson"].map(async ext => {
-        const res = await fetch("dados/entorno/patrimonio." + ext + "?v=20261213.5");
+        const res = await fetch("dados/entorno/patrimonio." + ext + "?v=20261213.6");
         if (!res.ok) throw Error(res.status);
         return res.json();
       })).then(preparar);

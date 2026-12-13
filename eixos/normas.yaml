@@ -620,6 +620,20 @@ normas:
       (varredura integral), por isso entra só por fonte externa
     fonte_externa: fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf (30 p., texto compilado do Planalto, espelho Adema/SE)
 
+  - id: stf-adpf-747-749-2021
+    tipo: decisao-judicial
+    esfera: federal
+    numero: "ADPF 747 e 749/DF"
+    data: "2021-12-13"
+    assunto: >-
+      O STF declarou inconstitucional a Resolução CONAMA 500/2020, restabelecendo
+      as Resoluções 284/2001, 302/2002 e 303/2002. Na ADPF 749, rejeitou o pedido
+      relativo à 499/2020. Os julgados não fixam a largura da ZA.
+    citacoes: []
+    eixos: [juridico-territorial, ambiental]
+    base: Plenário, relatora Rosa Weber. Mérito da ADPF 747, p. 46, e da ADPF 749, pp. 50–51.
+    fonte_externa: fontes_externas/legislacao/stf-adpf-747-merito-2021.pdf e fontes_externas/legislacao/stf-adpf-749-merito-2021.pdf
+
   - id: resolucao-conama-303-2002
     tipo: resolucao
     esfera: federal

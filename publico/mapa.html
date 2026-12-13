@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261213.5">
+  <link rel="stylesheet" href="estilo.css?v=20261213.6">
 </head>
 <body>
 <header id="barra">
@@ -48,7 +48,7 @@
   <summary>Comparar a vegetação</summary>
   <p id="pat-distancia"></p>
   <label>Endereço
-    <select id="pat-local"><option value="brasital">Brasital</option><option value="sitio">Sítio Santo Antônio</option></select>
+    <select id="pat-local"><option value="apta">APTA Regional</option><option value="brasital">Brasital</option><option value="sitio">Sítio Santo Antônio</option></select>
   </label>
   <label>Vegetação
     <select id="pat-base"><option value="comum">Coincidência</option><option value="municipal">Municipal</option><option value="estadual">Inventário SP</option></select>
@@ -64,9 +64,14 @@
   <div><i class="outras"></i>Demais manchas</div>
   <div><i class="rios"></i>Drenagem municipal</div>
   <div><i class="limite500"></i>500 m e <i class="limite1000"></i>3 km do parque</div>
+  <div id="apta-referencias" hidden>
+    <div><i class="faces"></i>Av. Três de Maio · faces do IBGE</div>
+    <div><i class="subzona"></i>Subzona de biodiversidade de 2019</div>
+    <p id="apta-teste"></p>
+  </div>
   <div><i class="janela-pat"></i>Janela em torno do endereço</div>
-  <p>O ponto é um endereço do Censo 2022. O círculo não delimita o bem, o tombamento ou a zona de amortecimento.</p>
-  <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#patrimonio-e-mata">Fontes e critérios do estudo</a>
+  <p>O ponto é um endereço do Censo 2022. O círculo não delimita a área de pesquisa, o bem, o tombamento ou a zona de amortecimento.</p>
+  <a id="pat-fontes" href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#patrimonio-e-mata">Fontes e critérios do estudo</a>
 </template>
 <div id="scrim" hidden></div>
 <section id="painel" hidden aria-label="Camadas e legendas">
@@ -147,11 +152,11 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261213.5"></script>
+<script src="navegacao.js?v=20261213.6"></script>
 <script src="app.js?v=20261213.1"></script>
-<script src="patrimonio.js?v=20261213.5"></script>
-<script src="matas.js?v=20261213.5"></script>
-<script src="qa.js?v=20261212.6"></script>
-<script src="qa-ia.js?v=20261212.6"></script>
+<script src="patrimonio.js?v=20261213.6"></script>
+<script src="matas.js?v=20261213.6"></script>
+<script src="qa.js?v=20261213.6"></script>
+<script src="qa-ia.js?v=20261213.6"></script>
 </body>
 </html>

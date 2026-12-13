@@ -288,7 +288,7 @@ def main():
         ],
         "entidades": [{k: e.get(k) for k in ("id", "tipo", "nome")} for e in entidades],
         "lacunas": [
-            {k: l.get(k) for k in ("id", "eixo", "status", "descricao")}
+            {k: l.get(k) for k in ("id", "eixo", "status", "descricao", "desfecho", "sintese")}
             for l in lacunas
         ],
     }

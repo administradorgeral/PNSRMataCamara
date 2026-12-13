@@ -25,6 +25,24 @@ def verificar(browser, base, largura, captura):
     if captura:
         page.screenshot(path=captura)
     expect(page.locator(".destaque h2")).to_contain_text("Como ampliar a zona de amortecimento")
+    page.get_by_role("link", name="Conclusão do estudo").click()
+    expect(page.locator("#conclusao-do-estudo")).to_be_in_viewport()
+    linhas = page.locator("#balanco-lacunas tbody tr")
+    expect(linhas).to_have_count(len(pack["lacunas"]))
+    for i,l in enumerate(pack["lacunas"]):
+        expect(linhas.nth(i)).to_contain_text(l.get("sintese") or l["descricao"])
+    assert not page.locator("#em-aberto").count()
+    page.goto(base)
+    page.get_by_role("link", name="APTA Regional de São Roque").click()
+    expect(page.locator("#apta-regional-de-sao-roque")).to_be_in_viewport()
+    page.get_by_role("link", name="Abrir a APTA no mapa").click()
+    page.locator("#legenda-matas summary").click(timeout=20000)
+    expect(page.locator("#apta-teste")).to_contain_text("33 de 33")
+    expect(page.locator("#pat-conta")).to_contain_text("1,44 ha")
+    expect(page.locator("#pat-fontes")).to_have_attribute("href", urljoin(base, "estudos/zona-de-amortecimento-e-revisao-rejeitada.html#apta-regional-de-sao-roque"))
+    page.locator("#voltar-estudo").click()
+    assert urlsplit(page.url).fragment == "apta-regional-de-sao-roque"
+    page.goto(base)
     page.get_by_role("link", name="Brasital e Sítio Santo Antônio").click()
     expect(page.locator("#patrimonio-e-mata")).to_be_in_viewport()
     assert page.locator('img[src$="carta-viii-emenda-09.png"]').evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
@@ -32,7 +50,7 @@ def verificar(browser, base, largura, captura):
     legenda = page.locator("#legenda-matas summary")
     expect(legenda).to_contain_text("Brasital", timeout=20000)
     dados = json.loads((PUBLICO / "dados/entorno/patrimonio.json").read_text("utf8"))
-    for local in ["brasital", "sitio"]:
+    for local in ["apta", "brasital", "sitio"]:
         legenda.click()
         page.locator("#pat-local").select_option(local)
         for raio in ["100","250","500"]:
@@ -47,7 +65,7 @@ def verificar(browser, base, largura, captura):
         assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     legenda.click()
     page.locator("#pat-geral").click()
-    expect(page.locator(".leaflet-tooltip")).to_have_count(2)
+    expect(page.locator(".leaflet-tooltip")).to_have_count(3)
     page.locator("#voltar-estudo").click()
     assert urlsplit(page.url).fragment == "patrimonio-e-mata"
     page.goto(base)
@@ -325,6 +343,13 @@ def verificar(browser, base, largura, captura):
         page.locator("#qa-btn").click()
     expect(page.locator("#qa-status")).to_contain_text("responder à pergunta")
     pendentes[0].continue_()
+    expect(page.locator("#qa-resultados")).to_contain_text("Limites das evidências")
+    page.locator("#qa-input").fill("APTA Regional CAVE")
+    page.locator("#qa-btn").click()
+    expect(page.locator("#qa-resultados")).to_contain_text("1,44 ha")
+    page.evaluate("qaDossie({lat:-23.520324, lng:-47.128168})")
+    expect(page.locator("#qa-dossie")).to_contain_text("distância até o limite fica indeterminada")
+    expect(page.locator("#qa-dossie")).not_to_contain_text("limite da RBCV mais próximo")
     page.locator('#qa-resultados a[href^="estudos/"]').first.click()
     expect(page.locator("#achados")).to_be_visible()
     assert not erros, erros

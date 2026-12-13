@@ -68,7 +68,7 @@ pack.json = {
 1. **Fase 1 — dossiê determinístico**: toque no mapa → interseção com os 4
    vetores → zona LC40, subzona PDA, APA (dentro/fora + distância), RBCV,
    bioma, hidrografia (microbacia do Boa Vista), normas aplicáveis (caderno por
-   eixo), contexto que toca as entidades encontradas, lacunas abertas do tema.
+   eixo), contexto que toca as entidades encontradas, questões abertas, parciais ou com limite de evidência do tema.
    Chips de pergunta prontos; zero modelo; zero risco.
 2. **Fase 2 — campo "Pergunte ao acervo"**: BM25 client-side sobre os chunks;
    responde com os 3-5 trechos mais relevantes, cada um com `[[p.N]]` e link
@@ -161,7 +161,7 @@ corrido). A refatoração dá ao portal um **motor de resposta embasada sem LLM*
 3. **Montar** (`qaPacote`): busca BM25 **sob a lente** (só docs vinculados aos
    eixos acionados), achados das análises ranqueados contra a pergunta,
    relações entre eixos pertinentes, normas do eixo (com citação), relações de
-   contexto por entidade citada, lacunas abertas pertinentes.
+   contexto por entidade citada, questões abertas, parciais ou com limite de evidência pertinentes.
 4. **Compor** (`qaRenderResultados`): cartão com Lente → No lugar tocado (se
    houver ponto) → O que o julgamento curado diz (achados + citações + análise
    de origem) → Base normativa → Contexto territorial → Relações entre eixos
@@ -292,3 +292,5 @@ O índice e as perguntas usam a mesma normalização de distâncias. A consulta 
 ### Simulação com dados externos
 
 Os achados classificados exatamente como `simulação do projeto com fontes externas` pelo estudo geram o indicador `simulacao`. O motor determinístico remete ao mapa e ao cálculo. No achado de vegetação, a p. 225 sustenta só a proposta da oficina. O adaptador de IA omite esse achado para evitar que a metragem calculada apareça como citação da página. O teste do leitor verifica a separação. Nenhuma camada de triagem participa da classificação por ponto.
+
+Na versão 2 de `lacunas.yaml`, a seleção do motor e do dossiê inclui também os desfechos `parcial` e `limite`. O texto de resposta usa a síntese atual. A pergunta original e as diligências históricas não são respostas. A IA opcional recebe apenas os limites selecionados pelo mesmo motor no pacote D16.

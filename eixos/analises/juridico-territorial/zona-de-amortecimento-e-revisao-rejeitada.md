@@ -3,11 +3,14 @@ eixo: juridico-territorial
 eixos_complementares: [ambiental, fisico, gestao, social]
 escopo: Como propor uma zona de amortecimento maior, onde investigar a ampliação e como verificar o fundamento de cada limite?
 documentos: [relatorio-tecnico, anexo-i, anexo-iii, anexo-vi, anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021]
-normas: [lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
+normas: [stf-adpf-747-749-2021, lei-estadual-9866-1997-apm-mananciais, lei-estadual-11579-2003-apa-itupararanga, lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
 elaborado_em: 2026-12-12
 revisado_em: 2026-12-13
 elaborado_por: Codex
 referencias_externas:
+  - fontes_externas/referenciais/apta-sao-roque-vinhedos-2025.pdf
+  - fontes_externas/legislacao/stf-adpf-747-merito-2021.pdf
+  - fontes_externas/legislacao/stf-adpf-749-merito-2021.pdf
   - fontes_externas/patrimonio/iphan-t-2026-05.xlsx, linhas 349 e 497
   - https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/35_SP/3550605_SAO_ROQUE.zip
   - fontes_externas/ibge-faces/3550605_faces_de_logradouros_2022.shp
@@ -28,6 +31,23 @@ referencias_externas:
 ---
 
 # Como ampliar a zona de amortecimento além dos 500 metros propostos?
+
+## Conclusão do estudo
+
+**Recomendamos ampliar a proteção além de 500 m por trechos.** O primeiro objetivo é manter as ligações de mata a sudoeste e a sudeste. O segundo é evitar que novas aberturas isolem as manchas mais sensíveis a noroeste, na direção da APTA Regional. O benefício esperado é reduzir a fragmentação. Os mapas permitem identificar onde agir, mas não medem o efeito da medida sobre as espécies.
+
+| Onde | O que os mapas mostram | Medida recomendada |
+|---|---|---|
+| Sudoeste | 38,63 ha com caminho comum nos 33 testes | Priorizar a continuidade da mata inclusive perto das estradas Salvetti e do Engenho. |
+| Sudeste | 26,55 ha com caminho comum | Conservar os fragmentos interligados e a vegetação ao longo das drenagens. |
+| Noroeste | 43,03 ha ligados no desenho inicial e 0,24 ha com caminho comum | Proteger os estreitamentos, favorecer a recomposição e compatibilizar a pesquisa agroecológica com a manutenção da cobertura. |
+| Nordeste | Nenhuma área com caminho comum pelo critério adotado | Manter a análise de águas e vegetação isolada. O resultado não autoriza concluir que o setor dispensa proteção. |
+
+**Por que não escolher um único raio?** A faixa de 500 m deixa de fora 134,18 ha de vegetação com ligação cartográfica no desenho inicial. Entre os cortes ensaiados, 1,5 km foi o primeiro a captar toda essa área. Chegar a 3 km não acrescentou área ligada por esse critério. Outras funções, como proteger nascentes, paisagem e fragmentos isolados, podem exigir outro alcance. A proposta de 500 m e a alternativa da oficina de até 3 km em certos trechos têm origens distintas. Os círculos testados não reproduzem o desenho da oficina. — evidência: relatorio-tecnico [[p.225]], [[p.236]] e [cálculos por setor](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json).
+
+**O que a lei permite.** O [SNUC, arts. 2º, XVIII, 25 e 27](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm) exige zona de amortecimento para o parque, permite definir limites posteriormente e atribui ao órgão administrador as normas de uso. Há base para justificar uma faixa maior onde a atividade no entorno possa afetar a unidade. A lei não garante uma metragem. A decisão exige identificar a autoridade, o ato, a cartografia e as regras aplicáveis. Os projetos rejeitados em 2026 ficaram fora dos cálculos.
+
+[Ver a APTA e os testes](#apta-regional-de-sao-roque) · [Conferir as 15 questões](#balanco-do-estudo) · [Ver os quatro setores](#ate-onde-a-mata-continua)
 
 ## Até onde a mata continua
 
@@ -85,6 +105,26 @@ Na reconstrução do mapa ambiental de 2019, 79,34 ha entram exclusivamente na c
 **O benefício possível é manter a continuidade da mata e das margens além dos 500 m.** Esses mapas sustentam comparar uma ampliação por trechos. Não determinam largura ideal, circulação de animais, eficácia de uma regra ou perímetro legal. As casas decimais permitem reproduzir a conta. A precisão das fontes é menor.
 
 [Método, fontes e limites](../../../docs/alcance-matas.md) · [Conferir as 33 simulações e os cruzamentos](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json) · [Cálculo reproduzível](../../../ferramentas/alcance_matas.py)
+
+## APTA Regional de São Roque
+
+**O entorno da unidade de pesquisa merece proteção pela ligação a noroeste.** A [APTA Regional](https://aptaregional.agricultura.sp.gov.br/sao-roque/) informa Avenida Três de Maio, 900. No [cadastro de endereços do IBGE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/35_SP/3550605_SAO_ROQUE.zip), o registro 95491362 identifica ali o Centro Agroecológico de Viticultura e Enologia (CAVE). O [boletim da APTA de 2025, p. 9 do PDF, p. 3 impressa](../../../fontes_externas/referenciais/apta-sao-roque-vinhedos-2025.pdf#page=9) situa o vinhedo de ensino e pesquisa na unidade.
+
+[Abrir a APTA no mapa](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&patrimonio=apta&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Conferir os cálculos](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json)
+
+O ponto está a aproximadamente **5 m da face da avenida** no mapa do IBGE e **1.185 m da divisa do parque** no cadastro federal. É a posição do endereço. Uma área de pesquisa pode se estender muito além da entrada. Sem o perímetro da unidade, a hipótese de que as duas áreas se defrontem do outro lado da rua continua sem confirmação. Os círculos abaixo incluem terrenos vizinhos e ficam inteiramente fora da faixa de 500 m do parque.
+
+| Raio ao redor do endereço | Mata ligada nos dois mapas sobrepostos | Variação em 33 desenhos | Mesma área ligada nos 33 |
+|---|---:|---:|---:|
+| 100 m | 0,41 ha | 0,33 a 0,46 ha | 0,25 ha |
+| 250 m | 1,44 ha | 1,26 a 1,57 ha | 0,90 ha |
+| 500 m | 10,12 ha | 9,60 a 10,42 ha | 8,06 ha |
+
+**A ligação persiste, mas o traçado muda.** Em cada simulação há vegetação ligada ao parque nas três janelas. Quando exigimos que o caminho inteiro passe sempre pelos mesmos lugares, nenhum trajeto chega a essas janelas. As áreas são aninhadas e já estão na análise do noroeste. Somá-las entre si ou aos 134,18 ha contaria a mesma mata mais de uma vez.
+
+**O que a imagem recente confirma.** No raio de 250 m, os 1,44 ha coincidem com a classe de vegetação do [Sentinel-2C de 01/11/2026](https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_23KKQ_20261101_0_L2A). Essa classe de 20 m pode incluir cultivos. Não permite atribuir a vegetação à APTA, medir seu estado de conservação ou comprovar passagem de fauna. Na janela inteira há 531 m de drenagens mapeadas. Nenhum trecho coincide com esses 1,44 ha.
+
+**Onde entra a água.** Ao ampliar a janela para 500 m, 138 m de drenagens cruzam a vegetação ligada, e 7,88 dos 10,12 ha coincidem com a subzona de biodiversidade da carta de 2019. O endereço está cerca de 230 m fora dela. A [menção à Secretaria de Agricultura em 2018](#o-que-fica-de-fora-a-noroeste) não delimita a área experimental nem demonstra redução de enchentes. Para esse trecho, recomendamos conservar a vegetação próxima às drenagens e manter a pesquisa e o ensino compatíveis com essa proteção.
 
 ## Patrimônio e mata
 
@@ -299,6 +339,24 @@ A segunda faixa da oficina era assimétrica. Aqui as distâncias são uniformes 
 
 Para cada faixa, recortamos a vegetação coincidente até a distância externa e contamos como ligada a parte de cada polígono contínuo que também ocupa área dentro do parque. A rede de drenagem municipal foi recortada pela vegetação comum. Os 8,46 km incluem linhas sem confirmação de fluxo, permanência ou contribuição ao parque. Os centésimos permitem conferir a conta e não representam precisão de campo. [Procedimento e verificações](../../../ferramentas/comparar_matas.py) · [Geometrias simplificadas para visualização](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/triagem.geojson).
 
+## Balanço do estudo
+
+A análise cartográfica e documental foi encerrada em 13/12/2026. Das 15 questões, **9 foram respondidas, 2 tiveram resposta parcial, 3 ficaram sem dados suficientes e 1 foi excluída**. Os limites continuam visíveis nas consultas do mapa.
+
+<!-- balanco-lacunas -->
+
+### Como conferimos os limites
+
+**Cartas de 2019.** A [comparação por classe](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/reconstrucoes.json) mediu de 97,09% a 99,33% de interseção sobre união nas nove classes do PDA. A menor concordância ocorreu nas áreas hidrologicamente sensíveis. A classe de biodiversidade atingiu 98,78% no município e 98,13% na mancha local. Nos núcleos da [Reserva da Biosfera, carta regional, p. 1](../../../fontes_externas/pda-2019/mapa-rbcv-2019-oficial.pdf#page=1), o resultado foi 74,24%. A reconstrução regional não permite medir a distância de um lote à divisa. Nenhum ajuste substituiu os originais.
+
+**Controles a oeste e sudoeste.** Na separação de 5,89 m entre manchas perto da Brasital, a drenagem mais próxima fica a cerca de 68 m. A até 100 m dessa separação há 109 m de linhas de água e predomina a classe Central nas duas leituras de 2006. No sudoeste, dos 1,68 ha de mata com trajeto comum próximos às duas estradas, 0,82 ha coincidem com a classe de desenvolvimento turístico em ambas as leituras. Não há linha de drenagem cartografada nesse recorte de 1,68 ha. As cartas indicam classes urbanísticas e proximidade, sem demonstrar uso efetivo, visibilidade ou travessia de animais. [Resultados dos dois controles](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json).
+
+**Mananciais.** A [Lei estadual 10.100/1998, art. 1º, com redação de 2003](https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/compilacao-lei-10100-01.12.1998.html) descreve a APA pela bacia formadora da represa. A [Lei estadual 9.866/1997, arts. 4º e 18](https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9866-28.11.1997.html) prevê procedimento e lei para a área de proteção e recuperação de mananciais. A cobertura do [Portal de Mananciais da SEMIL](https://semil.sp.gov.br/sma/portalmananciais/) não basta para atribuir a São Roque o percentual da APA ou afirmar incidência zero.
+
+**Decisões judiciais.** Os acórdãos de mérito das [ADPF 747, p. 46](../../../fontes_externas/legislacao/stf-adpf-747-merito-2021.pdf#page=46) e [ADPF 749, pp. 50–51](../../../fontes_externas/legislacao/stf-adpf-749-merito-2021.pdf#page=50) restabeleceram as Resoluções CONAMA 284/2001, 302/2002 e 303/2002 ao invalidar a 500/2020. Na segunda ação, o STF rejeitou o pedido contra a 499/2020. Nenhum desses julgamentos estabelece a distância da zona do parque. [Síntese oficial do STF](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=478437&tip=UN).
+
+**Clima e visitação.** As informações climáticas e as pesquisas de percepção e trilhas dão contexto ao manejo. Não há nesses registros séries locais que permitam estimar a evolução recente dos extremos ou a pressão de visitas por setor. — evidência: relatorio-tecnico [[p.29]], [[p.33]], [[p.134]], [[p.137]], [[p.178]], [[p.185]], [[p.196]], [[p.203]].
+
 ## Documentos para conferir o estudo
 
 <!-- biblioteca-za -->
@@ -366,6 +424,8 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 - Há vegetação além dos 500 metros. Na simulação do projeto, entre 500 m e 1 km, as duas bases históricas coincidem em 214,08 ha. No corte de 1 km, 101,31 ha têm continuidade geométrica com a mata do parque. Ao permitir caminhos por fora do corte, a mesma faixa chega a 104,62 ha e a soma com os 29,56 ha mais distantes chega a 134,18 ha. O teste com 33 alinhamentos destaca sudoeste e sudeste. [Resultados por setor](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json). A oficina sugeriu uma alternativa por trecho. — evidência: relatorio-tecnico [[p.225]] para a oficina, [medições do projeto](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/faixas.json) e [método](../../../ferramentas/comparar_matas.py) (simulação do projeto com fontes externas)
 
 - O art. 135 da LC 39/2006 inclui a Brasital e a Mata da Câmara em um sistema de parques. A AEIA 10 da Brasital é distinta da AEIA 4. A proteção ambiental e o processo estadual da fábrica não autorizam presumir tombamento federal ou continuidade de vegetação. O IPHAN registra a casa e a capela do Sítio de Santo Antônio. — evidência: lc-39-2006-plano-diretor-vigente.pdf, pp.14–16 e pp.31–32, doe-sp-2020-03-04-p32.pdf, p.1, doe-sp-2023-10-25-p37.pdf, p.1 e [IPHAN, linha 349](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file) (fontes externas)
+
+- A APTA Regional abriga o CAVE, centro de pesquisa agroecológica. Até 250 m do endereço, 1,44 ha coincidem nas duas bases e estão ligados ao parque no desenho original. O trajeto varia nos 33 alinhamentos. A janela não delimita a propriedade nem comprova o estado de conservação. [Cálculo da APTA](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json). — evidência: apta-sao-roque-vinhedos-2025.pdf, p.9 e CNEFE 95491362 (simulação do projeto com fontes externas)
 
 ## Relações entre eixos
 

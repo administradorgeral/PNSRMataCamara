@@ -8,7 +8,9 @@
 #   - `origem` diz ONDE a lacuna foi identificada (análise, doc, estudo).
 #   - lacuna fechada NUNCA é apagada: vira registro (append-only, como a memória).
 #   - `eixo` é o eixo que a pergunta exige; pode ser multi (`[a, b]`).
-versao: 1
+#   - fechada encerra o trabalho. Desfecho e síntese distinguem resposta, resposta
+#     parcial, limite de evidência e exclusão. Critério anterior é histórico.
+versao: 2
 
 lacunas:
   - id: lac-01-ata-votacao-pls-2026
@@ -16,6 +18,9 @@ lacunas:
     descricao: ata/registro primário da votação dos PL-C 03/04-2026 (08/12/2026)
     origem: analise eixos/analises/juridico-territorial/entorno-ocupacao-e-conservacao.md e docs/fontes-externas.md
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      As votações nominais registram a rejeição das duas propostas de revisão de 2026.
     fechada_em: 2026-12-09
     fechada_com: Relatórios de Votação arquivados (Sessão Ordinária nº 42, 9 × 5, nominal) — fontes_externas/legislacao/pl-complementar-03-2026-rejeitado-relatorio-de-votacao.pdf e pl-complementar-04-2026-rejeitado-relatorio-de-votacao.pdf (hash no MANIFESTO)
 
@@ -24,6 +29,9 @@ lacunas:
     descricao: se o PNMSR está na APA Itupararanga (Lei Estadual 10.100/1998 alterada pela 11.579/2003) — candidata a restrição estadual mais forte sobre o território
     origem: pendências do projeto (estado.json) e resposta à consulta do PDM que invoca a APA (hub pd2, AUD-026)
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      O teste com o polígono disponível situa o parque fora da APA Itupararanga.
     fechada_em: 2026-12-09
     fechada_com: resposta NEGATIVA por teste espacial (0/6.542 amostras de ~5 m dentro do polígono; parque ~2,9 km ao norte do limite da APA; ZA 500 m não alcança) — ver eixos/contexto-territorial.yaml (ctx-pnmsr-fora-apa-itupararanga); Lei Estadual 11.579/2003 arquivada em fontes_externas/legislacao/ e camada da APA no portal
 
@@ -32,6 +40,9 @@ lacunas:
     descricao: mapa oficial do Anexo 8.3.1-1 do PDA 2019 (a reconstrução vetorial não tinha com o que ser validada)
     origem: eixos/analises/juridico-territorial/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026.md (Lacunas)
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      A carta do processo de 2019 foi localizada. A edição promulgada não foi certificada.
     fechada_em: 2026-12-09
     fechada_com: mapa oficial arquivado em fontes_externas/pda-2019/mapa-anexo-8-3-1-1-zoneamento-2019.pdf (com o texto integral do estudo, pda-2019-texto-integral.pdf, 144 p.) — a VALIDAÇÃO da reconstrução contra o mapa segue aberta (lac-04)
 
@@ -39,8 +50,14 @@ lacunas:
     eixo: gestao
     descricao: validar as reconstruções vetoriais do PDA 2019 (9 subzonas) e da RBCV contra os mapas oficiais agora arquivados; avaliar se os PDFs vetoriais municipais permitem recuperação sem alterar as reconstruções antes de validar CRS
     origem: procedência das camadas do portal (05_gis.py) e fechamento de lac-03; inspeção da pasta lakehouse/bronze/temas_ambientais_pda2019 em 2026-12-12
-    status: aberta
-    como_fechar: >-
+    status: fechada
+    desfecho: parcial
+    sintese: >-
+      O confronto com os PDFs mede a diferença dos desenhos. A posição das divisas do PDA e da Reserva da Biosfera permanece incerta.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      ferramentas/conferir_reconstrucoes.py e publico/dados/entorno/reconstrucoes.json. Nove classes do PDA de 97,09% a 99,33% de interseção sobre união. Núcleos da RBCV com 74,24%. A camada regional não sustenta distâncias por ponto. Sem substituir vetores ou certificar o anexo promulgado.
+    criterio_anterior: >-
       Confirmar com o Município o mapa promulgado da LC 103, art. 11.
       Na subzona local da carta 126213 do PLC 1/2019 a interseção sobre união
       com o desenho do portal foi de 98,13% (ferramentas/subzona_pda.py).
@@ -58,6 +75,9 @@ lacunas:
     descricao: conferir os três atos mencionados nos cabeçalhos das LCs 39 e 40/2006
     origem: textos municipais arquivados, docs/fontes-externas.md
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      Foram identificados os três atos mencionados nos cabeçalhos das leis municipais.
     fechada_em: 2026-12-13
     fechada_com: >-
       Câmara, arquivos 91981, 120896 e 120881 no manifesto e caderno.
@@ -74,8 +94,14 @@ lacunas:
       Atlântica (Lei 11.428/2006) + mapa oficial IBGE da área de aplicação,
       CONAMA 303/2002 e CONAMA 428/2010
     origem: eixos/normas.yaml (observacoes) e eixos/contexto-territorial.yaml (ctx-pnmsr-integra-bioma-mata-atlantica)
-    status: aberta
-    como_fechar: >-
+    status: fechada
+    desfecho: respondida
+    sintese: >-
+      Os dois acórdãos do STF restabeleceram as três resoluções do CONAMA. Não definiram a largura da zona do parque.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Inteiro teor de mérito nos arquivos fontes_externas/legislacao/stf-adpf-747-merito-2021.pdf, p. 46, e stf-adpf-749-merito-2021.pdf, pp. 50–51. Resoluções 284/2001, 302/2002 e 303/2002. Cópias da CNI conferidas com a notícia do STF 478437. Os dispositivos suprem a questão sem depender da cópia do informativo.
+    criterio_anterior: >-
       baixar o inteiro teor/acórdão do mérito da ADPF 747 (portal STF bloqueia
       fetch automatizado — 403 mesmo com User-Agent; URL padrão
       stf.jus.br/portal/inteiroTeor/obterInteiroTeor.asp?numero=747&classe=ADPF,
@@ -88,14 +114,23 @@ lacunas:
     eixo: juridico-territorial
     descricao: delta espacial zona a zona entre o zoneamento vigente (LC 40/2006) e o proposto rejeitado, no anel de 500 m do parque
     origem: eixos/analises/juridico-territorial/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026.md (Conclusão)
-    status: aberta
-    como_fechar: produzir o comparativo com as duas malas (fontes_externas/geodados/geojson/) via 06_ponto.py/julgamento; registrar em análise jurídica
+    status: fechada
+    desfecho: excluida
+    sintese: >-
+      A comparação territorial com os projetos rejeitados foi excluída. As pranchas ficam no histórico documental.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Relatórios nominais da 42ª sessão de 08/12/2026, PL-Cs 03 e 04, ambos rejeitados. Anexo III [[p.8]] e [[p.9]] preservado como documento. Nenhum delta calculado com as propostas.
+    criterio_anterior: produzir o comparativo com as duas malas (fontes_externas/geodados/geojson/) via 06_ponto.py/julgamento; registrar em análise jurídica
 
   - id: lac-08-delimitacao-oficial-apa
     eixo: juridico-territorial
     descricao: decreto/delimitação oficial da APA Itupararanga e da APM (Lei Estadual 9.866/1997) — o polígono em uso é integração do hub pd2, não ato oficial arquivado
     origem: fechamento de lac-02 (resposta negativa limitada pela ausência do ato oficial)
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      O plano oficial da APA foi arquivado. A proteção de mananciais tem análise separada no item 14.
     fechada_em: 2026-12-09
     fechada_com: >-
       Plano de Manejo OFICIAL da APA arquivado (Fundação Florestal/SMA, 103 p.,
@@ -110,6 +145,9 @@ lacunas:
     descricao: bacia receptora da drenagem do parque — a camada municipal de hidrografia do hub não mostra rio nomeado dentro/adjacente ao perímetro; o acervo não nomeava a bacia
     origem: estudo de contexto de 09/12/2026 (teste espacial hidrografia × perímetro do parque)
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      O relatório identifica o córrego Boa Vista como tributário do Aracaí.
     fechada_em: 2026-12-09
     fechada_com: leitura do acervo respondeu com evidência primária — curso principal é o Córrego Boa Vista, tributário do Córrego Aracaí (junção Aracaí+Carambeí), microbacia de 209,95 ha (102,05 ha no parque), 16 nascentes mapeadas a campo, 6,98 km de drenagem, e o recurso hídrico já abasteceu a cidade no passado (relatorio-tecnico [[p.37]], [[p.38]]) — registrado em eixos/entidades.yaml e eixos/contexto-territorial.yaml (ctx-pnmsr-contido-microbacia-boa-vista, ctx-microbacia-boa-vista-contida-bacia-aracai, ctx-pnmsr-montante-captacao-aracai)
 
@@ -118,6 +156,9 @@ lacunas:
     descricao: recuperar a lei do Plano Diretor Ambiental e indexar seus artigos
     origem: estudo municipal de 2019 e identificação da LC 103/2020
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      O texto da LC 103/2020 foi conferido e seus artigos foram indexados.
     fechada_em: 2026-12-13
     fechada_com: >-
       Cittatec 157246, cópia de 50 páginas arquivada em legislacao,
@@ -128,8 +169,14 @@ lacunas:
     eixo: fisico
     descricao: o acervo traz climatologia estática (Köppen Cfb, normal CLIMATE-DATA.ORG, pluviometria UGRHI 10 de 2016 — [[p.29]]-[[p.33]]), não séries históricas recentes nem eventos extremos (estiagens, chuvas intensas) — sem série, o julgamento de risco (incêndio [[p.178]]-[[p.180]], [[p.234]]; solos e sua suscetibilidade [[p.43]]-[[p.45]]) fica sem insumo atual
     origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
-    status: aberta
-    como_fechar: >-
+    status: fechada
+    desfecho: limite
+    sintese: >-
+      Os mapas não medem a evolução de chuvas extremas ou de estiagens no parque.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Relatório técnico [[p.29]] a [[p.33]], catálogo territorio/fontes-lacunas.json, refs. 21b e 112. A climatologia e a janela de seis horas não permitem estimar tendência local. O estudo exclui esse cálculo.
+    criterio_anterior: >-
       tentativa INMET API (apitempo.inmet.gov.br) em 09/12/2026: rotas
       /estacao/mensal, /estacao/diaria e /estacao/dados respondem 404/500 (API
       mudou ou exige token); caminhos restantes — CDA/CETESB (cda.sp.gov.br
@@ -147,14 +194,23 @@ lacunas:
     eixo: social
     descricao: o acervo traz percepção e expectativa de visitantes ([[p.134]]-[[p.137]], [[p.178]]-[[p.185]]) e avaliação de trilhas ([[p.196]]-[[p.203]]), mas nenhuma série de fluxo — contagens de visitação, sinal de entrada, origem dos visitantes — que dimensione a pressão de uso
     origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
-    status: aberta
-    como_fechar: estabelecer protocolo de contagem (registro de entrada e/ou amostragem em trilhas) e arquivar a primeira série; sem ela, zoneamento de uso público [[p.178]]-[[p.185]] julga capacidade sem demanda medida
+    status: fechada
+    desfecho: limite
+    sintese: >-
+      A pesquisa de percepção e os mapas de trilhas não medem o fluxo de visitantes.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Relatório técnico [[p.134]] a [[p.137]], [[p.178]] a [[p.185]] e [[p.196]] a [[p.203]]. Sem série de entradas no material analisado, o estudo não estima pressão de visitação por setor.
+    criterio_anterior: estabelecer protocolo de contagem (registro de entrada e/ou amostragem em trilhas) e arquivar a primeira série; sem ela, zoneamento de uso público [[p.178]]-[[p.185]] julga capacidade sem demanda medida
 
   - id: lac-13-referenciais-metodologicos-oficiais
     eixo: gestao
     descricao: o plano segue SNUC e Decreto 6.101/2015 por fundamento, mas os REFERENCIAIS METODOLÓGICOS oficiais para planos de manejo não estão arquivados — Roteiro Metodológico do MMA/IBAMA, Manual de Plano de Manejo da Fundação Florestal SP (recomendações oficiais externas a que o usuário se referiu)
     origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
     status: fechada
+    desfecho: respondida
+    sintese: >-
+      Foram arquivados os roteiros metodológicos estadual, federal e municipal.
     fechada_em: 2026-12-09
     fechada_com: >-
       três referenciais arquivados com hash — Roteiro Metodológico SP 2022
@@ -172,8 +228,14 @@ lacunas:
       arquivar eventual ato específico de delimitação da APA (Decreto) além do
       PM consolidado
     origem: fechamento de lac-08 (o PM oficial consolida o perímetro; o regime APM permanece por verificar)
-    status: aberta
-    como_fechar: >-
+    status: fechada
+    desfecho: limite
+    sintese: >-
+      A fração de São Roque em área de proteção de mananciais é indeterminada. A APA Itupararanga tem outro fundamento.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Lei estadual 9.866/1997, arts. 4º e 18, Lei 10.100/1998 com redação da 11.579/2003, art. 1º, e https://semil.sp.gov.br/sma/portalmananciais/. O portal regional não exaure as hipóteses estaduais. Sem delimitação de APM ou APRM aplicável comprovada nem decreto adicional da APA confirmado. Nenhuma área atribuída por analogia.
+    criterio_anterior: >-
       obter mapa/ato da APM (SEMIL/portal mananciais ou DAEE) e confrontar com
       a poligonal municipal; arquivar o ato com hash e registrar a resposta
       (positiva/negativa) no contexto territorial
@@ -200,8 +262,14 @@ lacunas:
       quatro cores da legenda diverge do quadro 7.3.1-1. A suficiência ecológica
       e a devolutiva social seguem sem demonstração.
     origem: Anexo III p.7–9, relatório técnico p.154–156 e 224–227/235–236; resposta SEMIL à ALESP (junho de 2025), incorporada em 2026-12-12
-    status: aberta
-    como_fechar: >-
+    status: fechada
+    desfecho: parcial
+    sintese: >-
+      Há fundamento para ampliar a proteção a sudoeste e sudeste e conservar ligações frágeis no noroeste, perto da APTA. A largura ideal e o limite legal seguem indeterminados.
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Relatório técnico [[p.225]] e [[p.236]], Lei 9.985/2000, arts. 25 e 27, publico/dados/entorno/alcance.json e patrimonio.json. Além de 500 m, 134,18 ha ligados no desenho inicial e 65,42 ha com trajeto comum nos 33 alinhamentos. Sem traçado oficial da oficina, ato final confirmado ou comprovação de trânsito de fauna.
+    criterio_anterior: >-
       Confrontar os trechos próximos de vias com as cartas de relevo e
       uso do solo do acervo. As faces do IBGE localizam proximidade, sem
       provar visibilidade ou barreira à fauna. Na simulação,
@@ -214,7 +282,7 @@ lacunas:
       As cartas não fixam a largura ideal, o limite por imóvel
       nem o desenho da oficina. Essas questões permanecem em aberto.
     # Histórico de lacunas documentais. A etapa atual usa só mapas locais.
-    diligencias:
+    diligencias_historicas:
       - Lei 5.053/2019 e Decreto 10.804/2026 (DO 1003, pp.6–7). Obter regimento, convocações, atas, quórum e recomendação sobre a ZA. Verificar a oitiva do COMDEMA separadamente, nos termos do art. 2º da Lei 2.499/1999
       - Portaria 891/2026 (DO 1007, pp.11–12). Pedir à gestão e à fiscalização do contrato 074/2026 os entregáveis e registros de aceite
       - Painel Verde (territorio/fontes-lacunas.json, ref. 39). Conferir a recuperação na ligação a sudoeste e verificar drenagem e cobertura recente no sudeste e nordeste. Não inferir perda, êxito ou infração de um imóvel

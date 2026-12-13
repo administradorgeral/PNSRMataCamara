@@ -66,6 +66,19 @@ ORIGINAIS["patrimonio/carta-viii-2006-emenda-09.pdf"] = (
     "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
 )
 
+ORIGINAIS["referenciais/apta-sao-roque-vinhedos-2025.pdf"] = (
+    "APTA Regional, SAA-SP. Orientações para implantação e manejo de vinhedos e produção de vinhos orgânicos, 2025. PDF p. 9, impressa 3.",
+    "https://storage.googleapis.com/saa-repositorio/prd/saa-sites/apta-regional/documentos/2024-12-20-Boletim-VIDEIRA-ORGANICA.pdf",
+)
+ORIGINAIS["legislacao/stf-adpf-747-merito-2021.pdf"] = (
+    "STF, ADPF 747/DF, Plenário, rel. Rosa Weber. Inteiro teor de mérito, sessão concluída em 13/12/2021. Cópia publicada pela CNI.",
+    "https://static.portaldaindustria.com.br/media/filer_public/27/0f/270f703a-1454-40bb-9d8f-71575fe47f9f/adpf_747_-_decisao_de_julgamento.pdf",
+)
+ORIGINAIS["legislacao/stf-adpf-749-merito-2021.pdf"] = (
+    "STF, ADPF 749/DF, Plenário, rel. Rosa Weber. Inteiro teor de mérito, sessão concluída em 13/12/2021. Cópia publicada pela CNI.",
+    "https://static.portaldaindustria.com.br/media/filer_public/c4/89/c489ab86-eab6-417f-b503-38f593d74607/adpf_749_-_decisao_de_julgamento.pdf",
+)
+
 PROVENIENCIA = {
     "pda-2019": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",

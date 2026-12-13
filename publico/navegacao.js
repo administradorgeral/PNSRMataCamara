@@ -17,6 +17,7 @@ indiceEstudos.then(estudos => {
     volta.href = urlEstudo(id, volta.dataset.prefixo || "") + (/^[1-9]\d*$/.test(achado) ? "#achado-" + achado : "");
     if (!achado && (parametrosPortal.get("camada")?.startsWith("pda-") || parametrosPortal.get("matas") === "1") && id === "zona-de-amortecimento-e-revisao-rejeitada") {
       if (parametrosPortal.get("matas") !== "1") volta.href += "#mapas-ambientais-de-sao-roque";
+      else if (parametrosPortal.get("patrimonio") === "apta") volta.href += "#apta-regional-de-sao-roque";
       else if (["brasital","sitio"].includes(parametrosPortal.get("patrimonio"))) volta.href += "#patrimonio-e-mata";
       else if (parametrosPortal.get("alcance") === "1500") volta.href += parametrosPortal.get("vias") === "1"
         ? "#vias-turismo-e-protecao-da-paisagem" : "#ate-onde-a-mata-continua";

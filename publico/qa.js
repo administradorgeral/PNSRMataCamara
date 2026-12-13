@@ -50,8 +50,8 @@ function qaCarregar() {
         return performance.now() - t0;
       })
       .then((ms) => {
-        const nAbertas = QA.pack.lacunas.filter((l) => l.status === "aberta").length;
-        qaStatus(`Acervo carregado: ${QA.pack.chunks.length} trechos · ${QA.pack.documentos ? Object.keys(QA.pack.documentos).length : 28} documentos · ${nAbertas} lacunas abertas (índice em ${Math.round(ms)} ms)`);
+        const nLimites = QA.pack.lacunas.filter(qaTemLimite).length;
+        qaStatus(`Acervo carregado: ${QA.pack.chunks.length} trechos · ${QA.pack.documentos ? Object.keys(QA.pack.documentos).length : 28} documentos · ${nLimites} questões com limitações (índice em ${Math.round(ms)} ms)`);
       })
       .catch((e) => {
         QA.carregando = null;
@@ -191,8 +191,8 @@ function qaPacote(consulta) {
     .map((r) => ({ r, s: qaScoreTexto((nomeEnt[r.sujeito] || r.sujeito) + " " + (nomeEnt[r.objeto] || r.objeto), p.toks) }))
     .filter((x) => x.s > 0).sort((a, b) => b.s - a.s).slice(0, 3).map((x) => x.r);
 
-  const lacunas = QA.pack.lacunas.filter((l) => l.status === "aberta")
-    .map((l) => ({ l, s: (p.eixos.includes(l.eixo) ? 2 : 0) + qaScoreTexto(l.descricao || "", p.toks) }))
+  const lacunas = QA.pack.lacunas.filter(qaTemLimite)
+    .map((l) => ({ l, s: (p.eixos.includes(l.eixo) ? 2 : 0) + qaScoreTexto(l.sintese || l.descricao || "", p.toks) }))
     .filter((x) => x.s > 0 || (p.lacuna && !p.eixos.length))
     .sort((a, b) => b.s - a.s).slice(0, 4).map((x) => x.l);
 
@@ -229,7 +229,7 @@ function qaSecaoResposta(pac) {
     const pda = (QA.ponto.porVetor["zoneamento-ambiental-pda-2019"] || [])[0];
     html += `<div class="qa-resposta"><strong>No lugar tocado</strong> (${QA.ponto.lat.toFixed(5)}, ${QA.ponto.lon.toFixed(5)}): `
       + (z40 ? `zona <strong>${esc(z40.denominacao || z40.sigla || "—")}</strong> da LC 40/2006 — ${esc(qaCorta(z40.descricao || "", 160))}` : "sem feição do zoneamento vigente")
-      + (pda ? ` · classe na reconstrução do PDA 2019 <strong>${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</strong> — ${esc(qaCorta(pda.implicacao_uso || "", 140))}` : "")
+      + (pda ? ` · classe na reconstrução do PDA 2019 <strong>${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</strong> · leitura aproximada, sem efeito cadastral` : "")
       + `.</div>`;
   }
   if (pac.achados.length) {
@@ -265,11 +265,15 @@ function qaSecaoRelacoes(pac) {
     + `</div>`;
 }
 
+function qaTemLimite(l) {
+  return l.status === "aberta" || ["limite", "parcial"].includes(l.desfecho);
+}
+
 function qaSecaoLacunas(pac) {
   if (!pac.lacunas.length) return "";
-  return `<div class="qa-resposta"><strong>Lacunas abertas pertinentes</strong>`
-    + pac.lacunas.map((l) => `<p class="qa-lacuna">${esc(l.id)} — ${esc(l.descricao)}</p>`).join("")
-    + `<p class="qa-vazio">Lacuna é resposta legítima: o acervo ainda não responde. Registro completo: <a href="${QA_REPO}eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p></div>`;
+  return `<div class="qa-resposta"><strong>Limites das evidências</strong>`
+    + pac.lacunas.map((l) => `<p class="qa-lacuna">${esc(l.id)} — ${esc(l.sintese || l.descricao)}</p>`).join("")
+    + `<p class="qa-vazio">Consulte o registro de cada questão em <a href="${QA_REPO}eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p></div>`;
 }
 
 function qaSecaoEvidencias(pac, consulta) {
@@ -412,6 +416,7 @@ function qaPropRotulo(p, cfgId) {
 function qaIntersecao(lat, lon) {
   const achados = {};
   for (const [id, gj] of Object.entries(QA.vetores || {})) {
+    if (id === "rbcv-cinturao-verde") continue; // Somente contexto regional.
     for (const f of gj.features || []) {
       const g = f.geometry;
       if (!g) continue;
@@ -463,9 +468,9 @@ function qaDossie(latlng) {
       : "sem feição vetorial neste ponto");
 
     const pda = (achados["zoneamento-ambiental-pda-2019"] || [])[0];
-    html += linha("Zoneamento ambiental (reconstrução do PDA 2019):", pda
-      ? `<span class="qa-zona" style="border-color:${pda.cor_hex || "#888"}">${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</span> ${pda.implicacao_uso ? esc(pda.implicacao_uso) : ""}${pda.diretriz_ambiental ? ` <small>Diretriz: ${esc(pda.diretriz_ambiental)}</small>` : ""}`
-      : "sem feição vetorial neste ponto");
+    html += linha("PDA 2019 · reconstrução", (pda
+      ? `<span class="qa-zona" style="border-color:${pda.cor_hex || "#888"}">${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</span>`
+      : "Sem classe identificada") + " · leitura aproximada, sem efeito cadastral.");
 
     html += linha("Zona de amortecimento da Mata da Câmara", `A incidência neste ponto depende de ato e cartografia validados. A equipe propôs 500 m. <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&amp;p=236">Ler a proposta técnica</a> · <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&amp;p=225">Ver a alternativa da oficina</a> · <a class="qa-md" href="fontes/ver.html?doc=anexo-iii&amp;p=7">Ver a prancha</a>`);
 
@@ -480,14 +485,9 @@ function qaDossie(latlng) {
           return `FORA${melhor < Infinity ? ` · limite mais próximo ≈ ${(melhor / 1000).toFixed(1)} km` : ""} <small>(teste espacial do repositório: o parque é inteiramente fora; parte do município está na APA — PM APA p.4)</small>`;
         })());
 
-    html += linha("Reserva da Biosfera (RBCV/UNESCO):", (() => {
-      let melhor = Infinity;
-      for (const f of (gjs["rbcv-cinturao-verde"] || { features: [] }).features || []) {
-        melhor = Math.min(melhor, qaDistAGeometriaMetros(lat, lon, f.geometry));
-      }
-      const dist = melhor < Infinity ? `limite da RBCV mais próximo ≈ ${(melhor / 1000).toFixed(1)} km` : "sem feição vetorial carregada";
-      return `o parque integra o sistema da RBCV — <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&p=11">relatorio-tecnico [[p.11]]</a> <small>· ${dist}</small>`;
-    })());
+    html += linha("Reserva da Biosfera (RBCV/UNESCO)",
+      'O <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&amp;p=11">relatório, p. 11</a> situa o parque na reserva. ' +
+      'A reconstrução regional diverge da carta de 2019. A distância até o limite fica indeterminada neste ponto.');
 
     html += linha("Cartas que cobrem o ponto:", cartas.length
       ? cartas.map((c) => `<span class="qa-chip-carta">${esc(c.cfg.nome)}</span>${c.cfg.origem_md ? ` <a class="qa-md" href="${linkPagina(c.cfg.id, 1)}">texto</a>` : ""}`).join(" ")
@@ -501,10 +501,8 @@ function qaDossie(latlng) {
       .map((n) => `<p class="qa-norma">${esc(n.numero && n.numero !== "" ? n.numero : n.id)} — ${esc((n.assunto || "").slice(0, 120))} ${n.fonte_externa ? qaLinkFonteExterna(n.fonte_externa) : ""}</p>`)
       .join(""));
 
-    const abertas = QA.pack.lacunas.filter((l) => l.status === "aberta").slice(0, 4);
-    html += linha("Lacunas abertas (o que ainda não há):", abertas
-      .map((l) => `<p class="qa-lacuna">${esc(l.id)} — ${esc(l.descricao.slice(0, 130))}</p>`)
-      .join(""));
+    html += linha("Limites dos dados", QA.pack.lacunas.filter(qaTemLimite)
+      .map(l => `<p class="qa-lacuna">${esc(l.sintese || l.descricao)}</p>`).join(""));
 
     el("qa-dossie").innerHTML = html;
   }).catch((e) => {

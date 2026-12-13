@@ -81,7 +81,7 @@ QAIA.blocosDe = function (pac, mapaPaginas = {}) {
     add("Contexto territorial curado", `${sujeito} ${r.predicado} ${objeto} — evidência: ${r.evidencia || r.base || ""}`);
   });
   (pac.lacunas || []).slice(0, 2).forEach((l) => {
-    add("Lacuna aberta do repositório", `${l.descricao} (o acervo ainda não responde a este ponto)`);
+    add("Limite da evidência", l.sintese || l.descricao);
   });
   return blocos;
 };

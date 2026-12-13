@@ -32,7 +32,7 @@ def ler_faces(limite):
     # adicionais para não eliminar vizinhos externos ao corte de 1.500 m.
     bbox = Transformer.from_crs(31983, 4674, always_xy=True).transform_bounds(*limite.bounds)
     tipos, grupos = Counter(), {}
-    with shapefile.Reader(str(BASE.with_suffix(".shp")), encoding="utf8") as arq:
+    with shapefile.Reader(str(BASE.with_suffix(".shp")), encoding="utf_8") as arq:
         if len(arq) != 7936 or arq.shapeType != shapefile.POLYLINE:
             raise ValueError("Rever edição da base de faces")
         for item in arq.iterShapeRecords(bbox=bbox, fields=["CD_SETOR", "NM_TIP_LOG", "NM_LOG"]):

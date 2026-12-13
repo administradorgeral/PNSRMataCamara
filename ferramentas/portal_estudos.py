@@ -230,6 +230,17 @@ def publicar():
 
         md = markdown.Markdown(extensions=["tables", "toc"])
         artigo = md.convert(texto_citado)
+        if "<!-- balanco-lacunas -->" in artigo:
+            nomes_finais = {"respondida": "Respondida", "parcial": "Resposta parcial",
+                            "limite": "Sem dados suficientes", "excluida": "Excluída do escopo"}
+            linhas = []
+            for l in lacunas.values():
+                rotulo = nomes_finais[l["desfecho"]] if l["status"] == "fechada" else "Em aberto"
+                linhas.append(f'<tr><th scope="row">{escape(l["id"].split("-")[1])} · {rotulo}</th>'
+                              f'<td>{escape(l.get("sintese") or l["descricao"])}</td></tr>')
+            artigo = artigo.replace("<!-- balanco-lacunas -->",
+                '<table id="balanco-lacunas"><thead><tr><th>Questão</th><th>Resultado</th></tr></thead><tbody>'
+                + "".join(linhas) + '</tbody></table>')
         if "<!-- passagens-no -->" in artigo:
             artigo = artigo.replace("<!-- passagens-no -->", comparador_noroeste())
         if "<!-- biblioteca-za -->" in artigo:
@@ -277,7 +288,9 @@ def publicar():
     destino = f"estudos/{Path(destaque).name}.html"
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
     if Path(destaque).name in pedidos:
-        ler = (f'<a href="{destino}#ate-onde-a-mata-continua">Comparar os quatro setores →</a> '
+        ler = (f'<a href="{destino}#conclusao-do-estudo">Conclusão do estudo →</a> '
+               f'<a href="{destino}#apta-regional-de-sao-roque">APTA Regional de São Roque →</a> '
+               f'<a href="{destino}#ate-onde-a-mata-continua">Comparar os quatro setores →</a> '
                f'<a href="{destino}#patrimonio-e-mata">Brasital e Sítio Santo Antônio →</a> '
                f'<a href="{destino}#vias-turismo-e-protecao-da-paisagem">Vias, turismo e paisagem →</a> '
                f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '

@@ -107,3 +107,7 @@ a arquitetura já suporta isso sem mudança de formato.
 ### Direito de participação
 
 O caderno de normas aceita o tipo `constituicao` para a Constituição de 1988. Ao registrar um instrumento de participação, apontar a regra de competência, a fonte e o alcance da medida. Conferir nomeações e recomendações separadamente da lei que criou o conselho.
+
+## Encerramento das questões
+
+A versão 2 de `eixos/lacunas.yaml` mantém o ciclo aberta → fechada e separa o encerramento do trabalho do grau de resposta. Para fechar, registrar data, evidência, `sintese` e `desfecho`. Usar `respondida` para uma conclusão na pergunta registrada, `parcial` quando parte da pergunta ficou sem resposta, `limite` quando as fontes não permitem estimar e `excluida` para uma comparação retirada do escopo, sempre justificando. Em eventual reavaliação preservar o encerramento anterior no histórico. Os critérios anteriores e diligências históricas não são tarefas atuais. O índice lista os quatro grupos e o balanço público é gerado da mesma fonte. A consulta continua apresentando as limitações mesmo com zero tarefas abertas.

@@ -159,7 +159,7 @@
     }
   }
   const local = parametrosPortal.get("patrimonio");
-  if (parametrosPortal.get("matas") === "1" && ["brasital","sitio"].includes(local)) {
+  if (parametrosPortal.get("matas") === "1" && ["brasital","sitio","apta"].includes(local)) {
     iniciarPatrimonio({controle, legenda, estado, baseSeVazia, local});
     return;
   }

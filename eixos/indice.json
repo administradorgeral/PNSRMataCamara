@@ -127,6 +127,7 @@
         "decreto-federal-6101-2007",
         "plano-diretor-ambiental-2019",
         "lei-federal-12651-2012-codigo-florestal",
+        "stf-adpf-747-749-2021",
         "resolucao-conama-303-2002",
         "resolucao-conama-428-2010",
         "lei-estadual-9866-1997-apm-mananciais",
@@ -137,11 +138,7 @@
         "roteiro-mma-giz-criacao-ucs-municipais",
         "plano-diretor-municipal-2005"
       ],
-      "lacunas_abertas": [
-        "lac-07-comparativo-500m-vigente-proposto",
-        "lac-14-apm-sao-roque-e-decreto-apa",
-        "lac-15-criterios-do-perimetro-da-za"
-      ]
+      "lacunas_abertas": []
     },
     "fisico": {
       "nome": "Físico (meio abiótico)",
@@ -177,9 +174,7 @@
         }
       ],
       "normas": [],
-      "lacunas_abertas": [
-        "lac-11-clima-em-serie"
-      ]
+      "lacunas_abertas": []
     },
     "ambiental": {
       "nome": "Ambiental (meio biótico e conservação)",
@@ -216,13 +211,12 @@
         "decreto-estadual-63853-2018",
         "decreto-estadual-60133-2014",
         "lei-federal-12651-2012-codigo-florestal",
+        "stf-adpf-747-749-2021",
         "resolucao-conama-303-2002",
         "plano-de-manejo-apa-itupararanga",
         "ganem-2015-zonas-de-amortecimento"
       ],
-      "lacunas_abertas": [
-        "lac-06-codigo-florestal-conama-mata-atlantica"
-      ]
+      "lacunas_abertas": []
     },
     "social": {
       "nome": "Socioeconômico e participação",
@@ -273,9 +267,7 @@
         "roteiro-metodologico-sp-2022",
         "roteiro-metodologico-icmbio-2018"
       ],
-      "lacunas_abertas": [
-        "lac-12-visitação-em-serie"
-      ]
+      "lacunas_abertas": []
     },
     "gestao": {
       "nome": "Gestão e planejamento da UC",
@@ -336,9 +328,7 @@
         "roteiro-metodologico-icmbio-2018",
         "roteiro-mma-giz-criacao-ucs-municipais"
       ],
-      "lacunas_abertas": [
-        "lac-04-validar-reconstrucoes-pda-rbcv"
-      ]
+      "lacunas_abertas": []
     }
   },
   "normas": [
@@ -1069,6 +1059,18 @@
       ]
     },
     {
+      "id": "stf-adpf-747-749-2021",
+      "tipo": "decisao-judicial",
+      "esfera": "federal",
+      "data": "2021-12-13",
+      "assunto": "O STF declarou inconstitucional a Resolução CONAMA 500/2020, restabelecendo as Resoluções 284/2001, 302/2002 e 303/2002. Na ADPF 749, rejeitou o pedido relativo à 499/2020. Os julgados não fixam a largura da ZA.",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "ambiental"
+      ]
+    },
+    {
       "id": "tjsp-acordao-adi-2048131-2024",
       "tipo": "decisao-judicial",
       "esfera": "estadual",
@@ -1284,24 +1286,48 @@
     }
   ],
   "lacunas": {
-    "abertas": [
-      "lac-04-validar-reconstrucoes-pda-rbcv",
-      "lac-06-codigo-florestal-conama-mata-atlantica",
-      "lac-07-comparativo-500m-vigente-proposto",
-      "lac-11-clima-em-serie",
-      "lac-12-visitação-em-serie",
-      "lac-14-apm-sao-roque-e-decreto-apa",
-      "lac-15-criterios-do-perimetro-da-za"
-    ],
+    "abertas": [],
+    "desfechos": {
+      "respondida": [
+        "lac-01-ata-votacao-pls-2026",
+        "lac-02-apa-itupararanga",
+        "lac-03-anexo-8311-oficial-pda",
+        "lac-05-alteracoes-lc-39-40",
+        "lac-06-codigo-florestal-conama-mata-atlantica",
+        "lac-08-delimitacao-oficial-apa",
+        "lac-09-contexto-hidrologico-parque",
+        "lac-10-texto-lc-103-2020",
+        "lac-13-referenciais-metodologicos-oficiais"
+      ],
+      "parcial": [
+        "lac-04-validar-reconstrucoes-pda-rbcv",
+        "lac-15-criterios-do-perimetro-da-za"
+      ],
+      "limite": [
+        "lac-11-clima-em-serie",
+        "lac-12-visitação-em-serie",
+        "lac-14-apm-sao-roque-e-decreto-apa"
+      ],
+      "excluida": [
+        "lac-07-comparativo-500m-vigente-proposto"
+      ]
+    },
     "fechadas": [
       "lac-01-ata-votacao-pls-2026",
       "lac-02-apa-itupararanga",
       "lac-03-anexo-8311-oficial-pda",
+      "lac-04-validar-reconstrucoes-pda-rbcv",
       "lac-05-alteracoes-lc-39-40",
+      "lac-06-codigo-florestal-conama-mata-atlantica",
+      "lac-07-comparativo-500m-vigente-proposto",
       "lac-08-delimitacao-oficial-apa",
       "lac-09-contexto-hidrologico-parque",
       "lac-10-texto-lc-103-2020",
-      "lac-13-referenciais-metodologicos-oficiais"
+      "lac-11-clima-em-serie",
+      "lac-12-visitação-em-serie",
+      "lac-13-referenciais-metodologicos-oficiais",
+      "lac-14-apm-sao-roque-e-decreto-apa",
+      "lac-15-criterios-do-perimetro-da-za"
     ]
   },
   "pendentes": [],

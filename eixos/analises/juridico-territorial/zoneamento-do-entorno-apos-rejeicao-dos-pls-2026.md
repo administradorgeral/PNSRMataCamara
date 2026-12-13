@@ -31,14 +31,14 @@ elaborado_por: Mistral Vibe (julgamento conforme eixos/analises/_MODELO.md; font
 A [LC 82/2015, arts. 1º e 3º, pp. 1–3](../../../fontes_externas/legislacao/lc-82-2015-regularizacao-aeis.pdf#page=1) trata de regularização em áreas de especial interesse social. Antes de aplicar suas regras, é preciso verificar a delimitação da área em questão. A [Lei 4.988/2019, arts. 1º e 2º](../../../fontes_externas/legislacao/lei-4988-2019-credito-suplementar.pdf#page=1) autorizou um crédito de R$ 90.800,00 e o [Decreto 9.059/2019, arts. 1º e 2º](../../../fontes_externas/legislacao/decreto-9059-2019-credito-suplementar.pdf#page=1) abriu esse mesmo crédito. A referência à outorga onerosa explica o vínculo com a LC 39/2006. Esses dois atos orçamentários não redesenharam o zoneamento.
 
 ## Lacunas do acervo
-- lac-04 — validar as reconstruções vetoriais (PDA, RBCV) contra os mapas oficiais arquivados em fontes_externas/pda-2019/.
-- lac-07 — comparativo espacial vigente × proposto no anel de 500 m (as duas malhas estão no repositório; julgamento não produzido).
-- O plano oficial da APA e a deliberação de aprovação já foram arquivados (lac-08 fechada). A delimitação da área de proteção dos mananciais e a busca pelo ato específico seguem em lac-14.
+- lac-04 — as reconstruções foram comparadas às cartas de 2019. Persistem diferenças de posição. [Conferir os resultados por classe](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/reconstrucoes.json).
+- lac-07 — comparação excluída. Os projetos rejeitados ficaram apenas no histórico da revisão.
+- O plano oficial da APA e a deliberação de aprovação já foram arquivados (lac-08 fechada). O material da lac-14 não confirma incidência ou fração municipal de área de proteção de mananciais.
 
 ## Qualidade da evidência
 - Primária legislativa: textos oficiais arquivados com hash (LCs 39/40/41/65/66/102/125, Lei 5.496/2022, Lei Estadual 11.579/2003, acórdão TJSP, PLs 2026 + emendas + Relatórios de Votação) — censitário da cadeia normativa municipal disponível.
 - Primária cartográfica oficial: zoneamento vigente (PEC Classe A, hub com registro auditável).
-- A camada do PDA é uma reconstrução cuja validação cartográfica permanece em lac-04. Para a APA, conferir o plano oficial arquivado e a procedência do polígono publicado.
+- A camada do PDA é uma reconstrução com diferenças em relação à carta do processo de 2019 (lac-04). Para a APA, conferir o plano oficial arquivado e a procedência do polígono publicado.
 - Teste espacial do contexto: censitário por amostragem de malha ~5 m sobre o perímetro público da UC (reprodutível; método em eixos/contexto-territorial.yaml).
 
 ## Conclusão

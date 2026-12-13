@@ -200,3 +200,7 @@ A bibliografia do Word funciona como índice de descoberta. Manter URLs, identif
 ## D22 [2026-12-13] Verificação por mapas e proteção da paisagem
 
 Por orientação do usuário, a análise usa cartografia do acervo, que pode receber bases complementares identificadas, como as faces do IBGE. A conclusão não depende de vistoria, audiência ou contato com moradores. Preservar a ficha e o pedido como histórico. Distinguir área de medição e alcance da busca por caminhos. Comparar o papel da paisagem nas leis com a leitura do território sem converter classes turísticas, entorno de tombamento, faces censitárias ou projetos rejeitados em limites da ZA. Ver docs/alcance-matas.md.
+
+## D23 [2026-12-13] Encerramento do estudo por mapas
+
+A conclusão do trabalho e a suficiência da evidência são campos distintos. Aplicar os quatro desfechos documentados em docs/eixos-de-conhecimento.md. A lac-15 tem resposta parcial. Não calcular delta com a revisão rejeitada. Não atribuir limites por endereço, classificação de preservação à APTA, metragem obrigatória à ZA ou distância cadastral à reconstrução da RBCV. Uma nova edição requer evidência identificada ou mudança de escopo.

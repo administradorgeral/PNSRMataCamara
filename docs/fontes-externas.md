@@ -37,7 +37,7 @@ jurídico do entorno.
 |---|---|---|
 | `pda-2019-texto-integral.pdf` (144 p.) | Relatório Final do PDA (Contrato FEHIDRO 255/2014, jun. 2019) — o estudo que fundamentou a LC 103/2020 | fonte da identificação do PDA como lei; [lei e índice por página](lc-103-2020.md) |
 | `mapa-anexo-8-3-1-1-zoneamento-2019.pdf` | mapa OFICIAL do Anexo 8.3.1-1 (zoneamento do PDA) | fecha a lacuna do anexo; valida a reconstrução vetorial (lac-04) |
-| `mapa-rbcv-2019-oficial.pdf` | mapa oficial da RBCV 2019 | valida a camada RBCV do portal (lac-04) |
+| `mapa-rbcv-2019-oficial.pdf` | mapa oficial da RBCV 2019 | permite avaliar a divergência da reconstrução regional (lac-04) |
 
 ### 2. Estudos oficiais da consulta pública (`estudos-pdm-2026/`) — 19 PDFs
 Os dois mais distilados, trazidos integralmente:
@@ -118,7 +118,7 @@ sobreposta a São Roque e APA como fonte de 32% do abastecimento municipal
 
 Tentativa documentada: série climática INMET (apitempo.inmet.gov.br) — rotas
 `/estacao/mensal|diaria|dados` respondem 404/500 (API mudou/exige token);
-lac-11 segue aberta com os caminhos restantes anotados (CDA/CETESB, BDMEP
+à época, a lac-11 ficou aberta com os caminhos restantes anotados (CDA/CETESB, BDMEP
 manual, IAG-USP).
 
 ## Resposta oficial SEMIL à ALESP — FEHIDRO 166/2019 (12/12/2026)
@@ -132,38 +132,11 @@ Achados relevantes para lac-15, com data de referência explicitada (parecer con
 - o parecer FEHIDRO de 2022 já apontava insuficiência da justificativa técnica dos 500 m. A avaliação de 2025 repete a pendência junto com correções do relatório e incorporação de anexos;
 - o Relatório da 2ª Etapa anexado informa, nas páginas impressas 158–164 (pp. 160–166 do PDF completo), uso do solo com base em ortofotos de 2011 e 2021, total de 430,32 ha, descrição de quatro fragmentos e problemas ambientais. Não traz a geometria por setor da alternativa assimétrica, matriz de fragilidade e devolutiva da oficina, nem reconcilia o texto “165,03 ha”.
 
-A [convocação municipal de 08/12/2026](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara) informa os dias 9 e 16 de dezembro, às 18h, na Sala Ponto MIS, Centro Cultural Brasital. Em 2026-12-12, o primeiro registro de participação ainda precisa de conferência e a segunda data é futura. A análise canônica está em `eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md`. A lac-15 permanece aberta.
+A [convocação municipal de 08/12/2026](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara) informa os dias 9 e 16 de dezembro, às 18h, na Sala Ponto MIS, Centro Cultural Brasital. Em 2026-12-12, o primeiro registro de participação ainda precisa de conferência e a segunda data é futura. A análise canônica está em `eixos/analises/juridico-territorial/zona-de-amortecimento-e-revisao-rejeitada.md`. A lac-15 foi encerrada em 2026-12-13 com resposta parcial.
 
-## Lacunas que este material COBRE
+## Balanço das fontes em 2026-12-13
 
-1. **Texto integral da LC 40/2006** — a norma mais citada pelo acervo agora
-   tem texto no repositório (antes: só os índices transcritos no anexo-i).
-2. **LC 39/2006 (PDM)** — não era citada pelo acervo; agora registrada no
-   caderno com `fonte_externa`.
-3. **Zoneamento municipal vetorial** — o portal exibe "Zoneamento vigente
-   (LC 40/2006)", "Zoneamento ambiental (PDA 2019)", "RBCV" e, desde
-   09/12/2026, "APA Itupararanga (estadual)" — com o teste espacial que mostra
-   o parque FORA da APA. A camada "Zoneamento proposto (rejeitado)" foi
-   removida do portal (registro em `geodados/`, não em exibição).
-4. **Contexto social municipal** — atas e demandas da consulta pública do PDM
-   (base da análise do eixo social de 09/12/2026).
-5. **Cadeia de alterações da LC 39/40** — LC 41/2006, LC 65/2008, LC 66/2012,
-   LC 102/2020, Lei 5.496/2022 e LC 125/2022 (anulada, com acórdão).
-6. **PDA 2019** — texto integral do estudo e mapas oficiais (Anexo 8.3.1-1 e
-   RBCV); identificação da lei como LC 103/2020.
-
-## Lacunas que este material ABRE (registro formal em `eixos/lacunas.yaml`)
-
-1. **ADPF 747/749 (STF, 2021)** — único item restante da lac-06 (inteiro teor
-   do mérito; portal STF bloqueia fetch; download manual).
-2. **APM e São Roque** (Lei Estadual 9.866/1997 arquivada; abrangência por
-   verificar + eventual decreto específico da APA) — lac-14.
-3. **Validação das reconstruções** PDA/RBCV — agora com o PM oficial da APA
-   como fonte (lac-04).
-4. **Comparativo espacial vigente × proposto no entorno de 500 m** (lac-07).
-5. **Clima em série** — INMET API inacessível por rotas atuais; CDA/BDMEP
-   manual (lac-11).
-6. **Visitação em série** — protocolo de contagem (lac-12).
+As notas de etapas anteriores preservam as datas da pesquisa. Para a situação atual, ver [registro com desfechos](../eixos/lacunas.yaml). As duas decisões de mérito do STF estão no acervo. O confronto do PDA e da RBCV quantificou as diferenças de desenho. O estudo não estima fração de proteção de mananciais, evolução climática local ou fluxo de visitantes. A comparação territorial com projetos rejeitados foi excluída.
 
 ## Regras de uso (D11/D12)
 
@@ -302,7 +275,7 @@ O [catálogo da Câmara](../territorio/fontes-camara.json) contém origens, edi�
 
 O [processo do PLC 1/2019](http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171) contém o relatório e 19 mapas recuperados. A [carta 126213](../fontes_externas/pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf) coincide byte a byte com a do repositório. Em `ferramentas/comparar_matas.py`, `subzona_pda.py` confere a edição, a grade e os anéis. Quatro preenchimentos RGB (76, 230, 0) correspondem às subzonas da classe. Um único polígono tem interseção de área com a unidade do CNUC. SIRGAS 2000 UTM 23S, seis marcas por eixo, maior resíduo 2,02 m e maior diferença nos cantos 3,17 m. São controles internos. Um trecho de retorno de 84,77 m no caminho original vira linha sem área em `make_valid`. A diferença de área para o anel e a diferença simétrica para `buffer(0)` devem ser inferiores a 0,001 m². Preservar o PDF original.
 
-No [relatório, pp. 120–122](../fontes_externas/pda-2019/pda-2019-texto-integral.pdf#page=120), a subzona local mede 264,13 ha. No PDF ajustado, 264,26 ha. No vetor reconstruído do portal, 264,27 ha. Interseção de 261,78 ha, 2,48 ha exclusivos da carta e 2,50 ha exclusivos do vetor. Interseção sobre união de 98,13%. São representações relacionadas. Não validam de forma independente o zoneamento inteiro. Manter lac-04 aberta.
+No [relatório, pp. 120–122](../fontes_externas/pda-2019/pda-2019-texto-integral.pdf#page=120), a subzona local mede 264,13 ha. No PDF ajustado, 264,26 ha. No vetor reconstruído do portal, 264,27 ha. Interseção de 261,78 ha, 2,48 ha exclusivos da carta e 2,50 ha exclusivos do vetor. Interseção sobre união de 98,13%. São representações relacionadas. Não validam de forma independente o zoneamento inteiro. A avaliação conjunta está abaixo, com desfecho parcial na lac-04.
 
 A parcela da carta além de 500 m tem 51,15 ha no NO, ante 51,63 ha no vetor. A parte ligada na faixa de 500 a 1.000 m corresponde a 36,28 ha dos 37,43 ha ligados do quadrante, já incluídos nos 101,31 ha do conjunto. Conferir [resultados e recuos](../publico/dados/entorno/faixas.json). A medição da drenagem abrange a porção da subzona além de 500 m. Nesta edição os 1,19 km estão integralmente entre 500 m e 1 km. A simulação aberta do mapa mostra a drenagem até 1 km. Não inferir direção nem vazão.
 
@@ -318,4 +291,18 @@ Os cinco originais municipais em `ibge-faces/` foram extraídos sem edição do 
 
 ## Patrimônio e paisagem em 2026-12-13
 
-A pasta `fontes_externas/patrimonio/` conserva a lista T do IPHAN de maio de 2026, três páginas de diários estaduais relativas ao processo da Brasital e duas cópias da Carta VIII de 2006. A cópia Emenda 09 é idêntica à referência 86, antes somente no apoio bibliográfico. O [método cartográfico e documental](patrimonio-e-mata.md) indica os registros, hashes, diferenças de edição e limites do CNEFE. O cadastro municipal completo de endereços do IBGE não é republicado. Somente os três equipamentos usados no teste entram na reprodução.
+A pasta `fontes_externas/patrimonio/` conserva a lista T do IPHAN de maio de 2026, três páginas de diários estaduais relativas ao processo da Brasital e duas cópias da Carta VIII de 2006. A cópia Emenda 09 é idêntica à referência 86, antes somente no apoio bibliográfico. O [método cartográfico e documental](patrimonio-e-mata.md) indica os registros, hashes, diferenças de edição e limites do CNEFE. O cadastro municipal completo de endereços do IBGE não é republicado. Somente os quatro equipamentos usados no teste entram na reprodução.
+
+## APTA e julgamento do STF em 2026-12-13
+
+O [boletim de 2025](../fontes_externas/referenciais/apta-sao-roque-vinhedos-2025.pdf#page=9) documenta o CAVE na APTA. O ano impresso na capa difere do ano que consta no nome do arquivo remoto. Ver [método, comparação entre mapas e controles](patrimonio-e-mata.md).
+
+O servidor do STF recusou a coleta direta nesta sessão. Foram preservados os inteiros teores publicados pela CNI, [ADPF 747/DF, p. 46](../fontes_externas/legislacao/stf-adpf-747-merito-2021.pdf#page=46) e [ADPF 749/DF, pp. 50–51](../fontes_externas/legislacao/stf-adpf-749-merito-2021.pdf#page=50). As sequências de páginas e os extratos de ata foram conferidos. A [publicação do STF](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=478437&tip=UN) distingue o julgamento integral do parcial. A conclusão se baseia nos dispositivos dos acórdãos. A verificação não incluiu validação criptográfica das assinaturas. As três URLs e as somas SHA-256 constam do [manifesto](../fontes_externas/MANIFESTO.json).
+
+## Conferência das reconstruções em 2026-12-13
+
+Executar `ferramentas/conferir_reconstrucoes.py` no ambiente do projeto para obter [as medidas](../publico/dados/entorno/reconstrucoes.json). A opção `--testar` reproduz o resultado sem sobrescrever. Os quatro arquivos de entrada são conferidos por SHA-256. O cálculo lê as linhas das pinturas com preenchimento par-ímpar e exclui os símbolos das legendas. Os polígonos de cada cor são reunidos antes de comparar áreas em SIRGAS 2000 UTM 23S. Usa-se a grade impressa do PDA. Para a RBCV assume-se grade linear pelas marcas de 47° e 46° O e de 23°, 24° e 25° S. Esses pressupostos não certificam datum nem precisão do levantamento.
+
+A interseção dividida pela união nas nove classes do PDA varia de 97,09% a 99,33%. Diferenças simétricas não devem ser somadas entre classes, pois uma troca de classe pode aparecer em ambas. A carta do projeto de 2019 não certifica o anexo promulgado. A área da carta de zoneamento não substitui o quadro da carta de fragilidade.
+
+Na RBCV, os núcleos coincidem em 74,24% pelo mesmo critério. Para a linha externa, a 1 cm por 13 km, testou-se uma tolerância gráfica de 500 m (cerca de 0,38 mm no papel), independente da proposta de ZA. Mediram-se 1.167,30 km do desenho da carta fora dessa vizinhança do vetor e 1.252,04 km no sentido inverso. Essas divergências incluem efeitos de ajuste e generalização. Não permitem concluir qual traçado está correto no terreno. O vetor só traz núcleos e linhas. Não se imputaram as demais classes da legenda. A camada é contexto regional e foi excluída da medição por ponto.

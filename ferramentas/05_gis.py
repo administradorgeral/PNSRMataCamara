@@ -376,16 +376,16 @@ VETORES = [
         "fonte": "fontes_externas/geodados/geojson/zoneamento-ambiental-pda2019.geojson",
         "campo_classe": "nome_classe",
         "campo_cor": "cor_hex",
-        "procedencia": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2). Comparação pendente com o mapa oficial em fontes_externas/pda-2019/ (lac-04).",
+        "procedencia": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2). As nove classes coincidem em 97,09% a 99,33% pela interseção sobre união com a carta do projeto de 2019. Uso exploratório. Sem certificação para lotes.",
     },
     {
         "id": "rbcv-cinturao-verde",
-        "nome": "RBCV — Cinturão Verde (UNESCO)",
+        "nome": "RBCV — reconstrução regional",
         "titulo": "Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo",
         "fonte": "fontes_externas/geodados/geojson/rbcv-cinturao-verde.geojson",
         "campo_classe": "classe",
         "campo_cor": "cor_hex",
-        "procedencia": "UNESCO/MaB — delimitação via hub pd2; RBCV citada no relatório [[p.11]] e [[p.173]]",
+        "procedencia": "Reconstrução do hub pd2. Os núcleos têm 74,24% de interseção sobre união com a carta de 2019. Não medir limites por ponto. Ver relatório [[p.11]] e [[p.173]].",
     },
 ]
 
@@ -448,10 +448,16 @@ if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cartas-pda", action="store_true", help="Atualizar só as cartas do PDA no catálogo existente")
-    if parser.parse_args().cartas_pda:
+    parser.add_argument("--vetores", action="store_true", help="Atualizar só os vetores do catálogo existente")
+    args = parser.parse_args()
+    if args.cartas_pda or args.vetores:
         caminho = D_DADOS / "camadas.json"
         dados = json.loads(caminho.read_text("utf-8"))
-        dados["cartas_pda"] = gerar_cartas_pda()
+        if args.cartas_pda:
+            dados["cartas_pda"] = gerar_cartas_pda()
+        if args.vetores:
+            dados["vetores"] = gerar_vetores()
+            print(len(dados["vetores"]), "vetores")
         caminho.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
         print(len(dados["cartas_pda"]), "cartas do PDA")
     else:

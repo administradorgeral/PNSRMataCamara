@@ -23,8 +23,8 @@ def testar():
     assert d["iphan"][1]["historico"] == "1950-02-15"
     assert d["reparos"][0]["diferenca_m2"] == 0
     assert d["toca_limite"] == {"municipal":True,"estadual":True,"comum":False}
-    assert set(d["cnefe"]["linhas"]) == {"parque", "brasital", "sitio"}
-    for id_,dist,tot,liga in [("brasital",943,3.55,7.43),("sitio",2864,3.85,5.40)]:
+    assert set(d["cnefe"]["linhas"]) == {"parque", "brasital", "sitio", "apta"}
+    for id_,dist,tot,liga in [("brasital",943,3.55,7.43),("sitio",2864,3.85,5.40),("apta",1185,1.44,1.64)]:
         s = d["locais"][id_]
         assert s["distancia_divisa_m"] == dist
         j = s["janelas"]
@@ -32,7 +32,7 @@ def testar():
         assert j["250"]["vegetacao"]["comum"]["total_ha"] == tot
         assert j["250"]["vegetacao"]["municipal"]["ligada_ha"] == liga
         for k in ["estadual","comum"]:
-            assert j["250"]["vegetacao"][k]["ligada_ha"] == 0
+            assert j["250"]["vegetacao"][k]["ligada_ha"] == (j["250"]["vegetacao"][k]["total_ha"] if id_ == "apta" else 0)
         for k in ["municipal","estadual","comum"]:
             anteriores = [0,0]
             for r in ["100","250","500"]:
@@ -46,10 +46,23 @@ def testar():
     assert d["separacao_brasital"]["entre_poligonos_m"] == 5.89
     assert d["separacao_brasital"]["fora_municipal_m"] == 0
     geo = json.loads((pasta/"patrimonio.geojson").read_text("utf8"))
-    assert len(geo["features"]) == 16
+    extra = d["confronto"]
+    assert extra["trecho_salvetti_engenho"]["area_ha"] == 1.68
+    assert extra["oeste_100m"]["ate_drenagem_m"] == 68
+    assert extra["apta"]["ate_face_tres_de_maio_m"] == 5
+    for raio, r in extra["apta"]["janelas"].items():
+        janela = d["locais"]["apta"]["janelas"][raio]
+        assert r["ligada_ha"] == janela["vegetacao"]["comum"]["ligada_alem_500_ha"]
+        assert r["com_area"] == 33 and r["trajeto_fixo_m2"] == 0
+        assert r["mesma_area_ha"] <= r["menor_ha"] <= r["ligada_ha"] <= r["maior_ha"]
+        assert r["drenagem_na_ligada_m"] <= janela["drenagem_m"]
+    j = extra["apta"]["janelas"]["250"]
+    assert (j["menor_ha"],j["maior_ha"],j["mesma_area_ha"]) == (1.26,1.57,.90)
+    assert j["sentinel"]["continua_na_classe_4_ha"] == j["ligada_ha"] == 1.44
+    assert len(geo["features"]) == 21
     assert all(shape(g["geometry"]).is_valid for g in geo["features"])
-    assert sum(g["properties"]["classe"] == "janela" for g in geo["features"]) == 6
-    print("OK · IPHAN, CNEFE local, cartas, 18 leituras, áreas e separação. Arquivos reproduzidos.")
+    assert sum(g["properties"]["classe"] == "janela" for g in geo["features"]) == 9
+    print("OK · IPHAN, CNEFE local, cartas, 27 leituras, APTA, 33 alinhamentos, áreas e separação. Arquivos reproduzidos.")
 
 
 if __name__ == "__main__":

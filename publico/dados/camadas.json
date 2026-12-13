@@ -983,7 +983,7 @@
     }
    ],
    "metadados": {
-    "procedência": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2). Comparação pendente com o mapa oficial em fontes_externas/pda-2019/ (lac-04)."
+    "procedência": "Reconstrução digital do Anexo 8.3.1-1 do PDA 2019 (hub pd2). As nove classes coincidem em 97,09% a 99,33% pela interseção sobre união com a carta do projeto de 2019. Uso exploratório. Sem certificação para lotes."
    },
    "bbox": {
     "oeste": -47.20887,
@@ -994,7 +994,7 @@
   },
   {
    "id": "rbcv-cinturao-verde",
-   "nome": "RBCV — Cinturão Verde (UNESCO)",
+   "nome": "RBCV — reconstrução regional",
    "titulo": "Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo",
    "tipo": "vetor",
    "arquivo": "dados/vetores/rbcv-cinturao-verde.geojson",
@@ -1010,7 +1010,7 @@
     }
    ],
    "metadados": {
-    "procedência": "UNESCO/MaB — delimitação via hub pd2; RBCV citada no relatório [[p.11]] e [[p.173]]"
+    "procedência": "Reconstrução do hub pd2. Os núcleos têm 74,24% de interseção sobre união com a carta de 2019. Não medir limites por ponto. Ver relatório [[p.11]] e [[p.173]]."
    },
    "bbox": {
     "oeste": -47.425001,

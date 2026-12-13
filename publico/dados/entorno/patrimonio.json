@@ -13,6 +13,15 @@
       "NV_GEO_COORD"
     ],
     "linhas": {
+      "apta": [
+        "95491362",
+        "CAVE CENTRO AGROECOLOGICO DE VITICULTURA E ENOLOGIA",
+        "TRES DE MAIO",
+        "900",
+        "-23.520324",
+        "-47.128168",
+        "1"
+      ],
       "brasital": [
         "63246789",
         "CENTRO CULTURAL BRASITAL",
@@ -93,6 +102,86 @@
     "municipal": true
   },
   "locais": {
+    "apta": {
+      "distancia_divisa_m": 1185,
+      "janelas": {
+        "100": {
+          "area_ha": 3.14,
+          "drenagem_m": 158,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 0.41,
+              "ligada_ha": 0.41,
+              "ligada_recorte_3000_ha": 0.41,
+              "ligada_alem_500_ha": 0.41
+            },
+            "estadual": {
+              "total_ha": 0.57,
+              "ligada_ha": 0.57,
+              "ligada_recorte_3000_ha": 0.57,
+              "ligada_alem_500_ha": 0.57
+            },
+            "municipal": {
+              "total_ha": 0.41,
+              "ligada_ha": 0.41,
+              "ligada_recorte_3000_ha": 0.41,
+              "ligada_alem_500_ha": 0.41
+            }
+          }
+        },
+        "250": {
+          "area_ha": 19.63,
+          "drenagem_m": 531,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 1.44,
+              "ligada_ha": 1.44,
+              "ligada_recorte_3000_ha": 1.44,
+              "ligada_alem_500_ha": 1.44
+            },
+            "estadual": {
+              "total_ha": 1.84,
+              "ligada_ha": 1.84,
+              "ligada_recorte_3000_ha": 1.84,
+              "ligada_alem_500_ha": 1.84
+            },
+            "municipal": {
+              "total_ha": 2.13,
+              "ligada_ha": 1.64,
+              "ligada_recorte_3000_ha": 1.64,
+              "ligada_alem_500_ha": 1.64
+            }
+          }
+        },
+        "500": {
+          "area_ha": 78.54,
+          "drenagem_m": 1184,
+          "alem_3000_ha": 0.0,
+          "vegetacao": {
+            "comum": {
+              "total_ha": 10.12,
+              "ligada_ha": 10.12,
+              "ligada_recorte_3000_ha": 10.12,
+              "ligada_alem_500_ha": 10.12
+            },
+            "estadual": {
+              "total_ha": 11.28,
+              "ligada_ha": 11.28,
+              "ligada_recorte_3000_ha": 11.28,
+              "ligada_alem_500_ha": 11.28
+            },
+            "municipal": {
+              "total_ha": 14.42,
+              "ligada_ha": 12.01,
+              "ligada_recorte_3000_ha": 12.01,
+              "ligada_alem_500_ha": 12.01
+            }
+          }
+        }
+      }
+    },
     "brasital": {
       "distancia_divisa_m": 943,
       "janelas": {
@@ -260,5 +349,203 @@
     "ate_parque_m": 915,
     "fora_municipal_m": 0.0,
     "fora_estadual_m": 5.89
+  },
+  "confronto": {
+    "apta": {
+      "alinhamentos": 33,
+      "ate_face_tres_de_maio_m": 5,
+      "ate_subzona_m": 230,
+      "janelas": {
+        "100": {
+          "subzona_ha": 0.0,
+          "ligada_na_subzona_ha": 0.0,
+          "ligada_ha": 0.41,
+          "drenagem_na_ligada_m": 0,
+          "com_area": 33,
+          "menor_ha": 0.33,
+          "maior_ha": 0.46,
+          "mesma_area_ha": 0.25,
+          "trajeto_fixo_m2": 0.0,
+          "sentinel": {
+            "sha256_scl": "1d6cbd80934163113097774216c3a407aeb6d7776adede93c671cc9bf53d6aa1",
+            "contagem_centros": {
+              "4": 11
+            },
+            "pixels_linha_coluna": [],
+            "alvo_no_ha": 0.41,
+            "classe_4_ha": 0.41,
+            "outras_classes_ha": 0.0,
+            "continua_na_classe_4_ha": 0.41
+          }
+        },
+        "250": {
+          "subzona_ha": 0.06,
+          "ligada_na_subzona_ha": 0.0,
+          "ligada_ha": 1.44,
+          "drenagem_na_ligada_m": 0,
+          "com_area": 33,
+          "menor_ha": 1.26,
+          "maior_ha": 1.57,
+          "mesma_area_ha": 0.9,
+          "trajeto_fixo_m2": 0.0,
+          "sentinel": {
+            "sha256_scl": "1d6cbd80934163113097774216c3a407aeb6d7776adede93c671cc9bf53d6aa1",
+            "contagem_centros": {
+              "4": 36
+            },
+            "pixels_linha_coluna": [],
+            "alvo_no_ha": 1.44,
+            "classe_4_ha": 1.44,
+            "outras_classes_ha": 0.0,
+            "continua_na_classe_4_ha": 1.44
+          }
+        },
+        "500": {
+          "subzona_ha": 10.21,
+          "ligada_na_subzona_ha": 7.88,
+          "ligada_ha": 10.12,
+          "drenagem_na_ligada_m": 138,
+          "com_area": 33,
+          "menor_ha": 9.6,
+          "maior_ha": 10.42,
+          "mesma_area_ha": 8.06,
+          "trajeto_fixo_m2": 0.0,
+          "sentinel": {
+            "sha256_scl": "1d6cbd80934163113097774216c3a407aeb6d7776adede93c671cc9bf53d6aa1",
+            "contagem_centros": {
+              "4": 249,
+              "5": 7
+            },
+            "pixels_linha_coluna": [
+              [
+                33,
+                12
+              ],
+              [
+                33,
+                13
+              ],
+              [
+                33,
+                14
+              ],
+              [
+                33,
+                15
+              ],
+              [
+                34,
+                12
+              ],
+              [
+                34,
+                13
+              ],
+              [
+                34,
+                14
+              ]
+            ],
+            "alvo_no_ha": 10.12,
+            "classe_4_ha": 9.83,
+            "outras_classes_ha": 0.29,
+            "continua_na_classe_4_ha": 9.83
+          }
+        }
+      }
+    },
+    "oeste_100m": {
+      "area_ha": 3.26,
+      "drenagem_m": 109,
+      "usos": {
+        "zoneamento-pmd2006-vigente": {
+          "sha256": "803f6bbcfa9bbb180b98bf20678f84d98353f75aaa618c7837c58c9db8c10143",
+          "reparos_na_copia": [],
+          "sem_classe_m2": 230.49,
+          "sobreposicao_m2": 137.74,
+          "uma_classe_ha": {
+            "ZUE-Desenvolvimento Turistico": 0.14,
+            "Densidade Media": 0.86,
+            "Central": 2.22
+          }
+        },
+        "zoneamento-pmd2006-do-kmz": {
+          "sha256": "3bdf4c109c5967b0c2dd2ba64e060cdacb0ccf421f1e59a3bd3f71c274d53dac",
+          "reparos_na_copia": [
+            {
+              "classe": "Central",
+              "motivo": "Self-intersection[281901.015167155 7395250.1319415]",
+              "diferenca_m2": 0.0
+            }
+          ],
+          "sem_classe_m2": 0.0,
+          "sobreposicao_m2": 15.79,
+          "uma_classe_ha": {
+            "ZUE-Desenvolvimento Turistico": 0.15,
+            "Densidade Media": 0.84,
+            "Central": 2.27
+          }
+        },
+        "zoneamento-ambiental-pda2019": {
+          "sha256": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82",
+          "reparos_na_copia": [],
+          "sem_classe_m2": 28.35,
+          "sobreposicao_m2": 8.3,
+          "uma_classe_ha": {
+            "ZPED_ESCO": 0.13,
+            "ZPURB": 3.12
+          }
+        }
+      },
+      "ate_drenagem_m": 68,
+      "ate_face_m": 0
+    },
+    "trecho_salvetti_engenho": {
+      "area_ha": 1.68,
+      "drenagem_m": 0,
+      "usos": {
+        "zoneamento-pmd2006-vigente": {
+          "sha256": "803f6bbcfa9bbb180b98bf20678f84d98353f75aaa618c7837c58c9db8c10143",
+          "reparos_na_copia": [],
+          "sem_classe_m2": 18.27,
+          "sobreposicao_m2": 188.56,
+          "uma_classe_ha": {
+            "ZUE-Desenvolvimento Turistico": 0.82,
+            "Densidade Media": 0.83
+          }
+        },
+        "zoneamento-pmd2006-do-kmz": {
+          "sha256": "3bdf4c109c5967b0c2dd2ba64e060cdacb0ccf421f1e59a3bd3f71c274d53dac",
+          "reparos_na_copia": [],
+          "sem_classe_m2": 0.0,
+          "sobreposicao_m2": 20.03,
+          "uma_classe_ha": {
+            "ZUE-Desenvolvimento Turistico": 0.85,
+            "Densidade Media": 0.83
+          }
+        },
+        "zoneamento-ambiental-pda2019": {
+          "sha256": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82",
+          "reparos_na_copia": [],
+          "sem_classe_m2": 0.0,
+          "sobreposicao_m2": 0.0,
+          "uma_classe_ha": {
+            "ZPED_ESCO": 0.6,
+            "ZPURB": 1.08
+          }
+        }
+      }
+    },
+    "carta": {
+      "pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
+      "geodados/geojson/zoneamento-ambiental-pda2019.geojson": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82"
+    },
+    "faces": {
+      "cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "dbf": "11bb911c5762fe97a00a98fafaa50ed14115f3ff2079fe3f11933c382cb59917",
+      "prj": "c9b61f7c5c0d268153118af4183b06d943c1652e94e1201f513a6dcf0ab06567",
+      "shp": "96e866da82a664ca1d83598b0b4944626bfc5a098bffaa1ca3f26ef771fa5306",
+      "shx": "f7e54f62e6959415596e795f439a61e1d39176044d9a2c70054bde5f05865a8b"
+    }
   }
 }

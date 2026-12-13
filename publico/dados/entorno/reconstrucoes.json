@@ -1,0 +1,79 @@
+{
+  "epsg": 31983,
+  "fontes": {
+    "pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
+    "geodados/geojson/zoneamento-ambiental-pda2019.geojson": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82",
+    "pda-2019/mapa-rbcv-2019-oficial.pdf": "719d998bd773e68a501f611c8fc994716ccf7e136eebc04f9f48988d1dc34f8d",
+    "geodados/geojson/rbcv-cinturao-verde.geojson": "cfa149ed3196e81e74a29c0c2950cc3990b07fb28c6a36cec86fe97c533a2512"
+  },
+  "pda": {
+    "ZDES_CB": {
+      "pdf_ha": 1637.56,
+      "vetor_ha": 1637.56,
+      "diferenca_simetrica_ha": 11.04,
+      "intersecao_sobre_uniao_pct": 99.33
+    },
+    "ZDES_SA": {
+      "pdf_ha": 3440.51,
+      "vetor_ha": 3440.62,
+      "diferenca_simetrica_ha": 34.49,
+      "intersecao_sobre_uniao_pct": 99.0
+    },
+    "ZPBIO": {
+      "pdf_ha": 3106.27,
+      "vetor_ha": 3106.3,
+      "diferenca_simetrica_ha": 38.18,
+      "intersecao_sobre_uniao_pct": 98.78
+    },
+    "ZPED_ERO": {
+      "pdf_ha": 7414.04,
+      "vetor_ha": 7414.05,
+      "diferenca_simetrica_ha": 79.13,
+      "intersecao_sobre_uniao_pct": 98.94
+    },
+    "ZPED_ESCO": {
+      "pdf_ha": 5965.06,
+      "vetor_ha": 5965.06,
+      "diferenca_simetrica_ha": 66.82,
+      "intersecao_sobre_uniao_pct": 98.89
+    },
+    "ZPURB": {
+      "pdf_ha": 2825.65,
+      "vetor_ha": 2825.52,
+      "diferenca_simetrica_ha": 40.42,
+      "intersecao_sobre_uniao_pct": 98.58
+    },
+    "ZPHID_SEN": {
+      "pdf_ha": 1468.29,
+      "vetor_ha": 1468.2,
+      "diferenca_simetrica_ha": 43.37,
+      "intersecao_sobre_uniao_pct": 97.09
+    },
+    "ZPHID_RUR": {
+      "pdf_ha": 3250.45,
+      "vetor_ha": 3250.48,
+      "diferenca_simetrica_ha": 56.75,
+      "intersecao_sobre_uniao_pct": 98.27
+    },
+    "ZPHID_INT": {
+      "pdf_ha": 1622.82,
+      "vetor_ha": 1622.9,
+      "diferenca_simetrica_ha": 47.16,
+      "intersecao_sobre_uniao_pct": 97.14
+    }
+  },
+  "rbcv": {
+    "RBCV_NUCLEO": {
+      "pdf_ha": 257799.98,
+      "vetor_ha": 261514.8,
+      "diferenca_simetrica_ha": 76772.52,
+      "intersecao_sobre_uniao_pct": 74.24
+    },
+    "RBCV_LIMITE": {
+      "pdf_km": 2019.47,
+      "vetor_km": 2423.8,
+      "pdf_fora_500m_km": 1167.3,
+      "vetor_fora_500m_km": 1252.04
+    }
+  }
+}

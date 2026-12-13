@@ -22,8 +22,9 @@ CNEFE = "https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estati
 ZIP_SHA = "08d919f038c13a0e2cc16d6ef2891e5a858f8f59bbf652bca2ab29e14d16aea5"
 CAMPOS = ("COD_UNICO_ENDERECO", "DSC_ESTABELECIMENTO", "NOM_SEGLOGR", "NUM_ENDERECO",
           "LATITUDE", "LONGITUDE", "NV_GEO_COORD")
-# Somente as três linhas de equipamentos públicos, na ordem dos campos acima.
+# Somente as quatro linhas de equipamentos públicos, na ordem dos campos acima.
 PONTOS = {
+    "apta": ["95491362", "CAVE CENTRO AGROECOLOGICO DE VITICULTURA E ENOLOGIA", "TRES DE MAIO", "900", "-23.520324", "-47.128168", "1"],
     "brasital": ["63246789", "CENTRO CULTURAL BRASITAL", "ARACAI", "250", "-23.532551", "-47.130891", "1"],
     "parque": ["204678044", "PARQUE MATA DA CAMARA", "MARIO DE ANDRADE", "0", "-23.527760", "-47.113732", "1"],
     "sitio": ["63381839", "SITIO SANTO ANTONIO", "MARIO DE ANDRADE", "6500", "-23.501603", "-47.091608", "1"],
@@ -40,14 +41,14 @@ FICHAS = {
 
 def conferir_cnefe(conteudo):
     if hashlib.sha256(conteudo).hexdigest() != ZIP_SHA:
-        raise ValueError("Conferir a edição do CNEFE antes de alterar os três pontos")
+        raise ValueError("Conferir a edição do CNEFE antes de alterar os quatro pontos")
     ids = {p[0] for p in PONTOS.values()}
     with zipfile.ZipFile(io.BytesIO(conteudo)) as z, z.open("3550605_SAO_ROQUE.csv") as f:
         linhas = csv.DictReader(io.TextIOWrapper(f, encoding="utf-8-sig"), delimiter=";")
         encontrados = [[r[c] for c in CAMPOS] for r in linhas if r["COD_UNICO_ENDERECO"] in ids]
     if sorted(encontrados) != sorted(PONTOS.values()):
         raise ValueError("Rever endereço, posição e homônimos no CNEFE")
-    print("CNEFE conferido em memória. Três endereços públicos.")
+    print("CNEFE conferido em memória. Quatro endereços públicos.")
 
 
 def registros():
@@ -156,6 +157,9 @@ def calcular():
     info["separacao_brasital"] = dict(entre_poligonos_m=round(segmento.length,2),
         ate_endereco_m=round(ref.distance(segmento)), ate_parque_m=round(parque.distance(segmento)),
         fora_municipal_m=round((segmento-municipio).length,2), fora_estadual_m=round((segmento-estado).length,2))
+    import entorno_apta
+    info["confronto"], extras = entorno_apta.medir(parque, pontos["apta"], estado, municipio, rios, segmento)
+    figuras.extend(extras)
     return info, dict(type="FeatureCollection",features=figuras)
 
 

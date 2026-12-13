@@ -44,6 +44,7 @@ TIPOS_ENTIDADE = {"unidade-conservacao", "area-protegida-estadual", "bacia-hidro
 PREFIJO_PAPEL = "papel:"
 CONFIANCAS = {"alta", "media", "baixa"}
 STATUS_LACUNA = {"aberta", "fechada"}
+DESFECHOS = ("respondida", "parcial", "limite", "excluida")
 SECOES_OBRIGATORIAS = [
     "## Achados",
     "## Relações entre eixos",
@@ -256,6 +257,10 @@ def main():
                 erros.append(f"lacuna {lid}: sem 'origem' (onde foi identificada)")
             if l.get("status") not in STATUS_LACUNA:
                 erros.append(f"lacuna {lid}: status inválido: {l.get('status')} (aberta|fechada)")
+            if l.get("status") == "fechada" and (l.get("desfecho") not in DESFECHOS or not str(l.get("sintese") or "").strip()):
+                erros.append(f"lacuna {lid}: conferir desfecho e síntese")
+            if l.get("status") == "aberta" and l.get("desfecho"):
+                erros.append(f"lacuna {lid}: aberta com desfecho")
             if l.get("status") == "fechada" and (not l.get("fechada_em") or not str(l.get("fechada_com", "")).strip()):
                 erros.append(f"lacuna {lid}: fechada sem 'fechada_em'/'fechada_com' (evidência obrigatória)")
             for e in (l.get("eixo") if isinstance(l.get("eixo"), list) else [l.get("eixo")]):
@@ -332,6 +337,7 @@ def main():
         ],
         "lacunas": {
             "abertas": sorted(l["id"] for l in lacunas_abertas),
+            "desfechos": {d: sorted(l["id"] for l in lacunas if l.get("desfecho") == d) for d in DESFECHOS},
             "fechadas": sorted(l["id"] for l in lacunas if l.get("status") == "fechada"),
         },
         "pendentes": pendentes,
