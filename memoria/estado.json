@@ -2,7 +2,7 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — Mata da Câmara, São Roque",
   "atualizado_em": "2026-12-13",
   "atualizado_por": "Codex",
-  "fase_atual": "D22. Lac-15 e lac-04 abertas. Comparação por mapas, com faces IBGE, paisagem e turismo. 121 fontes no manifesto, 49 normas, sete lacunas abertas. Conferir publicação e memória Space.",
+  "fase_atual": "D22. Lac-15 e lac-04 abertas. Vias IBGE, turismo e paisagem em 5444c81, publicado em Pages 49114083148. 121 fontes no manifesto, 49 normas e sete lacunas abertas. Space atualizado, relido com 58 blocos.",
   "tarefa_atual": "Localizar trechos em que a continuidade da vegetação dá apoio a ampliar a ZA além de 500 m. Rede original de 134,18 ha externos. O corte de 1 km perde 3,31 ha no SO. Dos 65,42 ha ligados pelo mesmo caminho em 33 alinhamentos, SO tem 38,63 e SE 26,55. NO tem 43,03 ha no original e 0,24 no caminho comum. Na SCL, 42,74 ha continuam ligados no NO. Não extrapolar para fauna ou largura ótima.",
   "proxima_acao": "Só mapas, com complementos cartográficos de procedência conhecida. Sem vistoria, audiência ou participação como etapa. As cartas 47531, 40537 e 21640 têm janela cartográfica e nenhum arquivo embutido. Não converter RGB em altitude. Verificar curvas cotadas ou modelo de elevação válido para a região comum às estradas Carmem Ribeiro Salvetti e do Engenho. Comparar relevo, drenagem e cobertura na mesma área, sem afirmar visibilidade, fluxo ou barreira a partir da proximidade. Distinguir declividade percentual e angular. Se a base não permitir visada, manter o limite explícito.",
   "bloqueios": [
@@ -11,6 +11,7 @@
   ],
   "notas": [
     "Ler docs/alcance-matas.md e docs/passagens-noroeste.md. Ferramentas na .venv. Se mudarem fontes, 07_fontes_externas.py --manifesto --versionados. comparar_matas.py gera alcance.json, alcance.geojson e alcance.svg. Executar teste_alcance.py, teste_passagens.py, teste_painel_verde.py --acervo, 04, 08, 09, teste_estudos.py e teste_leitor.py. Não incluir .kilo/ nem TCC avulso.",
-    "Estudo #vias-turismo-e-protecao-da-paisagem e #ate-onde-a-mata-continua. Mapa ?matas=1&alcance=1500&vias=1&estudo=zona-de-amortecimento-e-revisao-rejeitada. LC 39/2006 arts. 5º XII e 6º II, LC 40/2006 arts. 66 e 88–91, LC 9/1998 arts. 2º IV, 8º e 10–11 alterados pela LC 15/2000, Lei estadual 18.379/2025 Anexo I nº 46. Nenhuma dessas referências fixa automaticamente a ZA."
+    "Estudo #vias-turismo-e-protecao-da-paisagem e #ate-onde-a-mata-continua. Mapa ?matas=1&alcance=1500&vias=1&estudo=zona-de-amortecimento-e-revisao-rejeitada. LC 39/2006 arts. 5º XII e 6º II, LC 40/2006 arts. 66 e 88–91, LC 9/1998 arts. 2º IV, 8º e 10–11 alterados pela LC 15/2000, Lei estadual 18.379/2025 Anexo I nº 46. Nenhuma dessas referências fixa automaticamente a ZA.",
+    "Testes locais e públicos de estudos em Chromium 320 e Edge 390, local 1280. Leitor público Edge 390, nove pranchas e 248 destinos. Telas emuladas. 25 arquivos verificados byte a byte. 70 pares de citações e 51 externas. GitHub MCP pediu reautenticação. Publicação conferida por Git, API e Pages."
   ]
 }
