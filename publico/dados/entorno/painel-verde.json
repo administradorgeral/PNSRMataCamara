@@ -1,0 +1,313 @@
+{
+  "data": "2026-12-12",
+  "fonte": "DataGEO SP, Painel Verde, 2019 a 2026 parcial, ref. 39 de territorio/fontes-lacunas.json",
+  "unidade": "CNUC 5060.35.3845",
+  "base": "SIRGAS 2000 / UTM 23S, EPSG:31983",
+  "leitura": "Feições com área positiva. Uma feição pode atravessar faixas. Uniões descontam sobreposições. Área cartográfica, sem comprovação de perda, recuperação ou responsabilidade.",
+  "janela_4326": [
+    -47.18,
+    -23.59,
+    -47.04,
+    -23.44
+  ],
+  "filtro_janela": {
+    "total": 407,
+    "sede": 6,
+    "aproximada": 1,
+    "retidas": 400
+  },
+  "faixas_externas_m": {
+    "0_500": {
+      "intervencao": {
+        "feicoes": 2,
+        "acima_1_m2": 2,
+        "uniao_m2": 348.0
+      },
+      "supressao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "reparacao": {
+        "feicoes": 1,
+        "acima_1_m2": 1,
+        "uniao_m2": 2484.6
+      },
+      "restauracao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 2832.7,
+      "autuacao_e_reparacao_m2": 0.0
+    },
+    "500_1000": {
+      "intervencao": {
+        "feicoes": 5,
+        "acima_1_m2": 3,
+        "uniao_m2": 2270.0
+      },
+      "supressao": {
+        "feicoes": 2,
+        "acima_1_m2": 2,
+        "uniao_m2": 705.0
+      },
+      "reparacao": {
+        "feicoes": 6,
+        "acima_1_m2": 6,
+        "uniao_m2": 7754.2
+      },
+      "restauracao": {
+        "feicoes": 1,
+        "acima_1_m2": 1,
+        "uniao_m2": 822.1
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 9280.7,
+      "autuacao_e_reparacao_m2": 2269.7
+    },
+    "1000_2000": {
+      "intervencao": {
+        "feicoes": 13,
+        "acima_1_m2": 13,
+        "uniao_m2": 8389.1
+      },
+      "supressao": {
+        "feicoes": 34,
+        "acima_1_m2": 34,
+        "uniao_m2": 10793.0
+      },
+      "reparacao": {
+        "feicoes": 6,
+        "acima_1_m2": 4,
+        "uniao_m2": 1831.3
+      },
+      "restauracao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 19641.1,
+      "autuacao_e_reparacao_m2": 1370.6
+    },
+    "2000_3000": {
+      "intervencao": {
+        "feicoes": 16,
+        "acima_1_m2": 16,
+        "uniao_m2": 35305.5
+      },
+      "supressao": {
+        "feicoes": 32,
+        "acima_1_m2": 32,
+        "uniao_m2": 25994.6
+      },
+      "reparacao": {
+        "feicoes": 14,
+        "acima_1_m2": 13,
+        "uniao_m2": 24686.4
+      },
+      "restauracao": {
+        "feicoes": 1,
+        "acima_1_m2": 1,
+        "uniao_m2": 86.0
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 67406.4,
+      "autuacao_e_reparacao_m2": 18666.1
+    }
+  },
+  "mata_500_1000": {
+    "intervencao": {
+      "feicoes": 3,
+      "acima_1_m2": 3,
+      "uniao_m2": 1064.5
+    },
+    "supressao": {
+      "feicoes": 2,
+      "acima_1_m2": 2,
+      "uniao_m2": 705.0
+    },
+    "reparacao": {
+      "feicoes": 4,
+      "acima_1_m2": 4,
+      "uniao_m2": 1947.5
+    },
+    "restauracao": {
+      "feicoes": 1,
+      "acima_1_m2": 1,
+      "uniao_m2": 651.4
+    },
+    "conservacao_manejo": {
+      "feicoes": 0,
+      "acima_1_m2": 0,
+      "uniao_m2": 0.0
+    },
+    "uniao_temas_m2": 3303.0,
+    "autuacao_e_reparacao_m2": 1064.5
+  },
+  "mata_ligada_500_1000": {
+    "intervencao": {
+      "feicoes": 2,
+      "acima_1_m2": 2,
+      "uniao_m2": 470.8
+    },
+    "supressao": {
+      "feicoes": 0,
+      "acima_1_m2": 0,
+      "uniao_m2": 0.0
+    },
+    "reparacao": {
+      "feicoes": 2,
+      "acima_1_m2": 2,
+      "uniao_m2": 470.8
+    },
+    "restauracao": {
+      "feicoes": 0,
+      "acima_1_m2": 0,
+      "uniao_m2": 0.0
+    },
+    "conservacao_manejo": {
+      "feicoes": 0,
+      "acima_1_m2": 0,
+      "uniao_m2": 0.0
+    },
+    "uniao_temas_m2": 470.8,
+    "autuacao_e_reparacao_m2": 470.8
+  },
+  "quadrantes_mata_500_1000": {
+    "NO": {
+      "intervencao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "supressao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "reparacao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "restauracao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 0.0,
+      "autuacao_e_reparacao_m2": 0.0
+    },
+    "NE": {
+      "intervencao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "supressao": {
+        "feicoes": 2,
+        "acima_1_m2": 2,
+        "uniao_m2": 705.0
+      },
+      "reparacao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "restauracao": {
+        "feicoes": 1,
+        "acima_1_m2": 1,
+        "uniao_m2": 651.4
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 1355.5,
+      "autuacao_e_reparacao_m2": 0.0
+    },
+    "SO": {
+      "intervencao": {
+        "feicoes": 2,
+        "acima_1_m2": 2,
+        "uniao_m2": 470.8
+      },
+      "supressao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "reparacao": {
+        "feicoes": 2,
+        "acima_1_m2": 2,
+        "uniao_m2": 470.8
+      },
+      "restauracao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 470.8,
+      "autuacao_e_reparacao_m2": 470.8
+    },
+    "SE": {
+      "intervencao": {
+        "feicoes": 1,
+        "acima_1_m2": 1,
+        "uniao_m2": 593.8
+      },
+      "supressao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "reparacao": {
+        "feicoes": 2,
+        "acima_1_m2": 2,
+        "uniao_m2": 1476.7
+      },
+      "restauracao": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "conservacao_manejo": {
+        "feicoes": 0,
+        "acima_1_m2": 0,
+        "uniao_m2": 0.0
+      },
+      "uniao_temas_m2": 1476.7,
+      "autuacao_e_reparacao_m2": 593.8
+    }
+  }
+}

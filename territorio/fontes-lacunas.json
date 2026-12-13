@@ -1,0 +1,2386 @@
+{
+  "data": "2026-12-12",
+  "origem_sha256": "82cff83a7a85944fdb88bad97ab9d6233dc4d34ba8d49acf9934ee7843470d72",
+  "criterio": "Índice de descoberta. Cópias locais preservadas sem alterações. Integridade não atesta pertinência, vigência, autoria ou precisão. HTML armazenado como dados inertes. A coleta de 2026 é parcial. As fontes HTTP exigem reconferência junto ao emissor.",
+  "referencias": [
+    {
+      "n": 1,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei complementar nº 103/2020 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020",
+      "nota": "Não confundir norma e minuta do PDA (12)."
+    },
+    {
+      "n": 2,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Edição 1041/2021 - STF",
+      "url_indicada": "https://www.stf.jus.br/arquivo/cms/informativoSTF/anexo/Informativo_PDF/Informativo_stf_1041.pdf",
+      "nota": "Ver cópia secundária em 52."
+    },
+    {
+      "n": 3,
+      "situacao": "pagina",
+      "titulo_indice": "Decreto SP 66.829/2022",
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2022/decreto-66829-08.06.2022.html"
+    },
+    {
+      "n": 4,
+      "situacao": "pagina",
+      "titulo_indice": "Lei SP 10.100/1998",
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10100-01.12.1998.html"
+    },
+    {
+      "n": 5,
+      "situacao": "pagina",
+      "titulo_indice": "Lei SP 16.568/2017",
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16568-10.11.2017.html"
+    },
+    {
+      "n": 6,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei complementar nº 66/2012 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/66-2012",
+      "nota": "LC 66/2012 já no manifesto. Conferir atualização."
+    },
+    {
+      "n": 7,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei complementar nº 82/2015 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/82-2015"
+    },
+    {
+      "n": 8,
+      "situacao": "pdf",
+      "titulo_indice": "Documento digitalizado da Câmara, id 120881",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120881"
+    },
+    {
+      "n": 9,
+      "situacao": "pdf",
+      "titulo_indice": "CONFLITO DE COMPETÊNCIA N - MPRS",
+      "url_indicada": "https://www.mprs.mp.br/adins/arquivo/parecer/97531/?filename=5213381-59_2024_8_21_7000_002.pdf"
+    },
+    {
+      "n": 10,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Caso Chevron e ADPF 747: a deferência judicial à - UPF",
+      "url_indicada": "https://ojs.upf.br/index.php/rjd/en/article/download/15982/114118024/15317255"
+    },
+    {
+      "n": 11,
+      "situacao": "reaproveitada",
+      "titulo_indice": "SGB · equações IDF para São Roque, posto Mairinque",
+      "url_indicada": "https://rigeo.sgb.gov.br/bitstream/doc/22154/1/SP_Sao_Roque_Relatorio_IDF_2019.pdf",
+      "nota": "Curva IDF, não é uma série do parque."
+    },
+    {
+      "n": 12,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Minuta do PDA de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf"
+    },
+    {
+      "n": 13,
+      "situacao": "triagem-web",
+      "titulo_indice": "Meio Ambiente — Pró-Reitoria de Extensão - PROEX UFSCar",
+      "url_indicada": "https://www.proex.ufscar.br/comunidade/projetos/meio-ambiente"
+    },
+    {
+      "n": 14,
+      "situacao": "pagina",
+      "titulo_indice": "Projeto de Lei Complementar Nº ... - Câmara Municipal de São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171"
+    },
+    {
+      "n": 15,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Carta VIII · áreas especiais",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 16,
+      "situacao": "pagina",
+      "titulo_indice": "Audiências sobre o plano de manejo · O Democrata",
+      "url_indicada": "https://www.odemocrata.com.br/sao-roque-realiza-audiencias-publicas-sobre-plano-de-manejo-da-mata-da-camara/"
+    },
+    {
+      "n": 17,
+      "situacao": "triagem-web",
+      "titulo_indice": "Vereadores esvaziam sessão e travam a Câmara de Sorocaba",
+      "url_indicada": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/regiao-de-sorocaba/2026/12/342726-vereadores-esvaziam-sessao-e-travam-a-camara-de-sorocaba.html"
+    },
+    {
+      "n": 18,
+      "situacao": "pagina",
+      "titulo_indice": "CIIAGRO · estação São Roque 112, janela de seis horas",
+      "url_indicada": "http://www.ciiagro.org.br/janeladofruticultor/estacao.php?id=112",
+      "nota": "Amostra de seis horas. Não comprova série contínua."
+    },
+    {
+      "n": 19,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Monitoramento UGRHI 10 - SigRH",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events//CBH-SMT/10734/monitoramento-ugrhi-10---smt-cob-10-v4.pdf"
+    },
+    {
+      "n": 20,
+      "situacao": "pdf",
+      "titulo_indice": "Análises preliminares de precipitação · simpósio ABRH",
+      "url_indicada": "https://files.abrhidro.org.br/Eventos/Trabalhos/4/PAP020296.pdf"
+    },
+    {
+      "n": 21,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Boletim Meteorológico Agosto 2020 - INMET",
+      "url_indicada": "https://portal.inmet.gov.br/uploads/notastecnicas/BOLETIM_SP_CAPITAL_AGOSTO_2020.pdf",
+      "nota": "Complemento 21b, boletim de outra data, identifica os postos na p.7."
+    },
+    {
+      "n": 22,
+      "situacao": "pdf",
+      "titulo_indice": "São Roque · Decreto 9.391/2020, Conselho Gestor",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=151056",
+      "nota": "Art. 3º na p.3. Dois anos e possibilidade de reeleição. Conferir ato em exercício."
+    },
+    {
+      "n": 23,
+      "situacao": "via-alternativa",
+      "titulo_indice": "Decreto 10.329/2024",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10329-2024",
+      "nota": "Diários 465 e 1003 (23a e 23b). Decreto 10.329/2024 revogado pelo art. 6º do Decreto 10.804/2026."
+    },
+    {
+      "n": 24,
+      "situacao": "pagina",
+      "titulo_indice": "São Roque segue com plano de manejo de mata - Correio da Manhã",
+      "url_indicada": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/2026/09/319012-sao-roque-segue-com-plano-de-manejo-de-mata.html"
+    },
+    {
+      "n": 25,
+      "situacao": "pagina",
+      "titulo_indice": "Vereador Julio Mariano apoia Projeto que visa reativar Mata da",
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-julio-mariano-apoia-projeto-que-visa-reativar-mata-da-camara"
+    },
+    {
+      "n": 26,
+      "situacao": "pagina",
+      "titulo_indice": "Plano de Manejo da Mata da Câmara avança com oficinas",
+      "url_indicada": "https://www.odemocrata.com.br/plano-de-manejo-da-mata-da-camara-avanca-com-oficinas-participativas-em-sao-roque/"
+    },
+    {
+      "n": 27,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Proposta de revisão da LC 39/2006",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 28,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Estudos preliminares da revisão urbana",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 29,
+      "situacao": "pagina",
+      "titulo_indice": "Plano de Manejo - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo"
+    },
+    {
+      "n": 30,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Brasília, 17 de dezembro de 2021 Nº 1041 - STF",
+      "url_indicada": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1041.htm",
+      "nota": "Ver 52. Não substituir inteiro teor por informativo."
+    },
+    {
+      "n": 31,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "SEMIL Coordenadoria de Recursos Hídricos - CRHI Secretaria",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/ckfinder/files/ativos%20fehidro(1).pdf"
+    },
+    {
+      "n": 32,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Escanhoela · trilha principal do parque",
+      "url_indicada": "https://fernandosantiago.com.br/tccescanhoela.pdf"
+    },
+    {
+      "n": 33,
+      "situacao": "pdf",
+      "titulo_indice": "Emenda 5/2026-L · São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=369280",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 34,
+      "situacao": "triagem-web",
+      "titulo_indice": "Tempestade adia desfile das escolas de samba de São Roque - G1",
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/02/17/tempestade-inunda-avenida-e-adia-desfile-das-escolas-de-samba-de-sao-roque.ghtml"
+    },
+    {
+      "n": 35,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei complementar nº 40/2006 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/40-2006",
+      "nota": "LC 40/2006 no manifesto. Conferir redação aplicável."
+    },
+    {
+      "n": 36,
+      "situacao": "metadados",
+      "titulo_indice": "DataGEO · Reserva da Biosfera do Cinturão Verde",
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B8724CBD5-DDD8-4311-B851-08CDEE64118C%7D",
+      "nota": "Metadados não provam interseção. WFS do ambiente datageowms desabilitado nesta consulta."
+    },
+    {
+      "n": 37,
+      "situacao": "pdf",
+      "titulo_indice": "Revisão urbana · etapa 3, minutas normativas",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_completa_27031019.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 38,
+      "situacao": "pagina",
+      "titulo_indice": "Proposituras - Alesp",
+      "url_indicada": "https://www.al.sp.gov.br/propositura/pesquisa?listaIdTipoProcesso=8&__ncforminfo=n2jF3kqDCwi8fUVenuCOLm6PRTz2gwsyTi5rzaOBctFixezEg2MCG0MLJcCGNpQ-W_JV5_RpllDHrVQB7HhbQLy6nb5VjzM2&idAutor=10592"
+    },
+    {
+      "n": 39,
+      "situacao": "dados",
+      "titulo_indice": "Painel Verde do Estado de São Paulo",
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/app/?ctx=PAINELVERDE",
+      "nota": "40 consultas anuais por tema e metadados. Localização e situação exigem controle. Sem imputação individual."
+    },
+    {
+      "n": 40,
+      "situacao": "pdf",
+      "titulo_indice": "CETESB · parecer técnico sobre a SP-270",
+      "url_indicada": "https://smastr16.blob.core.windows.net/2001/2020/03/b-parecer-tecnico-cetesb-053_20_ie.pdf",
+      "nota": "Conferir trecho antes de vincular uma ação ao parque."
+    },
+    {
+      "n": 41,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Prefeitura de São Roque/SP - Sexta-feira, 18 de Julho de 2025",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10498-2025/Arquivos/1"
+    },
+    {
+      "n": 42,
+      "situacao": "pdf",
+      "titulo_indice": "contexto do turismo em são roque (sp) - ECA-USP",
+      "url_indicada": "https://www.eca.usp.br/acervo/producao-academica/003010784.pdf"
+    },
+    {
+      "n": 43,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Revisão urbana · consolidação da proposta",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_consolidacao_proposta_06100128.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 44,
+      "situacao": "pdf",
+      "titulo_indice": "Apresentação de revisão do Plano Diretor",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/apresentacao_3_audiencia_sao_joao_novo_18105023.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 45,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "direito ambiental - STF",
+      "url_indicada": "https://www.stf.jus.br/arquivo/cms/publicacaoPublicacaoTematica/anexo/DireitoAmbiental.pdf"
+    },
+    {
+      "n": 46,
+      "situacao": "pdf",
+      "titulo_indice": "ESTADO DE SANTA CATARINA GABINETE DO GOVERNADOR 6",
+      "url_indicada": "https://portalelegis.alesc.sc.gov.br/documentos/NQEPN"
+    },
+    {
+      "n": 47,
+      "situacao": "pdf",
+      "titulo_indice": "ADPF 747 · despacho de 30/09/2020 em cópia secundária",
+      "url_indicada": "https://static.congressoemfoco.com.br/2020/10/ADPF747-2.pdf",
+      "nota": "Não é o julgamento de mérito."
+    },
+    {
+      "n": 48,
+      "situacao": "pdf",
+      "titulo_indice": "a política nacional de mudanças climáticas em ação - abrampa",
+      "url_indicada": "https://abrampa.org.br/wp-content/uploads/2023/09/A-Politica-Nacional-de-Mudancas-Climaticas-em-Acao_-A-atuacao-do-Ministerio-Publico.pdf"
+    },
+    {
+      "n": 49,
+      "situacao": "pdf",
+      "titulo_indice": "stf-1041.pdf",
+      "url_indicada": "https://dhg1h5j42swfq.cloudfront.net/2022/03/01111446/stf-1041.pdf"
+    },
+    {
+      "n": 50,
+      "situacao": "pdf",
+      "titulo_indice": "A PARTICIPAÇÃO SOCIAL NA POLÍTICA AMBIENTAL BRASILEIRA",
+      "url_indicada": "https://ojs.ufgd.edu.br/videre/article/download/16896/9765/61561"
+    },
+    {
+      "n": 51,
+      "situacao": "triagem-web",
+      "titulo_indice": "É inconstitucional a revogação de Resolução do Conama que",
+      "url_indicada": "https://buscadordizerodireito.com.br/jurisprudencia/7660/e-inconstitucional-a-revogacao-de-resolucao-do-conama-que-protegia-o-meio-ambiente-sem-que-ela-seja-substituida-ou-atualizada-por-outra-que-tambem-garanta-protecao"
+    },
+    {
+      "n": 52,
+      "situacao": "pdf",
+      "titulo_indice": "Informativo STF 1041 em cópia secundária",
+      "url_indicada": "https://arquivos-trilhante-sp.s3.sa-east-1.amazonaws.com/documentos/informativos/informativo-1041-stf.pdf",
+      "nota": "Espelho. Não usar como acórdão."
+    },
+    {
+      "n": 53,
+      "situacao": "triagem-web",
+      "titulo_indice": "Artigo 6 - Lei nº 12.305 / 2010 - Modelo Inicial",
+      "url_indicada": "https://modeloinicial.com.br/lei/L-12305-2010/lei-12305/art-6"
+    },
+    {
+      "n": 54,
+      "situacao": "pagina",
+      "titulo_indice": "ALESP · sessão de 13/11/2003",
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/ementario/anexos/142aSO031113.htm"
+    },
+    {
+      "n": 55,
+      "situacao": "pdf",
+      "titulo_indice": "FUNDAÇÃO FLORESTAL - PORTARIA FF nº 008/2011",
+      "url_indicada": "https://smastr16.blob.core.windows.net/fundacaoflorestal/2012/02/aaapaaitupararangaaconvidaaentidadesadaasociedadea_arquivo.pdf"
+    },
+    {
+      "n": 56,
+      "situacao": "pdf",
+      "titulo_indice": "Ocleres Andrade Matos Garreta Harkot.pdf - TEDE",
+      "url_indicada": "https://bibliotecatede.uninove.br/bitstream/tede/2068/2/Ocleres%20Andrade%20Matos%20Garreta%20Harkot.pdf"
+    },
+    {
+      "n": 57,
+      "situacao": "pdf",
+      "titulo_indice": "Sociedade & Natureza, v. 32, p. 75–91",
+      "url_indicada": "https://www.scielo.br/j/sn/a/xpr8cQdtJhcGk5nSTXxrhQM/?format=pdf&lang=pt"
+    },
+    {
+      "n": 58,
+      "situacao": "pdf",
+      "titulo_indice": "Mapa estadual de áreas de proteção de mananciais",
+      "url_indicada": "https://smastr16.blob.core.windows.net/portalmananciais/sites/209/2021/12/mapa_apm_aprm_portal-1.pdf"
+    },
+    {
+      "n": 59,
+      "situacao": "pagina",
+      "titulo_indice": "Lei nº 9.866, de 28/11/1997 - Alesp",
+      "url_indicada": "https://www.al.sp.gov.br/norma/5976",
+      "nota": "Texto da Lei 9.866/1997 também no manifesto."
+    },
+    {
+      "n": 60,
+      "situacao": "pagina",
+      "titulo_indice": "Licenciamento Ambiental Unificado - CETESB",
+      "url_indicada": "https://licenciamento.cetesb.sp.gov.br/legislacao/estadual/decretos/decretos.asp"
+    },
+    {
+      "n": 61,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Panorama regional · Sorocaba",
+      "url_indicada": "https://planejamento.sorocaba.sp.gov.br/wp-content/uploads/2024/04/panorama-regional-v512jun2017.pdf"
+    },
+    {
+      "n": 62,
+      "situacao": "pagina",
+      "titulo_indice": "Caracterização Geral - CBH-AT",
+      "url_indicada": "https://comiteat.sp.gov.br/a-bacia/caracterizacao-geral/"
+    },
+    {
+      "n": 63,
+      "situacao": "pagina",
+      "titulo_indice": "Lei SP 1.172/1976",
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1976/lei-1172-17.11.1976.html"
+    },
+    {
+      "n": 64,
+      "situacao": "metadados",
+      "titulo_indice": "Zoneamento das Áreas de 1ª e 2ª Categorias Destinadas ... - DataGeo",
+      "url_indicada": "http://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BB5F98C53-360A-47C2-B7C2-F1FB85396481%7D"
+    },
+    {
+      "n": 65,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Anurofauna do PNMSR · relatório do IFSP",
+      "url_indicada": "https://fernandosantiago.com.br/icsapos.pdf",
+      "nota": "Ver divergência de famílias na p.5."
+    },
+    {
+      "n": 66,
+      "situacao": "triagem-web",
+      "titulo_indice": "Projeto de lei sobre área de mananciais gera preocupação entre",
+      "url_indicada": "https://www.granjaviana.com.br/noticia/projeto-de-lei-sobre-area-de-mananciais-gera-preocupacao-entre-ambientalistas-e-moradores-da-regiao"
+    },
+    {
+      "n": 67,
+      "situacao": "pdf",
+      "titulo_indice": "PDPA APM Alto Juquiá.pdf",
+      "url_indicada": "https://smastr20.blob.core.windows.net/mananciais/PDPA%20APM%20Alto%20Juqui%C3%A1.pdf"
+    },
+    {
+      "n": 68,
+      "situacao": "metadados",
+      "titulo_indice": "DataGEO · delimitação da Lei 1.172/1976",
+      "url_indicada": "http://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BCDF7D49E-375B-46FF-A0A3-3871FAB31B42%7D"
+    },
+    {
+      "n": 69,
+      "situacao": "metadados",
+      "titulo_indice": "DataGEO · catálogo de camadas WMS",
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoserver/ows?service=wms&version=1.1.1&request=GetCapabilities"
+    },
+    {
+      "n": 70,
+      "situacao": "pagina",
+      "titulo_indice": "RB Cinturão Verde da Cidade de São Paulo | RBRB",
+      "url_indicada": "https://reservasdabiosfera.org.br/reserva/rb-cinturao-verde/"
+    },
+    {
+      "n": 71,
+      "situacao": "pagina",
+      "titulo_indice": "reserva da biosfera do cinturão verde de são paulo. - CPLP MaB",
+      "url_indicada": "https://www.cplpmab.org/cintur%C3%A3o-verde-s%C3%A3o-paulo"
+    },
+    {
+      "n": 72,
+      "situacao": "metadados",
+      "titulo_indice": "RBCV · camada de terceiros, metadados",
+      "url_indicada": "https://geo.ambientare.com.br/server/rest/services/0_DADOS_REFERENCIAIS/DADOS_REF_ESPECIALISTAS_FLORA/MapServer/126",
+      "nota": "Serviço de terceiros. Não usar como limite oficial."
+    },
+    {
+      "n": 73,
+      "situacao": "fora-do-recorte",
+      "titulo_indice": "Roberta Averna Valente - UFSCar",
+      "url_indicada": "https://web-01.ufscar.br/spdi/Scriptlattes/DCA-So-CCTS/membro-1582627535733911.html"
+    },
+    {
+      "n": 74,
+      "situacao": "fora-do-recorte",
+      "titulo_indice": "Luiz Carlos de Faria | Escavador",
+      "url_indicada": "https://www.escavador.com/sobre/8570239/luiz-carlos-de-faria"
+    },
+    {
+      "n": 75,
+      "situacao": "pagina",
+      "titulo_indice": "Resumo do Expediente - 29ª Sessão Ordinária de 2019",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Sessoes/Documento/116178"
+    },
+    {
+      "n": 76,
+      "situacao": "pdf",
+      "titulo_indice": "licenciamento e controle ambiental",
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2025/06/IV-LICENCIAMENTO-E-CONTROLE-AMBIENTAL.pdf"
+    },
+    {
+      "n": 77,
+      "situacao": "fora-do-recorte",
+      "titulo_indice": "Inventário Florestal SP 2020 | PDF | Ecologia de sistemas - Scribd",
+      "url_indicada": "https://pt.scribd.com/document/626051711/tabela-municipio-inventario-florestal-if-2020-1"
+    },
+    {
+      "n": 78,
+      "situacao": "metadados",
+      "titulo_indice": "DataGEO · inventário florestal de 2020",
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B9A45FE3D-C444-4E8D-AE3B-8037D38EF4B3%7D"
+    },
+    {
+      "n": 79,
+      "situacao": "metadados",
+      "titulo_indice": "Geoportal GeoRSS. - DataGeo",
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoportal/rest/find/document?searchText=invent%C3%A1rio+florestal&start=1&max=10&f=html&dojo.preventCache=1723680000000"
+    },
+    {
+      "n": 80,
+      "situacao": "pdf",
+      "titulo_indice": "Mensagem 10/2018 · Jardim Santa Vitória",
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2018/03/PLE-2018-010.pdf"
+    },
+    {
+      "n": 81,
+      "situacao": "triagem-web",
+      "titulo_indice": "Documentos - Pesquisa - Câmara Municipal de São Roque",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Pesquisa/81?Pesquisa=Avancada&Pagina=3&Modulo=8&Classificacao=349"
+    },
+    {
+      "n": 82,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "São Roque - - Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP?Pagina=1&Pesquisa=Simples&TipoId=26&Ano=2019&Ordernacao=MaisRelevante&SituacaoId=0&AnoFinal"
+    },
+    {
+      "n": 83,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "- Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP?Pagina=1&Pesquisa=Simples&TipoId=0&Numero&Ano=2019&CidadeId=0&SituacaoId=1&AnoFinal&Ordernacao=MaisRelevante"
+    },
+    {
+      "n": 84,
+      "situacao": "pdf",
+      "titulo_indice": "Minuta de revisão da LC 40/2006",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_40_2006_2026__29093802.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 85,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei complementar nº 39/2006 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/39-2006",
+      "nota": "LC 39/2006 no manifesto. Conferir redação aplicável."
+    },
+    {
+      "n": 86,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Anexos da revisão urbana",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 87,
+      "situacao": "pdf",
+      "titulo_indice": "CRITÉRIOS DE PROJETO DE ESTRUTURAS DE LINHAS AÉREAS",
+      "url_indicada": "https://repositorio.ufmg.br/bitstream/1843/34369/1/Disserta%C3%A7%C3%A3o_Elvys.pdf"
+    },
+    {
+      "n": 88,
+      "situacao": "pdf",
+      "titulo_indice": "ANÁLISE DA TENDÊNCIA PLUVIOMÉTRICA NA REGIÃO",
+      "url_indicada": "https://ojs.ufgd.edu.br/rbclima/article/download/15668/8680/54134"
+    },
+    {
+      "n": 89,
+      "situacao": "pdf",
+      "titulo_indice": "Procedimento para Construção da Equação de Chuva a partir das",
+      "url_indicada": "https://publicacoes.amigosdanatureza.org.br/index.php/gerenciamento_de_cidades/article/download/1343/1365/7093"
+    },
+    {
+      "n": 90,
+      "situacao": "pdf",
+      "titulo_indice": "Estimativa do balanço hídrico climatológico da bacia hidrográfica do",
+      "url_indicada": "https://revistas.unicentro.br/index.php/ambiencia/article/download/3561/pdf/18152"
+    },
+    {
+      "n": 91,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "BOLETIM CLIMATOLÓGICO DO ESTADO DE SÃO PAULO - INMET",
+      "url_indicada": "https://portal.inmet.gov.br/uploads/notastecnicas/Boletim_clima_SP_ABRIL_2017.pdf"
+    },
+    {
+      "n": 92,
+      "situacao": "pdf",
+      "titulo_indice": "Trabalho II FLUHIDROS 2024",
+      "url_indicada": "https://files.abrhidro.org.br/Eventos/Trabalhos/239/II-FLUHIDROS0176-1-20240623-230812.pdf"
+    },
+    {
+      "n": 93,
+      "situacao": "pagina",
+      "titulo_indice": "Gráficos - Informacoes das PCDs Cemaden",
+      "url_indicada": "http://resources.cemaden.gov.br/graficos/interativo/grafico_CEMADEN.php?idpcd=7275&uf=SP",
+      "nota": "Página do sistema sem confirmação da série local."
+    },
+    {
+      "n": 94,
+      "situacao": "triagem-web",
+      "titulo_indice": "Sibh - MAPA - Chuva Agora - SP Águas",
+      "url_indicada": "https://cth.daee.sp.gov.br/sibh/mapa"
+    },
+    {
+      "n": 95,
+      "situacao": "pagina",
+      "titulo_indice": "Portal Agrometeorológico e Hidrológico do Estado de São Paulo",
+      "url_indicada": "https://www.ciiagro.org.br/diario"
+    },
+    {
+      "n": 96,
+      "situacao": "pagina",
+      "titulo_indice": "Informacoes das PCDs Cemaden",
+      "url_indicada": "http://resources.cemaden.gov.br/graficos/interativo/grafico_CEMADEN.php?menu=periodo&idpcd=7704&uf=SP",
+      "nota": "Página do sistema sem confirmação da série local."
+    },
+    {
+      "n": 97,
+      "situacao": "triagem-web",
+      "titulo_indice": "introdução ao produto chuva - Sibh - SP Águas",
+      "url_indicada": "https://cth.daee.sp.gov.br/sibh/graficos?station_type=plu"
+    },
+    {
+      "n": 98,
+      "situacao": "metadados",
+      "titulo_indice": "SGB · registro bibliográfico do estudo IDF da ref. 11",
+      "url_indicada": "https://rigeo.sgb.gov.br/handle/doc/22154",
+      "nota": "Documento na ref. 11."
+    },
+    {
+      "n": 99,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "ESTUDO DE IMPACTO AMBIENTAL - SigRH",
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/6728/4diagnstico-meio-fsico.pdf"
+    },
+    {
+      "n": 100,
+      "situacao": "pagina",
+      "titulo_indice": "Banco de Dados Pluviométricos",
+      "url_indicada": "http://ph.daee.sp.gov.br/Pluviometricos"
+    },
+    {
+      "n": 101,
+      "situacao": "pdf",
+      "titulo_indice": "Precipitação de intensidade máxima · Even3",
+      "url_indicada": "https://static.even3.com/anais/1069801.pdf"
+    },
+    {
+      "n": 102,
+      "situacao": "pagina",
+      "titulo_indice": "Relações hidroquímicas e avaliação de entradas antrópicas na",
+      "url_indicada": "https://tratamentodeagua.com.br/artigo/entradas-antropicas-qualidade-aguas-superficiais-sp/"
+    },
+    {
+      "n": 103,
+      "situacao": "triagem-web",
+      "titulo_indice": "Chuva forte provoca deslizamento de terra em São Roque; vídeo - G1",
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/10/07/chuva-forte-provoca-deslizamento-de-terra-em-sao-roque-video.ghtml"
+    },
+    {
+      "n": 104,
+      "situacao": "pagina",
+      "titulo_indice": "Defesa Civil de SP envia 15 alertas Cell Broadcast e registra",
+      "url_indicada": "https://www.agenciasp.sp.gov.br/sem-categoria/defesa-civil-de-sp-envia-15-alertas-cell-broadcast-e-registra-rajadas-de-vento-de-ate-926-km-h-na-madrugada-deste-sabado-12/"
+    },
+    {
+      "n": 105,
+      "situacao": "triagem-web",
+      "titulo_indice": "Queimadas em São Paulo em 2026: focos por município",
+      "url_indicada": "https://calculadorarural.com.br/queimadas/sp"
+    },
+    {
+      "n": 106,
+      "situacao": "fora-do-recorte",
+      "titulo_indice": "Calendário de Plantio de São Roque (SP) 2026/2027",
+      "url_indicada": "https://calculadorarural.com.br/agro/sp/sao-roque"
+    },
+    {
+      "n": 107,
+      "situacao": "triagem-web",
+      "titulo_indice": "Morro da Vila Aguiar pega fogo - JE Online",
+      "url_indicada": "https://jeonline.com.br/noticia/10594/morro-da-vila-aguiar-pega-fogo"
+    },
+    {
+      "n": 108,
+      "situacao": "pdf",
+      "titulo_indice": "Defesa Civil · resposta ao Requerimento 79/2025, queimadas",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Arquivo/353368",
+      "nota": "Sem dados de 2021 na resposta (p.1). Não atribuir os totais ao parque."
+    },
+    {
+      "n": 109,
+      "situacao": "triagem-web",
+      "titulo_indice": "Conheça o Município Turístico de São Roque",
+      "url_indicada": "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-sao-roque"
+    },
+    {
+      "n": 110,
+      "situacao": "triagem-web",
+      "titulo_indice": "São Roque: turismo rural e roteiro de vinhos atrai 600 mil pessoas",
+      "url_indicada": "https://www.jornalcruzeiro.com.br/sorocaba/regiao/2023/07/718530-sao-roque-turismo-rural-e-roteiro-de-vinhos-atrai-600-mil-pessoas-por-ano.html"
+    },
+    {
+      "n": 111,
+      "situacao": "triagem-web",
+      "titulo_indice": "Parque natural municipal Mata da Câmara - Aprecesp",
+      "url_indicada": "https://www.turismopaulista.tur.br/atrativo/195_parque_natural_municipal_mata_da_camara"
+    },
+    {
+      "n": 112,
+      "situacao": "triagem-web",
+      "titulo_indice": "Parque Natural Municipal da Mata da Câmara - Em São Roque",
+      "url_indicada": "https://emsaoroque.com.br/locais/mata-da-camara/"
+    },
+    {
+      "n": 113,
+      "situacao": "triagem-web",
+      "titulo_indice": "Trilha na Mata da Câmara em São Roque - YouTube",
+      "url_indicada": "https://www.youtube.com/shorts/qV6Ynkyjcag"
+    },
+    {
+      "n": 114,
+      "situacao": "pagina",
+      "titulo_indice": "Secretaria da Divisão de Meio Ambiente - Prefeitura de São Roque",
+      "url_indicada": "https://www.saoroque.sp.gov.br/secretarias/divisao-de-meio-ambiente"
+    },
+    {
+      "n": 115,
+      "situacao": "pagina",
+      "titulo_indice": "Mata da Câmara torna-se Unidade de Conservação com",
+      "url_indicada": "https://www.odemocrata.com.br/mata-da-camara-torna-se-unidade-de-conservacao-com-reconhecimento-nacional/"
+    },
+    {
+      "n": 116,
+      "situacao": "triagem-web",
+      "titulo_indice": "Turismo São Roque",
+      "url_indicada": "https://turisaor.hospedasite.com/"
+    },
+    {
+      "n": 117,
+      "situacao": "via-alternativa",
+      "titulo_indice": "Lei ordinária nº 2.499/1999 – São Roque/SP - Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999",
+      "nota": "Ver 118a, pp. 6–8. A lei de 1982 remete a mapa anexo ainda não recuperado."
+    },
+    {
+      "n": 118,
+      "situacao": "via-alternativa",
+      "titulo_indice": "Lei ordinária nº 5.053/2019 – São Roque/SP | Legislação Digital",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5053-2019",
+      "nota": "Ver 118a, pp. 13–16. Distinguir a lei 5.053 do autógrafo 5.059."
+    },
+    {
+      "n": 119,
+      "situacao": "via-alternativa",
+      "titulo_indice": "Decreto 9.391/2020 · via alternativa",
+      "url_indicada": "https://legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/9391-2020/Arquivos/1",
+      "nota": "Ver ato digitalizado na ref. 22, pp. 1–3."
+    },
+    {
+      "n": 120,
+      "situacao": "via-alternativa",
+      "titulo_indice": "Decreto 10.329/2024 · via alternativa",
+      "url_indicada": "https://legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10329-2024/Arquivos/1",
+      "nota": "Mesmo ato da ref. 23. Ver 23a, pp. 23–24. Revogado em 2026."
+    },
+    {
+      "n": 121,
+      "situacao": "pdf",
+      "titulo_indice": "MINUTA PARA REVISÃO DA LEI COMPLEMENTAR N°40/2006",
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_lc_40_06___20-01-26_para_audiencias_publicas_20110417.pdf",
+      "nota": "Histórico da revisão urbana. Não usar como norma ou zoneamento vigente."
+    },
+    {
+      "n": 122,
+      "situacao": "pdf",
+      "titulo_indice": "Tribunal de Justiça de Minas Gerais",
+      "url_indicada": "https://www5.tjmg.jus.br/jurisprudencia/relatorioEspelhoAcordao.do?inteiroTeor=true&ano=15&ttriCodigo=1&codigoOrigem=0687&numero=005427&sequencial=001&sequencialAcordao=0"
+    },
+    {
+      "n": 123,
+      "situacao": "pdf",
+      "titulo_indice": "Zonas de influência em unidades de conservação de manejo ... - ISSA",
+      "url_indicada": "http://issa.net.br/upload/paginainfo/2025/9/635/original/influence-zones-in-sustainable-use-conservation-units-a-case-study-in-the-municipality-of-guaruj-sp.pdf",
+      "nota": "Estudo do Guarujá, não transferir distâncias."
+    },
+    {
+      "n": 124,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Zonas de amortecimento de UCs em áreas urbanas consolidadas",
+      "url_indicada": "https://juristube.com.br/colunistas/talden-farias/zonas-de-amortecimento-de-ucs-em-areas-urbanas-consolidadas"
+    },
+    {
+      "n": 125,
+      "situacao": "triagem-web",
+      "titulo_indice": "Fundação de Estudos e Pesquisas Agricolas e Florestais",
+      "url_indicada": "https://atlaspublico.com.br/empresa/50786714000145",
+      "nota": "Ver o contrato no PNCP em fontes-za 12b e a Portaria 891/2026 em 125a. Cadastro empresarial não demonstra execução."
+    },
+    {
+      "n": 126,
+      "situacao": "pdf",
+      "titulo_indice": "1 PARECER 269/2022 Parecer ao Projeto de Lei nº 088 de 08 de",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=217617"
+    },
+    {
+      "n": 127,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "Lei municipal 5.505/2022",
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5505-2022/Arquivos/1"
+    },
+    {
+      "n": 128,
+      "situacao": "pdf",
+      "titulo_indice": "Mensagem 86/2025 · abertura de crédito",
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=351231"
+    },
+    {
+      "n": 129,
+      "situacao": "reaproveitada",
+      "titulo_indice": "Guia de aranhas da Mata da Câmara",
+      "url_indicada": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf"
+    },
+    {
+      "n": 130,
+      "situacao": "pagina",
+      "titulo_indice": "Vista do Análise da fragilidade potencial e emergente do município",
+      "url_indicada": "https://periodicos.ufsm.br/geografia/article/view/44092/html"
+    },
+    {
+      "n": 131,
+      "situacao": "pdf",
+      "titulo_indice": "análise da fragilidade ambiental utilizando técnicas em sig",
+      "url_indicada": "https://periodicos.ufs.br/geonordeste/article/download/16026/16208/69648"
+    },
+    {
+      "n": 132,
+      "situacao": "pdf",
+      "titulo_indice": "Ross · análise empírica da fragilidade dos ambientes",
+      "url_indicada": "https://files.cercomp.ufg.br/weby/up/365/o/Ross.pdf"
+    },
+    {
+      "n": 133,
+      "situacao": "triagem-web",
+      "titulo_indice": "Parque Natural Municipal de São Roque - “Mata da Câmara”",
+      "url_indicada": "https://pt.wikipedia.org/wiki/Parque_Natural_Municipal_de_S%C3%A3o_Roque_-_%E2%80%9CMata_da_C%C3%A2mara%E2%80%9D"
+    },
+    {
+      "n": 134,
+      "situacao": "triagem-web",
+      "titulo_indice": "Conheça a Reserva Mata da Câmara",
+      "url_indicada": "https://residencialviladamata.com.br/conheca-reserva-mata-da-camara/"
+    },
+    {
+      "n": 135,
+      "situacao": "pdf",
+      "titulo_indice": "PLANO DIRETOR AMBIENTAL DE SOROCABA Corporação Andina",
+      "url_indicada": "https://meioambiente.sorocaba.sp.gov.br/gestaoambiental/wp-content/uploads/sites/4/2015/12/pda-finalvoliir.pdf"
+    },
+    {
+      "n": 136,
+      "situacao": "acesso-pendente",
+      "titulo_indice": "texto (parte 2) - SP Águas",
+      "url_indicada": "https://www.spaguas.sp.gov.br/site/wp-content/uploads/2026/01/Vol-II-Fisico-Tomo-2-Texto-Parte-2.pdf"
+    },
+    {
+      "n": 137,
+      "situacao": "pdf",
+      "titulo_indice": "FEEMA - Revista Eletrônica da PGE-RJ",
+      "url_indicada": "https://revistaeletronica.pge.rj.gov.br/index.php/pge/article/download/245/192/826"
+    },
+    {
+      "n": 138,
+      "situacao": "fora-do-recorte",
+      "titulo_indice": "MapBiomas Alerta Brasil | Laudos 915784",
+      "url_indicada": "https://plataforma.alerta.mapbiomas.org/laudo/915784",
+      "nota": "Laudo individual. Não incorporado nem utilizado para imputação."
+    },
+    {
+      "n": 139,
+      "situacao": "pdf",
+      "titulo_indice": "Livro de Resumos do SICINPE 2025",
+      "url_indicada": "http://mtc-m21d.sid.inpe.br/col/sid.inpe.br/mtc-m21d/2025/08.20.18.33/doc/Livro_Resumos_SICINPE_2025.pdf?linktype=relative&languagebutton=pt-BR&forcehistorybackflag=1&ibiurl.clientinformation.citingitem=sid.inpe.br/bibdigital/2022/04.04.04.34&parentidentifiercitedby=8JMKD3MGPCW/46L2EES+8JMKD3MGPCW/46KTH32+8JMKD3MGPCW/3DT298S+6qtX3pFwXQZ4iE8KMKjdY/KFQ6T&forcerecentflag=0&searchinputvalue=*"
+    },
+    {
+      "n": 140,
+      "situacao": "fora-do-recorte",
+      "titulo_indice": "Loteamento de alto padrão: viva bem e more próximo de São Paulo",
+      "url_indicada": "https://residencialviladamata.com.br/loteamento-de-alto-padrao-viva-bem-e-more-proximo-de-sao-paulo/"
+    },
+    {
+      "n": 141,
+      "situacao": "pdf",
+      "titulo_indice": "CETESB · parecer sobre a CGA de Araçariguama",
+      "url_indicada": "https://smastr16.blob.core.windows.net/consema/2013/11/Parecer_Tecnico_CETESB-065-13-IPSR.pdf"
+    },
+    {
+      "n": 142,
+      "situacao": "pagina",
+      "titulo_indice": "Fernando Santiago dos Santos/Mata da Câmara",
+      "url_indicada": "https://fernandosantiago.com.br/pubmataca.htm"
+    },
+    {
+      "n": 143,
+      "situacao": "resumo",
+      "titulo_indice": "Habitat split and the global decline of amphibians - PubMed",
+      "url_indicada": "https://pubmed.ncbi.nlm.nih.gov/18079402/",
+      "nota": "Resumo via Europe PMC, PMID 18079402, DOI 10.1126/science.1149374."
+    },
+    {
+      "n": 144,
+      "situacao": "resumo",
+      "titulo_indice": "Habitat split and the global decline of amphibians - Penn State",
+      "url_indicada": "https://pure.psu.edu/en/publications/habitat-split-and-the-global-decline-of-amphibians/",
+      "nota": "Mesmo trabalho de 143. Sem íntegra."
+    },
+    {
+      "n": 145,
+      "situacao": "pdf",
+      "titulo_indice": "Becker et al. · ciclo de vida, desmatamento e conservação de anfíbios em SP",
+      "url_indicada": "https://www.amphibiatree.org/sites/amphibiatree.org/files/BeckerETAL2010.pdf",
+      "nota": "Estudo estadual. Distingue ambientes de reprodução, sem prescrever largura ao PNMSR."
+    },
+    {
+      "n": 146,
+      "situacao": "resumo",
+      "titulo_indice": "Habitat Split as a Cause of Local Population Declines of Amphibians",
+      "url_indicada": "https://www.researchgate.net/publication/26816079_Habitat_Split_as_a_Cause_of_Local_Population_Declines_of_Amphibians_with_Aquatic_Larvae",
+      "nota": "Resumo via Europe PMC, PMID 19758391, DOI 10.1111/j.1523-1739.2009.01324.x."
+    },
+    {
+      "n": 147,
+      "situacao": "pagina",
+      "titulo_indice": "Lista de aves da Mata da Câmara, São Roque-SP",
+      "url_indicada": "http://www.aultimaarcadenoe.com.br/lista-de-aves-da-mata-da-camara/",
+      "nota": "Lista de divulgação. Conferir observações, datas e método."
+    }
+  ],
+  "arquivos": [
+    {
+      "id": "3",
+      "ref": 3,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/3.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2022/decreto-66829-08.06.2022.html",
+      "bytes": 26125,
+      "sha256": "d30b2d2199ac5c064b18274d88b3386e534cefdff1b7e160e3b843bb80e0bfd8",
+      "rotulo": "Decreto SP 66.829/2022"
+    },
+    {
+      "id": "4",
+      "ref": 4,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/4.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10100-01.12.1998.html",
+      "bytes": 6116,
+      "sha256": "58dfe05041ff8de831b7356cd02d0defb52e1469f0ad09d8648cd9721f49fc39",
+      "rotulo": "Lei SP 10.100/1998"
+    },
+    {
+      "id": "5",
+      "ref": 5,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/5.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16568-10.11.2017.html",
+      "bytes": 38735,
+      "sha256": "cd8cefdc1302a6812eb31cd45b46adf1a6ec00797aa6ce111f57104d7a8bf419",
+      "rotulo": "Lei SP 16.568/2017"
+    },
+    {
+      "id": "8",
+      "ref": 8,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/8.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120881",
+      "bytes": 50738,
+      "sha256": "7a5a42992e6e5280969eebd30954d1ccc8c93ec81ea01f51b9bd55bac0faacfe",
+      "paginas": 1,
+      "rotulo": "Documento digitalizado da Câmara, id 120881"
+    },
+    {
+      "id": "9",
+      "ref": 9,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/9.pdf",
+      "origem": "https://www.mprs.mp.br/adins/arquivo/parecer/97531/?filename=5213381-59_2024_8_21_7000_002.pdf",
+      "bytes": 386006,
+      "sha256": "820d83c4fb9fe946edb2f78720e14e28bf0ad4d9c8aac25df7370789ab7860a4",
+      "paginas": 25,
+      "rotulo": "CONFLITO DE COMPETÊNCIA N - MPRS"
+    },
+    {
+      "id": "11",
+      "ref": 11,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/fisico/063-sao-roque-chuvas-idf.pdf",
+      "origem": "https://rigeo.sgb.gov.br/bitstream/doc/22154/1/SP_Sao_Roque_Relatorio_IDF_2019.pdf",
+      "bytes": 5007657,
+      "sha256": "8464ee042779613cc7ba7a8150f22a95c76a9ec300730523bd78db735b06be16",
+      "paginas": 14
+    },
+    {
+      "id": "12",
+      "ref": 12,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/processo/053-pda-minuta-2019.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf",
+      "bytes": 986304,
+      "sha256": "1f390b51d7ca1e2656feb4ac1552879168f34aabedf05ffc65c621b44e5c3ef0",
+      "paginas": 44
+    },
+    {
+      "id": "14",
+      "ref": 14,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/14.html.bin",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171",
+      "bytes": 68574,
+      "sha256": "86444ff8480cab375382f4145fbbe67ff7473114027791a1d41e7bcbaa55a8c7",
+      "rotulo": "Projeto de Lei Complementar Nº ... - Câmara Municipal de São Roque"
+    },
+    {
+      "id": "15",
+      "ref": 15,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/fisico/086-carta-viii-areas-especiais.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+      "bytes": 742313,
+      "sha256": "c4ac87d5e7daedf91b831a85b5593f3e58e1a24a31b51c1e8afa87907cc9dd22",
+      "paginas": 1
+    },
+    {
+      "id": "16",
+      "ref": 16,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/16.html.bin",
+      "origem": "https://www.odemocrata.com.br/sao-roque-realiza-audiencias-publicas-sobre-plano-de-manejo-da-mata-da-camara/",
+      "bytes": 72515,
+      "sha256": "113e84577a10197804f2601d50a0b96e0082b20423bd6a0dfe6d6063794aff84"
+    },
+    {
+      "id": "18",
+      "ref": 18,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/18.html.bin",
+      "origem": "https://www.ciiagro.org.br/janeladofruticultor/estacao.php?id=112",
+      "bytes": 23129,
+      "sha256": "8de7bad97fd1e79e9979586cc364fa22f55e04f5e83661122b2a32c0f71237d6",
+      "rotulo": "CIIAGRO · estação São Roque 112, janela de seis horas"
+    },
+    {
+      "id": "20",
+      "ref": 20,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/20.pdf",
+      "origem": "https://files.abrhidro.org.br/Eventos/Trabalhos/4/PAP020296.pdf",
+      "bytes": 981962,
+      "sha256": "7a9e936ec68dba4469be46f271f6f544444159edf56805abc744adef9bef3140",
+      "paginas": 8,
+      "rotulo": "Análises preliminares de precipitação · simpósio ABRH"
+    },
+    {
+      "id": "22",
+      "ref": 22,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/22.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=151056",
+      "bytes": 1646537,
+      "sha256": "a6f0badf7b21406b5a798d6c8f6a0aa13d393d836980265d444d5358ccdfe6d2",
+      "paginas": 3,
+      "rotulo": "São Roque · Decreto 9.391/2020, Conselho Gestor"
+    },
+    {
+      "id": "24",
+      "ref": 24,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/24.html.bin",
+      "origem": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/2026/09/319012-sao-roque-segue-com-plano-de-manejo-de-mata.html",
+      "bytes": 54446,
+      "sha256": "1b8ee26d2455f263c3439a52f618670051a8bf1e00e78366f472abb20f1a3fb1",
+      "rotulo": "São Roque segue com plano de manejo de mata - Correio da Manhã"
+    },
+    {
+      "id": "25",
+      "ref": 25,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/25.html.bin",
+      "origem": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-julio-mariano-apoia-projeto-que-visa-reativar-mata-da-camara",
+      "bytes": 129873,
+      "sha256": "283b0f88db2eb1b80a26d9e762df588c9232358072d00de01d9045db5542024c",
+      "rotulo": "Vereador Julio Mariano apoia Projeto que visa reativar Mata da"
+    },
+    {
+      "id": "26",
+      "ref": 26,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/26.html.bin",
+      "origem": "https://www.odemocrata.com.br/plano-de-manejo-da-mata-da-camara-avanca-com-oficinas-participativas-em-sao-roque/",
+      "bytes": 67704,
+      "sha256": "36790d39248a0f733fa81a2fdee7aa82166d8044f43ae8c1d07bc60ecf2d7afc",
+      "rotulo": "Plano de Manejo da Mata da Câmara avança com oficinas"
+    },
+    {
+      "id": "27",
+      "ref": 27,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/historico-urbano/089-minuta-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf",
+      "bytes": 507563,
+      "sha256": "7c9872e2dfe8ffd7fad18658f3b1e1eeaf95772ddce779fa04752e474178a9bd",
+      "paginas": 48
+    },
+    {
+      "id": "28",
+      "ref": 28,
+      "grupo": "historico-urbano",
+      "arquivo": "estudos-pdm-2026/estudos-preliminares.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf",
+      "bytes": 17698912,
+      "sha256": "4d037abbca862ae36febfca75274c758f6ac02c9df1b38237d1350f80e6df9b3",
+      "paginas": 183
+    },
+    {
+      "id": "29",
+      "ref": 29,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/29.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo",
+      "bytes": 130948,
+      "sha256": "3e6ec19fa04962466cf0db0587e1dfcd23a753c5e46584a2e8907915aed3cfc3",
+      "rotulo": "Plano de Manejo - Prefeitura de São Roque"
+    },
+    {
+      "id": "32",
+      "ref": 32,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/campo/002-trilha-escanhoela.pdf",
+      "origem": "https://fernandosantiago.com.br/tccescanhoela.pdf",
+      "bytes": 5771599,
+      "sha256": "c6c01b0bf3e0d63287d4c0318b4eb78034d13beafcfccf041f51bfcbacf0f0ac",
+      "paginas": 93,
+      "rotulo": "Trilha principal e monitoramento · TCC de Escanhoela"
+    },
+    {
+      "id": "33",
+      "ref": 33,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/lacunas/historico-urbano/33.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=369280",
+      "bytes": 160321,
+      "sha256": "5eedb6e8c3848ac8fa87679a010dc714c68d061ec081ab8d06b76849ffabf5de",
+      "paginas": 2,
+      "rotulo": "Emenda 5/2026-L · São Roque"
+    },
+    {
+      "id": "36",
+      "ref": 36,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/36.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B8724CBD5-DDD8-4311-B851-08CDEE64118C%7D",
+      "bytes": 15962,
+      "sha256": "5f74d251c8bfc1f21c134543b3529a6bf2f83e011bbac685167e627ac020d832",
+      "rotulo": "DataGEO · Reserva da Biosfera do Cinturão Verde"
+    },
+    {
+      "id": "37",
+      "ref": 37,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/lacunas/historico-urbano/37.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_completa_27031019.pdf",
+      "bytes": 7068165,
+      "sha256": "598fa9ab5d0eab416d9f4387cd7a8570f18400cb3f925f86eec1624c1d2b13f1",
+      "paginas": 167,
+      "rotulo": "Revisão urbana · etapa 3, minutas normativas"
+    },
+    {
+      "id": "38",
+      "ref": 38,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/38.html.bin",
+      "origem": "https://www.al.sp.gov.br/propositura/pesquisa?listaIdTipoProcesso=8&__ncforminfo=n2jF3kqDCwi8fUVenuCOLm6PRTz2gwsyTi5rzaOBctFixezEg2MCG0MLJcCGNpQ-W_JV5_RpllDHrVQB7HhbQLy6nb5VjzM2&idAutor=10592",
+      "bytes": 7359,
+      "sha256": "45b22abc820b91873a5d7074a5c531314925081c08f28615f5b22d4f01fc053f",
+      "rotulo": "Proposituras - Alesp"
+    },
+    {
+      "id": "40",
+      "ref": 40,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/40.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/2001/2020/03/b-parecer-tecnico-cetesb-053_20_ie.pdf",
+      "bytes": 4218712,
+      "sha256": "34c3219cdaaf775b77be3043022e734c45e9509730f7006fa3e195f0fa1b184a",
+      "paginas": 120,
+      "rotulo": "CETESB · parecer técnico sobre a SP-270"
+    },
+    {
+      "id": "42",
+      "ref": 42,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/42.pdf",
+      "origem": "https://www.eca.usp.br/acervo/producao-academica/003010784.pdf",
+      "bytes": 6930550,
+      "sha256": "94f33f512f43e236d2d31cd729b4aa84dd833e3ef22d18c2ea416f0c5fcc3ae8",
+      "paginas": 245,
+      "rotulo": "contexto do turismo em são roque (sp) - ECA-USP"
+    },
+    {
+      "id": "43",
+      "ref": 43,
+      "grupo": "historico-urbano",
+      "arquivo": "estudos-pdm-2026/consolidacao-da-proposta.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_consolidacao_proposta_06100128.pdf",
+      "bytes": 17050351,
+      "sha256": "c628b0a9a5e12d2bffc1adfe56f7ee4e4eddf242fe96601aab0efbd10e5a74e5",
+      "paginas": 140,
+      "rotulo": "Revisão urbana · consolidação da proposta"
+    },
+    {
+      "id": "44",
+      "ref": 44,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/lacunas/historico-urbano/44.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/apresentacao_3_audiencia_sao_joao_novo_18105023.pdf",
+      "bytes": 2863698,
+      "sha256": "96a50c9e1e847455b9396e7fecf6a9f74971e38528dcb1de6fd60f355e843149",
+      "paginas": 33,
+      "rotulo": "Apresentação de revisão do Plano Diretor"
+    },
+    {
+      "id": "46",
+      "ref": 46,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/46.pdf",
+      "origem": "https://portalelegis.alesc.sc.gov.br/documentos/NQEPN",
+      "bytes": 1505325,
+      "sha256": "e3d1ccc47d67c95de6b5d1555d13ad613999d4539404464d67f22164ffdd631f",
+      "paginas": 34,
+      "rotulo": "ESTADO DE SANTA CATARINA GABINETE DO GOVERNADOR 6"
+    },
+    {
+      "id": "47",
+      "ref": 47,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/47.pdf",
+      "origem": "https://static.congressoemfoco.com.br/2020/10/ADPF747-2.pdf",
+      "bytes": 141211,
+      "sha256": "a0f9b31b52006065e0e8034cf371b84c400da862c5c3fa2a1c66be6c6ac3c53f",
+      "paginas": 3,
+      "rotulo": "ADPF 747 · despacho de 30/09/2020 em cópia secundária"
+    },
+    {
+      "id": "48",
+      "ref": 48,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/48.pdf",
+      "origem": "https://abrampa.org.br/wp-content/uploads/2023/09/A-Politica-Nacional-de-Mudancas-Climaticas-em-Acao_-A-atuacao-do-Ministerio-Publico.pdf",
+      "bytes": 11804559,
+      "sha256": "b96904555a4ba3c41bd74fe24ca06a55c3e860146b8937c5f764eb062038a024",
+      "paginas": 415,
+      "rotulo": "a política nacional de mudanças climáticas em ação - abrampa"
+    },
+    {
+      "id": "49",
+      "ref": 49,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/49.pdf",
+      "origem": "https://dhg1h5j42swfq.cloudfront.net/2022/03/01111446/stf-1041.pdf",
+      "bytes": 491239,
+      "sha256": "e3541a4f9ad00af0d1ec5917fbbab44d1274845d13e892ae667afee47a0feb3f",
+      "paginas": 9,
+      "rotulo": "stf-1041.pdf"
+    },
+    {
+      "id": "50",
+      "ref": 50,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/50.pdf",
+      "origem": "https://ojs.ufgd.edu.br/videre/article/download/16896/9765/61561",
+      "bytes": 287809,
+      "sha256": "7d8619a8b9259ff0ce6f07c0727b49f9a5863bc2bb5d1ec0f2725073fe243d92",
+      "paginas": 19,
+      "rotulo": "A PARTICIPAÇÃO SOCIAL NA POLÍTICA AMBIENTAL BRASILEIRA"
+    },
+    {
+      "id": "52",
+      "ref": 52,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/52.pdf",
+      "origem": "https://arquivos-trilhante-sp.s3.sa-east-1.amazonaws.com/documentos/informativos/informativo-1041-stf.pdf",
+      "bytes": 1408546,
+      "sha256": "05876e272b74e16f630c4ea6e583eb629010245d943a236d16a661efe09fd0f3",
+      "paginas": 22,
+      "rotulo": "Informativo STF 1041 em cópia secundária"
+    },
+    {
+      "id": "54",
+      "ref": 54,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/54.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/ementario/anexos/142aSO031113.htm",
+      "bytes": 201303,
+      "sha256": "c96255e8b53ab46357c6dfb54739b8c27b9ef8114821959104882b67e3d462b0",
+      "rotulo": "ALESP · sessão de 13/11/2003"
+    },
+    {
+      "id": "55",
+      "ref": 55,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/55.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/fundacaoflorestal/2012/02/aaapaaitupararangaaconvidaaentidadesadaasociedadea_arquivo.pdf",
+      "bytes": 240197,
+      "sha256": "941c18978f103e2135602880ff8f9b35c2d7983fdbccbceeaa791d8a88d433e8",
+      "paginas": 5,
+      "rotulo": "FUNDAÇÃO FLORESTAL - PORTARIA FF nº 008/2011"
+    },
+    {
+      "id": "56",
+      "ref": 56,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/56.pdf",
+      "origem": "https://bibliotecatede.uninove.br/bitstream/tede/2068/2/Ocleres%20Andrade%20Matos%20Garreta%20Harkot.pdf",
+      "bytes": 2167514,
+      "sha256": "24cf6bd488a6b4ebb468d9ba2814bf095aa8fe26153ff26a5abd19d21f29c01a",
+      "paginas": 77,
+      "rotulo": "Ocleres Andrade Matos Garreta Harkot.pdf - TEDE"
+    },
+    {
+      "id": "57",
+      "ref": 57,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/57.pdf",
+      "origem": "https://www.scielo.br/j/sn/a/xpr8cQdtJhcGk5nSTXxrhQM/?format=pdf&lang=pt",
+      "bytes": 778107,
+      "sha256": "b72fe59f618fd51cbfc3da424d8634a1b196964178432e3691b192d7e50b42a2",
+      "paginas": 17,
+      "rotulo": "Sociedade & Natureza, v. 32, p. 75–91"
+    },
+    {
+      "id": "58",
+      "ref": 58,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/58.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/portalmananciais/sites/209/2021/12/mapa_apm_aprm_portal-1.pdf",
+      "bytes": 1080615,
+      "sha256": "1b7057d4778eefb8ef4d17811a8b81d0a2ce1e40cc56fb23992fa4f401eb2838",
+      "paginas": 1,
+      "rotulo": "Mapa estadual de áreas de proteção de mananciais"
+    },
+    {
+      "id": "59",
+      "ref": 59,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/59.html.bin",
+      "origem": "https://www.al.sp.gov.br/norma/5976",
+      "bytes": 5443,
+      "sha256": "a07e7939f3cea5a390ad4a3ba91584e7a74d6c92aa80ecd34c57cc28da297593",
+      "rotulo": "Lei nº 9.866, de 28/11/1997 - Alesp"
+    },
+    {
+      "id": "60",
+      "ref": 60,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/60.html.bin",
+      "origem": "https://licenciamento.cetesb.sp.gov.br/legislacao/estadual/decretos/decretos.asp",
+      "bytes": 44246,
+      "sha256": "ffb8db407e2584bfcd055fa9e7f5d02657f4469f6ab5d7ce5e9b82802f35db99",
+      "rotulo": "Licenciamento Ambiental Unificado - CETESB"
+    },
+    {
+      "id": "61",
+      "ref": 61,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/regional/093-panorama-regional.pdf",
+      "origem": "https://planejamento.sorocaba.sp.gov.br/wp-content/uploads/2024/04/panorama-regional-v512jun2017.pdf",
+      "bytes": 5937112,
+      "sha256": "1babd7fc3586e39aecfd158e0ca3cdcdebf64f7fb2820ea82f240ee6808a077c",
+      "paginas": 84
+    },
+    {
+      "id": "62",
+      "ref": 62,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/62.html.bin",
+      "origem": "https://comiteat.sp.gov.br/a-bacia/caracterizacao-geral/",
+      "bytes": 88048,
+      "sha256": "5b689bbb9badca6f8e48bee4551bd5e2fd8c43a951b72c22bcb1ccc072a1f8c4",
+      "rotulo": "Caracterização Geral - CBH-AT"
+    },
+    {
+      "id": "63",
+      "ref": 63,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/63.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1976/lei-1172-17.11.1976.html",
+      "bytes": 55845,
+      "sha256": "8ea2cf1fd38bcf3b6cf6c48939bd08f1704467ebadc320002210849de0967db9",
+      "rotulo": "Lei SP 1.172/1976"
+    },
+    {
+      "id": "64",
+      "ref": 64,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/64.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BB5F98C53-360A-47C2-B7C2-F1FB85396481%7D",
+      "bytes": 20028,
+      "sha256": "c92565a3888b7c05d5b9ce24aa4cefad4de4fc6ce8a6f0e44758cf65c650e548",
+      "rotulo": "Zoneamento das Áreas de 1ª e 2ª Categorias Destinadas ... - DataGeo"
+    },
+    {
+      "id": "65",
+      "ref": 65,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/campo/074-anurofauna-relatorio-final.pdf",
+      "origem": "https://fernandosantiago.com.br/icsapos.pdf",
+      "bytes": 230733,
+      "sha256": "8cb7982568fce63068e178a1bfaa093fb0a096012f1e47f3fe396ad2b6a101d3",
+      "paginas": 7,
+      "rotulo": "Anuros · relatório final do IFSP"
+    },
+    {
+      "id": "67",
+      "ref": 67,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/67.pdf",
+      "origem": "https://smastr20.blob.core.windows.net/mananciais/PDPA%20APM%20Alto%20Juqui%C3%A1.pdf",
+      "bytes": 48456957,
+      "sha256": "b79a68222be9b254da6123127681fb134885e0cb467351a0923aa376135066bb",
+      "paginas": 167,
+      "rotulo": "PDPA APM Alto Juquiá.pdf"
+    },
+    {
+      "id": "68",
+      "ref": 68,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/68.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BCDF7D49E-375B-46FF-A0A3-3871FAB31B42%7D",
+      "bytes": 16525,
+      "sha256": "f6631480e5e278db2e74180e1453460fc112584d254dad309c9e05ba64029ccb",
+      "rotulo": "DataGEO · delimitação da Lei 1.172/1976"
+    },
+    {
+      "id": "69",
+      "ref": 69,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/69.xml",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/ows?service=wms&version=1.1.1&request=GetCapabilities",
+      "bytes": 1458863,
+      "sha256": "f62404fa76813ceb63fdef1cd9496a39010a1f65e10698a48cfe0f09784edcb9",
+      "rotulo": "DataGEO · catálogo de camadas WMS"
+    },
+    {
+      "id": "70",
+      "ref": 70,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/70.html.bin",
+      "origem": "https://reservasdabiosfera.org.br/reserva/rb-cinturao-verde/",
+      "bytes": 554333,
+      "sha256": "eb76dd629222100f43866ffa2d2e3494778a41007e4212514d87787a47cb2aae",
+      "rotulo": "RB Cinturão Verde da Cidade de São Paulo | RBRB"
+    },
+    {
+      "id": "71",
+      "ref": 71,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/71.html.bin",
+      "origem": "https://www.cplpmab.org/cintur%C3%A3o-verde-s%C3%A3o-paulo",
+      "bytes": 819416,
+      "sha256": "654f69999b0870b8e131657366758468429db94fbeab5c04b4e9d9f56d894de9",
+      "rotulo": "reserva da biosfera do cinturão verde de são paulo. - CPLP MaB"
+    },
+    {
+      "id": "72",
+      "ref": 72,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/72.html.bin",
+      "origem": "https://geo.ambientare.com.br/server/rest/services/0_DADOS_REFERENCIAIS/DADOS_REF_ESPECIALISTAS_FLORA/MapServer/126",
+      "bytes": 6327,
+      "sha256": "a2d9ae5b860f14f0c633eadd60b3864c758f16457443adc48bae8ac55005b5a0",
+      "rotulo": "RBCV · camada de terceiros, metadados"
+    },
+    {
+      "id": "75",
+      "ref": 75,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/75.html.bin",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Sessoes/Documento/116178",
+      "bytes": 84899,
+      "sha256": "d091e3ae7200a2ae9d1ea426f54ed839ce756da8b0c8796f235d904926d254bc",
+      "rotulo": "Resumo do Expediente - 29ª Sessão Ordinária de 2019"
+    },
+    {
+      "id": "76",
+      "ref": 76,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/76.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2025/06/IV-LICENCIAMENTO-E-CONTROLE-AMBIENTAL.pdf",
+      "bytes": 2213345,
+      "sha256": "3097c8c8db59690e8190441325d0de245a6389f7ac5aeb055b4dde3ca4318c0a",
+      "paginas": 169,
+      "rotulo": "licenciamento e controle ambiental"
+    },
+    {
+      "id": "78",
+      "ref": 78,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/78.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B9A45FE3D-C444-4E8D-AE3B-8037D38EF4B3%7D",
+      "bytes": 16799,
+      "sha256": "88023bbe347b7fb8e806777322e398e0984a80e4860c28a80b16ebc0ad77a8f2",
+      "rotulo": "DataGEO · inventário florestal de 2020"
+    },
+    {
+      "id": "79",
+      "ref": 79,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/79.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/rest/find/document?searchText=invent%C3%A1rio+florestal&start=1&max=10&f=html&dojo.preventCache=1723680000000",
+      "bytes": 13938,
+      "sha256": "82bd70f846761aa3b0b26c8f485c502e28357e1d1f41ffd49fd73b31b6cedd33",
+      "rotulo": "Geoportal GeoRSS. - DataGeo"
+    },
+    {
+      "id": "80",
+      "ref": 80,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/80.pdf",
+      "origem": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2018/03/PLE-2018-010.pdf",
+      "bytes": 1217467,
+      "sha256": "9151cf26fd1c50a8215ed48ca2c5cfd3b3ee303d1e0ee3d5dc7e1bf4e4da34c9",
+      "paginas": 11,
+      "rotulo": "Mensagem 10/2018 · Jardim Santa Vitória"
+    },
+    {
+      "id": "84",
+      "ref": 84,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/lacunas/historico-urbano/84.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_40_2006_2026__29093802.pdf",
+      "bytes": 693321,
+      "sha256": "2ba32d60a2254ad65ac01e44b49a5c8e58b802c7b1fef684eb80d0fb0070af84",
+      "paginas": 56,
+      "rotulo": "Minuta de revisão da LC 40/2006"
+    },
+    {
+      "id": "86",
+      "ref": 86,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/historico-urbano/080-sugestoes-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf",
+      "bytes": 51335866,
+      "sha256": "58f1c0b6096880190287d44e446c67bc6db99582ebb90695f80a1370dcca355e",
+      "paginas": 1724
+    },
+    {
+      "id": "87",
+      "ref": 87,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/87.pdf",
+      "origem": "https://repositorio.ufmg.br/bitstream/1843/34369/1/Disserta%C3%A7%C3%A3o_Elvys.pdf",
+      "bytes": 5911097,
+      "sha256": "4b1c0b76aa9e657689fb2e2f447ee5aaff7af2a22be50c57c7beece75e73691a",
+      "paginas": 126,
+      "rotulo": "CRITÉRIOS DE PROJETO DE ESTRUTURAS DE LINHAS AÉREAS"
+    },
+    {
+      "id": "88",
+      "ref": 88,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/88.pdf",
+      "origem": "https://ojs.ufgd.edu.br/rbclima/article/download/15668/8680/54134",
+      "bytes": 1169353,
+      "sha256": "d33d8a2791126dd6d9116925c1140bc608781b1c9718977e85bb97617ffc45da",
+      "paginas": 21,
+      "rotulo": "ANÁLISE DA TENDÊNCIA PLUVIOMÉTRICA NA REGIÃO"
+    },
+    {
+      "id": "89",
+      "ref": 89,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/89.pdf",
+      "origem": "https://publicacoes.amigosdanatureza.org.br/index.php/gerenciamento_de_cidades/article/download/1343/1365/7093",
+      "bytes": 1803447,
+      "sha256": "4e8d5a4ebb2f7e8ae6dccc644e87812b670f4ecfb03f3e115c1cc1d1eaa30f38",
+      "paginas": 17,
+      "rotulo": "Procedimento para Construção da Equação de Chuva a partir das"
+    },
+    {
+      "id": "90",
+      "ref": 90,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/90.pdf",
+      "origem": "https://revistas.unicentro.br/index.php/ambiencia/article/download/3561/pdf/18152",
+      "bytes": 1791872,
+      "sha256": "5ae3f64817b91fc29c22385f3691fa04a7293417f19f29cc97784340f30413a1",
+      "paginas": 15,
+      "rotulo": "Estimativa do balanço hídrico climatológico da bacia hidrográfica do"
+    },
+    {
+      "id": "92",
+      "ref": 92,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/92.pdf",
+      "origem": "https://files.abrhidro.org.br/Eventos/Trabalhos/239/II-FLUHIDROS0176-1-20240623-230812.pdf",
+      "bytes": 329113,
+      "sha256": "014e53923b1c1220618dfc8c840e1108cf22c32d4b97c953b9aeffdcbcc3701b",
+      "paginas": 7,
+      "rotulo": "Trabalho II FLUHIDROS 2024"
+    },
+    {
+      "id": "93",
+      "ref": 93,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/93.html.bin",
+      "origem": "https://resources.cemaden.gov.br/graficos/interativo/grafico_CEMADEN.php?idpcd=7275&uf=SP",
+      "bytes": 9609,
+      "sha256": "cbc9b2e6f64c64987b4cf3122643264c3e7aac0fa8ac9ee31cdc921ef4d5e4e0",
+      "rotulo": "Gráficos - Informacoes das PCDs Cemaden"
+    },
+    {
+      "id": "95",
+      "ref": 95,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/95.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario",
+      "bytes": 125650,
+      "sha256": "ded664ca3284ed5397c6bec13a90ec2d8ebef52e3e0e630e39822550a07f2329",
+      "rotulo": "Portal Agrometeorológico e Hidrológico do Estado de São Paulo"
+    },
+    {
+      "id": "96",
+      "ref": 96,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/96.html.bin",
+      "origem": "https://resources.cemaden.gov.br/graficos/interativo/grafico_CEMADEN.php?menu=periodo&idpcd=7704&uf=SP",
+      "bytes": 9618,
+      "sha256": "92f2fe8b62aa5abd3380eb2a9f0c14530f1f170db5b25103d80f353b8487ae87",
+      "rotulo": "Informacoes das PCDs Cemaden"
+    },
+    {
+      "id": "98",
+      "ref": 98,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/98.html.bin",
+      "origem": "https://rigeo.sgb.gov.br/handle/doc/22154",
+      "bytes": 467863,
+      "sha256": "81ee24a7fe571ad4209968a6720985ff5bde7550246c66e37f86f94b06297bcc",
+      "rotulo": "SGB · registro bibliográfico do estudo IDF da ref. 11"
+    },
+    {
+      "id": "100",
+      "ref": 100,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/100.html.bin",
+      "origem": "http://ph.daee.sp.gov.br/Pluviometricos",
+      "bytes": 5572018,
+      "sha256": "026c7e9df7d0e691002c95c8d6da802569284fc78c6f4a9223c815188a3aa676",
+      "rotulo": "Banco de Dados Pluviométricos"
+    },
+    {
+      "id": "101",
+      "ref": 101,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/101.pdf",
+      "origem": "https://static.even3.com/anais/1069801.pdf",
+      "bytes": 319023,
+      "sha256": "ff98415527159bd142f0b9ab0944e148db1cf487a092a7903f33ce0c0d6a31a6",
+      "paginas": 5,
+      "rotulo": "Precipitação de intensidade máxima · Even3"
+    },
+    {
+      "id": "102",
+      "ref": 102,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/102.html.bin",
+      "origem": "https://tratamentodeagua.com.br/artigo/entradas-antropicas-qualidade-aguas-superficiais-sp/",
+      "bytes": 361233,
+      "sha256": "faca92c0f27d9b4a64f6b3e0134d81b4d3997e609c70722b21b4df34f38fbb49",
+      "rotulo": "Relações hidroquímicas e avaliação de entradas antrópicas na"
+    },
+    {
+      "id": "104",
+      "ref": 104,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/104.html.bin",
+      "origem": "https://www.agenciasp.sp.gov.br/sem-categoria/defesa-civil-de-sp-envia-15-alertas-cell-broadcast-e-registra-rajadas-de-vento-de-ate-926-km-h-na-madrugada-deste-sabado-12/",
+      "bytes": 97018,
+      "sha256": "744fe175e27193edc01ecc73c5f234d0de8b4c0220fd89f65861da91953a4f76",
+      "rotulo": "Defesa Civil de SP envia 15 alertas Cell Broadcast e registra"
+    },
+    {
+      "id": "108",
+      "ref": 108,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/108.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Arquivo/353368",
+      "bytes": 691400,
+      "sha256": "99576f4045ad984c4f45256b89102a9497a3fed2241dcf84635c5165829e1f63",
+      "paginas": 4,
+      "rotulo": "Defesa Civil · resposta ao Requerimento 79/2025, queimadas"
+    },
+    {
+      "id": "114",
+      "ref": 114,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/114.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/secretarias/divisao-de-meio-ambiente",
+      "bytes": 119429,
+      "sha256": "133c8e8443611a533c28a9bfc6f20e14dca7ca7cb76620c0541b9521b11770d3",
+      "rotulo": "Secretaria da Divisão de Meio Ambiente - Prefeitura de São Roque"
+    },
+    {
+      "id": "115",
+      "ref": 115,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/115.html.bin",
+      "origem": "https://www.odemocrata.com.br/mata-da-camara-torna-se-unidade-de-conservacao-com-reconhecimento-nacional/",
+      "bytes": 62196,
+      "sha256": "40a496efeb632afdeda028bdc6e8bd486e94d78e9bc92c3bbd213c22a04849d7",
+      "rotulo": "Mata da Câmara torna-se Unidade de Conservação com"
+    },
+    {
+      "id": "121",
+      "ref": 121,
+      "grupo": "historico-urbano",
+      "arquivo": "apoio-za/lacunas/historico-urbano/121.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/minuta_lc_40_06___20-01-26_para_audiencias_publicas_20110417.pdf",
+      "bytes": 792077,
+      "sha256": "17548ad44b617adfab257536fd9029400c97b7bc6f4a1bfc8e8d6dc17bccb15e",
+      "paginas": 52,
+      "rotulo": "MINUTA PARA REVISÃO DA LEI COMPLEMENTAR N°40/2006"
+    },
+    {
+      "id": "122",
+      "ref": 122,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/122.pdf",
+      "origem": "https://www5.tjmg.jus.br/jurisprudencia/relatorioEspelhoAcordao.do?inteiroTeor=true&ano=15&ttriCodigo=1&codigoOrigem=0687&numero=005427&sequencial=001&sequencialAcordao=0",
+      "bytes": 60429,
+      "sha256": "50231927b15368bf102bb3e4381b84bbc2062b8644564974290cf0217f7f6e88",
+      "paginas": 28,
+      "rotulo": "Tribunal de Justiça de Minas Gerais"
+    },
+    {
+      "id": "123",
+      "ref": 123,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/123.pdf",
+      "origem": "http://issa.net.br/upload/paginainfo/2025/9/635/original/influence-zones-in-sustainable-use-conservation-units-a-case-study-in-the-municipality-of-guaruj-sp.pdf",
+      "bytes": 6090435,
+      "sha256": "ed2f860d912381822ce578be4e44109b8c8b641c1fa6aa89730f642a995169f9",
+      "paginas": 18,
+      "rotulo": "Zonas de influência em unidades de conservação de manejo ... - ISSA"
+    },
+    {
+      "id": "126",
+      "ref": 126,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/126.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=217617",
+      "bytes": 192460,
+      "sha256": "236555036be088fbfa0c4311d461b2853d737f7324fa375e570c08552c088036",
+      "paginas": 5,
+      "rotulo": "1 PARECER 269/2022 Parecer ao Projeto de Lei nº 088 de 08 de"
+    },
+    {
+      "id": "128",
+      "ref": 128,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/128.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=351231",
+      "bytes": 115894,
+      "sha256": "147021379be193d23168e492d33df68c244dda0f541ac6a5f2e8a7edb04ccd44",
+      "paginas": 5,
+      "rotulo": "Mensagem 86/2025 · abertura de crédito"
+    },
+    {
+      "id": "129",
+      "ref": 129,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/campo/033-aranhas-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf",
+      "bytes": 4489691,
+      "sha256": "da6fe9a0d3c1a8d25a99be9e5eeb9d19782b2bbea822d3cf7a32f29e38313771",
+      "paginas": 48,
+      "rotulo": "Aranhas da Mata da Câmara · guia ilustrado"
+    },
+    {
+      "id": "130",
+      "ref": 130,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/130.html.bin",
+      "origem": "https://periodicos.ufsm.br/geografia/article/download/44092/html?inline=1",
+      "bytes": 214065,
+      "sha256": "4fbf6d9ca9e22d79bde0ff95d060ce032c57321bb473b77ffd4bc44ed8c0d0a8",
+      "rotulo": "Vista do Análise da fragilidade potencial e emergente do município"
+    },
+    {
+      "id": "131",
+      "ref": 131,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/131.pdf",
+      "origem": "https://periodicos.ufs.br/geonordeste/article/download/16026/16208/69648",
+      "bytes": 784117,
+      "sha256": "41e5bec08464da5fe6a429de3f700e95738ebf63d1488286bac90a18f60787da",
+      "paginas": 15,
+      "rotulo": "análise da fragilidade ambiental utilizando técnicas em sig"
+    },
+    {
+      "id": "132",
+      "ref": 132,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/132.pdf",
+      "origem": "https://files.cercomp.ufg.br/weby/up/365/o/Ross.pdf",
+      "bytes": 6453983,
+      "sha256": "3c6305cdb6499527da3c66895621cb41af95542cb0fb53892efbfb887686b289",
+      "paginas": 13,
+      "rotulo": "Ross · análise empírica da fragilidade dos ambientes"
+    },
+    {
+      "id": "135",
+      "ref": 135,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/135.pdf",
+      "origem": "https://meioambiente.sorocaba.sp.gov.br/gestaoambiental/wp-content/uploads/sites/4/2015/12/pda-finalvoliir.pdf",
+      "bytes": 51762151,
+      "sha256": "9a221adbaff4ce871a7e085cfdee0551c4ee14c4aaf62019582377aae3f368ce",
+      "paginas": 278,
+      "rotulo": "PLANO DIRETOR AMBIENTAL DE SOROCABA Corporação Andina"
+    },
+    {
+      "id": "137",
+      "ref": 137,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/137.pdf",
+      "origem": "https://revistaeletronica.pge.rj.gov.br/index.php/pge/article/download/245/192/826",
+      "bytes": 1899310,
+      "sha256": "4bd5a7c37e3546de3b74deea7eb9cbf336587b77e5a8402a0e545a19e0f0d39a",
+      "paginas": 17,
+      "rotulo": "FEEMA - Revista Eletrônica da PGE-RJ"
+    },
+    {
+      "id": "139",
+      "ref": 139,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/139.pdf",
+      "origem": "http://mtc-m21d.sid.inpe.br/col/sid.inpe.br/mtc-m21d/2025/08.20.18.33/doc/Livro_Resumos_SICINPE_2025.pdf?linktype=relative&languagebutton=pt-BR&forcehistorybackflag=1&ibiurl.clientinformation.citingitem=sid.inpe.br/bibdigital/2022/04.04.04.34&parentidentifiercitedby=8JMKD3MGPCW/46L2EES+8JMKD3MGPCW/46KTH32+8JMKD3MGPCW/3DT298S+6qtX3pFwXQZ4iE8KMKjdY/KFQ6T&forcerecentflag=0&searchinputvalue=*",
+      "bytes": 2049506,
+      "sha256": "642eadc6b5d0d3258bcfbb68f2f2e45983a9e420e146c6545794233c65e4b960",
+      "paginas": 200,
+      "rotulo": "Livro de Resumos do SICINPE 2025"
+    },
+    {
+      "id": "141",
+      "ref": 141,
+      "grupo": "territorio",
+      "arquivo": "apoio-za/lacunas/territorio/141.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/consema/2013/11/Parecer_Tecnico_CETESB-065-13-IPSR.pdf",
+      "bytes": 554092,
+      "sha256": "57e49203538487d748a13f6fb7313f4e72d75680c56f9d50e8c35c9895f354d0",
+      "paginas": 41,
+      "rotulo": "CETESB · parecer sobre a CGA de Araçariguama"
+    },
+    {
+      "id": "142",
+      "ref": 142,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/lacunas/biodiversidade/142.html.bin",
+      "origem": "https://fernandosantiago.com.br/pubmataca.htm",
+      "bytes": 6008,
+      "sha256": "4db8fcf739e864cbb78f7d6c3faeeba37afc6cb3a07038a3d954febfd9980907",
+      "rotulo": "Fernando Santiago dos Santos/Mata da Câmara"
+    },
+    {
+      "id": "145",
+      "ref": 145,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/lacunas/biodiversidade/145.pdf",
+      "origem": "https://www.amphibiatree.org/sites/amphibiatree.org/files/BeckerETAL2010.pdf",
+      "bytes": 457030,
+      "sha256": "1d1fd5a5319d228597eef41a6ad7c6953dbe4f3639d57fdfd855f4ff41aea1c7",
+      "paginas": 10,
+      "rotulo": "Becker et al. · ciclo de vida, desmatamento e conservação de anfíbios em SP"
+    },
+    {
+      "id": "147",
+      "ref": 147,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/lacunas/biodiversidade/147.html.bin",
+      "origem": "https://www.aultimaarcadenoe.com.br/lista-de-aves-da-mata-da-camara/",
+      "bytes": 203356,
+      "sha256": "d28326cb59ecede83259a236e9ed1c50d47d30aaf79bd67de2349e7e20679451",
+      "rotulo": "Lista de aves da Mata da Câmara, São Roque-SP"
+    },
+    {
+      "id": "21b",
+      "ref": 21,
+      "grupo": "fisico",
+      "arquivo": "apoio-za/lacunas/fisico/21b.pdf",
+      "origem": "https://portal.inmet.gov.br/uploads/notastecnicas/BoletimSP_outono_prog_inv_2021.pdf",
+      "bytes": 1277538,
+      "sha256": "e9750020a42fba9764e89102888c8bb4ac4cafe399dd4c94e481af5848767d7f",
+      "paginas": 7,
+      "rotulo": "INMET · outono de 2021, estações convencionais e automáticas (p.7)"
+    },
+    {
+      "id": "39-painel",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-painel.json",
+      "origem": "https://mapas.semil.sp.gov.br/server/rest/services/SIGAM/Painel_Verde/MapServer?f=pjson",
+      "bytes": 4496,
+      "sha256": "06529fbb866eabb2afd9acdcd0d8ed31819949f89f9d2e298458e600c030e778",
+      "rotulo": "SEMIL · metadados do Painel Verde"
+    },
+    {
+      "id": "39-autorizacao",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-autorizacao.json",
+      "origem": "https://mapas.semil.sp.gov.br/server/rest/services/SIGAM/Painel_Verde_Autorizacao/MapServer?f=pjson",
+      "bytes": 5328,
+      "sha256": "656d7113fa06bad02e446c9cb8f8f68a56a0694a44c12554c9b38fb869f8dbe7",
+      "rotulo": "SEMIL · localização da supressão autorizada"
+    },
+    {
+      "id": "39-intervencao_2019",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2019.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2019_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 33943,
+      "sha256": "5dcb289b33429ab678b17a8f0869bbfbed1d3aae34d30245cef692968ace925e",
+      "sha256_conteudo_wfs": "7c03ae01e254a78a7372fe45267cd5d1cf4f7d0895ab3006fbfa9a8badd80139"
+    },
+    {
+      "id": "39-intervencao_2020",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2020.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2020_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 33245,
+      "sha256": "59ff2baeabfafce8cfa9c170e137adaba611cc83e8040f8cf406d3f934d8834f",
+      "sha256_conteudo_wfs": "a8edd4a8a1d17c0de4a72c8413ff87694699b600d440888bfddfee73e9641197"
+    },
+    {
+      "id": "39-intervencao_2021",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2021.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2021_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 31094,
+      "sha256": "abbc44b2dcf11bdc59f98917a318769967c3b8b8ccb7fb448419ea5f52f7f3db",
+      "sha256_conteudo_wfs": "c8060691a6c3e7fac6d90d8cd160ed6767c413120b5c551d55a8956b63e10513"
+    },
+    {
+      "id": "39-intervencao_2022",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2022.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2022_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 19589,
+      "sha256": "7f355cf9fe6943a316fa00b30c7f9fd9a21a7d60cfdf51cb9abd2abacf35bd21",
+      "sha256_conteudo_wfs": "35549e51ecc10f54f343545ac4a7a11b7bfafc09d6934f22d73cd88ad1ab639e"
+    },
+    {
+      "id": "39-intervencao_2023",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2023.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2023_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 27747,
+      "sha256": "24fbff22c1ba3477bd7985476249168a913f07aa0ac2be903b673c601396fbc8",
+      "sha256_conteudo_wfs": "9a2c9944a1226026807e7a43016381cc98014aaceae1eb51b3132a17f562b6fd"
+    },
+    {
+      "id": "39-intervencao_2024",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2024.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2024_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 16935,
+      "sha256": "1dfdf4ea717eb60bc333953cd2eba2df53dbca3ae0529bac22bf069243a4ec3c",
+      "sha256_conteudo_wfs": "2bf185e0a11245e2764f659358799d13957e7d994e74899a725b5b191bcfb5ae"
+    },
+    {
+      "id": "39-intervencao_2025",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2025.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2025_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 13584,
+      "sha256": "f5d5d86a3d2e5d2e9298c50afda86c3546cf83fd2d791b37e6e8c2a0d4d3f38c",
+      "sha256_conteudo_wfs": "60ef60d91c135f0776e6f869d5438455d8f94f5a6c15c5050a1e0fd0ded4449d"
+    },
+    {
+      "id": "39-intervencao_2026",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-intervencao_2026.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_INTERVENCAO_CFA_2026_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 8116,
+      "sha256": "82233f032ec6e13debdd5e6d53892e074e511cc4f75e53ca1785f43db34fa256",
+      "sha256_conteudo_wfs": "a638c375d0da5cdf51e2637941560e7080061b40b13a413a0655952c21d56988"
+    },
+    {
+      "id": "39-supressao_2019",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2019.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2019_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 9273,
+      "sha256": "52f553f33708c9d57cdec5c42f86fc594c6a34d7b0d873e93750f93e808dfe2f",
+      "sha256_conteudo_wfs": "5a552666f43a1fedb7c59023bd41ab0fa6a45c7baea17e566da074666d029043"
+    },
+    {
+      "id": "39-supressao_2020",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2020.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2020_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-supressao_2021",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2021.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2021_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 13596,
+      "sha256": "65c22c177e8967253e08bb2f5a764549fef7feee786fa20dfc61d63e41269a77",
+      "sha256_conteudo_wfs": "74b562bfb08e02beaff9328c87784661b6190f50c03bb955f095d1c4b088216a"
+    },
+    {
+      "id": "39-supressao_2022",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2022.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2022_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 113194,
+      "sha256": "7d09fb6beea734e92a15311ab14a51af578a7aebcccf099f1b10293c1cc3bc87",
+      "sha256_conteudo_wfs": "9a56992453f73dc974c262666db97eae9646fcac0e2bca0d964f0a4080d6906b"
+    },
+    {
+      "id": "39-supressao_2023",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2023.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2023_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 2410,
+      "sha256": "fbbf4a29976b66f83971c6ce8e777c781abcc93714bbaea4c7005e26348688cf",
+      "sha256_conteudo_wfs": "d19db928ebaa5cd6fb10ede447414b176a1974b4637ed3d1546ce0b6c933a8f6"
+    },
+    {
+      "id": "39-supressao_2024",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2024.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2024_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 130818,
+      "sha256": "1459b3b8207280d0a33cf01ae53728f2433cdf53589eb284f108ff07268e5b80",
+      "sha256_conteudo_wfs": "a17bc92c49b7d422f81140126f38a9ac212f16f1773b770d5646ea937ea2f265"
+    },
+    {
+      "id": "39-supressao_2025",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2025.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2025_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 3159,
+      "sha256": "fda66596b17649685d50c078e169c4612f5089ff8b6bd0470c5ef370762e0fb0",
+      "sha256_conteudo_wfs": "7c7028774665d35f64b9b69cda8f32102d0afdc5e4ceb3aec5c42f848f922bdc"
+    },
+    {
+      "id": "39-supressao_2026",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-supressao_2026.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_SUPRESSAO_CFA_2026_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 35733,
+      "sha256": "e2ba704bcb401207ccf456cde33061044a06bcebe64368c62d891c0e2b629f16",
+      "sha256_conteudo_wfs": "f24f790b2abbe0ec4e454e6104c1279ad77aceb9abd14e3e2a64e0288e513910"
+    },
+    {
+      "id": "39-reparacao_2019",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2019.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2019_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 9871,
+      "sha256": "496c8c2fdafb8dbc2c14188c10d763d2311d0a83999c7f0a0dbe71abd4d8d380",
+      "sha256_conteudo_wfs": "16a72d4da16f7be3c44740ff8c7a54784e06e6861633e67d0554828fb75f279b"
+    },
+    {
+      "id": "39-reparacao_2020",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2020.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2020_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 7083,
+      "sha256": "d417d41bc7d8abe09bdd5edd7d75f80cfc27572f1950dcacd99401baba3346b8",
+      "sha256_conteudo_wfs": "9e65ee93a864bfa1100f7a1588f4ae0b22c83a8cb178dd02226843438bbe89fe"
+    },
+    {
+      "id": "39-reparacao_2021",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2021.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2021_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 25477,
+      "sha256": "50cf1600e6d36061a1de89079035be172838ceeea2480eb55237f1c43b5de884",
+      "sha256_conteudo_wfs": "672aed6179268ab7c7a1bc12041214905e5fe574f9e5a45b71c54eaed528f130"
+    },
+    {
+      "id": "39-reparacao_2022",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2022.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2022_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 11875,
+      "sha256": "c2c588d0b0acec77fe09466ec235ec556558ea7776840cd27829a7b876eac15c",
+      "sha256_conteudo_wfs": "8420e45e981d2d45e9cc49a7ca74aee6409e65c7121dcbcca77261d0c0889a3b"
+    },
+    {
+      "id": "39-reparacao_2023",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2023.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2023_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 12730,
+      "sha256": "343e117f5d8cc70a8e3408ad06636e8a4d1e21bf904465d72f8cba70fc05c86f",
+      "sha256_conteudo_wfs": "56650adcda3475fd712b8772f8be98de3c3cd3e4f3660523f9402e879850ca30"
+    },
+    {
+      "id": "39-reparacao_2024",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2024.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2024_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 15644,
+      "sha256": "4de9a6dbe5b7d4157e6288084c4b2206b00c0f7fe2db785baf4aa17047394345",
+      "sha256_conteudo_wfs": "3429864a29819b5c38486a5c59d039961f5083c6177ba93edc16280e56124a87"
+    },
+    {
+      "id": "39-reparacao_2025",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2025.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2025_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 11522,
+      "sha256": "52711db41dc85e4f4a11e3b3f227dc6e54c3bfc21dcc2fc08d6fe1c19c218c0e",
+      "sha256_conteudo_wfs": "29b08b99b976991d799c254814609af0870b8d9c4f5db088b84e4faaa6f6dea2"
+    },
+    {
+      "id": "39-reparacao_2026",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-reparacao_2026.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_REPARACAO_CFA_2026_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 10512,
+      "sha256": "c62e1dabe492fecc4f44ac01008196b59462efab0085b34bf9e5c68bad508086",
+      "sha256_conteudo_wfs": "0a4df00f94940a78244dc8cca6296768eadd691755bdee87693ab8d30c6a4fad"
+    },
+    {
+      "id": "39-restauracao_2019",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2019.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2019_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-restauracao_2020",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2020.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2020_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-restauracao_2021",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2021.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2021_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 1239,
+      "sha256": "fa3a09ff0cc6ce1e3c4d7d98414f6f53de169f3d7fadf6672b795ef043490059",
+      "sha256_conteudo_wfs": "ccc0e8d3abbea73dfee59a1ea0edd57dd1541b69012015a1e340ad45e790df58"
+    },
+    {
+      "id": "39-restauracao_2022",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2022.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2022_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-restauracao_2023",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2023.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2023_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 2629,
+      "sha256": "26a66a77c7fe92a44670729a83cc77e2088206ef15ffce56cf33ef282a43d6d1",
+      "sha256_conteudo_wfs": "bf2446b49f86ca98000373f1a0a4afe5a1dfec5169abc03684ff12ea2adcc777"
+    },
+    {
+      "id": "39-restauracao_2024",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2024.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2024_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 4911,
+      "sha256": "8b181c089575fc16aba859bf09f6ba40138687cb98e89897e98642d3e0cd3971",
+      "sha256_conteudo_wfs": "6606c78270860dab1038bdfaef9eae606d39182cd53f01762f6f6e277893dd1c"
+    },
+    {
+      "id": "39-restauracao_2025",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2025.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2025_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-restauracao_2026",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-restauracao_2026.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_RESTAURACAO_CFA_2026_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 1198,
+      "sha256": "bc07775d4a34db9f922e3f33c2e352e19179d192cc9dcc9b49d6d2e0af810964",
+      "sha256_conteudo_wfs": "997cfd4489fb948ad1532ce3fbb8b18a9c20f25c055d355938ad11a836b5b4f0"
+    },
+    {
+      "id": "39-conservacao_manejo_2019",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2019.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2019_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2020",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2020.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2020_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2021",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2021.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2021_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2022",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2022.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2022_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2023",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2023.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2023_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2024",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2024.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2024_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2025",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2025.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2025_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "39-conservacao_manejo_2026",
+      "ref": 39,
+      "grupo": "painel",
+      "arquivo": "apoio-za/lacunas/painel/39-conservacao_manejo_2026.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=datageo:VWM_PAINEL_VERDE_CONSERVACAO_MANEJO_CFA_2026_POL&outputFormat=application/json&srsName=EPSG:4326&bbox=-47.18,-23.59,-47.04,-23.44",
+      "bytes": 71,
+      "sha256": "d1c6d4a59bfd2507c48919d8d859b4e917c1336914de04b21301e7d6eb1439a0",
+      "sha256_conteudo_wfs": "452cea33c76709e3eb21b6f23fcae5ac6ee227c109764d3e48869844c175bac2"
+    },
+    {
+      "id": "23a",
+      "ref": 23,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/23a.pdf",
+      "origem": "https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/edicoes/306/404-1630d6428ff67d7e04f80245e92ed17908f8.pdf",
+      "bytes": 1709709,
+      "sha256": "0d6ed4db549fcb881bf6c9a32fa018d653e442808e67163709d4b7865ccc9a69",
+      "paginas": 47,
+      "rotulo": "Decreto 10.329/2024 · Diário Oficial 465, pp. 23–24, revogado"
+    },
+    {
+      "id": "23b",
+      "ref": 23,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/23b.pdf",
+      "origem": "https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/upload/ASS_u_306_13112026164721.pdf",
+      "bytes": 39384550,
+      "sha256": "3f6dd6aa82a3ce17570f0357919e4bd4d7f804a6104664a6a7b4543b31cfc595",
+      "paginas": 228,
+      "rotulo": "Decreto 10.804/2026 · Diário Oficial 1003, pp. 6–7, Conselho Gestor"
+    },
+    {
+      "id": "118a",
+      "ref": 118,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/118a.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719",
+      "bytes": 1737018,
+      "sha256": "d3ffbfc9741e3ef5270da5eb050d1c748d6a3de5ef3975c49e6edac00cf197dc",
+      "paginas": 17,
+      "rotulo": "Câmara · expediente 204719 · leis 1.300/1982, 2.499/1999 e 5.053/2019, pp. 6–8 e 13–16"
+    },
+    {
+      "id": "125a",
+      "ref": 125,
+      "grupo": "documentos",
+      "arquivo": "apoio-za/lacunas/documentos/125a.pdf",
+      "origem": "https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/upload/ASS_u_306_19112026161410.pdf",
+      "bytes": 8618987,
+      "sha256": "f253201d39698ec4a1fc19b7e14ef5b5441d2ab88f28de4958c48f821d0980cc",
+      "paginas": 47,
+      "rotulo": "Portaria 891/2026 · Diário Oficial 1007, pp. 11–12, contrato 074/2026"
+    },
+    {
+      "id": "143a",
+      "ref": 143,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/lacunas/biodiversidade/143a.json",
+      "origem": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:18079402%20AND%20SRC:MED&format=json&resultType=core",
+      "bytes": 4993,
+      "sha256": "d04a56d67f4b4ac80bcd34c0b7f4a95b59b75833d0f76ae2a915a745885673f9",
+      "rotulo": "Europe PMC · resumo e metadados, sem texto integral"
+    },
+    {
+      "id": "146a",
+      "ref": 146,
+      "grupo": "biodiversidade",
+      "arquivo": "apoio-za/lacunas/biodiversidade/146a.json",
+      "origem": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:19758391%20AND%20SRC:MED&format=json&resultType=core",
+      "bytes": 5016,
+      "sha256": "7e385adca8846c95c4d4e4d410abd5dca1568ded9bce6700231f250f321c50c0",
+      "rotulo": "Europe PMC · resumo e metadados, sem texto integral"
+    }
+  ]
+}

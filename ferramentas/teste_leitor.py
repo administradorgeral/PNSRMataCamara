@@ -28,7 +28,11 @@ def servir(base_url):
         def log_message(self, *args):
             pass
 
-    with ThreadingHTTPServer(("127.0.0.1", 0), partial(Silencioso, directory=PUBLICO)) as http:
+    class ServidorLocal(ThreadingHTTPServer):
+        # A galeria solicita as 18 cartas quase ao mesmo tempo.
+        request_queue_size = 32
+
+    with ServidorLocal(("127.0.0.1", 0), partial(Silencioso, directory=PUBLICO)) as http:
         thread = Thread(target=http.serve_forever, daemon=True)
         thread.start()
         try:

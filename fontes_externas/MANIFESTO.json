@@ -14,10 +14,17 @@
  },
  "bibliografia_za": {
   "catalogo": "territorio/fontes-za.json",
-  "sha256": "cd71520276c88e738a486da2dce47fdfd7a54e102ea09683c87f23b15a7b8603",
+  "sha256": "3a3bd0f302021dd2e942e23d6416607739228cc9801e30bfd3f7c702dd5e8cb2",
   "referencias": 122,
-  "copias_locais_catalogadas": 62,
+  "copias_locais_catalogadas": 64,
   "nota": "Arquivos de apoio separados dos versionados. O catálogo informa URLs, edições, tamanho, páginas e SHA-256. Conferir disponibilidade com ferramentas/fontes_za.py."
+ },
+ "bibliografia_lacunas": {
+  "catalogo": "territorio/fontes-lacunas.json",
+  "sha256": "d1420c07e7d1c189d71cd4c1b708f5a69b4427b77bcd21ac6ad7710c85d7b430",
+  "referencias": 147,
+  "novas_copias_locais": 129,
+  "nota": "Inclui recortes do Painel Verde. Verificar com fontes_za.py --catalogo lacunas. As respostas de serviços dinâmicos podem mudar."
  },
  "arquivos": [
   {

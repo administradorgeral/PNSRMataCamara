@@ -238,6 +238,7 @@ def publicar():
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
     if Path(destaque).name in pedidos:
         ler = (f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
+               f'<a href="{destino}#o-que-o-painel-verde-mostra-alem-de-500-m">Onde verificar a recuperação da mata →</a> '
                f'<a href="{destino}#sugestao-de-fala-e-pedido-escrito">Ver sugestão para a audiência →</a>')
     else:
         ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente

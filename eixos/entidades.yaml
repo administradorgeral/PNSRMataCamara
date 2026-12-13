@@ -19,7 +19,7 @@ entidades:
     tipo: unidade-conservacao
     nome: Parque Natural Municipal de São Roque "Mata da Câmara"
     base: a UC objeto deste plano de manejo — proteção integral (SNUC), criada da Estação Ecológica de 1982
-    evidencia: relatorio-tecnico [[p.11]] (120,05 ha, maior área verde conservada da região central do município); eixos/normas.yaml (lei-municipal-2499-1999)
+    evidencia: relatorio-tecnico [[p.11]] (120,05 ha). Lei 2.499/1999, art. 1º, parágrafo único (127,8903 ha, Câmara, expediente 204719, p.7). Confrontar mapa e memorial antes de atribuir a diferença a uma alteração territorial.
 
   - id: sao-roque-municipio
     tipo: territorio-municipal

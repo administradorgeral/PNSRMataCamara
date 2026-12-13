@@ -113,6 +113,7 @@
         "lei-federal-11428-2006-mata-atlantica",
         "lei-complementar-103-2020-pda",
         "lei-municipal-5053-2019",
+        "decreto-municipal-10804-2026",
         "constituicao-federal-1988",
         "lei-federal-12527-2011",
         "decreto-federal-4340-2002",
@@ -258,6 +259,7 @@
         }
       ],
       "normas": [
+        "decreto-municipal-10804-2026",
         "constituicao-federal-1988",
         "lei-federal-12527-2011",
         "decreto-federal-4340-2002",
@@ -306,6 +308,7 @@
         "lei-complementar-39-2006",
         "lei-complementar-103-2020-pda",
         "lei-municipal-5053-2019",
+        "decreto-municipal-10804-2026",
         "constituicao-federal-1988",
         "lei-federal-12527-2011",
         "decreto-federal-4340-2002",
@@ -411,6 +414,19 @@
       "eixos": [
         "gestao",
         "juridico-territorial"
+      ]
+    },
+    {
+      "id": "decreto-municipal-10804-2026",
+      "tipo": "decreto",
+      "esfera": "municipal",
+      "data": "11/11/2026",
+      "assunto": "Compõe o Conselho Gestor do parque com cinco representantes do poder público e cinco dos segmentos civis. Mandato de dois anos, admitida uma reeleição consecutiva. Reunião ordinária mensal (arts. 1º, 3º e 4º).",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao",
+        "social"
       ]
     },
     {
@@ -713,7 +729,7 @@
       "id": "lei-municipal-1300-1982",
       "tipo": "lei",
       "esfera": "municipal",
-      "data": "1982",
+      "data": "29/10/1982",
       "assunto": "cria a Estação Ecológica de São Roque",
       "citacoes": [
         {

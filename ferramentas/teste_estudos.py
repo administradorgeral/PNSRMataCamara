@@ -29,6 +29,10 @@ def verificar(browser, base, largura, captura):
     expect(page.locator("#sugestao-de-fala-e-pedido-escrito")).to_be_in_viewport()
     fala = page.locator(".texto blockquote")
     expect(fala).to_contain_text("Conselho Gestor")
+    expect(fala).to_contain_text("10.804/2026")
+    expect(page.locator('a[href$="13112026164721.pdf#page=6"]').first).to_be_visible()
+    expect(page.locator('a[href$="19112026161410.pdf#page=11"]').first).to_be_visible()
+    expect(page.locator(".texto")).to_contain_text("127,8903 ha")
     expect(page.locator(".texto")).to_contain_text("16/12/2026")
     expect(page.locator('a[href$="Id=204719#page=13"]').first).to_be_visible()
     expect(page.get_by_role("link", name="Critérios do roteiro paulista")).to_have_attribute(
@@ -50,8 +54,16 @@ def verificar(browser, base, largura, captura):
     expect(biblioteca.locator('a[href$="v5n18.pdf#page=33"]')).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     medicoes = json.loads((PUBLICO / "dados/entorno/faixas.json").read_text("utf-8"))
+    painel = json.loads((PUBLICO / "dados/entorno/painel-verde.json").read_text("utf-8"))
+    expect(page.locator('a[href$="/painel-verde.json"]')).to_be_visible()
+    trecho = page.locator("#o-que-o-painel-verde-mostra-alem-de-500-m")
+    tabela = trecho.locator("xpath=following::table[1]")
+    total = painel["mata_500_1000"]["uniao_temas_m2"]
+    expect(page.locator(".texto")).to_contain_text(f"{total:,.0f} m²".replace(",", "."))
     for nome, valores in medicoes["quadrantes_500_1000"].items():
         rotulo = {"NO": "Noroeste", "SO": "Sudoeste", "SE": "Sudeste", "NE": "Nordeste"}[nome]
+        area = painel["quadrantes_mata_500_1000"][nome]["uniao_temas_m2"]
+        expect(tabela.locator("tr").filter(has_text=rotulo)).to_contain_text(f"{area:,.0f} m²".replace(",", "."))
         linha = page.locator("tr").filter(has_text=rotulo).first
         for campo in ["comum_ha", "continua_ha", "drenagens_em_comum_km"]:
             expect(linha).to_contain_text(f"{valores[campo]:.2f}".replace(".", ","))
@@ -118,8 +130,16 @@ def verificar(browser, base, largura, captura):
     expect(guia.locator(".ver-camada")).to_have_count(6)
     guia.locator("summary").click()
     expect(guia).to_contain_text("Quatro cores divergem")
-    assert guia.locator(".folha-pda img").evaluate_all(
-        "ls => Promise.all(ls.map(i => {i.loading='eager'; return i.decode()})).then(()=>true)")
+    falhas = guia.locator(".folha-pda img").evaluate_all("""async ls => {
+        const falhas = [];
+        await Promise.all(ls.map(async i => {
+            i.loading = 'eager';
+            try { await i.decode() }
+            catch(e) { falhas.push([i.currentSrc || i.src, e.message]) }
+        }));
+        return falhas;
+    }""")
+    assert not falhas, falhas
     assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     guia.locator("a.acao").click()
     page.wait_for_function("typeof modoComparar !== 'undefined' && modoComparar?.b === 'pda-hidrografia'")

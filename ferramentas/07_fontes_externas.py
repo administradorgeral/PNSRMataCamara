@@ -206,6 +206,13 @@ def main():
     indice = RAIZ / "territorio/fontes-za.json"
     catalogo = json.loads(indice.read_text("utf8"))
     apoio = {a["arquivo"]: a for a in catalogo["arquivos"] if a["arquivo"].startswith("apoio-za/")}
+    anteriores = len(apoio)
+    segundo = RAIZ / "territorio/fontes-lacunas.json"
+    lacunas = json.loads(segundo.read_text("utf8"))
+    for item in lacunas["arquivos"]:
+        if item["arquivo"].startswith("apoio-za/"):
+            if apoio.setdefault(item["arquivo"], item)["sha256"] != item["sha256"]:
+                raise ValueError(f"Assinaturas incompatíveis para {item['arquivo']}")
     versionados = None
     if "--versionados" in sys.argv:
         versionados = set(subprocess.check_output(
@@ -247,8 +254,15 @@ def main():
             "catalogo": indice.relative_to(RAIZ).as_posix(),
             "sha256": sha256_de(indice),
             "referencias": len(catalogo["referencias"]),
-            "copias_locais_catalogadas": len(apoio),
+            "copias_locais_catalogadas": anteriores,
             "nota": "Arquivos de apoio separados dos versionados. O catálogo informa URLs, edições, tamanho, páginas e SHA-256. Conferir disponibilidade com ferramentas/fontes_za.py."
+        },
+        "bibliografia_lacunas": {
+            "catalogo": segundo.relative_to(RAIZ).as_posix(),
+            "sha256": sha256_de(segundo),
+            "referencias": len(lacunas["referencias"]),
+            "novas_copias_locais": len(apoio) - anteriores,
+            "nota": "Inclui recortes do Painel Verde. Verificar com fontes_za.py --catalogo lacunas. As respostas de serviços dinâmicos podem mudar."
         },
         "arquivos": entradas,
     }

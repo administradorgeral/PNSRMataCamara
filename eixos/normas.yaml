@@ -15,13 +15,15 @@ normas:
     tipo: lei
     esfera: municipal
     numero: "1.300/1982"
-    data: "1982"
+    data: "29/10/1982"
     assunto: cria a Estação Ecológica de São Roque
     citacoes:
       - {slug: relatorio-tecnico, p: 22}
       - {slug: relatorio-tecnico, p: 25}
     eixos: [juridico-territorial]
     base: marco legal de criação do território original do parque
+    fonte_externa: http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719#page=6
+    observacoes: Art. 2º na reprodução da Câmara, p.6. Área de 1.278.903 m². Falta o mapa anexo.
 
   - id: lei-municipal-2499-1999
     tipo: lei
@@ -35,7 +37,12 @@ normas:
       - {slug: relatorio-tecnico, p: 26}
       - {slug: relatorio-tecnico, p: 248}
     eixos: [juridico-territorial, gestao]
-    base: norma instituidora do parque; o texto da lei é reproduzido como imagem em [[p.26]]
+    base: norma instituidora do parque, reproduzida parcialmente em [[p.26]]
+    fonte_externa: http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719#page=7
+    observacoes: >-
+      Reprodução da Câmara nas pp.7–8. Art. 1º, parágrafo único, informa
+      1.278.903,00 m² ou 52,85 alqueires. O art. 2º prevê ouvir o COMDEMA.
+      Não confundir com o Conselho Gestor da unidade.
 
   - id: lei-municipal-2178-1993
     tipo: lei
@@ -300,8 +307,23 @@ normas:
       - {slug: anexo-vi, p: 12}
     eixos: [juridico-territorial, gestao]
     base: via de participação para propor e avaliar a ampliação da zona de amortecimento
-    fonte_externa: https://saoroque.siscam.com.br/arquivo?Id=204719#page=13
-    observacoes: Lei reproduzida nas pp.13–16 do expediente da Câmara. Verificar a composição atual em ato de nomeação.
+    fonte_externa: http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719#page=13
+    observacoes: Lei reproduzida nas pp.13–16 do expediente da Câmara. Composição publicada no Decreto municipal 10.804/2026.
+
+  - id: decreto-municipal-10804-2026
+    tipo: decreto
+    esfera: municipal
+    numero: "10.804/2026"
+    data: "11/11/2026"
+    assunto: >-
+      Compõe o Conselho Gestor do parque com cinco representantes do poder
+      público e cinco dos segmentos civis. Mandato de dois anos, admitida
+      uma reeleição consecutiva. Reunião ordinária mensal (arts. 1º, 3º e 4º).
+    citacoes: []
+    eixos: [juridico-territorial, gestao, social]
+    base: composição do conselho consultivo, sem atribuir a ele a delimitação da zona
+    fonte_externa: https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/upload/ASS_u_306_13112026164721.pdf#page=6
+    observacoes: Diário Oficial 1003, 13/11/2026, pp.6–7. Art. 6º revoga o Decreto 10.329/2024 na publicação. Verificar as atas.
 
   - id: constituicao-federal-1988
     tipo: constituicao

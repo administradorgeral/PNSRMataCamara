@@ -127,7 +127,13 @@ lacunas:
       /estacao/mensal, /estacao/diaria e /estacao/dados respondem 404/500 (API
       mudou ou exige token); caminhos restantes — CDA/CETESB (cda.sp.gov.br
       responde; série de postos pluviométricos), download manual no BDMEP/INMET
-      para a estação de Sorocaba 83726, ou IAG-USP; arquivar o arquivo bruto
+      para controle regional. Correção de 12/12/2026 conforme boletim INMET
+      https://portal.inmet.gov.br/uploads/notastecnicas/BoletimSP_outono_prog_inv_2021.pdf#page=7
+      (catálogo fontes-lacunas, 21b). 83726 é São Carlos. Sorocaba é 83851
+      e Sorocaba/Iperó (Fazenda Ipanema) é A713/86907, séries distintas.
+      Priorizar série local com coordenadas e falhas documentadas. A janela de
+      seis horas do CIIAGRO (112) e a curva IDF do posto Mairinque do SGB
+      não constituem série histórica do parque. Arquivar o arquivo bruto
       (CSV/JSON) com hash e registrar o regime por estação em análise do eixo físico
 
   - id: lac-12-visitação-em-serie
@@ -179,15 +185,18 @@ lacunas:
       PDF e nas tabelas das pp.164–165, mas 165,03 ha no texto da p.163. Com o polígono cadastral MMA/CNUC 5060.35.3845 de agosto
       de 2025, a faixa externa de 500 m reproduz 430,32 ha. Na comparação com
       a carta de 2021, a razão entre interseção e união é 99,68%. Falta
-      confrontar o memorial com a geometria usada pela equipe e explicar os
-      campos ha_ato (127,89 ha) e ha_total (120 ha). Na carta de fragilidade
+      confrontar o memorial com a geometria usada pela equipe. As Leis
+      1.300/1982 e 2.499/1999 (expediente 204719, pp.6–8) registram
+      1.278.903 m², compatíveis com ha_ato (127,89 ha). Resta explicar
+      ha_total (120 ha) e os 120,05 ha do relatório. Na carta de fragilidade
       do PDA a grade e o WKT confirmam SIRGAS 2000 UTM 23S. A distribuição de
       quatro cores da legenda diverge do quadro 7.3.1-1. A suficiência ecológica
       e a devolutiva social seguem sem demonstração.
     origem: Anexo III p.7–9, relatório técnico p.154–156 e 224–227/235–236; resposta SEMIL à ALESP (junho de 2025), incorporada em 2026-12-12
     status: aberta
     como_fechar: >-
-      Conferir o memorial do parque e o arquivo usado pela equipe. Pedir a
+      Obter o mapa anexo à Lei 1.300/1982, conferir o memorial do parque
+      e o arquivo usado pela equipe. Pedir a
       memória dos 165,03 ha, a faixa de 500 m e a alternativa assimétrica,
       as notas da oficina e as respostas por trecho. Comparar conectividade,
       drenagem, ameaças, usos e efeitos sobre os moradores com a mesma base
@@ -200,7 +209,9 @@ lacunas:
       respostas às contribuições das duas datas, inclusive sobre a ampliação.
       Para consultar um imóvel, conferir o ato de delimitação e sua cartografia.
     diligencias:
-      - Lei 5.053/2019, arts. 1º e 2º, composição atual do Conselho, pautas, atas e recomendações encaminhadas
+      - Lei 5.053/2019 e Decreto 10.804/2026 (DO 1003, pp.6–7). Obter regimento, convocações, atas, quórum e recomendação sobre a ZA. Verificar a oitiva do COMDEMA separadamente, nos termos do art. 2º da Lei 2.499/1999
+      - Portaria 891/2026 (DO 1007, pp.11–12). Pedir à gestão e à fiscalização do contrato 074/2026 os entregáveis e registros de aceite
+      - Painel Verde (territorio/fontes-lacunas.json, ref. 39). Conferir a recuperação na ligação a sudoeste e verificar drenagem e cobertura recente no sudeste e nordeste. Não inferir perda, êxito ou infração de um imóvel
       - Carta VIII da LC 39/2006, AEIA 4, subzona do PDA, perímetro urbano e análise do art. 49 do SNUC por trecho
       - Processo municipal 511/2026, contrato FEPAF 074/2026, Termo de Referência e entregas GIS
       - FEHIDRO 2018-SMT_COB-245/166/2019 e parecer DMI/FF APAs CCJ 01/2022 integral

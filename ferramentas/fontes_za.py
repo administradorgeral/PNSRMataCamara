@@ -22,16 +22,17 @@ def validar(p, item):
             raise ValueError(f"Assinatura divergente em {item['id']}")
 
 
-def obter(p, item):
-    if urlsplit(item["origem"]).scheme != "https":
-        raise ValueError("Verificar origem HTTPS")
+def obter(p, item, http_catalogado=False):
+    origem = urlsplit(item["origem"])
+    if origem.scheme != "https" and not (http_catalogado and origem.scheme == "http"):
+        raise ValueError("Origem sem HTTPS. Conferir o catálogo antes de usar --http-catalogado")
     p.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=p.parent) as temp:
         tmp = Path(temp) / p.name
         pedido = Request(item["origem"], headers={"User-Agent": "Mozilla/5.0 (compatible; AcervoPNMSR/1.0)"})
         with urlopen(pedido, timeout=60) as resp:
-            if resp.status != 200 or urlsplit(resp.url).scheme != "https":
-                raise ValueError(f"Não foi fornecida a cópia esperada por HTTPS (HTTP {resp.status})")
+            if resp.status != 200 or (urlsplit(resp.url).scheme != "https" and resp.url != item["origem"]):
+                raise ValueError(f"Resposta ou redirecionamento inesperado (HTTP {resp.status})")
             tmp.write_bytes(resp.read(item["bytes"] + 1))
         validar(tmp, item)
         # Criação exclusiva. Jamais substituir uma edição local.
@@ -40,12 +41,20 @@ def obter(p, item):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("--catalogo", choices=("za", "lacunas"), default="za")
     cli.add_argument("--obter", action="store_true", help="Baixar apenas os ausentes com URL catalogada e SHA conferido")
+    cli.add_argument("--http-catalogado", action="store_true",
+                     help="Aceitar também endereços de origem HTTP com assinatura já registrada")
     cli.add_argument("--ref", nargs="+", type=int, help="Números da bibliografia, inclusive fontes derivadas")
     cli.add_argument("--buscar", help="Texto literal, sem distinguir maiúsculas. Retorna somente identificadores de páginas.")
     args = cli.parse_args()
-    dados = json.loads((RAIZ / "territorio/fontes-za.json").read_text("utf8"))
-    assert [r["n"] for r in dados["referencias"]] == list(range(1, 123))
+    dados = json.loads((RAIZ / f"territorio/fontes-{args.catalogo}.json").read_text("utf8"))
+    total = {"za": 122, "lacunas": 147}[args.catalogo]
+    if [r["n"] for r in dados["referencias"]] != list(range(1, total + 1)):
+        raise ValueError("Bibliografia incompleta")
+    if (len({a["id"] for a in dados["arquivos"]}) != len(dados["arquivos"])
+            or any(not 1 <= a["ref"] <= total for a in dados["arquivos"])):
+        raise ValueError("Verificar identificadores das fontes")
     soma = paginas = 0
     erros = []
     for item in dados["arquivos"]:
@@ -56,7 +65,7 @@ def main():
             raise ValueError("Caminho fora do acervo")
         try:
             if not p.exists() and args.obter:
-                obter(p, item)
+                obter(p, item, args.http_catalogado)
             validar(p, item)
             if p.suffix == ".pdf":
                 with pymupdf.open(p) as doc:
