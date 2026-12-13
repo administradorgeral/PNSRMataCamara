@@ -43,7 +43,32 @@ def verificar(browser, base, largura, captura):
     pedido = arquivo.value.path().read_text("utf-8")
     assert "\n\n".join(fala.locator("p").all_text_contents()) in pedido
     assert "511/2026" in pedido and "Lei municipal 5.053/2019" in pedido
-    assert "214 hectares" in pedido
+    assert "214 hectares" in pedido and "A e B" in pedido and "ficha-noroeste.pdf" in pedido
+    page.goto(base)
+    page.get_by_role("link", name="Comparar imagens de 2026").click()
+    expect(page.locator("#onde-conferir-as-passagens")).to_be_in_viewport()
+    figura = page.locator("#comparador-no")
+    expect(figura.locator("svg")).to_be_visible()
+    for letra in "ABCDE":
+        figura.locator(f'button[data-trecho="{letra}"]').click()
+        expect(figura.locator("[aria-pressed=true]")).to_have_text(letra)
+        expect(figura.locator("[data-quadrado]:visible")).to_have_count(1)
+        expect(figura.locator("#no-situacao")).to_contain_text(letra + " ·")
+    for nome in ["sentinel", "cbers"]:
+        figura.locator("#no-cena").select_option(nome)
+        img = figura.locator("#no-" + nome)
+        expect(img).to_be_visible()
+        assert img.evaluate("async i => {const a = new Image(); a.src = i.href.baseVal; await a.decode(); return a.naturalWidth > 0}")
+    for opcao in ["comum", "municipal", "inventario", "recuo"]:
+        figura.locator("#no-cobertura").select_option(opcao)
+        expect(figura.locator(f'[data-desenho="{opcao}"]')).to_be_visible()
+    expect(figura.locator("#no-roxo")).to_be_visible()
+    figura.locator("button[data-trecho=todos]").click()
+    expect(figura.locator("[data-quadrado]:visible")).to_have_count(5)
+    with page.expect_download() as ficha:
+        page.locator('a[download][href$="ficha-noroeste.pdf"]').click()
+    assert ficha.value.path().read_bytes() == (PUBLICO / "dados/entorno/ficha-noroeste.pdf").read_bytes()
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     page.goto(base)
     page.get_by_role("link", name="Ver o mapa e as medidas", exact=False).click()
     expect(page.locator("#matas-alem-dos-500-metros")).to_be_in_viewport()
@@ -233,6 +258,11 @@ def verificar(browser, base, largura, captura):
     leitura.goto(base)
     leitura.locator(".link-achados").first.click()
     expect(leitura.locator("#achados")).to_be_visible()
+    leitura.goto(base)
+    leitura.get_by_role("link", name="Comparar imagens de 2026").click()
+    expect(leitura.locator("#comparador-no svg")).to_be_visible()
+    expect(leitura.locator(".no-controles")).to_be_hidden()
+    expect(leitura.locator('a[download][href$="ficha-noroeste.pdf"]')).to_be_visible()
     sem_js.close()
     return len(indice), achados
 

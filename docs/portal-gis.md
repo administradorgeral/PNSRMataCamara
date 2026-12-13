@@ -171,3 +171,7 @@ O marcador `<!-- biblioteca-za -->` cria a lista pública do grupo de campo com 
 A simulação tem oito grupos. A linha rosa com traços e pontos mostra a subzona da carta 8.3.1-1. A expressão `mapa.html?matas=1&foco=noroeste&estudo=zona-de-amortecimento-e-revisao-rejeitada` abre a janela do trecho exterior e retorna à seção correspondente. A legenda permite alternar entre a vista do noroeste e a do conjunto. O retângulo de enquadramento `janela_exterior` fica nas propriedades da linha, com os valores oeste, sul, leste e norte em longitude e latitude. A janela é calculada com a geometria sem simplificação. A proposta da oficina permanece sem desenho e nenhuma camada de imóveis é derivada desse recorte.
 
 O estudo apresenta as divergências entre o relatório e as duas cartas de fragilidade potencial. As duas versões ficam na galeria com procedência individual. Ver `docs/fontes-externas.md` e `territorio/fontes-camara.json`.
+
+### Imagens do noroeste e ficha de campo
+
+O marcador `<!-- passagens-no -->` inclui o comparador vetorial gerado pelo mesmo editorial dos estudos. A página inicial e a legenda da simulação levam à seção “Onde conferir as passagens”. O desenho de área, os recortes das cenas, as grades e o PDF são gerados pelas ferramentas em [passagens-noroeste.md](passagens-noroeste.md). Os controles alternam imagem e polígonos históricos. Sem JavaScript, a vista geral, os links das cenas, a explicação e o PDF continuam disponíveis. A sobreposição não participa do dossiê de imóveis. A IA do mapa continua recebendo somente os blocos do pacote D16.

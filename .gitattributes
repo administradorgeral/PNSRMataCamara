@@ -1,5 +1,7 @@
 # Fontes documentais preservadas byte a byte, inclusive quebras de linha.
 *.pdf binary
+*.tif binary
+territorio/cenas-noroeste.json text eol=lf
 fontes_externas/cnuc/*.csv binary
 fontes_externas/inventario-sp/*.geojson binary
 territorio/fontes-za.json text eol=lf

@@ -1,0 +1,47 @@
+<figure id="comparador-no" aria-label="Conferência do noroeste por trecho">
+  <div class="no-controles" hidden>
+    <div role="group" aria-label="Ampliar trecho">$botoes</div>
+    <div class="no-opcoes">
+      <label>Imagem de 2026
+        <select id="no-cena">
+          <option value="cbers">8 jul · CBERS · 2 m</option>
+          <option value="sentinel">1º nov · Sentinel · 10 m</option>
+        </select>
+      </label>
+      <label>Vegetação histórica
+        <select id="no-cobertura">
+          <option value="">Só a imagem</option>
+          <option value="municipal">Mapa municipal</option>
+          <option value="inventario">Inventário estadual</option>
+          <option value="comum">Onde coincidem</option>
+          <option value="recuo">Recuo de 10 m</option>
+        </select>
+      </label>
+    </div>
+  </div>
+  <svg class="no-mapa" viewBox="0 0 900 700" role="img" aria-labelledby="no-titulo no-desc" xmlns="http://www.w3.org/2000/svg">
+    <title id="no-titulo">Cinco quadrados para vistoria a noroeste do parque</title>
+    <desc id="no-desc">A e B atravessam a linha dos 500 m. C, D e E ficam do lado do parque. Norte para cima.</desc>
+    <image id="no-cbers" href="../dados/entorno/noroeste-cbers.png?v=20261213.1" width="900" height="700"/>
+    <image id="no-sentinel" href="../dados/entorno/noroeste-sentinel.png?v=20261213.1" width="900" height="700" display="none"/>
+    <g fill-rule="evenodd" fill="#53e6ae" fill-opacity=".46" stroke="#054c34" stroke-width="1.1">
+      $desenhos
+    </g>
+    <g class="no-limites" fill="none" stroke-linejoin="round">
+      <path d="$parque" stroke="white" stroke-width="5"/>
+      <path d="$parque" stroke="#133226" stroke-width="3"/>
+      <path d="$faixa" stroke="#421e08" stroke-width="5"/>
+      <path d="$faixa" stroke="#ffba49" stroke-width="3"/>
+    </g>
+    <g class="no-quadrados">$quadrados</g>
+  </svg>
+  <div class="no-chave">
+    <span><i class="no-faixa"></i>500 m</span><span><i class="no-parque"></i>Parque</span>
+    <span id="no-verde" hidden><i class="no-verde"></i><span>Vegetação</span></span>
+    <span id="no-roxo" hidden><i class="no-roxo"></i>Mancha separada</span>
+  </div>
+  <p id="no-situacao" aria-live="polite">Cada quadrado mede 200 m de lado. O norte fica para cima. A linha laranja mostra a simulação de 500 m.</p>
+  <figcaption>Janelas para vistoria, sem delimitação de imóveis. Os contornos históricos podem estar deslocados. Imagens recortadas de <a href="../dados/entorno/noroeste-cbers.png">INPE, CBERS-4A</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) e <a href="../dados/entorno/noroeste-sentinel.png">Sentinel-2C</a>. Contains modified Copernicus Sentinel data 2026.</figcaption>
+</figure>
+<p><a href="../dados/entorno/ficha-noroeste.pdf" download>Baixar mapa e ficha de vistoria preenchível (PDF)</a></p>
+<script src="../noroeste.js?v=20261213.1" defer></script>

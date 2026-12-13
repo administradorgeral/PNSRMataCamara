@@ -1,0 +1,322 @@
+{
+  "aviso": "Sensibilidade cartográfica. Não comprova rotas, não delimita a ZA ou imóveis.",
+  "epsg": 31983,
+  "janela": [
+    282600,
+    7396200,
+    284400,
+    7397600
+  ],
+  "lado_m": 200,
+  "faixa_m": [
+    500,
+    1000
+  ],
+  "cenas": {
+    "cbers": "f88b880660b415af7b377956fdc6747874b2243513fb85a78944ccd09738692d",
+    "sentinel": "00f1ae57e33911b2d8338bb5dede603e675a159cafff25c553fd8b1fc160eb3d",
+    "classificacao": "1d6cbd80934163113097774216c3a407aeb6d7776adede93c671cc9bf53d6aa1"
+  },
+  "recuos_m": {
+    "inventario": {
+      "0": {
+        "resta_ha": 37.28,
+        "ligada_ha": 37.28
+      },
+      "5": {
+        "resta_ha": 35.27,
+        "ligada_ha": 35.27
+      },
+      "8": {
+        "resta_ha": 33.99,
+        "ligada_ha": 33.99
+      },
+      "9": {
+        "resta_ha": 33.56,
+        "ligada_ha": 33.56
+      },
+      "10": {
+        "resta_ha": 33.12,
+        "ligada_ha": 33.12
+      },
+      "15": {
+        "resta_ha": 30.98,
+        "ligada_ha": 30.96
+      },
+      "20": {
+        "resta_ha": 28.93,
+        "ligada_ha": 0.05
+      }
+    },
+    "municipal": {
+      "0": {
+        "resta_ha": 42.01,
+        "ligada_ha": 41.77
+      },
+      "5": {
+        "resta_ha": 40.34,
+        "ligada_ha": 40.19
+      },
+      "8": {
+        "resta_ha": 39.26,
+        "ligada_ha": 39.15
+      },
+      "9": {
+        "resta_ha": 38.87,
+        "ligada_ha": 38.77
+      },
+      "10": {
+        "resta_ha": 38.47,
+        "ligada_ha": 38.39
+      },
+      "15": {
+        "resta_ha": 36.46,
+        "ligada_ha": 36.42
+      },
+      "20": {
+        "resta_ha": 34.45,
+        "ligada_ha": 34.44
+      }
+    },
+    "comum": {
+      "0": {
+        "resta_ha": 36.28,
+        "ligada_ha": 36.28
+      },
+      "5": {
+        "resta_ha": 34.23,
+        "ligada_ha": 34.23
+      },
+      "8": {
+        "resta_ha": 32.94,
+        "ligada_ha": 32.94
+      },
+      "9": {
+        "resta_ha": 32.5,
+        "ligada_ha": 0.26
+      },
+      "10": {
+        "resta_ha": 32.07,
+        "ligada_ha": 0.22
+      },
+      "15": {
+        "resta_ha": 29.98,
+        "ligada_ha": 0.05
+      },
+      "20": {
+        "resta_ha": 27.99,
+        "ligada_ha": 0.0
+      }
+    }
+  },
+  "parte_separada_ha": 31.85,
+  "outros_separados_m2": 8.79,
+  "ligada_10_com_recorte_3km_ha": 0.22,
+  "grade": {
+    "testadas": 63,
+    "positivas": [
+      {
+        "utm": [
+          283800,
+          7397000,
+          284000,
+          7397200
+        ],
+        "inteira": [
+          "municipal",
+          "recuo_5"
+        ],
+        "ate_500": [],
+        "alem_500": [
+          "municipal",
+          "recuo_5"
+        ],
+        "central_100m": [
+          "municipal",
+          "recuo_5"
+        ],
+        "fora_ha": 3.91,
+        "dentro_parque_ha": 0.0,
+        "id": "A",
+        "scl": {
+          "4": 100
+        }
+      },
+      {
+        "utm": [
+          283600,
+          7396800,
+          283800,
+          7397000
+        ],
+        "inteira": [
+          "inventario",
+          "municipal"
+        ],
+        "ate_500": [],
+        "alem_500": [
+          "inventario",
+          "municipal"
+        ],
+        "central_100m": [],
+        "fora_ha": 3.08,
+        "dentro_parque_ha": 0.0,
+        "id": "B",
+        "scl": {
+          "4": 100
+        }
+      },
+      {
+        "utm": [
+          283800,
+          7396600,
+          284000,
+          7396800
+        ],
+        "inteira": [
+          "municipal"
+        ],
+        "ate_500": [
+          "municipal"
+        ],
+        "alem_500": [],
+        "central_100m": [
+          "municipal"
+        ],
+        "fora_ha": 0.0,
+        "dentro_parque_ha": 0.0,
+        "id": "C",
+        "scl": {
+          "4": 100
+        }
+      },
+      {
+        "utm": [
+          283400,
+          7396400,
+          283600,
+          7396600
+        ],
+        "inteira": [
+          "municipal"
+        ],
+        "ate_500": [
+          "municipal"
+        ],
+        "alem_500": [],
+        "central_100m": [],
+        "fora_ha": 0.0,
+        "dentro_parque_ha": 0.0,
+        "id": "D",
+        "scl": {
+          "4": 100
+        }
+      },
+      {
+        "utm": [
+          283400,
+          7396200,
+          283600,
+          7396400
+        ],
+        "inteira": [
+          "municipal"
+        ],
+        "ate_500": [
+          "municipal"
+        ],
+        "alem_500": [],
+        "central_100m": [],
+        "fora_ha": 0.0,
+        "dentro_parque_ha": 1.71,
+        "id": "E",
+        "scl": {
+          "4": 100
+        }
+      }
+    ]
+  },
+  "deslocada_100m": {
+    "testadas": 48,
+    "positivas": [
+      {
+        "utm": [
+          283700,
+          7396900,
+          283900,
+          7397100
+        ],
+        "inteira": [
+          "inventario",
+          "municipal"
+        ],
+        "ate_500": [],
+        "alem_500": [
+          "inventario",
+          "municipal"
+        ],
+        "central_100m": [],
+        "fora_ha": 3.43,
+        "dentro_parque_ha": 0.0
+      },
+      {
+        "utm": [
+          283700,
+          7396700,
+          283900,
+          7396900
+        ],
+        "inteira": [
+          "municipal"
+        ],
+        "ate_500": [
+          "municipal"
+        ],
+        "alem_500": [],
+        "central_100m": [
+          "municipal"
+        ],
+        "fora_ha": 0.21,
+        "dentro_parque_ha": 0.0
+      },
+      {
+        "utm": [
+          283300,
+          7396300,
+          283500,
+          7396500
+        ],
+        "inteira": [
+          "inventario",
+          "municipal"
+        ],
+        "ate_500": [
+          "inventario",
+          "municipal"
+        ],
+        "alem_500": [],
+        "central_100m": [],
+        "fora_ha": 0.0,
+        "dentro_parque_ha": 0.01
+      },
+      {
+        "utm": [
+          283500,
+          7396300,
+          283700,
+          7396500
+        ],
+        "inteira": [
+          "municipal"
+        ],
+        "ate_500": [
+          "municipal"
+        ],
+        "alem_500": [],
+        "central_100m": [],
+        "fora_ha": 0.0,
+        "dentro_parque_ha": 0.0
+      }
+    ]
+  }
+}

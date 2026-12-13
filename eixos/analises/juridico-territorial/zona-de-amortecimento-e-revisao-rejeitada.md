@@ -82,6 +82,30 @@ Os quadrantes partem do centro geométrico do parque e servem para localizar vis
 
 A carta pertence ao processo do projeto de lei de 2019. Ainda é preciso conferir a versão do mapa que acompanhou a lei promulgada. **A subzona e a zona de amortecimento têm finalidades próprias.** O cálculo não cria restrição sobre imóveis, nem determina quantos hectares incluir. [Índice da lei por página](../../../docs/lc-103-2020.md) · [Como reproduzir a medição](../../../ferramentas/subzona_pda.py) · [Resultados por quadrante](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/faixas.json)
 
+## Onde conferir as passagens
+
+**A e B são os primeiros trechos que vale visitar além dos 500 m.** Nos dois, mudar apenas o desenho da mata do lado de fora da faixa já restabelece uma ligação com o parque na simulação. Há também três lugares para comparar do lado de dentro. Se ainda houver passagens internas, é preciso avaliar juntas as alternativas. O relatório descreve um fragmento a noroeste, sem identificar por onde os animais passam. — evidência: relatorio-tecnico [[p.154]], [[p.155]], [medidas e janelas de vistoria](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/passagens.json).
+
+<!-- passagens-no -->
+
+**Por que os mapas discordam?** Recuamos as bordas desenhadas em 10 m e repetimos a medição na parte da subzona entre 500 m e 1 km. Cada mapa conserva caminhos diferentes. Exigir coincidência entre eles elimina quase toda a ligação. A maior parte separada ainda ocupa **31,85 ha** no desenho. O resultado não mede desmatamento.
+
+| Base do teste | Área restante | Ainda ligada ao parque |
+|---|---:|---:|
+| Inventário estadual | 33,12 ha | 33,12 ha |
+| Mapa municipal | 38,47 ha | 38,39 ha |
+| Coincidência dos dois | 32,07 ha | 0,22 ha |
+
+**Como escolhemos os lugares.** Dividimos o recorte em 63 quadrados. Mudamos um por vez, mantendo o restante igual. Dentro de cada um, testamos aceitar o desenho de uma só base, ainda com recuo de 10 m, ou reduzir o recuo para 5 m na mata comum. Verificamos qual mudança voltava a ligar a mesma mancha de 31,85 ha ao parque. As cinco opções abaixo são alternativas para a mesma ligação. Não some suas áreas.
+
+- **A** tem 3,91 ha fora da faixa. A ligação reaparece ao usar o mapa municipal ou recuar só 5 m na parte externa. Procurar a passagem estreita, a drenagem e possíveis barreiras.
+- **B** tem 3,08 ha fora. A ligação reaparece com qualquer das bases separadamente, mesmo alterando só a parte externa. Verificar onde os limites de vegetação divergem e se há mata contínua.
+- **C, D e E** permitem testar caminhos internos indicados pela base municipal. E cruza a divisa cadastrada. Em todas as alternativas mantivemos o interior do parque inalterado.
+
+**A posição da grade influencia o resultado.** Ao deslocá-la 100 m para norte e leste, entre 48 quadrados inteiros restou uma alternativa externa, na região entre A e B, e três internas. Em campo, percorrer também o espaço entre os quadrados. As letras orientam vistorias e não representam cinco corredores comprovados.
+
+**O que as imagens permitem ver.** A cena de julho permite examinar a textura das copas e aberturas. Em novembro, a classificação automática marcou como vegetação todos os 100 pixels de 20 m de cada quadrado. Essa classe inclui vegetação baixa e pode esconder passagens estreitas, cercas e estradas. As cenas têm sensores e datas diferentes. Conferir em campo o uso pela fauna, a cobertura atual e a direção da água, ouvindo os moradores. [Cena do INPE](https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1/items/CBERS_4A_WPM_20260708_203_143_L4) · [Cena Sentinel-2C](https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_23KKQ_20261101_0_L2A) · [Conectividade estrutural e funcional, UICN, p. 4 impressa](https://portals.iucn.org/library/efiles/documents/PAG-030-En.pdf#page=20) · [Método e limites](../../../docs/passagens-noroeste.md).
+
 ## O que o Painel Verde mostra além de 500 m
 
 **A primeira vistoria sugerida é a sudoeste.** Ali, na parte da mata que ainda aparece ligada ao parque nos dois mapas históricos, cerca de **471 m²** aparecem tanto em registros de autuação como em compromissos de reparação. É a mesma área contada uma vez. Vale conferir se a vegetação se recompôs e se os animais ainda conseguem chegar à água.
@@ -152,7 +176,7 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 >
 > Duas bases históricas indicam cerca de 214 hectares de vegetação em comum entre 500 metros e 1 km do parque. Peço que a equipe verifique em campo as passagens a sudoeste, noroeste e sudeste, as divergências dos mapas a nordeste e as áreas que drenam para o parque. Para cada trecho, solicito um mapa que mostre o que fica de fora, os riscos, as regras propostas, os efeitos para os moradores e a justificativa de inclusão ou exclusão.
 >
-> A noroeste, o desenho da subzona de biodiversidade de 2019 avança cerca de 51 hectares além dos 500 metros simulados. Peço que apresentem o mapa que acompanha a LC 103/2020, confiram em campo a continuidade da mata e as drenagens e expliquem que proteção adicional uma ampliação traria nesse trecho.
+> A noroeste, o desenho da subzona de biodiversidade de 2019 avança cerca de 51 hectares além dos 500 metros simulados. Peço o mapa que acompanha a LC 103/2020. Solicito que a equipe compare em campo os trechos externos A e B com os internos C, D e E, incluindo o espaço entre eles, e explique quais conexões, drenagens e usos seriam afetados por cada limite.
 >
 > Solicito que o Conselho Gestor nomeado pelo Decreto 10.804/2026 examine a proposta em reunião pública e encaminhe sua recomendação em ata. Peço o mapa anexo à Lei 1.300/1982 e a explicação da diferença entre os 127,89 ha das leis e os 120,05 ha do relatório. Peço que o Município publique a resposta às contribuições das duas audiências e identifique o ato, o mapa e as regras que definirão a zona.
 

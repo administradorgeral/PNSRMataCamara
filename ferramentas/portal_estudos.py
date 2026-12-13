@@ -30,6 +30,32 @@ def modelo(nome, **valores):
     return Template((MODELOS / nome).read_text(encoding="utf-8")).substitute(valores)
 
 
+def comparador_noroeste():
+    medidas = carregar_json("publico/dados/entorno/passagens.json")
+    paths = carregar_json("publico/dados/entorno/desenhos-no.json")
+    celulas = medidas["grade"]["positivas"]
+    if [c["id"] for c in celulas] != list("ABCDE") or medidas["lado_m"] != 200:
+        raise ValueError("Rever a seleção das janelas e a descrição de cada área")
+    xmin, _, _, ymax = medidas["janela"]
+    botoes = ['<button type="button" data-trecho="todos" data-vista="0 0 900 700">Todos</button>']
+    caixas = []
+    for c in celulas:
+        x, y = (c["utm"][0]-xmin)//2, (ymax-c["utm"][3])//2
+        letra = c["id"]
+        vx, vy = max(0, min(580, x-110)), max(0, min(420, y-90))
+        botoes.append(f'<button type="button" data-trecho="{letra}" data-vista="{vx} {vy} 320 280">{letra}</button>')
+        caixas.append(f'<g transform="translate({x} {y})" data-quadrado="{letra}">'
+                      '<rect width="100" height="100"/><rect width="100" height="100"/>'
+                      f'<text x="50" y="67">{letra}</text></g>')
+    desenhos = [f'<path display="none" data-desenho="{k}" d="{escape(paths[k])}"/>'
+                for k in ("municipal", "inventario", "comum")]
+    desenhos.append('<g display="none" data-desenho="recuo">'
+                    f'<path d="{escape(paths["ligada"])}"/>'
+                    f'<path d="{escape(paths["separada"])}" fill="#cd9bff" stroke="#412270"/></g>')
+    return modelo("noroeste.html", quadrados="".join(caixas), botoes="".join(botoes),
+                  desenhos="".join(desenhos), parque=escape(paths["parque"]), faixa=escape(paths["faixa"]))
+
+
 def link_mapa(camada, estudo):
     return "mapa.html?" + escape(urlencode({"camada": camada, "estudo": estudo}))
 
@@ -197,6 +223,8 @@ def publicar():
 
         md = markdown.Markdown(extensions=["tables", "toc"])
         artigo = md.convert(texto_citado)
+        if "<!-- passagens-no -->" in artigo:
+            artigo = artigo.replace("<!-- passagens-no -->", comparador_noroeste())
         if "<!-- biblioteca-za -->" in artigo:
             artigo = artigo.replace("<!-- biblioteca-za -->", biblioteca_za())
         if "<!-- baixar-contribuicao -->" in artigo:
@@ -238,6 +266,7 @@ def publicar():
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
     if Path(destaque).name in pedidos:
         ler = (f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
+               f'<a href="{destino}#onde-conferir-as-passagens">Comparar imagens de 2026 →</a> '
                f'<a href="{destino}#o-que-o-painel-verde-mostra-alem-de-500-m">Onde verificar a recuperação da mata →</a> '
                f'<a href="{destino}#sugestao-de-fala-e-pedido-escrito">Ver sugestão para a audiência →</a>')
     else:

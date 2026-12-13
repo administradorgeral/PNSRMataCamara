@@ -414,3 +414,32 @@ h3 {
 .guia-pda summary, .biblioteca-za summary { color: var(--verde); cursor: pointer; font-weight: 650; }
 .biblioteca-za { padding: .8rem 1rem; border: 1px solid var(--linha); border-radius: 8px; }
 .biblioteca-za small { display: block; color: var(--muted); }
+
+/* Consulta no próprio estudo, com uma vista geral também sem JavaScript. */
+#comparador-no { margin: 1.3rem 0; padding: clamp(.55rem, 2vw, 1rem); background: #f1f4ed; border: 1px solid var(--linha); border-radius: 14px; color: #143729; font: 1rem/1.45 system-ui, sans-serif; }
+#comparador-no [hidden] { display: none; }
+.no-controles [role=group] { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: .7rem; }
+.no-controles button, .no-controles select { color: #153b2b; font: inherit; min-height: 44px; padding: .4rem; border-radius: 8px; border: 1px solid #829b8b; background: #fff; }
+.no-controles button { flex: 1; cursor: pointer; min-width: 44px; font-weight: 650; }
+.no-controles button:first-child { flex: 2; min-width: 5em; }
+.no-controles button[aria-pressed=true] { background: #174838; color: white; }
+.no-opcoes { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: .65rem; margin-bottom: .9rem; }
+.no-opcoes label { font-weight: 650; font-size: .92rem; }
+.no-opcoes select { width: 100%; margin-top: .2rem; font-weight: normal; font-size: 1rem; }
+.no-mapa { display: block; width: 100%; height: auto; background: #354138; border-radius: 7px; }
+.no-mapa image { image-rendering: pixelated; }
+.no-quadrados rect { fill: none; stroke: white; stroke-width: 4; }
+.no-quadrados rect:first-child { stroke: #172e29; stroke-width: 8; }
+.no-quadrados text { font: 700 52px system-ui, sans-serif; paint-order: stroke; stroke: #182d27; stroke-width: 10; fill: white; text-anchor: middle; }
+.no-chave { display: flex; flex-wrap: wrap; gap: .4rem .9rem; margin: .65rem 0; font-size: .92rem; }
+.no-chave i { display: inline-block; vertical-align: middle; margin-right: .35rem; width: 20px; height: 4px; background: #153b2b; }
+.no-chave i.no-faixa { background: #ffba49; outline: 1px solid #623711; }
+.no-chave i.no-verde, .no-chave i.no-roxo { background: #53e6ae; height: 12px; border: 1px solid #154634; }
+.no-chave i.no-roxo { background: #cd9bff; border-color: #412270; }
+#comparador-no p { margin: .5rem 0; font-weight: 600; }
+#comparador-no figcaption { font-size: .875rem; color: #405c4e; }
+
+.no-detalhe .no-quadrados text { transform: translate(-73px,-38px); font-size: 25px; stroke-width: 5; }
+.no-detalhe .no-quadrados rect { stroke-width: 1.4; }
+.no-detalhe .no-quadrados rect:first-child { stroke-width: 3; }
+.no-detalhe .no-limites path { vector-effect: non-scaling-stroke; }

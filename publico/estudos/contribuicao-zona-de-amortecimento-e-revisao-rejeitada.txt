@@ -6,7 +6,7 @@ Peço que esta contribuição conste da ata e do processo do plano de manejo da 
 
 Duas bases históricas indicam cerca de 214 hectares de vegetação em comum entre 500 metros e 1 km do parque. Peço que a equipe verifique em campo as passagens a sudoeste, noroeste e sudeste, as divergências dos mapas a nordeste e as áreas que drenam para o parque. Para cada trecho, solicito um mapa que mostre o que fica de fora, os riscos, as regras propostas, os efeitos para os moradores e a justificativa de inclusão ou exclusão.
 
-A noroeste, o desenho da subzona de biodiversidade de 2019 avança cerca de 51 hectares além dos 500 metros simulados. Peço que apresentem o mapa que acompanha a LC 103/2020, confiram em campo a continuidade da mata e as drenagens e expliquem que proteção adicional uma ampliação traria nesse trecho.
+A noroeste, o desenho da subzona de biodiversidade de 2019 avança cerca de 51 hectares além dos 500 metros simulados. Peço o mapa que acompanha a LC 103/2020. Solicito que a equipe compare em campo os trechos externos A e B com os internos C, D e E, incluindo o espaço entre eles, e explique quais conexões, drenagens e usos seriam afetados por cada limite.
 
 Solicito que o Conselho Gestor nomeado pelo Decreto 10.804/2026 examine a proposta em reunião pública e encaminhe sua recomendação em ata. Peço o mapa anexo à Lei 1.300/1982 e a explicação da diferença entre os 127,89 ha das leis e os 120,05 ha do relatório. Peço que o Município publique a resposta às contribuições das duas audiências e identifique o ato, o mapa e as regras que definirão a zona.
 
@@ -18,6 +18,8 @@ Decreto municipal 10.804/2026, Diário Oficial 1003 de 13/11/2026, pp. 6–7.
 Portaria 891/2026, Diário Oficial 1007 de 19/11/2026, pp. 11–12.
 Relatório técnico, pp. 63, 155, 225 e 235–236.
 Estudo e fontes em https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#como-propor-a-ampliacao
+Localização dos quadrados de vistoria e imagens de 2026 em https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#onde-conferir-as-passagens
+Mapa e ficha de campo em https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/ficha-noroeste.pdf
 
 Local, data e observações de campo (opcional)
 

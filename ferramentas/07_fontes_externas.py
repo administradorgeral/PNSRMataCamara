@@ -226,6 +226,8 @@ def main():
             if sha256_de(FONTE / rel) != item["sha256"]:
                 raise ValueError(f"Rever cópia legislativa de {rel}")
             legislativo[rel] = item
+    cenas = json.loads((RAIZ / "territorio/cenas-noroeste.json").read_text("utf8"))
+    recortes = {c["arquivo"]: c for c in cenas["camadas"].values()}
     versionados = None
     if "--versionados" in sys.argv:
         versionados = set(subprocess.check_output(
@@ -248,6 +250,13 @@ def main():
         item["proveniencia"] = PROVENIENCIA.get("/".join(rel.split("/")[:2]) if rel.startswith("geodados") else sub, "pd2 (repositório de estudo do PDM/LUOS de São Roque)")
         if rel in ORIGINAIS:
             item["proveniencia"], item["url"] = ORIGINAIS[rel]
+        if sub == "observacao-no":
+            recorte = recortes[rel]
+            if recorte["sha256"] != assinatura:
+                raise ValueError(f"Rever cena {rel}")
+            item.update(proveniencia=recorte["atribuicao"], url=recorte["url"],
+                        stac=recorte["stac"], licenca=recorte["licenca"],
+                        resolucao_m=recorte["resolucao_m"], epsg=32723, limites=cenas["limites"])
         if rel in legislativo:
             fonte = legislativo[rel]
             if fonte.get("incluir_manifesto"):

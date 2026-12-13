@@ -1,0 +1,50 @@
+{
+  "recorte": "Valores originais por célula, recorte do projeto em WGS 84 / UTM 23S (EPSG:32723), sem reamostragem.",
+  "limites": [
+    282600,
+    7396200,
+    284400,
+    7397600
+  ],
+  "camadas": {
+    "cbers": {
+      "arquivo": "observacao-no/CBERS_4A_WPM_20260708_203_143_L4-BAND0.tif",
+      "resolucao_m": 2,
+      "produto": "CBERS_4A_WPM_20260708_203_143_L4",
+      "banda": "BAND0",
+      "data": "2026-07-08T12:56:38.000000Z",
+      "atribuicao": "INPE, CBERS-4A WPM, banda pancromática, L4 DN, 08/07/2026. Recorte do projeto. CC BY 4.0.",
+      "licenca": "https://creativecommons.org/licenses/by/4.0/",
+      "stac": "https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1/items/CBERS_4A_WPM_20260708_203_143_L4",
+      "url": "https://data.inpe.br/bdc/data/CB4A-WPM-L4-DN/2026_07/CBERS_4A_WPM_RAW_2026_07_08.12_48_55_ETC2/203_143_0/4_BC_UTM_WGS84/CBERS_4A_WPM_20260708_203_143_L4_BAND0.tif",
+      "sha256": "f88b880660b415af7b377956fdc6747874b2243513fb85a78944ccd09738692d",
+      "sha256_amostras": "8114bf5146caf332bc1c56061071610465fadbb95a3b4a50f927e024f69d42d5"
+    },
+    "sentinel": {
+      "arquivo": "observacao-no/S2C_23KKQ_20261101_0_L2A-visual.tif",
+      "resolucao_m": 10,
+      "produto": "S2C_23KKQ_20261101_0_L2A",
+      "banda": "visual",
+      "data": "2026-11-01T13:18:41.574000Z",
+      "atribuicao": "Sentinel-2C L2A, TCI, 01/11/2026. Recorte do projeto. Contains modified Copernicus Sentinel data 2026.",
+      "licenca": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_23KKQ_20261101_0_L2A",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/23/K/KQ/2026/11/S2C_23KKQ_20261101_0_L2A/TCI.tif",
+      "sha256": "00f1ae57e33911b2d8338bb5dede603e675a159cafff25c553fd8b1fc160eb3d",
+      "sha256_amostras": "91059306c65ead8eb1ca0d7f888648405456dc16ac6dcd407b8be7523aa357e1"
+    },
+    "classificacao": {
+      "arquivo": "observacao-no/S2C_23KKQ_20261101_0_L2A-scl.tif",
+      "resolucao_m": 20,
+      "produto": "S2C_23KKQ_20261101_0_L2A",
+      "banda": "scl",
+      "data": "2026-11-01T13:18:41.574000Z",
+      "atribuicao": "Sentinel-2C L2A, SCL, 01/11/2026. Recorte do projeto. Contains modified Copernicus Sentinel data 2026.",
+      "licenca": "https://cds.climate.copernicus.eu/licences/ec-sentinel",
+      "stac": "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_23KKQ_20261101_0_L2A",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/23/K/KQ/2026/11/S2C_23KKQ_20261101_0_L2A/SCL.tif",
+      "sha256": "1d6cbd80934163113097774216c3a407aeb6d7776adede93c671cc9bf53d6aa1",
+      "sha256_amostras": "bba959263aeb25a7a4a5f5324d3e48ee1c34b323fc7052dbaff2d934693a0e6e"
+    }
+  }
+}

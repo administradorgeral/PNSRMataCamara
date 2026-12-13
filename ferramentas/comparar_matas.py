@@ -82,7 +82,7 @@ def feicao(chave, geom):
     return dict(type="Feature", properties={"classe": chave}, geometry=mapping(g))
 
 
-def calcular():
+def calcular(publicar_passagens=False):
     parque = carregar_parque()
     zonas = [parque]+[parque.buffer(r, quad_segs=512) for r in RAIOS[1:]]
     limite = zonas[-1]
@@ -144,6 +144,12 @@ def calcular():
                   faixas=faixas, quadrantes_500_1000=setores, retracao_m_continua_ha=sensibilidade)
     ate_500 = tocam_parque(comum & zonas[2], parque) & (zonas[1] - parque)
     tabela["subzona_pda"] = subzona
+    if publicar_passagens:
+        import passagens_noroeste as pn
+        medidas, camadas = pn.medir(parque, zonas, local, estado, municipio, tocam_parque)
+        if medidas["recuos_m"]["comum"]["10"]["ligada_ha"] != recuos["10"]:
+            raise ValueError("Rever continuidade da subzona")
+        pn.publicar(medidas, camadas)
     grupos = [("interior", ate_500), ("outra", trecho - ligada), ("ligada", ligada), ("parque", parque),
               ("drenagem", linhas & zonas[2]), ("500", zonas[1].boundary), ("1000", zonas[2].boundary),
               ("subzona", local.boundary)]
@@ -193,7 +199,7 @@ def desenho(grupos, tabela):
 
 
 if __name__ == "__main__":
-    tabela, geo, grupos = calcular()
+    tabela, geo, grupos = calcular(publicar_passagens=True)
     DADOS.mkdir(exist_ok=True, parents=True)
     (DADOS/"faixas.json").write_text(json.dumps(tabela, indent=2, ensure_ascii=False)+"\n", "utf8")
     (DADOS/"triagem.geojson").write_text(json.dumps(geo, separators=(",", ":"))+"\n", "utf8")
