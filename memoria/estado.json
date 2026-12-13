@@ -13,6 +13,7 @@
   "notas": [
     "Manifesto de 130 arquivos, incluindo boletim APTA e acórdãos de mérito ADPF 747 e 749. 50 normas, 4 estudos, 38 achados. Ver docs/fontes-externas.md, docs/patrimonio-e-mata.md e docs/eixos-de-conhecimento.md.",
     "Portal em https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#conclusao-do-estudo e #balanco-do-estudo. Mapa ?matas=1&patrimonio=apta&estudo=zona-de-amortecimento-e-revisao-rejeitada.",
-    "Reprodução .venv com patrimonio.py, teste_patrimonio.py, conferir_reconstrucoes.py --testar, teste_alcance.py, teste_passagens.py, teste_painel_verde.py. Validados 28 documentos, 78 pares de citações internas e 64 externas, 27 leituras no mapa, 248 destinos e nove pranchas."
+    "Reprodução .venv com patrimonio.py, teste_patrimonio.py, conferir_reconstrucoes.py --testar, teste_alcance.py, teste_passagens.py, teste_painel_verde.py. Validados 28 documentos, 78 pares de citações internas e 64 externas, 27 leituras no mapa, 248 destinos e nove pranchas.",
+    "Publicação 4b3563d, GitHub Pages 49146843630 concluído. Conferidos os 48 arquivos da versão. Testes do portal público em Chromium 320 e Edge 390, leitor público em Edge 390, larguras emuladas. Memória Space page_5167459a7dd88191801f21744d5d8393 confirmada com 68 blocos."
   ]
 }
