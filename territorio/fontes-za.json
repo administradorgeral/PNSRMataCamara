@@ -8,7 +8,7 @@
       "situacao": "via-alternativa",
       "titulo_indice": "Lei ordinária nº 2.499/1999 – São Roque/SP - Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999",
-      "nota": "Ver territorio/fontes-lacunas.json, 118a pp. 7–8. Falta mapa e memorial."
+      "nota": "Ver territorio/fontes-lacunas.json, 118a pp. 7–8. Falta mapa e memorial. Ver também fontes-camara.json, 78824."
     },
     {
       "n": 2,
@@ -42,7 +42,7 @@
       "situacao": "via-alternativa",
       "titulo_indice": "Lei ordinária nº 5.053/2019 – São Roque/SP | Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5053-2019",
-      "nota": "Ver territorio/fontes-lacunas.json, 118a pp. 13–16."
+      "nota": "Ver territorio/fontes-lacunas.json, 118a pp. 13–16. Ver também fontes-camara.json, 128512."
     },
     {
       "n": 7,
@@ -178,7 +178,7 @@
       "situacao": "via-alternativa",
       "titulo_indice": "Lei ordinária nº 2.499/1999 - Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999/19-03-1999",
-      "nota": "Ver territorio/fontes-lacunas.json, 118a pp. 7–8."
+      "nota": "Ver territorio/fontes-lacunas.json, 118a pp. 7–8. Ver também fontes-camara.json, 78824."
     },
     {
       "n": 29,
@@ -295,7 +295,7 @@
       "situacao": "via-alternativa",
       "titulo_indice": "Decreto Municipal nº 10.329/2024 - Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10329-2024",
-      "nota": "Ver territorio/fontes-lacunas.json, 23a pp. 23–24, revogado por 23b pp. 6–7."
+      "nota": "Ver territorio/fontes-lacunas.json, 23a pp. 23–24, revogado por 23b pp. 6–7. Ver também fontes-camara.json, 300574."
     },
     {
       "n": 48,
@@ -361,9 +361,10 @@
     },
     {
       "n": 58,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei complementar nº 103/2020 – São Roque/SP | Legislação Digital",
-      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020"
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020",
+      "nota": "Ver também fontes-camara.json, c157246 e 139874."
     },
     {
       "n": 59,

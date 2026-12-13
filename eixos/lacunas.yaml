@@ -41,7 +41,10 @@ lacunas:
     origem: procedência das camadas do portal (05_gis.py) e fechamento de lac-03; inspeção da pasta lakehouse/bronze/temas_ambientais_pda2019 em 2026-12-12
     status: aberta
     como_fechar: >-
-      georreferenciar as cartas a partir da grade UTM impressa e CRS documental;
+      Confirmar com o Município o mapa promulgado da LC 103, art. 11.
+      Na subzona local da carta 126213 do PLC 1/2019 a interseção sobre união
+      com o desenho do portal foi de 98,13% (ferramentas/subzona_pda.py).
+      Para os demais polígonos, georreferenciar as cartas a partir da grade UTM impressa e CRS documental;
       recuperar geometria vetorial diretamente de PDF somente quando existirem
       paths classificáveis com legenda inequívoca; reconstruções PDA/RBCV continuam
       marcadas como reconstrução até comparar por classe contra os PDFs oficiais e
@@ -52,15 +55,15 @@ lacunas:
 
   - id: lac-05-alteracoes-lc-39-40
     eixo: juridico-territorial
-    descricao: textos das alterações ainda não trazidas da LC 39/2006 (LC 82/2015, Lei 4.988/2019, Decreto 9.059/2019) e da LC 40/2006 (LC 82/2015)
-    origem: cabeçalho dos textos vigentes arquivados; docs/fontes-externas.md
-    status: aberta
-    como_fechar: >-
-      textos LOCALIZADOS (09/12/2026) — Câmara Municipal via saoroque.siscam.com.br
-      (LC 40/2006 = Documento 84242; LC 66/2012 = 84268) e legislacaodigital.com.br
-      (São Roque-SP, export PDF exige sessão/botão) — os sites exigem sessão
-      interativa e o fetch automatizado não alcança; baixar manualmente e
-      arquivar em fontes_externas/legislacao/ com hash
+    descricao: conferir os três atos mencionados nos cabeçalhos das LCs 39 e 40/2006
+    origem: textos municipais arquivados, docs/fontes-externas.md
+    status: fechada
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Câmara, arquivos 91981, 120896 e 120881 no manifesto e caderno.
+      LC 82/2015, arts. 1º e 3º, pp.1–3, regularização em AEIS.
+      Lei 4.988/2019 e Decreto 9.059/2019, arts. 1º e 2º, p.1, tratam
+      do mesmo crédito orçamentário, sem mudar o zoneamento.
 
   - id: lac-06-codigo-florestal-conama-mata-atlantica
     eixo: ambiental
@@ -112,10 +115,14 @@ lacunas:
 
   - id: lac-10-texto-lc-103-2020
     eixo: gestao
-    descricao: texto integral da LC 103/2020 (Plano Diretor Ambiental como LEI) — o arquivado em fontes_externas/pda-2019/ é o relatório final do estudo que a fundamentou (jun. 2019), não a lei
-    origem: identificação do PDA como LC 103/2020 (fontes_externas/estudos-pdm-2026/criterios.pdf, p.2) no caderno de normas
-    status: aberta
-    como_fechar: arquivar o texto da LC 103/2020 e completar o caderno (eixos/normas.yaml, id lei-complementar-103-2020-pda) com citação página a página
+    descricao: recuperar a lei do Plano Diretor Ambiental e indexar seus artigos
+    origem: estudo municipal de 2019 e identificação da LC 103/2020
+    status: fechada
+    fechada_em: 2026-12-13
+    fechada_com: >-
+      Cittatec 157246, cópia de 50 páginas arquivada em legislacao,
+      conferida com Siave 139874. Caderno e docs/lc-103-2020.md indexam
+      os arts. 1º a 112. Conferir o mapa remetido pelo art. 11 em lac-04.
 
   - id: lac-11-clima-em-serie
     eixo: fisico
@@ -195,7 +202,12 @@ lacunas:
     origem: Anexo III p.7–9, relatório técnico p.154–156 e 224–227/235–236; resposta SEMIL à ALESP (junho de 2025), incorporada em 2026-12-12
     status: aberta
     como_fechar: >-
-      Obter o mapa anexo à Lei 1.300/1982, conferir o memorial do parque
+      Verificar a noroeste os 51,15 ha da subzona do estudo de 2019
+      além dos 500 m. Nos 500–1.000 m a continuidade de 36,28 ha cai a
+      0,22 ha com recuo experimental de 10 m. Confrontar as duas edições
+      da fragilidade (Câmara 126211 troca Média e Forte no quadro).
+      Obter o mapa anexo à Lei 1.300/1982 (ausente da cópia 76596),
+      conferir o memorial do parque
       e o arquivo usado pela equipe. Pedir a
       memória dos 165,03 ha, a faixa de 500 m e a alternativa assimétrica,
       as notas da oficina e as respostas por trecho. Comparar conectividade,

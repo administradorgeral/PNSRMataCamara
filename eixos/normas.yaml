@@ -22,8 +22,8 @@ normas:
       - {slug: relatorio-tecnico, p: 25}
     eixos: [juridico-territorial]
     base: marco legal de criação do território original do parque
-    fonte_externa: http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719#page=6
-    observacoes: Art. 2º na reprodução da Câmara, p.6. Área de 1.278.903 m². Falta o mapa anexo.
+    fonte_externa: fontes_externas/legislacao/lei-1300-1982-estacao-ecologica.pdf
+    observacoes: Art. 2º na digitalização da Câmara 76596, p.1. Área de 1.278.903 m². Falta o mapa anexo.
 
   - id: lei-municipal-2499-1999
     tipo: lei
@@ -38,9 +38,9 @@ normas:
       - {slug: relatorio-tecnico, p: 248}
     eixos: [juridico-territorial, gestao]
     base: norma instituidora do parque, reproduzida parcialmente em [[p.26]]
-    fonte_externa: http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719#page=7
+    fonte_externa: fontes_externas/legislacao/lei-2499-1999-parque.pdf
     observacoes: >-
-      Reprodução da Câmara nas pp.7–8. Art. 1º, parágrafo único, informa
+      Câmara 78824, pp.1–2. Art. 1º, parágrafo único, informa
       1.278.903,00 m² ou 52,85 alqueires. O art. 2º prevê ouvir o COMDEMA.
       Não confundir com o Conselho Gestor da unidade.
 
@@ -96,8 +96,8 @@ normas:
     numero: "39"
     data: "08/11/2006"
     assunto: >-
-      institui o Plano Diretor do Município (vigente; cabeçalho do texto aponta
-      alterações por LC 82/2015, Lei 4.988/2019 e Decreto 9.059/2019)
+      institui o Plano Diretor do Município. A LC 82/2015 dispõe sobre regularização
+      em AEIS. A Lei 4.988/2019 e o Decreto 9.059/2019 tratam de crédito suplementar.
     citacoes: []
     eixos: [juridico-territorial, gestao]
     base: plano diretor vigente do município; qualifica o território no entorno do parque e baseia o PDA 2019
@@ -284,15 +284,108 @@ normas:
     tipo: lei
     esfera: municipal
     numero: "103"
-    data: "2020"
+    data: "08/06/2020"
     assunto: >-
       Institui o Plano Diretor Ambiental. O art. 12, I, inclui Mata da Câmara
       entre as quatro subzonas da Zona Prioritária de Proteção à Biodiversidade.
     citacoes: []
     eixos: [juridico-territorial, gestao]
     base: identificação da norma que o acervo cita apenas como "Plano Diretor Ambiental, 2019" (relatorio-tecnico [[p.12]])
-    fonte_externa: https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020?Export=Pdf
-    observacoes: O texto da lei foi conferido online. O estudo municipal de 2019 está arquivado em fontes_externas/pda-2019/. A cópia oficial local da lei é objeto de lac-10.
+    fonte_externa: fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf
+    observacoes: >-
+      Cittatec 157246, art. 1º p.1, arts. 11–12 pp.10–12, art. 13, I, p.13.
+      O art. 11 remete a mapa ausente destas 50 páginas. A carta 126213 consta
+      do processo do PLC 1/2019. Confirmar a versão promulgada.
+      Índice por página em docs/lc-103-2020.md. Ver lac-04 e lac-15.
+    inicio_artigos_por_pagina:
+      1: "1–2"
+      2: "3"
+      3: "continuação"
+      4: "continuação"
+      5: "4"
+      6: "continuação"
+      7: "continuação"
+      8: "5–8"
+      9: "9–10"
+      10: "11–12"
+      11: "continuação"
+      12: "continuação"
+      13: "13"
+      14: "continuação"
+      15: "continuação"
+      16: "14–16"
+      17: "17–21"
+      18: "continuação"
+      19: "22–26"
+      20: "27–28"
+      21: "29"
+      22: "30–32"
+      23: "33–36"
+      24: "37–39"
+      25: "40"
+      26: "41–44"
+      27: "45–46"
+      28: "47–48"
+      29: "49"
+      30: "50–55"
+      31: "56–58"
+      32: "59"
+      33: "60–64"
+      34: "65–67"
+      35: "68–70"
+      36: "71–74"
+      37: "75–76"
+      38: "77–80"
+      39: "81–83"
+      40: "84–86"
+      41: "87–88"
+      42: "89–91"
+      43: "92–94"
+      44: "95–96"
+      45: "97–100"
+      46: "101–102"
+      47: "continuação"
+      48: "103"
+      49: "104–107"
+      50: "108–112"
+
+  - id: lei-complementar-82-2015
+    tipo: lei
+    esfera: municipal
+    numero: "82/2015"
+    data: "03/02/2015"
+    assunto: regularização fundiária em áreas de especial interesse social (AEIS)
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: conferir as remissões das LCs 39 e 40 na lac-05
+    fonte_externa: fontes_externas/legislacao/lc-82-2015-regularizacao-aeis.pdf
+    observacoes: Arts. 1º e 3º, pp.1–3. Conferir enquadramento local antes de aplicar.
+
+  - id: lei-municipal-4988-2019
+    tipo: lei
+    uso: historico
+    esfera: municipal
+    numero: "4.988/2019"
+    data: "11/07/2019"
+    assunto: autoriza abertura de crédito suplementar de R$ 90.800,00
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: conferir referência à LC 39/2006
+    fonte_externa: fontes_externas/legislacao/lei-4988-2019-credito-suplementar.pdf
+    observacoes: Arts. 1º e 2º, p.1. Recurso da outorga onerosa. Sem alteração cartográfica.
+
+  - id: decreto-municipal-9059-2019
+    tipo: decreto
+    uso: historico
+    esfera: municipal
+    numero: "9.059/2019"
+    data: "15/07/2019"
+    assunto: abre o crédito autorizado pela Lei 4.988/2019
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: conferir referência à LC 39/2006
+    fonte_externa: fontes_externas/legislacao/decreto-9059-2019-credito-suplementar.pdf
+    observacoes: Arts. 1º e 2º, p.1. Mesmo crédito, sem alteração cartográfica.
 
   - id: lei-municipal-5053-2019
     tipo: lei
@@ -307,8 +400,8 @@ normas:
       - {slug: anexo-vi, p: 12}
     eixos: [juridico-territorial, gestao]
     base: via de participação para propor e avaliar a ampliação da zona de amortecimento
-    fonte_externa: http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719#page=13
-    observacoes: Lei reproduzida nas pp.13–16 do expediente da Câmara. Composição publicada no Decreto municipal 10.804/2026.
+    fonte_externa: fontes_externas/legislacao/lei-5053-2019-conselho-gestor.pdf
+    observacoes: Câmara 128512, pp.1–4, arts. 1º, 2º, 6º, 8º e 9º. Composição publicada no Decreto municipal 10.804/2026.
 
   - id: decreto-municipal-10804-2026
     tipo: decreto

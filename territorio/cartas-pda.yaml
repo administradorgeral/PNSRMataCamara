@@ -55,7 +55,22 @@
   arquivo: "Mapa Fragilidade"
   nome: Fragilidade potencial
   anexo: 7.3.1-1
-  aviso: Quatro cores divergem do quadro de áreas. Evite classificar trechos pela legenda até conferir a base original.
+  aviso: Quatro cores divergem do quadro de áreas. A edição da Câmara troca os números de Média e Forte. Não classifique trechos pela legenda.
+- id: hidrografico-camara
+  arquivo: "camara-4-2-5-1"
+  nome: Mapa hidrográfico
+  anexo: 4.2.5-1
+  aviso: Documento do processo legislativo. Compare a numeração e os cursos com a carta de hidrografia 4.3.7-1.
+- id: potencial-camara
+  arquivo: "camara-7-3-1-1"
+  nome: Fragilidade potencial · Câmara
+  anexo: 7.3.1-1
+  aviso: Aqui a tabela atribui 54,55% à classe Média. Na outra edição e no relatório, essa parcela aparece como Forte. Faltam as classes originais para resolver a divergência.
+- id: emergente-camara
+  arquivo: "camara-7-3-2-1"
+  nome: Fragilidade emergente · Câmara
+  anexo: 7.3.2-1
+  aviso: É outro indicador. Não use esta carta para resolver o conflito da fragilidade potencial.
 - id: zoneamento
   arquivo: "Mapa_Anexo_"
   nome: Zoneamento ambiental

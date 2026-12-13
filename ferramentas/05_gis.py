@@ -445,4 +445,14 @@ def gerar_vetores() -> list:
 
 
 if __name__ == "__main__":
-    main()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--cartas-pda", action="store_true", help="Atualizar só as cartas do PDA no catálogo existente")
+    if parser.parse_args().cartas_pda:
+        caminho = D_DADOS / "camadas.json"
+        dados = json.loads(caminho.read_text("utf-8"))
+        dados["cartas_pda"] = gerar_cartas_pda()
+        caminho.write_text(json.dumps(dados, ensure_ascii=False, indent=1), encoding="utf-8")
+        print(len(dados["cartas_pda"]), "cartas do PDA")
+    else:
+        main()

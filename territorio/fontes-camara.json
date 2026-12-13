@@ -1,0 +1,452 @@
+{
+  "data": "2026-12-12",
+  "criterio": "Identificadores da Câmara de São Roque. Prefixo c para o processo público no Cittatec. Demais números são arquivos do Siave. ed682-0 é o Diário Oficial. Arquivo original preservado. O vínculo de uma peça ao processo não certifica a aprovação de seus anexos.",
+  "consulta_publica": "https://legislativo.camarasaoroque.sp.gov.br/portal-legislativo/proposicoes/consulta?cliente=cmsaoroque",
+  "processo_pda": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171",
+  "arquivos": [
+    {
+      "id": "76596",
+      "ref": 76596,
+      "arquivo": "legislacao/lei-1300-1982-estacao-ecologica.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=76596",
+      "rotulo": "Lei 1.300/1982 · art. 2º cita mapa ausente da digitalização de uma página",
+      "bytes": 30870,
+      "sha256": "484df32a2651defeabbaa1469f85565bd8aa7dde2a258d9adf5c94c1c21f872a",
+      "paginas": 1,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "78824",
+      "ref": 78824,
+      "arquivo": "legislacao/lei-2499-1999-parque.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=78824",
+      "rotulo": "Lei 2.499/1999 · transformação da Estação Ecológica em parque",
+      "bytes": 43267,
+      "sha256": "41b6f43f6d0d2e321daaf192ea85f300b64adbc28e33450240748cf6d6c403e1",
+      "paginas": 2,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "128512",
+      "ref": 128512,
+      "arquivo": "legislacao/lei-5053-2019-conselho-gestor.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=128512",
+      "rotulo": "Lei 5.053/2019 · Conselho Gestor",
+      "bytes": 92174,
+      "sha256": "7de1a2bedfc19ea3c6f30bc09c856883b6b37fd33982a77202c06760d0808eda",
+      "paginas": 4,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "c157246",
+      "ref": 157246,
+      "arquivo": "legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "origem": "https://legislativo.camarasaoroque.sp.gov.br/citta/portal-legislativo/proposicoes/texto-original/157246?cliente=cmsaoroque",
+      "rotulo": "LC 103/2020 · Plano Diretor Ambiental · 50 folhas digitalizadas com autenticação do portal",
+      "bytes": 8581964,
+      "sha256": "3ae00de8a176426557b32b21e7fe3feecf2010c4baec58301efb47aecb338e67",
+      "paginas": 50,
+      "incluir_manifesto": true,
+      "acesso": "Visualizador público Cittatec, opção Texto Original. Link para consulta, sem URL temporária de download."
+    },
+    {
+      "id": "139874",
+      "ref": 139874,
+      "arquivo": "apoio-za/camara/139874.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=139874",
+      "rotulo": "LC 103/2020 · segunda cópia para confronto · mesma imagem nas 50 folhas",
+      "bytes": 8572039,
+      "sha256": "234133d45b2cab201540a821d51999c03ce84b504b9feb82cfde08b5330a2ac3",
+      "paginas": 50
+    },
+    {
+      "id": "91981",
+      "ref": 91981,
+      "arquivo": "legislacao/lc-82-2015-regularizacao-aeis.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=91981",
+      "rotulo": "LC 82/2015 · regularização de áreas especiais de interesse social",
+      "bytes": 155230,
+      "sha256": "5347ab3115ad55c56d8fd6ed40159f4a22bb451611904ac2b5f6f84a003aa4e0",
+      "paginas": 16,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "120896",
+      "ref": 120896,
+      "arquivo": "legislacao/lei-4988-2019-credito-suplementar.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120896",
+      "rotulo": "Lei 4.988/2019 · autorização de crédito suplementar",
+      "bytes": 220387,
+      "sha256": "2442b4010c30ee9507518b51f0e166c59697ec24775ab819440fb3e28ce85d40",
+      "paginas": 1,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "120881",
+      "ref": 120881,
+      "arquivo": "legislacao/decreto-9059-2019-credito-suplementar.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120881",
+      "rotulo": "Decreto 9.059/2019 · abertura do crédito da Lei 4.988/2019",
+      "bytes": 50738,
+      "sha256": "7a5a42992e6e5280969eebd30954d1ccc8c93ec81ea01f51b9bd55bac0faacfe",
+      "paginas": 1,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "138940",
+      "ref": 138940,
+      "arquivo": "apoio-za/camara/138940.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=138940",
+      "rotulo": "Autógrafo 5.123/2020 · versão de 43 páginas, apoio à busca textual, conferir na lei",
+      "bytes": 11699290,
+      "sha256": "45b1d17f4d24c0e9ba388ff66edfbc7cb070b2c3ef7b20e0661c0ea9fead7482",
+      "paginas": 43
+    },
+    {
+      "id": "155513",
+      "ref": 155513,
+      "arquivo": "apoio-za/camara/155513.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=155513",
+      "rotulo": "PLC 1/2019-E · folhas 55–61 e 237–346 · audiência do PDA em 05/09/2018, pp. 1–3 do PDF",
+      "bytes": 70959401,
+      "sha256": "72f3342df6f1c359cd7da30a2773ebc55d5b7c3fa19f031d5ac2427d3490460e",
+      "paginas": 120
+    },
+    {
+      "id": "269122",
+      "ref": 269122,
+      "arquivo": "apoio-za/camara/269122.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=269122",
+      "rotulo": "Divisão de Meio Ambiente · resposta ao Requerimento 116/2023 e resumo FEHIDRO",
+      "bytes": 592829,
+      "sha256": "f385be8b102a1de436aefc51cfbaba30e0b558a00de5b62d2d298851ed80d705",
+      "paginas": 10
+    },
+    {
+      "id": "265675",
+      "ref": 265675,
+      "arquivo": "apoio-za/camara/265675.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=265675",
+      "rotulo": "Requerimento 116/2023 · indaga sobre o plano de manejo",
+      "bytes": 209734,
+      "sha256": "ed285c47ca40d3e633d6d67e9c866a070c818b042769439bc15533d2223f8110",
+      "paginas": 2
+    },
+    {
+      "id": "220117",
+      "ref": 220117,
+      "arquivo": "apoio-za/camara/220117.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=220117",
+      "rotulo": "Divisão de Meio Ambiente · resposta ao Requerimento 193/2022",
+      "bytes": 78357,
+      "sha256": "f6d2863a4293dd97c9d8b260328729c969466b17042eda46167d6d6e83f23e5f",
+      "paginas": 2
+    },
+    {
+      "id": "221268",
+      "ref": 221268,
+      "arquivo": "apoio-za/camara/221268.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=221268",
+      "rotulo": "Lei 5.505/2022 · crédito com várias destinações, FEHIDRO na p.2, art. 2º, II",
+      "bytes": 1785274,
+      "sha256": "f0a81483de2b76228dffa38e4efc4b90579e5d7c00f3480dece66672eb1c5769",
+      "paginas": 3
+    },
+    {
+      "id": "c184302",
+      "ref": 184302,
+      "arquivo": "apoio-za/camara/c184302.pdf",
+      "origem": "https://legislativo.camarasaoroque.sp.gov.br/citta/portal-legislativo/proposicoes/texto-original/184302?cliente=cmsaoroque",
+      "rotulo": "Ofício Presidente 511/2026 · convite sobre LOA, distinto do processo 511/2026 do plano",
+      "bytes": 341356,
+      "sha256": "64fe9157da71e1696cbe66967fc3bd1844f7b2777f55ca3e8ab60d942d754c1d",
+      "paginas": 2,
+      "acesso": "Visualizador público Cittatec, opção Texto Original. Link para consulta, sem URL temporária de download."
+    },
+    {
+      "id": "c186199",
+      "ref": 186199,
+      "arquivo": "apoio-za/camara/c186199.pdf",
+      "origem": "https://legislativo.camarasaoroque.sp.gov.br/citta/portal-legislativo/proposicoes/texto-original/186199?cliente=cmsaoroque",
+      "rotulo": "Requerimento 141/2026 · revisão urbanística rejeitada · solicitação de informações",
+      "bytes": 534787,
+      "sha256": "bac850ce821d9dc14884cad9f021417bdcf8fd05c468aad033c53fc2134fc435",
+      "paginas": 14,
+      "acesso": "Visualizador público Cittatec, opção Texto Original. Link para consulta, sem URL temporária de download."
+    },
+    {
+      "id": "c177269",
+      "ref": 177269,
+      "arquivo": "apoio-za/camara/c177269.pdf",
+      "origem": "https://legislativo.camarasaoroque.sp.gov.br/citta/portal-legislativo/proposicoes/texto-original/177269?cliente=cmsaoroque",
+      "rotulo": "Decreto 10.498/2025 · permissão de uso com prazo original até 31/12/2025",
+      "bytes": 790934,
+      "sha256": "54573a65509beb35b04a1859a1f5fd89a7e3740d6ae379839daa3bf93d63b42a",
+      "paginas": 1,
+      "acesso": "Visualizador público Cittatec, opção Texto Original. Link para consulta, sem URL temporária de download."
+    },
+    {
+      "id": "ed682-0",
+      "ref": 682,
+      "arquivo": "apoio-za/camara/ed682-0.pdf",
+      "origem": "https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/edicoes/306/187-1650b978a12776bc9506c6404e35bf68447e.pdf",
+      "rotulo": "Diário Oficial 682 · Decreto 10.498/2025, pp. 21–22",
+      "bytes": 265499,
+      "sha256": "f0da2db309058e44214584991c21d39c90d1c501e6cf453a7de0edff2be2dc96",
+      "paginas": 32
+    },
+    {
+      "id": "87747",
+      "ref": 87747,
+      "arquivo": "apoio-za/camara/87747.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=87747",
+      "rotulo": "LC 39/2006 · cópia digitalizada do acervo legislativo",
+      "bytes": 9006060,
+      "sha256": "5d7de09faa380f478cd9cda0be65765315d12cb8952ae21ed73e96baf5b386b3",
+      "paginas": 90
+    },
+    {
+      "id": "87746",
+      "ref": 87746,
+      "arquivo": "apoio-za/camara/87746.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=87746",
+      "rotulo": "LC 40/2006 · cópia digitalizada do acervo legislativo",
+      "bytes": 7406549,
+      "sha256": "af1a06a7b2e45c0e4a9c67ead550a323e4bc9b79cd6503cbbb79c306883a9986",
+      "paginas": 108
+    },
+    {
+      "id": "90601",
+      "ref": 90601,
+      "arquivo": "apoio-za/camara/90601.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=90601",
+      "rotulo": "LC 66/2012 · cópia digitalizada do acervo legislativo",
+      "bytes": 351465,
+      "sha256": "0da29b3e6601e3edfa587aba9f1e54cc6e76003c1749ce2b79a1f14e2ff65975",
+      "paginas": 12
+    },
+    {
+      "id": "300574",
+      "ref": 300574,
+      "arquivo": "apoio-za/camara/300574.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=300574",
+      "rotulo": "Decreto 10.329/2024 · revogado pelo Decreto 10.804/2026",
+      "bytes": 159503,
+      "sha256": "994f1bd9642287e3eb1528099ae70442ade81c2593ce40b382b4bb1697d98072",
+      "paginas": 4
+    },
+    {
+      "id": "126193",
+      "ref": 126193,
+      "arquivo": "apoio-za/camara/126193.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126193",
+      "rotulo": "PLC 1/2019-E · cartilha PDA",
+      "bytes": 7318133,
+      "sha256": "6337671eefe28b7da4326ec02335909a6ca3cc0b72ca99cb87fc27edecb4c9d2",
+      "paginas": 28
+    },
+    {
+      "id": "126194",
+      "ref": 126194,
+      "arquivo": "pda-2019/pda-2019-texto-integral.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126194",
+      "rotulo": "Relatório Final do PDA · junho de 2019",
+      "bytes": 9214147,
+      "sha256": "d5166087672f342e8ba9f50a10414c8328efb715345d435e29a2ae876dd29e46",
+      "paginas": 144
+    },
+    {
+      "id": "126195",
+      "ref": 126195,
+      "arquivo": "apoio-za/camara/126195.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126195",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.2.5.1-1 AHS",
+      "bytes": 1851245,
+      "sha256": "f50e6d7d76fea4c25f4dbfaa9f8aa535623dad85c47a8985dbc7b9719b2b0e6b",
+      "paginas": 1
+    },
+    {
+      "id": "126196",
+      "ref": 126196,
+      "arquivo": "pda-2019/camara-4-2-5-1-hidrografico.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126196",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.2.5-1 Hidrográfico",
+      "bytes": 1579313,
+      "sha256": "d9e76280edbcc59615122e5acda3739621bbc542207d75218d32c5890defcf40",
+      "paginas": 1,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "126197",
+      "ref": 126197,
+      "arquivo": "apoio-za/camara/126197.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126197",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.2-1 Altimetria hidro IGC",
+      "bytes": 2899680,
+      "sha256": "3ca8c54d64d7856f982a0b9ee014a523840e973888d831b2b2228fd4081aa8b9",
+      "paginas": 1
+    },
+    {
+      "id": "126198",
+      "ref": 126198,
+      "arquivo": "apoio-za/camara/126198.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126198",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.2-2 MDT",
+      "bytes": 1462552,
+      "sha256": "8587a7088fc3ce3dc950a6c6d098e9e9515e69b6019ab69051f780113ca0936e",
+      "paginas": 1
+    },
+    {
+      "id": "126199",
+      "ref": 126199,
+      "arquivo": "apoio-za/camara/126199.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126199",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.3-1 Clinográfico São Roque",
+      "bytes": 10419443,
+      "sha256": "db49c8f853873cb6c1af8c4b1f4d7163aee469a448393ef41f1bddf715ae9100",
+      "paginas": 1
+    },
+    {
+      "id": "126200",
+      "ref": 126200,
+      "arquivo": "apoio-za/camara/126200.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126200",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.4-1 Geomorfológico",
+      "bytes": 893420,
+      "sha256": "0d272bda6bf3c399b06337d1a1d618d3bd8068bf2c714172bbcc43773cafcb20",
+      "paginas": 1
+    },
+    {
+      "id": "126201",
+      "ref": 126201,
+      "arquivo": "apoio-za/camara/126201.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126201",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.5-1 Geologia",
+      "bytes": 875749,
+      "sha256": "3a42c680d8071e3863ba32072aece69da57e23bddf3d172207f63afabd3fd494",
+      "paginas": 1
+    },
+    {
+      "id": "126202",
+      "ref": 126202,
+      "arquivo": "apoio-za/camara/126202.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126202",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.6-1 Pedologia",
+      "bytes": 842735,
+      "sha256": "65e19936d9fbc11d7a5de2f4821270cc3a86e232b88eeeb5bf734eca8a1e3aec",
+      "paginas": 1
+    },
+    {
+      "id": "126203",
+      "ref": 126203,
+      "arquivo": "pda-2019/Hidro .pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126203",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 4.3.7-1- Hidrografia Corrigida",
+      "bytes": 1686092,
+      "sha256": "3fc4d52fac39e5f0578c8e4331c95f2c8d825ff2ce5827d60d293ac53b9cd55c",
+      "paginas": 1
+    },
+    {
+      "id": "126204",
+      "ref": 126204,
+      "arquivo": "pda-2019/71158_5_3_1_1 Uso Classificação Supervisionada.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126204",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.1-1 Uso do Solo Classificação Supervisionada",
+      "bytes": 3354607,
+      "sha256": "6e18fe73666e0720c3d5cb93f3c03ea82eca90287a3b4f0812d58fcfd4803a7a",
+      "paginas": 1
+    },
+    {
+      "id": "126205",
+      "ref": 126205,
+      "arquivo": "apoio-za/camara/126205.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126205",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.1-2 Uso do Solo",
+      "bytes": 13871005,
+      "sha256": "8ae64258be46f7eabc3bc9905663df1382edc0e243494bd2313eb57bc0764ffc",
+      "paginas": 1
+    },
+    {
+      "id": "126206",
+      "ref": 126206,
+      "arquivo": "apoio-za/camara/126206.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126206",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.1-3 Uso Florestal",
+      "bytes": 2138312,
+      "sha256": "796ff7bd5df132b58d9989104d83cd49f49eae256289fceb6bc9e21233be9d29",
+      "paginas": 1
+    },
+    {
+      "id": "126207",
+      "ref": 126207,
+      "arquivo": "apoio-za/camara/126207.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126207",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.1-4 Uso Agrícola",
+      "bytes": 1781752,
+      "sha256": "10b82ae908744010f0f420d2dc1a92919371bb832d2866bebf501df9d89a2432",
+      "paginas": 1
+    },
+    {
+      "id": "126208",
+      "ref": 126208,
+      "arquivo": "pda-2019/73007_5_3_1_5 Uso Intensivo.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126208",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.1-5 Uso Intensivo do Solo",
+      "bytes": 1683217,
+      "sha256": "c80fe6605f45d01db91f3cbecaa96b2226c0703dede09fdee178d6780b242aa3",
+      "paginas": 1
+    },
+    {
+      "id": "126209",
+      "ref": 126209,
+      "arquivo": "apoio-za/camara/126209.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126209",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.2.1-1 Uso Vegetação Nativa arbórea",
+      "bytes": 1931992,
+      "sha256": "ee23becf6ffc74901e02f02804bd9e44aae238fd1bb6730623d56c37d4542c54",
+      "paginas": 1
+    },
+    {
+      "id": "126210",
+      "ref": 126210,
+      "arquivo": "pda-2019/53406_5.3.2.1-2 Uso em APP.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126210",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 5.3.2.1-2 Uso do Solo em APP",
+      "bytes": 2368142,
+      "sha256": "00dbd6d914a3f257dc1873bd6a270cc038b20bc1072291bef730d04b96f38187",
+      "paginas": 1
+    },
+    {
+      "id": "126211",
+      "ref": 126211,
+      "arquivo": "pda-2019/camara-7-3-1-1-fragilidade-potencial.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126211",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 7.3.1-1 Fragilidade Potencial",
+      "bytes": 6136501,
+      "sha256": "b9670066f82b0273069f7bdaf5b9fb44b90e7395dbd61b2b1840a93dd89246bd",
+      "paginas": 1,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "126212",
+      "ref": 126212,
+      "arquivo": "pda-2019/camara-7-3-2-1-fragilidade-emergente.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126212",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 7.3.2-1 Fragilidade Emergente",
+      "bytes": 2073414,
+      "sha256": "8a8cfb2279a46b4ba9efa284b3e13110f1e9c1d7b07e2ff844e39ee0eb545311",
+      "paginas": 1,
+      "incluir_manifesto": true
+    },
+    {
+      "id": "126213",
+      "ref": 126213,
+      "arquivo": "pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126213",
+      "rotulo": "PLC 1/2019-E · 04. Mapa Anexo 8.3.1-1 Zoneamento",
+      "bytes": 1155186,
+      "sha256": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
+      "paginas": 1
+    }
+  ]
+}

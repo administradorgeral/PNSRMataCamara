@@ -34,7 +34,7 @@ def verificar(browser, base, largura, captura):
     expect(page.locator('a[href$="19112026161410.pdf#page=11"]').first).to_be_visible()
     expect(page.locator(".texto")).to_contain_text("127,8903 ha")
     expect(page.locator(".texto")).to_contain_text("16/12/2026")
-    expect(page.locator('a[href$="Id=204719#page=13"]').first).to_be_visible()
+    expect(page.locator('a[href$="lei-5053-2019-conselho-gestor.pdf#page=1"]').first).to_be_visible()
     expect(page.get_by_role("link", name="Critérios do roteiro paulista")).to_have_attribute(
         "href", "../fontes/referencias/referenciais/roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf#page=49")
     expect(page.locator('a[href$="lc-39-2006-plano-diretor-vigente.pdf#page=14"]').first).to_be_visible()
@@ -54,6 +54,11 @@ def verificar(browser, base, largura, captura):
     expect(biblioteca.locator('a[href$="v5n18.pdf#page=33"]')).to_be_visible()
     assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     medicoes = json.loads((PUBLICO / "dados/entorno/faixas.json").read_text("utf-8"))
+    subzona = medicoes["subzona_pda"]["total"]
+    assert subzona == medicoes["subzona_pda"]["quadrantes"]["NO"]
+    for chave in ("alem_500_ha", "entre_500_1000_ha", "alem_1000_ha", "ligada_500_1000_ha"):
+        expect(page.locator(".texto")).to_contain_text(f"{subzona[chave]:.2f} ha".replace(".", ","))
+    expect(page.locator('a[href$="lc-103-2020-plano-diretor-ambiental.pdf#page=13"]').first).to_be_visible()
     painel = json.loads((PUBLICO / "dados/entorno/painel-verde.json").read_text("utf-8"))
     expect(page.locator('a[href$="/painel-verde.json"]')).to_be_visible()
     trecho = page.locator("#o-que-o-painel-verde-mostra-alem-de-500-m")
@@ -68,20 +73,33 @@ def verificar(browser, base, largura, captura):
         for campo in ["comum_ha", "continua_ha", "drenagens_em_comum_km"]:
             expect(linha).to_contain_text(f"{valores[campo]:.2f}".replace(".", ","))
     page.get_by_role("link", name="Explorar a simulação no mapa").click()
-    expect(page.locator(".leaflet-matas-pane path")).to_have_count(7)
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(8)
     expect(page.locator("#ver-matas")).to_be_checked()
     page.locator("#legenda-matas summary").click()
+    expect(page.locator("#legenda-matas")).to_contain_text("Subzona de biodiversidade")
     expect(page.locator("#legenda-matas")).to_contain_text("não delimita a zona legal")
     assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
     page.locator("#voltar-estudo").click()
     assert urlsplit(page.url).fragment == "matas-alem-dos-500-metros"
-    page.route("**/dados/entorno/triagem.geojson", lambda rota: rota.abort(), times=1)
+    page.get_by_role("link", name="Ver o trecho a noroeste no mapa").click()
+    expect(page.locator("#legenda-matas summary")).to_contain_text("Noroeste")
+    zoom = page.evaluate("mapa.getZoom()")
+    page.locator("#legenda-matas summary").click()
+    page.locator("#foco-matas").click()
+    assert page.evaluate("mapa.getZoom()") < zoom
+    page.locator("#legenda-matas summary").click()
+    page.locator("#foco-subzona").click()
+    assert page.evaluate("mapa.getZoom()") == zoom
+    page.locator("#voltar-estudo").click()
+    assert urlsplit(page.url).fragment == "o-que-fica-de-fora-a-noroeste"
+    expect(page.locator("#o-que-fica-de-fora-a-noroeste")).to_be_in_viewport()
+    page.route("**/dados/entorno/triagem.geojson*", lambda rota: rota.abort(), times=1)
     page.get_by_text("Comparar com o uso do solo", exact=True).first.click()
     expect(page.locator("#estado-matas")).to_contain_text("indisponível")
     page.locator(".leaflet-image-layer").evaluate("i=>i.decode()")
     page.locator("#btn-camadas").click()
     page.locator("#ver-matas").check()
-    expect(page.locator(".leaflet-matas-pane path")).to_have_count(7)
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(8)
     page.locator("#ver-matas").uncheck()
     expect(page.locator("#legenda-matas")).to_be_hidden()
     assert page.evaluate("porId('pda-uso').visivel")
@@ -100,6 +118,7 @@ def verificar(browser, base, largura, captura):
             artigo = page.locator(".texto")
             expect(artigo).to_contain_text("99,68%")
             expect(artigo).to_contain_text("45 graus")
+            expect(artigo.locator("tr").filter(has_text="Média").filter(has_text="19,10%")).to_contain_text("54,76%")
             expect(artigo.locator("tr").filter(has_text="Média").filter(has_text="19,10%")).to_contain_text("54,57%")
             expect(artigo.locator('a[href$="Mapa%20Fragilidade%20Potencial.pdf#page=1"]').first).to_be_visible()
             expect(artigo.locator('a[href$="pda-2019-texto-integral.pdf#page=111"]').first).to_contain_text("111–113")
@@ -124,9 +143,9 @@ def verificar(browser, base, largura, captura):
     assert achados == sum(len(a["achados"]) for a in pack["analises_estruturadas"])
 
     page.goto(base)
-    page.get_by_role("link", name="Consultar os 18 mapas ambientais", exact=False).click()
+    page.get_by_role("link", name="Consultar os 21 mapas ambientais", exact=False).click()
     guia = page.locator(".guia-pda")
-    expect(guia.locator(".folha-pda")).to_have_count(18)
+    expect(guia.locator(".folha-pda")).to_have_count(21)
     expect(guia.locator(".ver-camada")).to_have_count(6)
     guia.locator("summary").click()
     expect(guia).to_contain_text("Quatro cores divergem")

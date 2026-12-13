@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-12",
+  "gerado_em": "2026-12-13",
   "fontes": [
     "eixos/eixos.yaml",
     "eixos/vinculos.yaml",
@@ -112,6 +112,9 @@
         "lei-municipal-5496-2022-desafetacao",
         "lei-federal-11428-2006-mata-atlantica",
         "lei-complementar-103-2020-pda",
+        "lei-complementar-82-2015",
+        "lei-municipal-4988-2019",
+        "decreto-municipal-9059-2019",
         "lei-municipal-5053-2019",
         "decreto-municipal-10804-2026",
         "constituicao-federal-1988",
@@ -133,7 +136,6 @@
         "plano-diretor-municipal-2005"
       ],
       "lacunas_abertas": [
-        "lac-05-alteracoes-lc-39-40",
         "lac-07-comparativo-500m-vigente-proposto",
         "lac-14-apm-sao-roque-e-decreto-apa",
         "lac-15-criterios-do-perimetro-da-za"
@@ -307,6 +309,9 @@
         "lei-complementar-40-2006",
         "lei-complementar-39-2006",
         "lei-complementar-103-2020-pda",
+        "lei-complementar-82-2015",
+        "lei-municipal-4988-2019",
+        "decreto-municipal-9059-2019",
         "lei-municipal-5053-2019",
         "decreto-municipal-10804-2026",
         "constituicao-federal-1988",
@@ -327,8 +332,7 @@
         "roteiro-mma-giz-criacao-ucs-municipais"
       ],
       "lacunas_abertas": [
-        "lac-04-validar-reconstrucoes-pda-rbcv",
-        "lac-10-texto-lc-103-2020"
+        "lac-04-validar-reconstrucoes-pda-rbcv"
       ]
     }
   },
@@ -430,6 +434,19 @@
       ]
     },
     {
+      "id": "decreto-municipal-9059-2019",
+      "tipo": "decreto",
+      "uso": "historico",
+      "esfera": "municipal",
+      "data": "15/07/2019",
+      "assunto": "abre o crédito autorizado pela Lei 4.988/2019",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
       "id": "deliberacao-consema-16-2010",
       "tipo": "deliberacao",
       "esfera": "estadual",
@@ -492,7 +509,7 @@
       "id": "lei-complementar-103-2020-pda",
       "tipo": "lei",
       "esfera": "municipal",
-      "data": "2020",
+      "data": "08/06/2020",
       "assunto": "Institui o Plano Diretor Ambiental. O art. 12, I, inclui Mata da Câmara entre as quatro subzonas da Zona Prioritária de Proteção à Biodiversidade.",
       "citacoes": [],
       "eixos": [
@@ -517,7 +534,7 @@
       "tipo": "lei",
       "esfera": "municipal",
       "data": "08/11/2006",
-      "assunto": "institui o Plano Diretor do Município (vigente; cabeçalho do texto aponta alterações por LC 82/2015, Lei 4.988/2019 e Decreto 9.059/2019)",
+      "assunto": "institui o Plano Diretor do Município. A LC 82/2015 dispõe sobre regularização em AEIS. A Lei 4.988/2019 e o Decreto 9.059/2019 tratam de crédito suplementar.",
       "citacoes": [],
       "eixos": [
         "juridico-territorial",
@@ -576,6 +593,18 @@
       "citacoes": [],
       "eixos": [
         "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-complementar-82-2015",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "03/02/2015",
+      "assunto": "regularização fundiária em áreas de especial interesse social (AEIS)",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
       ]
     },
     {
@@ -804,6 +833,19 @@
       ],
       "eixos": [
         "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-municipal-4988-2019",
+      "tipo": "lei",
+      "uso": "historico",
+      "esfera": "municipal",
+      "data": "11/07/2019",
+      "assunto": "autoriza abertura de crédito suplementar de R$ 90.800,00",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
       ]
     },
     {
@@ -1214,10 +1256,8 @@
   "lacunas": {
     "abertas": [
       "lac-04-validar-reconstrucoes-pda-rbcv",
-      "lac-05-alteracoes-lc-39-40",
       "lac-06-codigo-florestal-conama-mata-atlantica",
       "lac-07-comparativo-500m-vigente-proposto",
-      "lac-10-texto-lc-103-2020",
       "lac-11-clima-em-serie",
       "lac-12-visitação-em-serie",
       "lac-14-apm-sao-roque-e-decreto-apa",
@@ -1227,8 +1267,10 @@
       "lac-01-ata-votacao-pls-2026",
       "lac-02-apa-itupararanga",
       "lac-03-anexo-8311-oficial-pda",
+      "lac-05-alteracoes-lc-39-40",
       "lac-08-delimitacao-oficial-apa",
       "lac-09-contexto-hidrologico-parque",
+      "lac-10-texto-lc-103-2020",
       "lac-13-referenciais-metodologicos-oficiais"
     ]
   },

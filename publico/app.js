@@ -123,7 +123,7 @@ function legendaHtml(cfg) {
       <a href="${esc(cfg.simbolos)}"><img alt="Ampliar a legenda original de ${esc(cfg.nome)}" loading="lazy" src="${esc(cfg.simbolos)}"></a>
       <p>${esc(cfg.titulo)}. O ponto indica o parque no cadastro do MMA de 2025. Leitura municipal, sem delimitação por imóvel.</p>
       <div class="links-doc"><a href="${esc(cfg.pdf)}">PDF original · ${(cfg.bytes/1e6).toLocaleString("pt-BR",{maximumFractionDigits:1})} MB</a>
-      <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#mapas-ambientais-de-sao-roque">Ver as 18 cartas</a></div></div>`;
+      <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#mapas-ambientais-de-sao-roque">Ver as cartas do PDA</a></div></div>`;
   }
   if (cfg.tipo === "vetor") {
     const chips = (cfg.legenda_cores || [])

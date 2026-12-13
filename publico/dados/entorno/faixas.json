@@ -108,5 +108,84 @@
     "5": 91.99,
     "10": 29.85,
     "20": 24.21
+  },
+  "subzona_pda": {
+    "fonte": "PDA 2019, anexo 8.3.1-1, Siave 126213, p. 1. Simulação, sem efeito legal.",
+    "sha256": {
+      "pda-2019/Mapa_Anexo_8.3.1-1_Zoneamento_2019.pdf": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
+      "geodados/geojson/zoneamento-ambiental-pda2019.geojson": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82"
+    },
+    "grade": {
+      "leste": 6,
+      "norte": 6,
+      "residuo_m": 2.02,
+      "cantos_m": 3.17
+    },
+    "retorno_sem_area_m": 84.77,
+    "tabela_pda_ha": 264.13,
+    "carta_ha": 264.26,
+    "no_parque_ha": 116.99,
+    "parque_fora_da_subzona_ha": 3.06,
+    "entorno_ate_500_ha": 96.12,
+    "total": {
+      "alem_500_ha": 51.15,
+      "entre_500_1000_ha": 46.56,
+      "alem_1000_ha": 4.59,
+      "mata_comum_500_1000_ha": 36.28,
+      "ligada_500_1000_ha": 36.28,
+      "drenagem_alem_500_km": 1.19
+    },
+    "quadrantes": {
+      "NO": {
+        "alem_500_ha": 51.15,
+        "entre_500_1000_ha": 46.56,
+        "alem_1000_ha": 4.59,
+        "mata_comum_500_1000_ha": 36.28,
+        "ligada_500_1000_ha": 36.28,
+        "drenagem_alem_500_km": 1.19
+      },
+      "NE": {
+        "alem_500_ha": 0.0,
+        "entre_500_1000_ha": 0.0,
+        "alem_1000_ha": 0.0,
+        "mata_comum_500_1000_ha": 0.0,
+        "ligada_500_1000_ha": 0.0,
+        "drenagem_alem_500_km": 0.0
+      },
+      "SO": {
+        "alem_500_ha": 0.0,
+        "entre_500_1000_ha": 0.0,
+        "alem_1000_ha": 0.0,
+        "mata_comum_500_1000_ha": 0.0,
+        "ligada_500_1000_ha": 0.0,
+        "drenagem_alem_500_km": 0.0
+      },
+      "SE": {
+        "alem_500_ha": 0.0,
+        "entre_500_1000_ha": 0.0,
+        "alem_1000_ha": 0.0,
+        "mata_comum_500_1000_ha": 0.0,
+        "ligada_500_1000_ha": 0.0,
+        "drenagem_alem_500_km": 0.0
+      }
+    },
+    "sensibilidade_exterior_ha": {
+      "490": 52.32,
+      "500": 51.15,
+      "510": 49.95
+    },
+    "comparacao_portal": {
+      "area_ha": 264.27,
+      "comum_ha": 261.78,
+      "so_carta_ha": 2.48,
+      "so_vetor_ha": 2.5,
+      "intersecao_sobre_uniao_pct": 98.13,
+      "alem_500_ha": 51.63
+    },
+    "retracao_m_ligada_500_1000_ha": {
+      "5": 34.23,
+      "10": 0.22,
+      "20": 0.0
+    }
   }
 }

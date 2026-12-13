@@ -49,11 +49,13 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 #legenda-matas summary { cursor: pointer; padding: .75rem 0; font-weight: 650; }
 #legenda-matas div { margin-bottom: 6px; }
+#legenda-matas button { min-height: 44px; padding: 6px 9px; color: #174435; background: #ecf3e9; margin: 3px 0; border: 1px solid #78917e; border-radius: 6px; font: inherit; cursor: pointer; }
 #legenda-matas p { margin: .6rem 0; }
 #legenda-matas a { display: inline-block; color: #195334; padding-bottom: 12px; }
 #legenda-matas i { display: inline-block; width: 15px; height: 11px; vertical-align: middle; margin-right: 5px; }
 #legenda-matas .limite500, #legenda-matas .limite1000, #legenda-matas .rios { height: 0; border-top: 3px solid #9c400d; }
 #legenda-matas .limite1000 { border-top: 3px dashed #47365d; }
+#legenda-matas .subzona { width: 23px; height: 3px; background: linear-gradient(90deg,#ae145b 0 55%,transparent 55% 73%,#ae145b 73% 88%,transparent 88%); }
 #legenda-matas .rios { border-color: #167ab4; }
 #legenda-matas .nucleo { background: #d4e2ca; border: 2px solid #254931; }
 #legenda-matas .interna { background: #6eb39b; }

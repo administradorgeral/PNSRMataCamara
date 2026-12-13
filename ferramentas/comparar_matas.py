@@ -6,6 +6,7 @@ import shapely as sh
 from shapely.geometry import box, mapping, shape
 from pyproj import Transformer
 
+from subzona_pda import medir_subzona
 from conferir_cnuc import carregar_parque, verificar
 
 RAIZ = Path(__file__).resolve().parents[1]
@@ -129,36 +130,48 @@ def calcular():
             raise ValueError(f"Rever soma de {k} nos quadrantes")
     # Retrações deliberadas ilustram a sensibilidade a passagens estreitas.
     # Não são medidas de erro cartográfico nem distâncias para a fauna.
+    subzona, local = medir_subzona(parque, zonas, quadrantes, trecho, ligada, linhas, projetar)
+    recuos = subzona['retracao_m_ligada_500_1000_ha'] = {}
     sensibilidade = {}
     for d in [5, 10, 20]:
         interior = (comum & zonas[2]).buffer(-d)
-        sensibilidade[d] = area(tocam_parque(interior, parque) & adicional)
+        restante = tocam_parque(interior, parque) & adicional
+        sensibilidade[d] = area(restante)
+        recuos[str(d)] = area(restante & local)
     tabela = dict(unidade="CNUC 5060.35.3845", base="SIRGAS 2000 / UTM 23S, EPSG:31983",
                   natureza="Simulação histórica. Não delimita a zona, imóveis ou corredores funcionais.",
                   sha256=ARQUIVOS, centroide_utm_m=[round(x, 2), round(y, 2)],
                   faixas=faixas, quadrantes_500_1000=setores, retracao_m_continua_ha=sensibilidade)
     ate_500 = tocam_parque(comum & zonas[2], parque) & (zonas[1] - parque)
+    tabela["subzona_pda"] = subzona
     grupos = [("interior", ate_500), ("outra", trecho - ligada), ("ligada", ligada), ("parque", parque),
-              ("drenagem", linhas & zonas[2]), ("500", zonas[1].boundary), ("1000", zonas[2].boundary)]
-    return tabela, dict(type="FeatureCollection", features=[feicao(k, g) for k, g in grupos]), grupos
+              ("drenagem", linhas & zonas[2]), ("500", zonas[1].boundary), ("1000", zonas[2].boundary),
+              ("subzona", local.boundary)]
+    feicoes = [feicao(k, g) for k, g in grupos]
+    # A janela de consulta só enquadra a parte exterior. Não publicar um
+    # polígono de inclusão nem coordenadas de imóveis no dossiê.
+    alvo = next(f for f in feicoes if f["properties"]["classe"] == "subzona")
+    alvo["properties"]["janela_exterior"] = list(projetar(local - zonas[1], LL).bounds)
+    return tabela, dict(type="FeatureCollection", features=feicoes), grupos
 
 
 def desenho(grupos, tabela):
     """Prévia vetorial na mesma grade métrica. Eixos e barra em metros reais."""
     x, y = tabela["centroide_utm_m"]
-    a, b, c, d = dict(grupos)["1000"].bounds
+    a, b, c, d = sh.total_bounds([dict(grupos)[k] for k in ("1000", "subzona")])
     w, h = round(c-a+390), round(d-b+380)
     def xy(u, v):
         return round(u-a+195), round(d-v+190)
     cx, cy = xy(x, y)
     svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
-           '<title>Vegetação coincidente entre 500 e 1.000 m do parque. Simulação histórica.</title>',
+           '<title>Subzona de biodiversidade do PDA e vegetação coincidente entre 500 e 1.000 m do parque. Simulação histórica.</title>',
            '<rect width="100%" height="100%" fill="#f2f1e9"/>',
            f'<path d="M0 {cy}h{w} M{cx} 0v{h}" stroke="#888a7a" stroke-dasharray="21 22" stroke-width="7"/>']
     estilos = {"parque": 'fill="#d4e2ca" stroke="#254931" stroke-width="17"',
                "interior": 'fill="#6eb39b"',
                "ligada": 'fill="#006647"', "outra": 'fill="#a0c88a" stroke="#476c34" stroke-width="4"',
                "drenagem": 'fill="none" stroke="#2482b2" stroke-width="9"',
+               "subzona": 'fill="none" stroke="#ae145b" stroke-width="18" stroke-dasharray="76 22 13 22"',
                "500": 'fill="none" stroke="#9c400d" stroke-width="20"',
                "1000": 'fill="none" stroke="#47365d" stroke-width="17" stroke-dasharray="51 31"'}
     for chave, g in grupos:

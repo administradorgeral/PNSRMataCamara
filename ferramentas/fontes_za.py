@@ -23,6 +23,8 @@ def validar(p, item):
 
 
 def obter(p, item, http_catalogado=False):
+    if item.get("acesso"):
+        raise ValueError(item["acesso"] + " " + item["origem"])
     origem = urlsplit(item["origem"])
     if origem.scheme != "https" and not (http_catalogado and origem.scheme == "http"):
         raise ValueError("Origem sem HTTPS. Conferir o catálogo antes de usar --http-catalogado")
@@ -41,7 +43,7 @@ def obter(p, item, http_catalogado=False):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--catalogo", choices=("za", "lacunas"), default="za")
+    cli.add_argument("--catalogo", choices=("za", "lacunas", "camara"), default="za")
     cli.add_argument("--obter", action="store_true", help="Baixar apenas os ausentes com URL catalogada e SHA conferido")
     cli.add_argument("--http-catalogado", action="store_true",
                      help="Aceitar também endereços de origem HTTP com assinatura já registrada")
@@ -49,11 +51,11 @@ def main():
     cli.add_argument("--buscar", help="Texto literal, sem distinguir maiúsculas. Retorna somente identificadores de páginas.")
     args = cli.parse_args()
     dados = json.loads((RAIZ / f"territorio/fontes-{args.catalogo}.json").read_text("utf8"))
-    total = {"za": 122, "lacunas": 147}[args.catalogo]
-    if [r["n"] for r in dados["referencias"]] != list(range(1, total + 1)):
+    total = {"za": 122, "lacunas": 147}.get(args.catalogo)
+    if total and [r["n"] for r in dados["referencias"]] != list(range(1, total + 1)):
         raise ValueError("Bibliografia incompleta")
     if (len({a["id"] for a in dados["arquivos"]}) != len(dados["arquivos"])
-            or any(not 1 <= a["ref"] <= total for a in dados["arquivos"])):
+            or any(a["ref"] < 1 or (total and a["ref"] > total) for a in dados["arquivos"])):
         raise ValueError("Verificar identificadores das fontes")
     soma = paginas = 0
     erros = []

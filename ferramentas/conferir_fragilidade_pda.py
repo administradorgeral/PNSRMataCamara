@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image
 import pymupdf
 from pyproj import CRS, Transformer
+from cartas_pda import grade as grade_camara
 
 PDA = Path(__file__).resolve().parents[1] / "fontes_externas/pda-2019"
 MAPA = PDA / "Mapa Fragilidade Potencial.pdf"
@@ -21,13 +22,18 @@ def dec(s):
     return Decimal(s.replace(".", "").replace(",", "."))
 
 
-def quadro(pagina):
+def quadro(pagina, anexada):
     with pymupdf.open(PDA / "pda-2019-texto-integral.pdf") as relatorio:
         for pg in (pagina, relatorio[111]):
             texto = " ".join(pg.get_text().split()).replace(".", "").lower()
             for nome, ha, pct in zip(CLASSES, HECTARES, PERCENTUAIS):
                 if f"{nome.lower()} {ha} {pct}" not in texto:
                     raise ValueError(f"Rever a linha {nome} em {pg.parent.name}")
+    texto = " ".join(anexada.get_text().split()).replace(".", "").lower()
+    for nome, indice in zip(CLASSES, (0, 1, 3, 2, 4)):
+        if f"{nome.lower()} {HECTARES[indice]} {PERCENTUAIS[indice]}" not in texto:
+            raise ValueError(f"Rever linha {nome} no arquivo 126211")
+    print("Troca confirmada nas linhas Média e Forte da tabela da Câmara")
     total = sum(map(dec, HECTARES))
     soma = sum(map(dec, PERCENTUAIS))
     if total != dec("30709,52") or soma != 100:
@@ -63,16 +69,19 @@ def grade(pg):
     return quadro, escalas[0]*escalas[1]/10000
 
 
-def conferir_cores(pg, recorte, ha_por_ponto):
-    # A legenda fica fora do quadro municipal. Usar a mesma renderização para
-    # amostras e mapa evita diferenças de um nível na conversão RGB.
-    legenda = pg.get_pixmap(clip=pymupdf.Rect(1820, 530, 1868, 685))
-    cores = [legenda.pixel(1840-legenda.x, y-legenda.y) for y in (548, 577, 606, 638, 668)]
+def conferir_cores(pg, recorte, ha_por_ponto, camara=False):
+    # Mesma renderização para legenda e cores. No arquivo 126211, a chave
+    # de cores ocupa uma área em branco a nordeste, dentro da moldura.
+    x, ys = (1338, (270, 300, 329, 361, 390)) if camara else (1840, (548, 577, 606, 638, 668))
+    legenda = pg.get_pixmap(clip=pymupdf.Rect(x-5, ys[0]-5, x+5, ys[-1]+5))
+    cores = [legenda.pixel(x-legenda.x, y-legenda.y) for y in ys]
     if len(set(cores)) != 5 or (255, 255, 255) in cores:
         raise ValueError("Rever posições das amostras")
     print("Cores da legenda:", cores)
     for zoom in (1, 2, 4):
         pix = pg.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=recorte)
+        if camara:
+            pix.set_rect(pymupdf.IRect(1270*zoom, 150*zoom, 1585*zoom, 430*zoom), (255,255,255))
         img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
         contagem = Counter({rgb: n for n, rgb in img.getcolors(4096)})
         ns = np.array([contagem[cor] for cor in cores])
@@ -88,7 +97,14 @@ if __name__ == "__main__":
     if hashlib.sha256(MAPA.read_bytes()).hexdigest() != EDICAO:
         raise ValueError("A análise depende da edição, da legenda e dos enquadramentos verificados")
     pymupdf.TOOLS.set_aa_level(0)
-    with pymupdf.open(MAPA) as doc:
-        pg = doc[0]
-        quadro(pg)
+    outra = PDA / "camara-7-3-1-1-fragilidade-potencial.pdf"
+    if hashlib.sha256(outra.read_bytes()).hexdigest() != "b9670066f82b0273069f7bdaf5b9fb44b90e7395dbd61b2b1840a93dd89246bd":
+        raise ValueError("Rever a edição da Câmara")
+    with pymupdf.open(MAPA) as doc, pymupdf.open(outra) as camara:
+        pg, anexa = doc[0], camara[0]
+        quadro(pg, anexa)
+        print(MAPA.name)
         conferir_cores(pg, *grade(pg))
+        recorte, (a, _, c, _), controle = grade_camara(anexa, "1:50.000")
+        print(outra.name, controle)
+        conferir_cores(anexa, recorte, abs(a*c)/10000, camara=True)

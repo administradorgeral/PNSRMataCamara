@@ -1315,7 +1315,7 @@
   {
    "nome": "Fragilidade potencial",
    "anexo": "7.3.1-1",
-   "aviso": "Quatro cores divergem do quadro de áreas. Evite classificar trechos pela legenda até conferir a base original.",
+   "aviso": "Quatro cores divergem do quadro de áreas. A edição da Câmara troca os números de Média e Forte. Não classifique trechos pela legenda.",
    "id": "pda-fragilidade",
    "arquivo": "pda-2019/Mapa Fragilidade Potencial.pdf",
    "bytes": 6196115,
@@ -1323,6 +1323,42 @@
    "pdf": "fontes/referencias/pda-2019/Mapa%20Fragilidade%20Potencial.pdf",
    "tipo": "carta-pda",
    "folha": "mapas/pda-2019/pda-fragilidade-folha.webp"
+  },
+  {
+   "nome": "Mapa hidrográfico",
+   "anexo": "4.2.5-1",
+   "aviso": "Documento do processo legislativo. Compare a numeração e os cursos com a carta de hidrografia 4.3.7-1.",
+   "id": "pda-hidrografico-camara",
+   "arquivo": "pda-2019/camara-4-2-5-1-hidrografico.pdf",
+   "bytes": 1579313,
+   "sha256": "d9e76280edbcc59615122e5acda3739621bbc542207d75218d32c5890defcf40",
+   "pdf": "fontes/referencias/pda-2019/camara-4-2-5-1-hidrografico.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-hidrografico-camara-folha.webp"
+  },
+  {
+   "nome": "Fragilidade potencial · Câmara",
+   "anexo": "7.3.1-1",
+   "aviso": "Aqui a tabela atribui 54,55% à classe Média. Na outra edição e no relatório, essa parcela aparece como Forte. Faltam as classes originais para resolver a divergência.",
+   "id": "pda-potencial-camara",
+   "arquivo": "pda-2019/camara-7-3-1-1-fragilidade-potencial.pdf",
+   "bytes": 6136501,
+   "sha256": "b9670066f82b0273069f7bdaf5b9fb44b90e7395dbd61b2b1840a93dd89246bd",
+   "pdf": "fontes/referencias/pda-2019/camara-7-3-1-1-fragilidade-potencial.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-potencial-camara-folha.webp"
+  },
+  {
+   "nome": "Fragilidade emergente · Câmara",
+   "anexo": "7.3.2-1",
+   "aviso": "É outro indicador. Não use esta carta para resolver o conflito da fragilidade potencial.",
+   "id": "pda-emergente-camara",
+   "arquivo": "pda-2019/camara-7-3-2-1-fragilidade-emergente.pdf",
+   "bytes": 2073414,
+   "sha256": "8a8cfb2279a46b4ba9efa284b3e13110f1e9c1d7b07e2ff844e39ee0eb545311",
+   "pdf": "fontes/referencias/pda-2019/camara-7-3-2-1-fragilidade-emergente.pdf",
+   "tipo": "carta-pda",
+   "folha": "mapas/pda-2019/pda-emergente-camara-folha.webp"
   },
   {
    "nome": "Zoneamento ambiental",

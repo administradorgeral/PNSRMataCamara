@@ -213,6 +213,19 @@ def main():
         if item["arquivo"].startswith("apoio-za/"):
             if apoio.setdefault(item["arquivo"], item)["sha256"] != item["sha256"]:
                 raise ValueError(f"Assinaturas incompatíveis para {item['arquivo']}")
+    anteriores_lacunas = len(apoio)
+    terceiro = RAIZ / "territorio/fontes-camara.json"
+    camara = json.loads(terceiro.read_text("utf8"))
+    legislativo = {}
+    for item in camara["arquivos"]:
+        rel = item["arquivo"]
+        if rel.startswith("apoio-za/"):
+            if apoio.setdefault(rel, item)["sha256"] != item["sha256"]:
+                raise ValueError(f"Conflito de edição em {rel}")
+        else:
+            if sha256_de(FONTE / rel) != item["sha256"]:
+                raise ValueError(f"Rever cópia legislativa de {rel}")
+            legislativo[rel] = item
     versionados = None
     if "--versionados" in sys.argv:
         versionados = set(subprocess.check_output(
@@ -235,6 +248,13 @@ def main():
         item["proveniencia"] = PROVENIENCIA.get("/".join(rel.split("/")[:2]) if rel.startswith("geodados") else sub, "pd2 (repositório de estudo do PDM/LUOS de São Roque)")
         if rel in ORIGINAIS:
             item["proveniencia"], item["url"] = ORIGINAIS[rel]
+        if rel in legislativo:
+            fonte = legislativo[rel]
+            if fonte.get("incluir_manifesto"):
+                item["proveniencia"] = "Câmara Municipal de São Roque. " + fonte["rotulo"]
+                item["url"] = fonte["origem"]
+            else:
+                item["tambem_em"] = fonte["origem"]
         if rel == "legislacao/tccescanhoela.pdf":
             item["proveniencia"] = "IFSP São Roque, TCC de Cristiane Zamperin Escanhoela (2014), trabalho acadêmico sem natureza normativa"
         if arquivo.suffix.lower() == ".pdf":
@@ -261,8 +281,15 @@ def main():
             "catalogo": segundo.relative_to(RAIZ).as_posix(),
             "sha256": sha256_de(segundo),
             "referencias": len(lacunas["referencias"]),
-            "novas_copias_locais": len(apoio) - anteriores,
+            "novas_copias_locais": anteriores_lacunas - anteriores,
             "nota": "Inclui recortes do Painel Verde. Verificar com fontes_za.py --catalogo lacunas. As respostas de serviços dinâmicos podem mudar."
+        },
+        "bibliografia_camara": {
+            "catalogo": terceiro.relative_to(RAIZ).as_posix(),
+            "sha256": sha256_de(terceiro),
+            "arquivos": len(camara["arquivos"]),
+            "novas_copias_locais": len(apoio) - anteriores_lacunas,
+            "nota": "Conferir com fontes_za.py --catalogo camara. As peças do processo de 2019 são distintas da lei publicada."
         },
         "arquivos": entradas,
     }

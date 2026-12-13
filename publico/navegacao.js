@@ -16,7 +16,9 @@ indiceEstudos.then(estudos => {
     const achado = parametrosPortal.get("achado");
     volta.href = urlEstudo(id, volta.dataset.prefixo || "") + (/^[1-9]\d*$/.test(achado) ? "#achado-" + achado : "");
     if (!achado && (parametrosPortal.get("camada")?.startsWith("pda-") || parametrosPortal.get("matas") === "1") && id === "zona-de-amortecimento-e-revisao-rejeitada") {
-      volta.href += parametrosPortal.get("matas") === "1" ? "#matas-alem-dos-500-metros" : "#mapas-ambientais-de-sao-roque";
+      if (parametrosPortal.get("matas") !== "1") volta.href += "#mapas-ambientais-de-sao-roque";
+      else volta.href += parametrosPortal.get("foco") === "noroeste"
+        ? "#o-que-fica-de-fora-a-noroeste" : "#matas-alem-dos-500-metros";
     }
     volta.textContent = "← Estudo";
     volta.setAttribute("aria-label", "Voltar ao estudo · " + estudos[id].titulo);

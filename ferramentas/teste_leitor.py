@@ -29,7 +29,7 @@ def servir(base_url):
             pass
 
     class ServidorLocal(ThreadingHTTPServer):
-        # A galeria solicita as 18 cartas quase ao mesmo tempo.
+        # A galeria solicita as cartas do PDA quase ao mesmo tempo.
         request_queue_size = 32
 
     with ServidorLocal(("127.0.0.1", 0), partial(Silencioso, directory=PUBLICO)) as http:

@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-12",
+ "gerado_em": "2026-12-13",
  "origem": "Acervo municipal de apoio e fontes complementares identificadas por arquivo. Os relatórios nominais da 42ª sessão da Câmara registram a rejeição dos PLCs 03 e 04 em 08/12/2026.",
  "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
  "conversoes_kmz": {
@@ -14,17 +14,24 @@
  },
  "bibliografia_za": {
   "catalogo": "territorio/fontes-za.json",
-  "sha256": "3a3bd0f302021dd2e942e23d6416607739228cc9801e30bfd3f7c702dd5e8cb2",
+  "sha256": "285a89d24c3ed528aedb0ee4eb5977459ab996bb7e0b8aaac1308d6c3dfa8860",
   "referencias": 122,
   "copias_locais_catalogadas": 64,
   "nota": "Arquivos de apoio separados dos versionados. O catálogo informa URLs, edições, tamanho, páginas e SHA-256. Conferir disponibilidade com ferramentas/fontes_za.py."
  },
  "bibliografia_lacunas": {
   "catalogo": "territorio/fontes-lacunas.json",
-  "sha256": "d1420c07e7d1c189d71cd4c1b708f5a69b4427b77bcd21ac6ad7710c85d7b430",
+  "sha256": "794aa2e7248b78c174ca1bbe7307a5e22fe34b67d8b247a44038ae9bbe904509",
   "referencias": 147,
   "novas_copias_locais": 129,
   "nota": "Inclui recortes do Painel Verde. Verificar com fontes_za.py --catalogo lacunas. As respostas de serviços dinâmicos podem mudar."
+ },
+ "bibliografia_camara": {
+  "catalogo": "territorio/fontes-camara.json",
+  "sha256": "2867967da8f9e0615f30908cd6b75ea0c1861777c0e14255365fecb0538d15b6",
+  "arquivos": 43,
+  "novas_copias_locais": 27,
+  "nota": "Conferir com fontes_za.py --catalogo camara. As peças do processo de 2019 são distintas da lei publicada."
  },
  "arquivos": [
   {
@@ -367,6 +374,16 @@
    "crs": "urn:ogc:def:crs:EPSG::4326"
   },
   {
+   "arquivo": "legislacao/decreto-9059-2019-credito-suplementar.pdf",
+   "bytes": 50738,
+   "sha256_12": "7a5a42992e6e",
+   "sha256": "7a5a42992e6e5280969eebd30954d1ccc8c93ec81ea01f51b9bd55bac0faacfe",
+   "proveniencia": "Câmara Municipal de São Roque. Decreto 9.059/2019 · abertura do crédito da Lei 4.988/2019",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120881",
+   "paginas": 1,
+   "abertura": ""
+  },
+  {
    "arquivo": "legislacao/deliberacao-consema-apa-itupararanga.pdf",
    "bytes": 175473,
    "sha256_12": "d8a70f17b67c",
@@ -521,6 +538,16 @@
    "abertura": ""
   },
   {
+   "arquivo": "legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+   "bytes": 8581964,
+   "sha256_12": "3ae00de8a176",
+   "sha256": "3ae00de8a176426557b32b21e7fe3feecf2010c4baec58301efb47aecb338e67",
+   "proveniencia": "Câmara Municipal de São Roque. LC 103/2020 · Plano Diretor Ambiental · 50 folhas digitalizadas com autenticação do portal",
+   "url": "https://legislativo.camarasaoroque.sp.gov.br/citta/portal-legislativo/proposicoes/texto-original/157246?cliente=cmsaoroque",
+   "paginas": 50,
+   "abertura": "Autenticação do documento no site https://citta.click/6e227f5ba23b utilizando a chave '6e227f5ba23b'"
+  },
+  {
    "arquivo": "legislacao/lc-125-2022-desafetacao-anulada-tjsp.pdf",
    "bytes": 1780217,
    "sha256_12": "fccb11f58ba0",
@@ -573,6 +600,56 @@
    "proveniencia": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
    "paginas": 12,
    "abertura": ""
+  },
+  {
+   "arquivo": "legislacao/lc-82-2015-regularizacao-aeis.pdf",
+   "bytes": 155230,
+   "sha256_12": "5347ab3115ad",
+   "sha256": "5347ab3115ad55c56d8fd6ed40159f4a22bb451611904ac2b5f6f84a003aa4e0",
+   "proveniencia": "Câmara Municipal de São Roque. LC 82/2015 · regularização de áreas especiais de interesse social",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=91981",
+   "paginas": 16,
+   "abertura": "PREFEITURA DA ESTÂNCIA TURÍSTICA DE SÃO ROQUE ESTADO DE S ÃO PAULO Lei Complementar n.° 82 De 3 de fevereiro de 2015. PROJETO DE LEI COMPLEMENTAR N.° 01/15-E. De 27 de janeiro de 2015. AUTÓGRAFO N.° 4"
+  },
+  {
+   "arquivo": "legislacao/lei-1300-1982-estacao-ecologica.pdf",
+   "bytes": 30870,
+   "sha256_12": "484df32a2651",
+   "sha256": "484df32a2651defeabbaa1469f85565bd8aa7dde2a258d9adf5c94c1c21f872a",
+   "proveniencia": "Câmara Municipal de São Roque. Lei 1.300/1982 · art. 2º cita mapa ausente da digitalização de uma página",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=76596",
+   "paginas": 1,
+   "abertura": ""
+  },
+  {
+   "arquivo": "legislacao/lei-2499-1999-parque.pdf",
+   "bytes": 43267,
+   "sha256_12": "41b6f43f6d0d",
+   "sha256": "41b6f43f6d0d2e321daaf192ea85f300b64adbc28e33450240748cf6d6c403e1",
+   "proveniencia": "Câmara Municipal de São Roque. Lei 2.499/1999 · transformação da Estação Ecológica em parque",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=78824",
+   "paginas": 2,
+   "abertura": ""
+  },
+  {
+   "arquivo": "legislacao/lei-4988-2019-credito-suplementar.pdf",
+   "bytes": 220387,
+   "sha256_12": "2442b4010c30",
+   "sha256": "2442b4010c30ee9507518b51f0e166c59697ec24775ab819440fb3e28ce85d40",
+   "proveniencia": "Câmara Municipal de São Roque. Lei 4.988/2019 · autorização de crédito suplementar",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120896",
+   "paginas": 1,
+   "abertura": "oitocento reais) O Prefeito da Estância Turística de São Roque, no uso de suas atribuições legais, Faço saber quea Câmara Municipal da Estância Turística de São Roque decretaeu sanciono e promulgo a s"
+  },
+  {
+   "arquivo": "legislacao/lei-5053-2019-conselho-gestor.pdf",
+   "bytes": 92174,
+   "sha256_12": "7de1a2bedfc1",
+   "sha256": "7de1a2bedfc19ea3c6f30bc09c856883b6b37fd33982a77202c06760d0808eda",
+   "proveniencia": "Câmara Municipal de São Roque. Lei 5.053/2019 · Conselho Gestor",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=128512",
+   "paginas": 4,
+   "abertura": "LEI 5.053 De 20 de novembro de 2019 PROJETO DE LEI N° 092/19-E De 30 de outubro de 2019 AUTÓGRAFO N° 5.059 de 18/11/2019 (De autoria do Poder Executivo) Dispõe sobre a criação do Conselho Gestor do Pa"
   },
   {
    "arquivo": "legislacao/lei-5496-2022-desafetacao-quadra-marginal-centro.pdf",
@@ -797,6 +874,7 @@
    "sha256_12": "00dbd6d914a3",
    "sha256": "00dbd6d914a3f257dc1873bd6a270cc038b20bc1072291bef730d04b96f38187",
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
+   "tambem_em": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126210",
    "paginas": 1,
    "abertura": "LOCALIZAÇÃO DO MUNICÍPIO NO ESTADO DE SÃO PAULO ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !! ! ! ! !! ! ! !! ! ! ! !! ! ! ! !! ! ! !! !! ! ! ! ! ! ! ! ! ! ! ! !!! ! !! ! ! !!! ! "
   },
@@ -815,6 +893,7 @@
    "sha256_12": "6e18fe73666e",
    "sha256": "6e18fe73666e0720c3d5cb93f3c03ea82eca90287a3b4f0812d58fcfd4803a7a",
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
+   "tambem_em": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126204",
    "paginas": 1,
    "abertura": "270000,000000 270000,000000 280000,000000 280000,000000 290000,000000 290000,000000 300000,000000 300000,000000 7390000,000000 7390000,000000 7400000,000000 7400000,000000 7410000,000000 7410000,00000"
   },
@@ -824,6 +903,7 @@
    "sha256_12": "c80fe6605f45",
    "sha256": "c80fe6605f45d01db91f3cbecaa96b2226c0703dede09fdee178d6780b242aa3",
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
+   "tambem_em": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126208",
    "paginas": 1,
    "abertura": "280000,000000 280000,000000 290000,000000 290000,000000 300000,000000 300000,000000 7390000,000000 7390000,000000 7400000,000000 7400000,000000 LOCALIZAÇÃO DO MUNICÍPIO NO ESTADO DE SÃO PAULO -300000 "
   },
@@ -837,11 +917,42 @@
    "abertura": "276000276000 276000276000 280000280000 280000280000 284000284000 284000284000 288000288000 288000288000 292000292000 292000292000 296000296000 296000296000 300000300000 300000300000 304000304000 30400"
   },
   {
+   "arquivo": "pda-2019/camara-4-2-5-1-hidrografico.pdf",
+   "bytes": 1579313,
+   "sha256_12": "d9e76280edbc",
+   "sha256": "d9e76280edbcc59615122e5acda3739621bbc542207d75218d32c5890defcf40",
+   "proveniencia": "Câmara Municipal de São Roque. PLC 1/2019-E · 04. Mapa Anexo 4.2.5-1 Hidrográfico",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126196",
+   "paginas": 1,
+   "abertura": "# # ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! ! !! ! ! ! !! ! ! !! ! ! ! !! ! ! ! !! ! ! !! !! ! ! ! ! ! ! ! ! ! ! ! !!! ! !! ! ! !!! ! ! ! !! ! ! ! !! ! !! ! !!! ! ! ! !!! ! ! ! !"
+  },
+  {
+   "arquivo": "pda-2019/camara-7-3-1-1-fragilidade-potencial.pdf",
+   "bytes": 6136501,
+   "sha256_12": "b9670066f82b",
+   "sha256": "b9670066f82b0273069f7bdaf5b9fb44b90e7395dbd61b2b1840a93dd89246bd",
+   "proveniencia": "Câmara Municipal de São Roque. PLC 1/2019-E · 04. Mapa Anexo 7.3.1-1 Fragilidade Potencial",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126211",
+   "paginas": 1,
+   "abertura": "275000,000000 275000,000000 280000,000000 280000,000000 285000,000000 285000,000000 290000,000000 290000,000000 295000,000000 295000,000000 300000,000000 300000,000000 7385000,000000 7385000,000000 73"
+  },
+  {
+   "arquivo": "pda-2019/camara-7-3-2-1-fragilidade-emergente.pdf",
+   "bytes": 2073414,
+   "sha256_12": "8a8cfb2279a4",
+   "sha256": "8a8cfb2279a46b4ba9efa284b3e13110f1e9c1d7b07e2ff844e39ee0eb545311",
+   "proveniencia": "Câmara Municipal de São Roque. PLC 1/2019-E · 04. Mapa Anexo 7.3.2-1 Fragilidade Emergente",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126212",
+   "paginas": 1,
+   "abertura": "Text 275000 275000 280000 280000 285000 285000 290000 290000 295000 295000 300000 300000 7385000 7385000 7390000 7390000 7395000 7395000 7400000 7400000 7405000 7405000 Fonte de informações: IGC. Inst"
+  },
+  {
    "arquivo": "pda-2019/Hidro .pdf",
    "bytes": 1686092,
    "sha256_12": "3fc4d52fac39",
    "sha256": "3fc4d52fac39e5f0578c8e4331c95f2c8d825ff2ce5827d60d293ac53b9cd55c",
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
+   "tambem_em": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126203",
    "paginas": 1,
    "abertura": "# # # # # Reservatório e bombeamento de água Ponto de Captação de Água (Brasiltal) Estação de Tratamento de Água Potável Ponto de captação e bombeamento de água Estação de Tratamento de Esgoto Sanitár"
   },
@@ -878,6 +989,7 @@
    "sha256_12": "04b392e5b315",
    "sha256": "04b392e5b3157c325bcf592a95e8708801addeb614a74226512f0467cead22bf",
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
+   "tambem_em": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126213",
    "paginas": 1,
    "abertura": "Subz. Desenv. Socioeconômico Castelo Branco Subz. Desenv. Sociambiental Nordeste Subz. Desenv. Socioambiental Morro do Saboó Subz.Desenv. Socioambiental Canguera Subz.Desenv. Socioambiental Canguera 2"
   },
@@ -896,6 +1008,7 @@
    "sha256_12": "d5166087672f",
    "sha256": "d5166087672f342e8ba9f50a10414c8328efb715345d435e29a2ae876dd29e46",
    "proveniencia": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
+   "tambem_em": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126194",
    "paginas": 144,
    "abertura": "Plano Diretor Ambiental e Sistema WebGis de Gestão Ambiental do Município de São Roque, SP. RELATÓRIO FINAL No SINFEHIDRO: 2013 – SMT_COB-64 CONTRATO FEHIDRO NO: 255/2014 São Roque, junho de 2019."
   },

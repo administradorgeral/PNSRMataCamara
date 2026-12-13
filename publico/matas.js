@@ -9,11 +9,25 @@
     interior: { color: "#6eb39b", weight: 0, fillOpacity: .83 },
     ligada: { color: "#006647", weight: .7, fillOpacity: .92 },
     outra: { color: "#476c34", fillColor: "#a0c88a", weight: .7, fillOpacity: .92 },
+    subzona: { color: "#ae145b", weight: 3, dashArray: "12 4 2 4", fill: false },
     drenagem: { color: "#167ab4", weight: 1.4, fill: false },
     "500": { color: "#9c400d", weight: 2.6, fill: false },
     "1000": { color: "#47365d", weight: 2.5, dashArray: "7 5", fill: false }
   };
-  let camada, carregando;
+  let camada, carregando, janela;
+  function enquadrar(trecho) {
+    const destino = trecho ? janela : camada.getBounds();
+    mapa.fitBounds(destino, {paddingTopLeft: [10, 71], paddingBottomRight: [10, 102], animate: false});
+    legenda.querySelector("summary").textContent = trecho
+      ? "Noroeste · simulação e legenda" : "Simulação de 500 m a 1 km · legenda";
+    legenda.open = false;
+  }
+  function mudarFoco(trecho) {
+    enquadrar(trecho);
+    legenda.querySelector("summary").focus({preventScroll:true});
+  }
+  el("foco-subzona").onclick = () => mudarFoco(true);
+  el("foco-matas").onclick = () => mudarFoco(false);
   const pane = mapa.createPane("matas");
   pane.style.zIndex = 445;
   pane.style.pointerEvents = "none";
@@ -38,12 +52,15 @@
     estado.textContent = "Carregando a simulação…";
     try {
       if (!camada) {
-        carregando ??= fetch("dados/entorno/triagem.geojson").then(r => {
+        carregando ??= fetch("dados/entorno/triagem.geojson?v=20261213.1").then(r => {
           if (!r.ok) throw Error(r.status);
           return r.json();
         }).then(d => {
           const classes = new Set(d.features.map(f => f.properties.classe));
           if (Object.keys(estilos).some(k => !classes.has(k))) throw Error("Dados incompletos");
+          const [o, s, l, n] = d.features.find(f => f.properties.classe === "subzona").properties.janela_exterior;
+          if (![o,s,l,n].every(Number.isFinite) || o >= l || s >= n) throw Error("Janela inválida");
+          janela = L.latLngBounds([s,o],[n,l]);
           return L.geoJSON(d, {
             pane: "matas", interactive: false, smoothFactor: 0.2,
             style: f => estilos[f.properties.classe]
@@ -53,8 +70,7 @@
       }
       if (!controle.checked) return;
       camada.addTo(mapa);
-      mapa.fitBounds(camada.getBounds(), {paddingTopLeft: [10, 71], paddingBottomRight: [10, 102], animate: false});
-      legenda.open = false;
+      enquadrar(parametrosPortal.get("foco") === "noroeste");
       legenda.hidden = false;
       if (!camadas.some(c => c.visivel)) el("dica-geo").textContent = "Mata da Câmara · Inventário SP e PDA · sem efeito legal";
       sinalizarParque();

@@ -5,10 +5,10 @@
   "referencias": [
     {
       "n": 1,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei complementar nº 103/2020 – São Roque/SP | Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020",
-      "nota": "Não confundir norma e minuta do PDA (12)."
+      "nota": "Não confundir norma e minuta do PDA (12). Ver também fontes-camara.json, c157246 e 139874."
     },
     {
       "n": 2,
@@ -37,22 +37,24 @@
     },
     {
       "n": 6,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei complementar nº 66/2012 – São Roque/SP | Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/66-2012",
-      "nota": "LC 66/2012 já no manifesto. Conferir atualização."
+      "nota": "LC 66/2012 já no manifesto. Conferir atualização. Ver também fontes-camara.json, 90601."
     },
     {
       "n": 7,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei complementar nº 82/2015 – São Roque/SP | Legislação Digital",
-      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/82-2015"
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/82-2015",
+      "nota": "Ver também fontes-camara.json, 91981."
     },
     {
       "n": 8,
       "situacao": "pdf",
       "titulo_indice": "Documento digitalizado da Câmara, id 120881",
-      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120881"
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=120881",
+      "nota": "Ver também fontes-camara.json, 120881."
     },
     {
       "n": 9,
@@ -222,10 +224,10 @@
     },
     {
       "n": 35,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei complementar nº 40/2006 – São Roque/SP | Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/40-2006",
-      "nota": "LC 40/2006 no manifesto. Conferir redação aplicável."
+      "nota": "LC 40/2006 no manifesto. Conferir redação aplicável. Ver também fontes-camara.json, 87746."
     },
     {
       "n": 36,
@@ -263,9 +265,10 @@
     },
     {
       "n": 41,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Prefeitura de São Roque/SP - Sexta-feira, 18 de Julho de 2025",
-      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10498-2025/Arquivos/1"
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10498-2025/Arquivos/1",
+      "nota": "Ver também fontes-camara.json, c177269 e ed682-0, pp. 21–22."
     },
     {
       "n": 42,
@@ -535,10 +538,10 @@
     },
     {
       "n": 85,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei complementar nº 39/2006 – São Roque/SP | Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/39-2006",
-      "nota": "LC 39/2006 no manifesto. Conferir redação aplicável."
+      "nota": "LC 39/2006 no manifesto. Conferir redação aplicável. Ver também fontes-camara.json, 87747."
     },
     {
       "n": 86,
@@ -736,14 +739,14 @@
       "situacao": "via-alternativa",
       "titulo_indice": "Lei ordinária nº 2.499/1999 – São Roque/SP - Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999",
-      "nota": "Ver 118a, pp. 6–8. A lei de 1982 remete a mapa anexo ainda não recuperado."
+      "nota": "Ver 118a, pp. 6–8. A lei de 1982 remete a mapa anexo ainda não recuperado. Ver também fontes-camara.json, 78824."
     },
     {
       "n": 118,
       "situacao": "via-alternativa",
       "titulo_indice": "Lei ordinária nº 5.053/2019 – São Roque/SP | Legislação Digital",
       "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5053-2019",
-      "nota": "Ver 118a, pp. 13–16. Distinguir a lei 5.053 do autógrafo 5.059."
+      "nota": "Ver 118a, pp. 13–16. Distinguir a lei 5.053 do autógrafo 5.059. Ver também fontes-camara.json, 128512."
     },
     {
       "n": 119,
@@ -800,9 +803,10 @@
     },
     {
       "n": 127,
-      "situacao": "acesso-pendente",
+      "situacao": "via-alternativa",
       "titulo_indice": "Lei municipal 5.505/2022",
-      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5505-2022/Arquivos/1"
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5505-2022/Arquivos/1",
+      "nota": "Ver também fontes-camara.json, 221268."
     },
     {
       "n": 128,
