@@ -15,6 +15,6 @@
     "territorio/fontes-aguas.json (312 entradas, 200 arquivos) e territorio/fontes-d25.json (421 URLs únicas, 14 arquivos — 10 versionados em fontes_externas/d25/ e 4 em apoio-za/d25/). Manifesto com 177 arquivos. Ver docs/fontes-externas.md e docs/d25-juridico-saboo-streetview.md.",
     "Reprodução no .venv com entorno_d25.py --testar, fontes_za.py --catalogo d25 e aguas, aguas.py --testar, patrimonio.py, teste_patrimonio.py, 04, 08, 09. 28 documentos válidos, 61 normas, 16 relações em 12 entidades, 4 estudos e 47 achados. Citações conferidas em 82 pares internos e 76 externos.",
     "https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#regime-de-licenciamento-20252026, #morro-do-saboo e #imagens-ao-nivel-do-solo.",
-    "Versão D25 em validação para publicação. Última publicação anterior 573fcfe. Memória Space page_5167459a7dd88191801f21744d5d8393."
+    "Publicação e769f78, GitHub Pages 49169206386 concluído. Conferidos 39/39 arquivos da versão (10 no portal Pages e 29 no repositório) por SHA-256. Testes públicos em Chromium 320 e Edge 390 e leitor público em Edge 390 aprovados (4 estudos, 47 achados; larguras emuladas). Memória Space page_5167459a7dd88191801f21744d5d8393 pendente de sincronização (sem conector MCP Space neste ambiente)."
   ]
 }
