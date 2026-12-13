@@ -39,6 +39,12 @@ ORIGINAIS = {
     "legislacao/resolucao-conama-428-redacao-508-2025.pdf": ("CONAMA, texto com alterações até a Resolução 508/2025", "https://conama.mma.gov.br/?id=622&option=com_sisconama&task=arquivo.download"),
 }
 
+for ext in ("cpg", "prj", "shp", "shx", "dbf"):
+    ORIGINAIS[f"ibge-faces/3550605_faces_de_logradouros_2022.{ext}"] = (
+        "IBGE, Censo 2022, faces de logradouros, São Roque (3550605). Arquivo original da pasta SP do ZIP estadual.",
+        "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip",
+    )
+
 PROVENIENCIA = {
     "pda-2019": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",

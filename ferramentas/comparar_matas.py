@@ -82,7 +82,7 @@ def feicao(chave, geom):
     return dict(type="Feature", properties={"classe": chave}, geometry=mapping(g))
 
 
-def calcular(publicar_passagens=False):
+def calcular(publicar_passagens=False, publicar_alcance=False):
     parque = carregar_parque()
     zonas = [parque]+[parque.buffer(r, quad_segs=512) for r in RAIOS[1:]]
     limite = zonas[-1]
@@ -144,6 +144,13 @@ def calcular(publicar_passagens=False):
                   faixas=faixas, quadrantes_500_1000=setores, retracao_m_continua_ha=sensibilidade)
     ate_500 = tocam_parque(comum & zonas[2], parque) & (zonas[1] - parque)
     tabela["subzona_pda"] = subzona
+    if publicar_alcance:
+        import alcance_matas as am
+        dados, conjunto, focos = am.calcular(parque, zonas, quadrantes, local, estado, municipio,
+                                      linhas, tocam_parque, projetar)
+        am.publicar(dados, conjunto, feicao, DADOS, projetar(local - zonas[1], LL).bounds, focos)
+        previa = [(k,g) for k,g in conjunto if k != "faces"]
+        (DADOS/"alcance.svg").write_text(desenho(previa, tabela)+"\n", "utf8")
     if publicar_passagens:
         import passagens_noroeste as pn
         medidas, camadas = pn.medir(parque, zonas, local, estado, municipio, tocam_parque)
@@ -164,7 +171,9 @@ def calcular(publicar_passagens=False):
 def desenho(grupos, tabela):
     """Prévia vetorial na mesma grade métrica. Eixos e barra em metros reais."""
     x, y = tabela["centroide_utm_m"]
-    a, b, c, d = sh.total_bounds([dict(grupos)[k] for k in ("1000", "subzona")])
+    formas = dict(grupos)
+    maior = "1500" if "1500" in formas else "1000"
+    a, b, c, d = sh.total_bounds([formas[maior], formas["subzona"]])
     w, h = round(c-a+390), round(d-b+380)
     def xy(u, v):
         return round(u-a+195), round(d-v+190)
@@ -173,6 +182,9 @@ def desenho(grupos, tabela):
            '<title>Subzona de biodiversidade do PDA e vegetação coincidente entre 500 e 1.000 m do parque. Simulação histórica.</title>',
            '<rect width="100%" height="100%" fill="#f2f1e9"/>',
            f'<path d="M0 {cy}h{w} M{cx} 0v{h}" stroke="#888a7a" stroke-dasharray="21 22" stroke-width="7"/>']
+    if maior == "1500":
+        svg[1] = ('<title>Vegetação ligada além de 500 m em ocre. Em verde escuro, a parte que '
+                  'mantém caminho comum nos 33 alinhamentos. Simulação histórica até 1.500 m.</title>')
     estilos = {"parque": 'fill="#d4e2ca" stroke="#254931" stroke-width="17"',
                "interior": 'fill="#6eb39b"',
                "ligada": 'fill="#006647"', "outra": 'fill="#a0c88a" stroke="#476c34" stroke-width="4"',
@@ -180,6 +192,8 @@ def desenho(grupos, tabela):
                "subzona": 'fill="none" stroke="#ae145b" stroke-width="18" stroke-dasharray="76 22 13 22"',
                "500": 'fill="none" stroke="#9c400d" stroke-width="20"',
                "1000": 'fill="none" stroke="#47365d" stroke-width="17" stroke-dasharray="51 31"'}
+    estilos.update({"base": estilos["interior"], "referencia": 'fill="#db9227"',
+                    "comum": estilos["ligada"], "1500": estilos["1000"]})
     for chave, g in grupos:
         for parte in sh.get_parts(g.simplify(2)):
             pol = parte.geom_type == "Polygon"
@@ -199,8 +213,8 @@ def desenho(grupos, tabela):
 
 
 if __name__ == "__main__":
-    tabela, geo, grupos = calcular(publicar_passagens=True)
     DADOS.mkdir(exist_ok=True, parents=True)
+    tabela, geo, grupos = calcular(publicar_passagens=True, publicar_alcance=True)
     (DADOS/"faixas.json").write_text(json.dumps(tabela, indent=2, ensure_ascii=False)+"\n", "utf8")
     (DADOS/"triagem.geojson").write_text(json.dumps(geo, separators=(",", ":"))+"\n", "utf8")
     (DADOS/"matas.svg").write_text(desenho(grupos, tabela)+"\n", "utf8")

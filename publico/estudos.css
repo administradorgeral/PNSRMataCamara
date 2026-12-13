@@ -421,6 +421,8 @@ h3 {
 .no-controles [role=group] { display: flex; flex-wrap: wrap; gap: 5px; margin-bottom: .7rem; }
 .no-controles button, .no-controles select { color: #153b2b; font: inherit; min-height: 44px; padding: .4rem; border-radius: 8px; border: 1px solid #829b8b; background: #fff; }
 .no-controles button { flex: 1; cursor: pointer; min-width: 44px; font-weight: 650; }
+.no-controles button[data-trecho=pixels] { min-width: 6em; }
+#historico-za summary { cursor: pointer; font-weight: 650; padding-block: .8rem; color: #285845; }
 .no-controles button:first-child { flex: 2; min-width: 5em; }
 .no-controles button[aria-pressed=true] { background: #174838; color: white; }
 .no-opcoes { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); gap: .65rem; margin-bottom: .9rem; }

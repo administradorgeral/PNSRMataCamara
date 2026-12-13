@@ -102,6 +102,8 @@
         "lei-complementar-39-2006",
         "proposta-plc-03-2026-pdm",
         "proposta-plc-04-2026-luos",
+        "lei-complementar-9-1998-conpreha",
+        "lei-estadual-18379-2025-estancias",
         "lei-estadual-11579-2003-apa-itupararanga",
         "lei-complementar-41-2006-codigo-obras",
         "lei-complementar-65-2008-modifica-lc-40",
@@ -206,6 +208,7 @@
         }
       ],
       "normas": [
+        "lei-complementar-9-1998-conpreha",
         "lei-estadual-11579-2003-apa-itupararanga",
         "lei-federal-11428-2006-mata-atlantica",
         "portaria-mma-444-2018",
@@ -261,6 +264,7 @@
         }
       ],
       "normas": [
+        "lei-estadual-18379-2025-estancias",
         "decreto-municipal-10804-2026",
         "constituicao-federal-1988",
         "lei-federal-12527-2011",
@@ -308,6 +312,7 @@
         "lei-municipal-2499-1999",
         "lei-complementar-40-2006",
         "lei-complementar-39-2006",
+        "lei-complementar-9-1998-conpreha",
         "lei-complementar-103-2020-pda",
         "lei-complementar-82-2015",
         "lei-municipal-4988-2019",
@@ -608,6 +613,19 @@
       ]
     },
     {
+      "id": "lei-complementar-9-1998-conpreha",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "05/08/1998",
+      "assunto": "Cria o CONPREHA. Paisagem e espaços ecológicos no art. 2º, IV. Art. 8º prevê medidas de preservação independentes do tombamento. Arts. 10 e 11 na redação da LC 15/2000 exigem leitura do entorno caso a caso.",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "ambiental",
+        "gestao"
+      ]
+    },
+    {
       "id": "lei-estadual-11579-2003-apa-itupararanga",
       "tipo": "lei",
       "esfera": "estadual",
@@ -633,6 +651,18 @@
       ],
       "eixos": [
         "gestao",
+        "social"
+      ]
+    },
+    {
+      "id": "lei-estadual-18379-2025-estancias",
+      "tipo": "lei",
+      "esfera": "estadual",
+      "data": "23/12/2025",
+      "assunto": "São Roque está no Anexo I, posição 46, das Estâncias Turísticas da Lei estadual 17.469/2021 atualizada.",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
         "social"
       ]
     },

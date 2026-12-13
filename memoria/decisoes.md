@@ -196,3 +196,7 @@ Publicar os julgamentos canônicos em HTML estático. O vínculo entre leitura e
 ## D21 [2026-12-12] Originais auxiliares e medição exploratória do entorno
 
 A bibliografia do Word funciona como índice de descoberta. Manter URLs, identificadores e hashes em territorio/fontes-za.json, ligado ao manifesto. Conservar os PDFs de terceiros com dados pessoais em cópias locais recuperáveis. Expor os links aos originais e julgar por página. A resposta WFS estadual é fonte geográfica versionada. O cálculo das faixas fica em comparar_matas.py e a simulação tem legenda própria, fora da consulta por imóvel e das citações da IA. A definição municipal depende de ato, justificativa e cartografia verificados. Ver docs/fontes-externas.md e docs/portal-gis.md.
+
+## D22 [2026-12-13] Verificação por mapas e proteção da paisagem
+
+Por orientação do usuário, a análise usa cartografia do acervo, que pode receber bases complementares identificadas, como as faces do IBGE. A conclusão não depende de vistoria, audiência ou contato com moradores. Preservar a ficha e o pedido como histórico. Distinguir área de medição e alcance da busca por caminhos. Comparar o papel da paisagem nas leis com a leitura do território sem converter classes turísticas, entorno de tombamento, faces censitárias ou projetos rejeitados em limites da ZA. Ver docs/alcance-matas.md.

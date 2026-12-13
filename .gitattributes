@@ -7,3 +7,4 @@ fontes_externas/inventario-sp/*.geojson binary
 territorio/fontes-za.json text eol=lf
 territorio/fontes-lacunas.json text eol=lf
 territorio/fontes-camara.json text eol=lf
+fontes_externas/ibge-faces/* binary

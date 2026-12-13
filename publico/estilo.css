@@ -57,10 +57,14 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 #legenda-matas .limite1000 { border-top: 3px dashed #47365d; }
 #legenda-matas .subzona { width: 23px; height: 3px; background: linear-gradient(90deg,#ae145b 0 55%,transparent 55% 73%,#ae145b 73% 88%,transparent 88%); }
 #legenda-matas .rios { border-color: #167ab4; }
+#opcao-faces label { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: .3rem; }
+#trecho-faces { display: block; width: 100%; min-height: 44px; font: inherit; margin-bottom: .5rem; }
+#legenda-matas .faces { height: 0; width: 22px; border-top: 2px solid #352539; }
 #legenda-matas .nucleo { background: #d4e2ca; border: 2px solid #254931; }
 #legenda-matas .interna { background: #6eb39b; }
 #legenda-matas .conexa { background: #006647; }
 #legenda-matas .outras { background: #a0c88a; }
+#legenda-matas.ampliada .outras { background: #db9227; }
 #area-mapa:has(#legenda-matas:not([hidden])) #dica-geo { top: auto; bottom: 42px; }
 #dica-geo {
   position: absolute; left: 50%; transform: translateX(-50%); bottom: 45px; z-index: 1110;

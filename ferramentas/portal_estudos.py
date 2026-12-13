@@ -52,7 +52,14 @@ def comparador_noroeste():
     desenhos.append('<g display="none" data-desenho="recuo">'
                     f'<path d="{escape(paths["ligada"])}"/>'
                     f'<path d="{escape(paths["separada"])}" fill="#cd9bff" stroke="#412270"/></g>')
-    return modelo("noroeste.html", quadrados="".join(caixas), botoes="".join(botoes),
+    scl = carregar_json("publico/dados/entorno/alcance.json")["sentinel"]
+    pontos = scl["pixels_linha_coluna"]
+    if scl["contagem_centros"] != {"4": 1076, "5": 7} or len(pontos) != 7:
+        raise ValueError("Rever o texto, a janela e as classes de cena do noroeste")
+    pixels = "".join(f'<rect x="{c*10}" y="{l*10}" width="10" height="10"/>' for l,c in pontos)
+    vx, vy = min(c for _,c in pontos)*10-70, min(l for l,_ in pontos)*10-65
+    botoes.append(f'<button type="button" data-trecho="pixels" data-vista="{vx} {vy} 180 150">7 pixels</button>')
+    return modelo("noroeste.html", pixels=pixels, quadrados="".join(caixas), botoes="".join(botoes),
                   desenhos="".join(desenhos), parque=escape(paths["parque"]), faixa=escape(paths["faixa"]))
 
 
@@ -236,6 +243,11 @@ def publicar():
             artigo = artigo.replace("<!-- baixar-contribuicao -->", (
                 f'<p><a href="contribuicao-{escape(estudo)}.txt" download>'
                 'Baixar o pedido para adaptar (TXT)</a></p>'))
+            artigo = artigo.replace("<!-- historico-inicio -->", (
+                '<details id="historico-za"><summary>Consultar o pedido e a ficha da etapa anterior</summary>'
+                '<p>Material de arquivo. Os cálculos desta página usam somente a cartografia disponível.</p>'
+                '<p><a href="../dados/entorno/ficha-noroeste.pdf" download>Ficha com mapa (PDF)</a></p>'))
+            artigo = artigo.replace("<!-- historico-fim -->", "</details>")
         if "<!-- cartas-pda -->" in artigo:
             guia = (f'<a href="{url}#mapas-ambientais-de-sao-roque">'
                     f'Consultar os {len(camadas["cartas_pda"])} mapas ambientais do PDA →</a>')
@@ -265,10 +277,11 @@ def publicar():
     destino = f"estudos/{Path(destaque).name}.html"
     pendente = lacunas.get(primeiro.get("lacuna"), {}).get("status") == "aberta"
     if Path(destaque).name in pedidos:
-        ler = (f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
+        ler = (f'<a href="{destino}#ate-onde-a-mata-continua">Comparar os quatro setores →</a> '
+               f'<a href="{destino}#vias-turismo-e-protecao-da-paisagem">Vias, turismo e paisagem →</a> '
+               f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
                f'<a href="{destino}#onde-conferir-as-passagens">Comparar imagens de 2026 →</a> '
-               f'<a href="{destino}#o-que-o-painel-verde-mostra-alem-de-500-m">Onde verificar a recuperação da mata →</a> '
-               f'<a href="{destino}#sugestao-de-fala-e-pedido-escrito">Ver sugestão para a audiência →</a>')
+               f'<a href="{destino}#o-que-o-painel-verde-mostra-alem-de-500-m">Consultar o Painel Verde →</a>')
     else:
         ler = (f'<a href="{destino}#em-aberto">O que falta verificar →</a>' if pendente
                else f'<a href="{destino}#achados">Consultar os achados →</a>')

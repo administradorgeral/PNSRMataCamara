@@ -25,8 +25,51 @@ def verificar(browser, base, largura, captura):
     if captura:
         page.screenshot(path=captura)
     expect(page.locator(".destaque h2")).to_contain_text("Como ampliar a zona de amortecimento")
-    page.get_by_role("link", name="Ver sugestão para a audiência", exact=False).click()
-    expect(page.locator("#sugestao-de-fala-e-pedido-escrito")).to_be_in_viewport()
+    page.get_by_role("link", name="Comparar os quatro setores").click()
+    inicio = page.locator("#ate-onde-a-mata-continua")
+    expect(inicio).to_be_in_viewport()
+    assert page.locator('img[src$="entorno/alcance.svg"]').evaluate("async i => { await i.decode(); return i.naturalWidth > 0 }")
+    alcance = json.loads((PUBLICO / "dados/entorno/alcance.json").read_text("utf8"))
+    for pos, grupo, chaves in [(1, "setores", ["original_ha", "intersecao_ha", "trajeto_comum_ha"]),
+                               (2, "raios_m", ["faixa_adicional_ha", "ligada_externa_ha", "drenagem_na_ligada_km"])]:
+        linhas = inicio.locator(f"xpath=following::table[{pos}]").locator("tbody tr")
+        itens = alcance[grupo]
+        for i, k in enumerate(["SO", "SE", "NO", "NE"] if pos == 1 else itens):
+            celulas = linhas.nth(i).locator("td").all_text_contents()
+            assert celulas[1:] == [f"{itens[k][campo]:,.2f}".translate(str.maketrans(",.", ".,")) for campo in chaves]
+    page.get_by_role("link", name="Abrir as ligações até 1,5 km").click()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(8)
+    expect(page.locator("#legenda-matas summary")).to_contain_text("1,5 km")
+    page.locator("#legenda-matas summary").click()
+    expect(page.locator("#ligacao-matas")).to_contain_text("33 alinhamentos")
+    expect(page.locator("#trocar-matas")).to_contain_text("1 km")
+    page.locator("#ver-faces").check()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(9)
+    assert "vias=1" in page.url
+    page.locator("#ver-faces").uncheck()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(8)
+    assert "vias=1" not in page.url
+    expect(page.locator("#trecho-faces option")).to_have_count(14)
+    page.locator("#trecho-faces").select_option("0")
+    expect(page.locator("#legenda-matas summary")).to_contain_text("SALVETTI")
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(10)
+    page.locator("#legenda-matas summary").click()
+    expect(page.locator("#texto-faces")).to_contain_text("2,21 ha")
+    expect(page.locator("#texto-faces")).to_contain_text("2,41 ha")
+    page.locator("#ver-faces").uncheck()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(8)
+    assert page.locator("#estudo-matas").get_attribute("href").endswith("#ate-onde-a-mata-continua")
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    page.locator("#voltar-estudo").click()
+    assert urlsplit(page.url).fragment == "ate-onde-a-mata-continua"
+    page.get_by_role("link", name="Ver os logradouros sobre a mata").click()
+    expect(page.locator("#ver-faces")).to_be_checked()
+    expect(page.locator(".leaflet-matas-pane path")).to_have_count(9)
+    page.locator("#voltar-estudo").click()
+    assert urlsplit(page.url).fragment == "vias-turismo-e-protecao-da-paisagem"
+    expect(page.locator("#vias-turismo-e-protecao-da-paisagem")).to_be_in_viewport()
+    expect(page.locator("#historico-za blockquote")).to_be_hidden()
+    page.locator("#historico-za summary").click()
     fala = page.locator(".texto blockquote")
     expect(fala).to_contain_text("Conselho Gestor")
     expect(fala).to_contain_text("10.804/2026")
@@ -65,6 +108,14 @@ def verificar(browser, base, largura, captura):
     expect(figura.locator("#no-roxo")).to_be_visible()
     figura.locator("button[data-trecho=todos]").click()
     expect(figura.locator("[data-quadrado]:visible")).to_have_count(5)
+    figura.locator("button[data-trecho=pixels]").click()
+    expect(figura.locator("#no-pixels rect:visible")).to_have_count(7)
+    expect(figura.locator("#no-sentinel")).to_be_visible()
+    expect(figura.locator("#no-cobertura")).to_have_value("")
+    expect(figura.locator("[data-quadrado]:visible")).to_have_count(0)
+    figura.locator("button[data-trecho=todos]").click()
+    expect(figura.locator("#no-pixels")).to_be_hidden()
+    page.locator("#historico-za summary").click()
     with page.expect_download() as ficha:
         page.locator('a[download][href$="ficha-noroeste.pdf"]').click()
     assert ficha.value.path().read_bytes() == (PUBLICO / "dados/entorno/ficha-noroeste.pdf").read_bytes()
@@ -94,7 +145,7 @@ def verificar(browser, base, largura, captura):
         rotulo = {"NO": "Noroeste", "SO": "Sudoeste", "SE": "Sudeste", "NE": "Nordeste"}[nome]
         area = painel["quadrantes_mata_500_1000"][nome]["uniao_temas_m2"]
         expect(tabela.locator("tr").filter(has_text=rotulo)).to_contain_text(f"{area:,.0f} m²".replace(",", "."))
-        linha = page.locator("tr").filter(has_text=rotulo).first
+        linha = page.locator("#matas-alem-dos-500-metros").locator("xpath=following::table[1]").locator("tr").filter(has_text=rotulo)
         for campo in ["comum_ha", "continua_ha", "drenagens_em_comum_km"]:
             expect(linha).to_contain_text(f"{valores[campo]:.2f}".replace(".", ","))
     page.get_by_role("link", name="Explorar a simulação no mapa").click()
@@ -262,6 +313,7 @@ def verificar(browser, base, largura, captura):
     leitura.get_by_role("link", name="Comparar imagens de 2026").click()
     expect(leitura.locator("#comparador-no svg")).to_be_visible()
     expect(leitura.locator(".no-controles")).to_be_hidden()
+    leitura.locator("#historico-za summary").click()
     expect(leitura.locator('a[download][href$="ficha-noroeste.pdf"]')).to_be_visible()
     sem_js.close()
     return len(indice), achados

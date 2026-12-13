@@ -311,3 +311,7 @@ A galeria inclui a carta hidrográfica 126196 e as cartas de fragilidade potenci
 ## Imagens de 2026 para a vistoria do noroeste
 
 Em 13/12/2026 foram incorporados três recortes de pixels nativos de duas datas. A [documentação do teste](passagens-noroeste.md) e o [catálogo das cenas](../territorio/cenas-noroeste.json) identificam produtos, transformações, licenças e limites. A consulta remota de controle reproduziu todas as amostras de CBERS e Sentinel dos recortes locais. A categoria automática de vegetação do Sentinel não demonstra mata nativa ou passagem de uma espécie. As novas fontes orientam a vistoria da lac-15.
+
+## Faces IBGE e leitura da paisagem em 2026-12-13
+
+Os cinco originais municipais em `ibge-faces/` foram extraídos sem edição do [ZIP estadual do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip). Preservar em modo binário. O [protocolo de análise](alcance-matas.md) separa proximidade de vias, continuidade de vegetação e zoneamento de 2006. A [LC 9/1998 consolidada](https://legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/9-1998?Export=Pdf) e a [Lei estadual 18.379/2025](https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18379-23.12.2025.html) entram por URL em normas.yaml. A consulta ao texto consolidado do CONPREHA foi possível via índice web. O servidor bloqueou a transferência direta com HTTP 403. Não há cópia local dessa lei no manifesto.

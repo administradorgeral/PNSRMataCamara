@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261213.1">
+  <link rel="stylesheet" href="estilo.css?v=20261213.4">
 </head>
 <body>
 <header id="barra">
@@ -22,16 +22,24 @@
   <div id="dica-geo">Cartas do Plano de Manejo</div>
   <details id="legenda-matas" hidden>
     <summary>Simulação de 500 m a 1 km · legenda</summary>
-    <div><i class="limite500"></i>500 m <i class="limite1000"></i>1 km <i class="rios"></i>Drenagem</div>
+    <div><i class="limite500"></i>500 m <i class="limite1000"></i><span id="distancia-matas">1 km</span> <i class="rios"></i>Drenagem</div>
     <div><i class="nucleo"></i>Parque no CNUC</div>
     <div><i class="interna"></i>Continuidade até 500 m</div>
-    <div><i class="conexa"></i>Continuidade além de 500 m</div>
-    <div><i class="outras"></i>Outras matas entre 500 m e 1 km</div>
+    <div><i class="conexa"></i><span id="ligacao-matas">Continuidade além de 500 m</span></div>
+    <div><i class="outras"></i><span id="restante-matas">Outras matas entre 500 m e 1 km</span></div>
     <div><i class="subzona"></i>Subzona de biodiversidade · PDA 2019</div>
+    <div id="opcao-faces" hidden>
+      <label><input type="checkbox" id="ver-faces"> <i class="faces"></i>Faces de logradouros · IBGE 2022</label>
+      <small>Linhas de endereçamento. Não indicam largura da via ou volume de tráfego.</small>
+      <label for="trecho-faces">Até 25 m da mata com caminho comum</label>
+      <select id="trecho-faces" disabled><option value="">Escolha um logradouro</option></select>
+      <small id="texto-faces" role="status"></small>
+    </div>
     <button id="foco-subzona" type="button">Ver trecho a noroeste</button>
     <button id="foco-matas" type="button">Ver conjunto</button>
     <p>A linha rosa mostra a subzona do estudo de 2019. A simulação não delimita a zona legal nem identifica imóveis.</p>
-    <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#matas-alem-dos-500-metros">Medidas, fontes e limites</a>
+    <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#matas-alem-dos-500-metros" id="estudo-matas">Medidas, fontes e limites</a><br>
+    <a id="trocar-matas" href="?matas=1&amp;alcance=1500&amp;estudo=zona-de-amortecimento-e-revisao-rejeitada">Comparar ligações até 1,5 km →</a>
     <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#onde-conferir-as-passagens">Comparar imagens de 2026</a>
   </details>
 </div>
@@ -115,9 +123,9 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261213.1"></script>
+<script src="navegacao.js?v=20261213.4"></script>
 <script src="app.js?v=20261213.1"></script>
-<script src="matas.js?v=20261213.1"></script>
+<script src="matas.js?v=20261213.4"></script>
 <script src="qa.js?v=20261212.6"></script>
 <script src="qa-ia.js?v=20261212.6"></script>
 </body>

@@ -364,6 +364,46 @@
    "nota": "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
   },
   {
+   "arquivo": "ibge-faces/3550605_faces_de_logradouros_2022.cpg",
+   "bytes": 5,
+   "sha256_12": "3ad3031f5503",
+   "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+   "proveniencia": "IBGE, Censo 2022, faces de logradouros, São Roque (3550605). Arquivo original da pasta SP do ZIP estadual.",
+   "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip"
+  },
+  {
+   "arquivo": "ibge-faces/3550605_faces_de_logradouros_2022.dbf",
+   "bytes": 1230370,
+   "sha256_12": "11bb911c5762",
+   "sha256": "11bb911c5762fe97a00a98fafaa50ed14115f3ff2079fe3f11933c382cb59917",
+   "proveniencia": "IBGE, Censo 2022, faces de logradouros, São Roque (3550605). Arquivo original da pasta SP do ZIP estadual.",
+   "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip"
+  },
+  {
+   "arquivo": "ibge-faces/3550605_faces_de_logradouros_2022.prj",
+   "bytes": 174,
+   "sha256_12": "c9b61f7c5c0d",
+   "sha256": "c9b61f7c5c0d268153118af4183b06d943c1652e94e1201f513a6dcf0ab06567",
+   "proveniencia": "IBGE, Censo 2022, faces de logradouros, São Roque (3550605). Arquivo original da pasta SP do ZIP estadual.",
+   "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip"
+  },
+  {
+   "arquivo": "ibge-faces/3550605_faces_de_logradouros_2022.shp",
+   "bytes": 2698068,
+   "sha256_12": "96e866da82a6",
+   "sha256": "96e866da82a664ca1d83598b0b4944626bfc5a098bffaa1ca3f26ef771fa5306",
+   "proveniencia": "IBGE, Censo 2022, faces de logradouros, São Roque (3550605). Arquivo original da pasta SP do ZIP estadual.",
+   "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip"
+  },
+  {
+   "arquivo": "ibge-faces/3550605_faces_de_logradouros_2022.shx",
+   "bytes": 63588,
+   "sha256_12": "f7e54f62e695",
+   "sha256": "f7e54f62e6959415596e795f439a61e1d39176044d9a2c70054bde5f05865a8b",
+   "proveniencia": "IBGE, Censo 2022, faces de logradouros, São Roque (3550605). Arquivo original da pasta SP do ZIP estadual.",
+   "url": "https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip"
+  },
+  {
    "arquivo": "inventario-sp/inventario-florestal-2020-entorno.geojson",
    "bytes": 6394469,
    "sha256_12": "9b4b1ea12409",

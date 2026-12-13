@@ -1,4 +1,6 @@
-# Vistoria da continuidade a noroeste
+# Comparação cartográfica da continuidade a noroeste
+
+A ficha de vistoria pertence ao histórico do projeto. A análise de 2026-12-13 usa exclusivamente mapas e imagens arquivadas. Ver [alcance das matas](alcance-matas.md) para a cobertura integral da parcela NO, além das janelas A–E.
 
 A [comparação pública](https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#onde-conferir-as-passagens) avalia quanto a ligação no desenho depende do mapa e do recorte. O alvo é a parcela da subzona da carta 8.3.1-1 entre 500 e 1.000 m do parque do CNUC. A carta pertence ao processo do PLC 1/2019. Falta conferir a planta promulgada da LC 103/2020. Nenhum mapa da revisão rejeitada de 2026 entra no cálculo.
 

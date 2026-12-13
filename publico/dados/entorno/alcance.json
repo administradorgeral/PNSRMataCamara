@@ -1,0 +1,1093 @@
+{
+  "descricao": "Ensaio com os mapas existentes. Não é delimitação da ZA, imóvel ou passagem de fauna.",
+  "epsg": 31983,
+  "distancia_inicial_m": 500,
+  "limite_busca_m": 2000,
+  "raios_m": {
+    "500": {
+      "faixa_adicional_ha": 0.0,
+      "ligada_externa_ha": 0.0,
+      "ligada_500_1000_ha": 0.0,
+      "ligada_alem_1000_ha": 0.0,
+      "drenagem_na_ligada_km": 0.0,
+      "na_subzona_ha": 0.0
+    },
+    "750": {
+      "faixa_adicional_ha": 257.5,
+      "ligada_externa_ha": 55.28,
+      "ligada_500_1000_ha": 55.28,
+      "ligada_alem_1000_ha": 0.0,
+      "drenagem_na_ligada_km": 1.59,
+      "na_subzona_ha": 19.56
+    },
+    "1000": {
+      "faixa_adicional_ha": 551.53,
+      "ligada_externa_ha": 101.31,
+      "ligada_500_1000_ha": 101.31,
+      "ligada_alem_1000_ha": 0.0,
+      "drenagem_na_ligada_km": 4.11,
+      "na_subzona_ha": 36.28
+    },
+    "1250": {
+      "faixa_adicional_ha": 883.64,
+      "ligada_externa_ha": 123.79,
+      "ligada_500_1000_ha": 104.62,
+      "ligada_alem_1000_ha": 19.17,
+      "drenagem_na_ligada_km": 4.67,
+      "na_subzona_ha": 40.09
+    },
+    "1500": {
+      "faixa_adicional_ha": 1254.33,
+      "ligada_externa_ha": 134.18,
+      "ligada_500_1000_ha": 104.62,
+      "ligada_alem_1000_ha": 29.56,
+      "drenagem_na_ligada_km": 4.67,
+      "na_subzona_ha": 40.09
+    },
+    "2000": {
+      "faixa_adicional_ha": 2111.08,
+      "ligada_externa_ha": 134.18,
+      "ligada_500_1000_ha": 104.62,
+      "ligada_alem_1000_ha": 29.56,
+      "drenagem_na_ligada_km": 4.67,
+      "na_subzona_ha": 40.09
+    },
+    "3000": {
+      "faixa_adicional_ha": 4291.11,
+      "ligada_externa_ha": 134.18,
+      "ligada_500_1000_ha": 104.62,
+      "ligada_alem_1000_ha": 29.56,
+      "drenagem_na_ligada_km": 4.67,
+      "na_subzona_ha": 40.09
+    }
+  },
+  "setores": {
+    "NO": {
+      "original_ha": 43.03,
+      "ate_1000_ha": 37.43,
+      "alem_1000_ha": 5.59,
+      "depende_recorte_1000_ha": 0.0,
+      "drenagem_km": 1.13,
+      "subzona_ha": 40.09,
+      "menor_ha": 42.02,
+      "maior_ha": 43.34,
+      "intersecao_ha": 37.33,
+      "trajeto_comum_ha": 0.24,
+      "drenagem_trajeto_comum_km": 0.0,
+      "recuo_m_ha": {
+        "5": 39.98,
+        "10": 0.22,
+        "20": 0.0
+      }
+    },
+    "NE": {
+      "original_ha": 0.45,
+      "ate_1000_ha": 0.45,
+      "alem_1000_ha": 0.0,
+      "depende_recorte_1000_ha": 0.0,
+      "drenagem_km": 0.08,
+      "subzona_ha": 0.0,
+      "menor_ha": 0.0,
+      "maior_ha": 0.49,
+      "intersecao_ha": 0.0,
+      "trajeto_comum_ha": 0.0,
+      "drenagem_trajeto_comum_km": 0.0,
+      "recuo_m_ha": {
+        "5": 0.0,
+        "10": 0.0,
+        "20": 0.0
+      }
+    },
+    "SO": {
+      "original_ha": 59.51,
+      "ate_1000_ha": 49.85,
+      "alem_1000_ha": 9.66,
+      "depende_recorte_1000_ha": 3.31,
+      "drenagem_km": 2.88,
+      "subzona_ha": 0.0,
+      "menor_ha": 57.12,
+      "maior_ha": 60.56,
+      "intersecao_ha": 45.52,
+      "trajeto_comum_ha": 38.63,
+      "drenagem_trajeto_comum_km": 1.97,
+      "recuo_m_ha": {
+        "5": 51.62,
+        "10": 17.34,
+        "20": 13.49
+      }
+    },
+    "SE": {
+      "original_ha": 31.19,
+      "ate_1000_ha": 16.89,
+      "alem_1000_ha": 14.31,
+      "depende_recorte_1000_ha": 0.0,
+      "drenagem_km": 0.58,
+      "subzona_ha": 0.0,
+      "menor_ha": 30.36,
+      "maior_ha": 31.59,
+      "intersecao_ha": 26.55,
+      "trajeto_comum_ha": 26.55,
+      "drenagem_trajeto_comum_km": 0.36,
+      "recuo_m_ha": {
+        "5": 28.76,
+        "10": 12.3,
+        "20": 10.72
+      }
+    }
+  },
+  "total": {
+    "original_ha": 134.18,
+    "ate_1000_ha": 104.62,
+    "alem_1000_ha": 29.56,
+    "depende_recorte_1000_ha": 3.31,
+    "drenagem_km": 4.67,
+    "subzona_ha": 40.09,
+    "menor_ha": 130.66,
+    "maior_ha": 135.25,
+    "intersecao_ha": 109.41,
+    "trajeto_comum_ha": 65.42,
+    "drenagem_trajeto_comum_km": 2.34,
+    "recuo_m_ha": {
+      "5": 120.36,
+      "10": 29.86,
+      "20": 24.21
+    }
+  },
+  "alinhamentos": [
+    {
+      "mapa": "original",
+      "distancia_m": 0,
+      "direcao": [
+        0,
+        0
+      ],
+      "ligada_externa_ha": 134.18,
+      "setores_ha": {
+        "NO": 43.03,
+        "NE": 0.45,
+        "SO": 59.51,
+        "SE": 31.19
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        1,
+        0
+      ],
+      "ligada_externa_ha": 132.84,
+      "setores_ha": {
+        "NO": 42.76,
+        "NE": 0.45,
+        "SO": 58.66,
+        "SE": 30.97
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        -1,
+        0
+      ],
+      "ligada_externa_ha": 134.97,
+      "setores_ha": {
+        "NO": 43.19,
+        "NE": 0.43,
+        "SO": 60.07,
+        "SE": 31.27
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        0,
+        1
+      ],
+      "ligada_externa_ha": 132.99,
+      "setores_ha": {
+        "NO": 42.96,
+        "NE": 0.47,
+        "SO": 58.64,
+        "SE": 30.92
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        0,
+        -1
+      ],
+      "ligada_externa_ha": 134.45,
+      "setores_ha": {
+        "NO": 42.9,
+        "NE": 0.4,
+        "SO": 59.86,
+        "SE": 31.29
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        1,
+        1
+      ],
+      "ligada_externa_ha": 132.59,
+      "setores_ha": {
+        "NO": 42.82,
+        "NE": 0.47,
+        "SO": 58.41,
+        "SE": 30.89
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        1,
+        -1
+      ],
+      "ligada_externa_ha": 133.54,
+      "setores_ha": {
+        "NO": 42.78,
+        "NE": 0.42,
+        "SO": 59.21,
+        "SE": 31.13
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        -1,
+        1
+      ],
+      "ligada_externa_ha": 134.0,
+      "setores_ha": {
+        "NO": 43.13,
+        "NE": 0.45,
+        "SO": 59.34,
+        "SE": 31.08
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 5,
+      "direcao": [
+        -1,
+        -1
+      ],
+      "ligada_externa_ha": 135.13,
+      "setores_ha": {
+        "NO": 43.09,
+        "NE": 0.4,
+        "SO": 60.28,
+        "SE": 31.36
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        1,
+        0
+      ],
+      "ligada_externa_ha": 134.69,
+      "setores_ha": {
+        "NO": 43.05,
+        "NE": 0.48,
+        "SO": 59.71,
+        "SE": 31.45
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        -1,
+        0
+      ],
+      "ligada_externa_ha": 133.11,
+      "setores_ha": {
+        "NO": 42.89,
+        "NE": 0.4,
+        "SO": 59.01,
+        "SE": 30.81
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        0,
+        1
+      ],
+      "ligada_externa_ha": 134.07,
+      "setores_ha": {
+        "NO": 43.27,
+        "NE": 0.43,
+        "SO": 59.26,
+        "SE": 31.11
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        0,
+        -1
+      ],
+      "ligada_externa_ha": 133.36,
+      "setores_ha": {
+        "NO": 42.59,
+        "NE": 0.43,
+        "SO": 59.24,
+        "SE": 31.1
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        1,
+        1
+      ],
+      "ligada_externa_ha": 134.67,
+      "setores_ha": {
+        "NO": 43.25,
+        "NE": 0.47,
+        "SO": 59.6,
+        "SE": 31.35
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        1,
+        -1
+      ],
+      "ligada_externa_ha": 134.07,
+      "setores_ha": {
+        "NO": 42.76,
+        "NE": 0.47,
+        "SO": 59.51,
+        "SE": 31.33
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        -1,
+        1
+      ],
+      "ligada_externa_ha": 133.46,
+      "setores_ha": {
+        "NO": 43.14,
+        "NE": 0.4,
+        "SO": 59.03,
+        "SE": 30.88
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 5,
+      "direcao": [
+        -1,
+        -1
+      ],
+      "ligada_externa_ha": 133.04,
+      "setores_ha": {
+        "NO": 42.66,
+        "NE": 0.41,
+        "SO": 59.07,
+        "SE": 30.9
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        1,
+        0
+      ],
+      "ligada_externa_ha": 131.17,
+      "setores_ha": {
+        "NO": 42.43,
+        "NE": 0.45,
+        "SO": 57.61,
+        "SE": 30.68
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        -1,
+        0
+      ],
+      "ligada_externa_ha": 134.67,
+      "setores_ha": {
+        "NO": 43.23,
+        "NE": 0.0,
+        "SO": 60.24,
+        "SE": 31.2
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        0,
+        1
+      ],
+      "ligada_externa_ha": 131.26,
+      "setores_ha": {
+        "NO": 42.78,
+        "NE": 0.48,
+        "SO": 57.46,
+        "SE": 30.54
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        0,
+        -1
+      ],
+      "ligada_externa_ha": 133.89,
+      "setores_ha": {
+        "NO": 42.59,
+        "NE": 0.34,
+        "SO": 59.7,
+        "SE": 31.25
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        1,
+        1
+      ],
+      "ligada_externa_ha": 130.66,
+      "setores_ha": {
+        "NO": 42.54,
+        "NE": 0.49,
+        "SO": 57.12,
+        "SE": 30.51
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        1,
+        -1
+      ],
+      "ligada_externa_ha": 132.34,
+      "setores_ha": {
+        "NO": 42.45,
+        "NE": 0.38,
+        "SO": 58.56,
+        "SE": 30.96
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        -1,
+        1
+      ],
+      "ligada_externa_ha": 132.66,
+      "setores_ha": {
+        "NO": 43.09,
+        "NE": 0.0,
+        "SO": 58.76,
+        "SE": 30.8
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "municipal",
+      "distancia_m": 10,
+      "direcao": [
+        -1,
+        -1
+      ],
+      "ligada_externa_ha": 135.25,
+      "setores_ha": {
+        "NO": 42.93,
+        "NE": 0.36,
+        "SO": 60.56,
+        "SE": 31.41
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        1,
+        0
+      ],
+      "ligada_externa_ha": 134.0,
+      "setores_ha": {
+        "NO": 42.94,
+        "NE": 0.0,
+        "SO": 59.47,
+        "SE": 31.59
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        -1,
+        0
+      ],
+      "ligada_externa_ha": 131.69,
+      "setores_ha": {
+        "NO": 42.69,
+        "NE": 0.35,
+        "SO": 58.3,
+        "SE": 30.36
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        0,
+        1
+      ],
+      "ligada_externa_ha": 133.13,
+      "setores_ha": {
+        "NO": 43.34,
+        "NE": 0.41,
+        "SO": 58.52,
+        "SE": 30.86
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        0,
+        -1
+      ],
+      "ligada_externa_ha": 131.98,
+      "setores_ha": {
+        "NO": 42.02,
+        "NE": 0.41,
+        "SO": 58.65,
+        "SE": 30.9
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        1,
+        1
+      ],
+      "ligada_externa_ha": 134.31,
+      "setores_ha": {
+        "NO": 43.27,
+        "NE": 0.48,
+        "SO": 59.18,
+        "SE": 31.38
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        1,
+        -1
+      ],
+      "ligada_externa_ha": 132.76,
+      "setores_ha": {
+        "NO": 42.35,
+        "NE": 0.0,
+        "SO": 59.09,
+        "SE": 31.32
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        -1,
+        1
+      ],
+      "ligada_externa_ha": 132.19,
+      "setores_ha": {
+        "NO": 43.14,
+        "NE": 0.36,
+        "SO": 58.22,
+        "SE": 30.47
+      },
+      "alem_1500_ha": 0.0
+    },
+    {
+      "mapa": "estadual",
+      "distancia_m": 10,
+      "direcao": [
+        -1,
+        -1
+      ],
+      "ligada_externa_ha": 131.55,
+      "setores_ha": {
+        "NO": 42.22,
+        "NE": 0.37,
+        "SO": 58.44,
+        "SE": 30.53
+      },
+      "alem_1500_ha": 0.0
+    }
+  ],
+  "zona": {
+    "bases": {
+      "zoneamento-pmd2006-vigente": {
+        "sha256": "803f6bbcfa9bbb180b98bf20678f84d98353f75aaa618c7837c58c9db8c10143",
+        "reparos_na_copia": [],
+        "sem_classe_m2": 269.2,
+        "sobreposicao_m2": 367.43,
+        "uma_classe_ha": {
+          "ZUE-Desenvolvimento Turistico": 107.12,
+          "Densidade Media": 7.78,
+          "Densidade Baixa": 18.69,
+          "Central": 0.53
+        }
+      },
+      "zoneamento-pmd2006-do-kmz": {
+        "sha256": "3bdf4c109c5967b0c2dd2ba64e060cdacb0ccf421f1e59a3bd3f71c274d53dac",
+        "reparos_na_copia": [
+          {
+            "classe": "Central",
+            "motivo": "Self-intersection[281901.015167155 7395250.1319415]",
+            "diferenca_m2": 0.0
+          }
+        ],
+        "sem_classe_m2": 0.2,
+        "sobreposicao_m2": 31.0,
+        "uma_classe_ha": {
+          "ZUE-Desenvolvimento Turistico": 107.11,
+          "Densidade Media": 7.76,
+          "Densidade Baixa": 18.72,
+          "Central": 0.58
+        }
+      },
+      "zoneamento-ambiental-pda2019": {
+        "sha256": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82",
+        "reparos_na_copia": [],
+        "sem_classe_m2": 539.92,
+        "sobreposicao_m2": 3092.55,
+        "uma_classe_ha": {
+          "ZPBIO": 40.03,
+          "ZPED_ESCO": 79.34,
+          "ZPURB": 14.45
+        }
+      }
+    },
+    "classes_iguais_2006_ha": {
+      "ZUE-Desenvolvimento Turistico": 107.07,
+      "Densidade Media": 7.74,
+      "Densidade Baixa": 18.68,
+      "Central": 0.53
+    },
+    "divergentes_2006_ha": 0.1,
+    "sem_classe_unica_2006_ha": 0.06,
+    "total_em_acordo_2006_ha": 134.02
+  },
+  "faces_ibge": {
+    "fonte": "3550605_faces_de_logradouros_2022",
+    "epsg_origem": 4674,
+    "sha256": {
+      "cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "dbf": "11bb911c5762fe97a00a98fafaa50ed14115f3ff2079fe3f11933c382cb59917",
+      "prj": "c9b61f7c5c0d268153118af4183b06d943c1652e94e1201f513a6dcf0ab06567",
+      "shp": "96e866da82a664ca1d83598b0b4944626bfc5a098bffaa1ca3f26ef771fa5306",
+      "shx": "f7e54f62e6959415596e795f439a61e1d39176044d9a2c70054bde5f05865a8b"
+    },
+    "tipos_na_janela": {
+      "ALAMEDA": 61,
+      "AVENIDA": 146,
+      "CAMINHO": 2,
+      "ESTRADA": 52,
+      "LADEIRA": 3,
+      "PRACA": 9,
+      "RODOVIA": 4,
+      "RUA": 807,
+      "TRAVESSA": 29,
+      "VARIANTE": 6,
+      "VIA": 5,
+      "VIELA": 17,
+      "sem_tipo": 210
+    },
+    "tipos_incluidos": [
+      "ACESSO",
+      "ALAMEDA",
+      "AVENIDA",
+      "ESTRADA",
+      "LADEIRA",
+      "RODOVIA",
+      "RUA",
+      "TRAVESSA",
+      "VARIANTE",
+      "VIA",
+      "VIADUTO"
+    ],
+    "adicionais": [
+      "ATALHO",
+      "CAMINHO",
+      "TRAVESSIA",
+      "VIELA"
+    ],
+    "distancias_m": {
+      "10": {
+        "original_ha": 7.14,
+        "trajeto_ha": 1.89,
+        "turismo_ha": 4.86,
+        "trajeto_turismo_ha": 1.13,
+        "setores": {
+          "NO": {
+            "original_ha": 2.59,
+            "trajeto_ha": 0.0,
+            "turismo_ha": 1.53,
+            "trajeto_turismo_ha": 0.0
+          },
+          "NE": {
+            "original_ha": 0.0,
+            "trajeto_ha": 0.0,
+            "turismo_ha": 0.0,
+            "trajeto_turismo_ha": 0.0
+          },
+          "SO": {
+            "original_ha": 3.64,
+            "trajeto_ha": 1.62,
+            "turismo_ha": 2.42,
+            "trajeto_turismo_ha": 0.86
+          },
+          "SE": {
+            "original_ha": 0.91,
+            "trajeto_ha": 0.27,
+            "turismo_ha": 0.91,
+            "trajeto_turismo_ha": 0.27
+          }
+        }
+      },
+      "25": {
+        "original_ha": 16.2,
+        "trajeto_ha": 5.29,
+        "turismo_ha": 10.9,
+        "trajeto_turismo_ha": 3.45,
+        "setores": {
+          "NO": {
+            "original_ha": 6.13,
+            "trajeto_ha": 0.01,
+            "turismo_ha": 3.44,
+            "trajeto_turismo_ha": 0.01
+          },
+          "NE": {
+            "original_ha": 0.0,
+            "trajeto_ha": 0.0,
+            "turismo_ha": 0.0,
+            "trajeto_turismo_ha": 0.0
+          },
+          "SO": {
+            "original_ha": 7.76,
+            "trajeto_ha": 4.0,
+            "turismo_ha": 5.15,
+            "trajeto_turismo_ha": 2.16
+          },
+          "SE": {
+            "original_ha": 2.3,
+            "trajeto_ha": 1.28,
+            "turismo_ha": 2.3,
+            "trajeto_turismo_ha": 1.28
+          }
+        }
+      },
+      "50": {
+        "original_ha": 32.19,
+        "trajeto_ha": 11.47,
+        "turismo_ha": 21.51,
+        "trajeto_turismo_ha": 8.03,
+        "setores": {
+          "NO": {
+            "original_ha": 12.93,
+            "trajeto_ha": 0.01,
+            "turismo_ha": 6.84,
+            "trajeto_turismo_ha": 0.01
+          },
+          "NE": {
+            "original_ha": 0.0,
+            "trajeto_ha": 0.0,
+            "turismo_ha": 0.0,
+            "trajeto_turismo_ha": 0.0
+          },
+          "SO": {
+            "original_ha": 14.46,
+            "trajeto_ha": 8.22,
+            "turismo_ha": 9.87,
+            "trajeto_turismo_ha": 4.78
+          },
+          "SE": {
+            "original_ha": 4.8,
+            "trajeto_ha": 3.25,
+            "turismo_ha": 4.8,
+            "trajeto_turismo_ha": 3.25
+          }
+        }
+      },
+      "100": {
+        "original_ha": 65.81,
+        "trajeto_ha": 26.64,
+        "turismo_ha": 46.57,
+        "trajeto_turismo_ha": 20.63,
+        "setores": {
+          "NO": {
+            "original_ha": 25.5,
+            "trajeto_ha": 0.01,
+            "turismo_ha": 13.72,
+            "trajeto_turismo_ha": 0.01
+          },
+          "NE": {
+            "original_ha": 0.03,
+            "trajeto_ha": 0.0,
+            "turismo_ha": 0.03,
+            "trajeto_turismo_ha": 0.0
+          },
+          "SO": {
+            "original_ha": 30.15,
+            "trajeto_ha": 18.89,
+            "turismo_ha": 22.69,
+            "trajeto_turismo_ha": 12.88
+          },
+          "SE": {
+            "original_ha": 10.13,
+            "trajeto_ha": 7.74,
+            "turismo_ha": 10.13,
+            "trajeto_turismo_ha": 7.74
+          }
+        }
+      }
+    },
+    "ampliada_25m": {
+      "original_ha": 16.2,
+      "trajeto_ha": 5.29,
+      "turismo_ha": 10.9,
+      "trajeto_turismo_ha": 3.45
+    },
+    "exemplos_25m_nao_somar": [
+      {
+        "tipo": "ESTRADA",
+        "nome": "CARMEM RIBEIRO SALVETTI",
+        "original_ha": 2.85,
+        "trajeto_ha": 2.21,
+        "turismo_ha": 1.37,
+        "trajeto_turismo_ha": 0.99
+      },
+      {
+        "tipo": "ESTRADA",
+        "nome": "DO ENGENHO",
+        "original_ha": 2.43,
+        "trajeto_ha": 1.87,
+        "turismo_ha": 1.32,
+        "trajeto_turismo_ha": 1.01
+      },
+      {
+        "tipo": "AVENIDA",
+        "nome": "ANTONIO PANNELLINI",
+        "original_ha": 1.32,
+        "trajeto_ha": 0.73,
+        "turismo_ha": 1.32,
+        "trajeto_turismo_ha": 0.73
+      },
+      {
+        "tipo": "ESTRADA",
+        "nome": "DOS MENDES",
+        "original_ha": 2.54,
+        "trajeto_ha": 0.66,
+        "turismo_ha": 2.54,
+        "trajeto_turismo_ha": 0.66
+      },
+      {
+        "tipo": "RUA",
+        "nome": "ABARA",
+        "original_ha": 0.53,
+        "trajeto_ha": 0.39,
+        "turismo_ha": 0.22,
+        "trajeto_turismo_ha": 0.13
+      },
+      {
+        "tipo": "RUA",
+        "nome": "CARLOS GHIRARDELLO",
+        "original_ha": 0.65,
+        "trajeto_ha": 0.38,
+        "turismo_ha": 0.57,
+        "trajeto_turismo_ha": 0.34
+      },
+      {
+        "tipo": "AVENIDA",
+        "nome": "ARACAI",
+        "original_ha": 0.62,
+        "trajeto_ha": 0.33,
+        "turismo_ha": 0.1,
+        "trajeto_turismo_ha": 0.06
+      },
+      {
+        "tipo": "RUA",
+        "nome": "JULIO CESAR DE OLIVEIRA",
+        "original_ha": 0.15,
+        "trajeto_ha": 0.05,
+        "turismo_ha": 0.15,
+        "trajeto_turismo_ha": 0.05
+      },
+      {
+        "tipo": "AVENIDA",
+        "nome": "JOSE FERNANDES ZITO GARCIA",
+        "original_ha": 0.13,
+        "trajeto_ha": 0.04,
+        "turismo_ha": 0.0,
+        "trajeto_turismo_ha": 0.0
+      },
+      {
+        "tipo": "RUA",
+        "nome": "BENEDITO ESTEVAO DA ROSA",
+        "original_ha": 0.08,
+        "trajeto_ha": 0.02,
+        "turismo_ha": 0.0,
+        "trajeto_turismo_ha": 0.0
+      },
+      {
+        "tipo": "RUA",
+        "nome": "CARMELINA CREN DE AGUIAR",
+        "original_ha": 0.07,
+        "trajeto_ha": 0.02,
+        "turismo_ha": 0.01,
+        "trajeto_turismo_ha": 0.01
+      },
+      {
+        "tipo": "ESTRADA",
+        "nome": "MARIO DE ANDRADE",
+        "original_ha": 4.58,
+        "trajeto_ha": 0.01,
+        "turismo_ha": 2.88,
+        "trajeto_turismo_ha": 0.01
+      },
+      {
+        "tipo": "RUA",
+        "nome": "ATILIO CAPRONI",
+        "original_ha": 0.01,
+        "trajeto_ha": 0.01,
+        "turismo_ha": 0.0,
+        "trajeto_turismo_ha": 0.0
+      }
+    ],
+    "comparacao_25m": {
+      "nomes": [
+        [
+          "ESTRADA",
+          "CARMEM RIBEIRO SALVETTI"
+        ],
+        [
+          "ESTRADA",
+          "DO ENGENHO"
+        ]
+      ],
+      "uniao": {
+        "original_ha": 3.1,
+        "trajeto_ha": 2.41,
+        "turismo_ha": 1.6,
+        "trajeto_turismo_ha": 1.18
+      },
+      "intersecao": {
+        "original_ha": 2.18,
+        "trajeto_ha": 1.68,
+        "turismo_ha": 1.09,
+        "trajeto_turismo_ha": 0.82
+      }
+    },
+    "limite": "Faces de endereçamento. Proximidade não prova barreira, tráfego, vista ou faixa legal."
+  },
+  "sentinel": {
+    "sha256_scl": "1d6cbd80934163113097774216c3a407aeb6d7776adede93c671cc9bf53d6aa1",
+    "contagem_centros": {
+      "4": 1076,
+      "5": 7
+    },
+    "pixels_linha_coluna": [
+      [
+        33,
+        12
+      ],
+      [
+        33,
+        13
+      ],
+      [
+        33,
+        14
+      ],
+      [
+        33,
+        15
+      ],
+      [
+        34,
+        12
+      ],
+      [
+        34,
+        13
+      ],
+      [
+        34,
+        14
+      ]
+    ],
+    "alvo_no_ha": 43.03,
+    "classe_4_ha": 42.74,
+    "outras_classes_ha": 0.29,
+    "continua_na_classe_4_ha": 42.74
+  }
+}

@@ -3,11 +3,12 @@ eixo: juridico-territorial
 eixos_complementares: [ambiental, fisico, gestao, social]
 escopo: Como propor uma zona de amortecimento maior, onde investigar a ampliação e como verificar o fundamento de cada limite?
 documentos: [relatorio-tecnico, anexo-i, anexo-iii, anexo-vi, anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021]
-normas: [constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
+normas: [lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
 elaborado_em: 2026-12-12
 revisado_em: 2026-12-13
 elaborado_por: Codex
 referencias_externas:
+  - fontes_externas/ibge-faces/3550605_faces_de_logradouros_2022.shp
   - territorio/fontes-lacunas.json, refs. 23a, 23b, 39, 108, 118a, 125a e 145
   - territorio/fontes-za.json, refs. 22, 73, 74, 76 e 115
   - fontes_externas/inventario-sp/inventario-florestal-2020-entorno.geojson
@@ -26,17 +27,103 @@ referencias_externas:
 
 # Como ampliar a zona de amortecimento além dos 500 metros propostos?
 
+## Até onde a mata continua
+
+**Os mapas dão mais apoio a uma ampliação a sudoeste e a sudeste.** Juntas, essas duas direções concentram **65,18 dos 65,42 hectares** que mantêm um caminho contínuo até o parque mesmo quando variamos o alinhamento das cartas. Nesse teste, a mata precisa ocupar a mesma posição em todos os desenhos ao longo do caminho. O noroeste merece atenção por outro motivo. Ali, a continuidade depende de trechos estreitos e coincide em parte com a subzona de biodiversidade de 2019.
+
+[Abrir as ligações até 1,5 km no mapa](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&alcance=1500&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Ver as imagens do noroeste](#onde-conferir-as-passagens)
+
+![Parque ao centro. A sudoeste e sudeste concentram-se os caminhos comuns em verde escuro. No noroeste predomina o ocre, dentro do contorno rosa da subzona de biodiversidade.](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.svg)
+
+**A linha marrom marca 500 m e a roxa tracejada, 1,5 km.** Fora da linha marrom, o verde escuro mostra a mata com caminho comum nos 33 desenhos. O ocre mostra o restante da mata ligada no desenho original. O verde claro liga essas áreas ao parque. O azul indica drenagens e o rosa, a subzona de 2019. As linhas cinza dividem o mapa em quatro partes a partir do centro geométrico do parque.
+
+### Onde o resultado resiste ao deslocamento dos mapas
+
+Cruzamos a vegetação do mapa municipal de 2016 com a floresta do Inventário paulista de 2020, mapeada em imagens de 2017 a 2019. Contamos os polígonos que se estendem para dentro do parque no cadastro federal. Mantivemos o parque fixo e deslocamos um mapa de vegetação por vez, em oito direções, por 5 e 10 m. São 32 variações mais o desenho original. Os deslocamentos são hipóteses de teste. A margem de erro real é desconhecida.
+
+| Setor | Ligada no original (ha) | Mesma área nos 33 (ha) | Com caminho comum (ha) |
+|---|---:|---:|---:|
+| Sudoeste | 59,51 | 45,52 | 38,63 |
+| Sudeste | 31,19 | 26,55 | 26,55 |
+| Noroeste | 43,03 | 37,33 | 0,24 |
+| Nordeste | 0,45 | 0,00 | 0,00 |
+| **Total além de 500 m** | **134,18** | **109,41** | **65,42** |
+
+- **Sudoeste.** O caminho comum abrange 1,97 km de drenagem desenhada. É o maior encontro entre mata e drenagem nesse teste. As linhas não indicam, por si, para onde a água corre.
+- **Sudeste.** No desenho original, 14,31 ha ligados ficam além de 1 km, a maior parcela nessa distância entre os setores. Uma linha de 1 km também cortaria essa mata.
+- **Noroeste.** Os 37,33 ha podem manter contato por caminhos diferentes em cada mapa. Ao exigir que o próprio caminho permaneça na mesma posição, restam 0,24 ha. Isso indica incerteza sobre a passagem. Não houve medição de perda de mata.
+- **Nordeste.** O contato desaparece em parte das simulações. Esse resultado não exclui outros fragmentos, áreas de recuperação ou importância hídrica.
+
+As medidas acima contam somente a parcela externa aos 500 m. A busca por caminhos chegou a 2 km, sem que a rede ligada alcançasse o limite do recorte em nenhum teste. Os totais por alinhamento variaram de 130,66 a 135,25 ha. Em um ensaio separado, ao recuar todas as bordas da vegetação coincidente em 10 m, ficaram ligados 29,86 ha, dos quais 17,34 ha a sudoeste e 12,30 ha a sudeste. A prioridade se mantém ao mudar o teste.
+
+### O que muda entre 500 m e 3 km
+
+Os 500 m são a referência da proposta. A oficina discutiu extensões por trecho até 3 km. Aqui comparamos distâncias uniformes a partir da divisa do parque. O desenho exato da oficina permanece desconhecido. — evidência: relatorio-tecnico [[p.155]], [[p.225]], [[p.236]].
+
+| Até onde vai o recorte | Área além dos 500 m (ha) | Mata ligada nessa área (ha) | Drenagem nessa mata (km) |
+|---|---:|---:|---:|
+| 500 m | 0,00 | 0,00 | 0,00 |
+| 750 m | 257,50 | 55,28 | 1,59 |
+| 1 km | 551,53 | 101,31 | 4,11 |
+| 1,25 km | 883,64 | 123,79 | 4,67 |
+| 1,5 km | 1.254,33 | 134,18 | 4,67 |
+| 2 km | 2.111,08 | 134,18 | 4,67 |
+| 3 km | 4.291,11 | 134,18 | 4,67 |
+
+**Cada linha inclui a anterior.** O recorte de 1,5 km foi o primeiro testado a conter toda a ligação encontrada até 3 km. Ampliar o recorte de 1,5 para 3 km acrescentou 3.036,78 ha de território sem acrescentar mata ligada por este critério. Só entre 2 e 3 km há 741,91 ha de vegetação coincidente. Fragmentos separados podem ser relevantes para a fauna e a água.
+
+**Um caminho pode sair da faixa e voltar.** Se o mapa termina a 1 km, encontramos 101,31 ha ligados entre 500 m e 1 km. Quando deixamos o caminho passar de 1 km, ganhamos 3,31 ha dentro desse mesmo intervalo, todos a sudoeste. A conta completa é **104,62 ha até 1 km mais 29,56 ha além de 1 km**. As tabelas por faixa mais abaixo usam o corte de cada faixa e não devem ser somadas para estimar a rede inteira.
+
+### O que muda para o território
+
+Dos 134,18 ha ligados no desenho original, as duas representações do zoneamento de 2006 coincidem em uma única classe em 134,02 ha. A maior parcela, **107,07 ha**, recebe a indicação de desenvolvimento turístico nas duas. Há 0,10 ha de divergência e 0,06 ha sem classe única em pelo menos uma representação. Os mapas dos projetos rejeitados em 2026 ficaram fora do cálculo.
+
+Na reconstrução do mapa ambiental de 2019, 79,34 ha entram exclusivamente na classe de controle de escoamento de águas pluviais. Na carta do projeto de 2019, 40,09 ha coincidem com a subzona de biodiversidade da Mata da Câmara a noroeste. São leituras distintas do mesmo território. A sobreposição não demonstra ocupação, conflito jurídico ou efeito sobre um imóvel.
+
+**O benefício possível é manter a continuidade da mata e das margens além dos 500 m.** Esses mapas sustentam comparar uma ampliação por trechos. Não determinam largura ideal, circulação de animais, eficácia de uma regra ou perímetro legal. As casas decimais permitem reproduzir a conta. A precisão das fontes é menor.
+
+[Método, fontes e limites](../../../docs/alcance-matas.md) · [Conferir as 33 simulações e os cruzamentos](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json) · [Cálculo reproduzível](../../../ferramentas/alcance_matas.py)
+
+## Vias, turismo e proteção da paisagem
+
+**O sudoeste é o trecho onde a mata com caminho comum mais se aproxima dos logradouros.** Dos 65,42 ha que mantêm esse caminho nos 33 alinhamentos, 5,29 ha ficam a até 25 m de uma face de logradouro. São 4,00 ha a sudoeste, 1,28 ha a sudeste e 0,01 ha a noroeste. O sudoeste também concentra a maior área nas outras três distâncias testadas.
+
+[Ver os logradouros sobre a mata](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&alcance=1500&vias=1&estudo=zona-de-amortecimento-e-revisao-rejeitada)
+
+Na legenda, escolha um dos 13 logradouros para ampliar o trecho em amarelo. A **Estrada Carmem Ribeiro Salvetti** tem 2,21 ha de mata com caminho comum próximos de suas faces. A **Estrada do Engenho** tem 1,87 ha. **As duas alcançam juntas 2,41 ha distintos.** Há 1,68 ha na vizinhança de ambas. As faces podem receber nomes diferentes em um mesmo trecho. A tabela desconta sobreposições antes de arredondar. Não some os resultados por nome.
+
+| Distância até as faces | Mata ligada no original (ha) | Com caminho comum (ha) | Desse total, em classe turística (ha) |
+|---|---:|---:|---:|
+| Até 10 m | 7,14 | 1,89 | 1,13 |
+| Até 25 m | 16,20 | 5,29 | 3,45 |
+| Até 50 m | 32,19 | 11,47 | 8,03 |
+| Até 100 m | 65,81 | 26,64 | 20,63 |
+
+A última coluna exige que as duas representações de 2006 concordem na classificação. A proximidade sugere trechos onde a conservação da mata pode ter valor para o entorno das vias. As distâncias foram escolhidas para comparar resultados. Não são afastamentos obrigatórios. As [faces de logradouros do IBGE, Censo 2022](https://www.ibge.gov.br/geociencias/organizacao-do-territorio/malhas-territoriais/28971-bases-de-faces-de-logradouros-do-brasil.html) representam o endereçamento censitário. Não medem pista, tráfego, atropelamentos ou o que se vê da estrada. A ausência de uma linha não exclui uma via rural.
+
+### O que a legislação protege
+
+São Roque integra a lista estadual de Estâncias Turísticas, na [posição 46 do Anexo I, atualizado pela Lei estadual 18.379/2025](https://www.al.sp.gov.br/repositorio/legislacao/lei/2025/lei-18379-23.12.2025.html). A condição de estância dá contexto à análise da paisagem. O fundamento local mais específico está no próprio Plano Diretor.
+
+- A [LC 39/2006, arts. 5º, XII, e 6º, II, p. 3](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=3) inclui o patrimônio paisagístico na diretriz de proteção. Atribui às chácaras, inclusive na região do Planalto Verde e Darcy Penteado, uma função de transição entre áreas consolidadas e matas. A diretriz apoia examinar a continuidade dessas áreas ao discutir a ampliação da ZA. Não traça o seu limite.
+- A [LC 40/2006, art. 66, III, p. 20](../../../fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf#page=20) relaciona a ZUE de Interesse Turístico à visibilidade da paisagem. Os [arts. 88 a 91, p. 26](../../../fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf#page=26) tratam de baixa densidade, reservas permanentes em áreas não construídas, sistema viário e destinação de áreas verdes. O art. 91 inclui a Mata da Câmara entre os destinos possíveis. O arquivo geográfico usa a expressão **Desenvolvimento Turístico** e a lei usa **Interesse Turístico**. A coincidência entre mapas não basta para enquadrar um lote ou atestar destinação de área verde. A consulta reproduzida no estudo tem alcance próprio. — evidência: anexo-i [[p.2]], relatorio-tecnico [[p.159]].
+- A [LC 9/1998, arts. 2º, IV, e 8º](https://legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/9-1998?Export=Pdf) atribui ao [CONPREHA](https://www.saoroque.sp.gov.br/portal/servicos/42/conpreha) a preservação da paisagem e de espaços ecológicos, inclusive por meios independentes do tombamento. Os arts. 10 e 11, com redação da LC 15/2000, tratam do entorno de bens tombados caso a caso. A antiga menção a 300 m não serve de raio automático. Este estudo não comprova tombamento da mata ou de seu entorno.
+
+**Como interpretar o benefício.** A hipótese é conservar uma ligação de mata que atravessa o limite de 500 m e se prolonga junto às vias em área de interesse paisagístico. Para avaliar o ganho adicional da ZA, é preciso distinguir o que a regra de uso do solo já exige da proteção que faltaria para manter as manchas ligadas. Nenhuma das áreas da tabela representa vegetação necessariamente desprotegida, vista panorâmica garantida ou dano causado pela via.
+
+[Seleção de faces e limites do cálculo](../../../docs/alcance-matas.md) · [Dados por setor e logradouro](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json) · [Arquivos originais do IBGE](https://geoftp.ibge.gov.br/recortes_para_fins_estatisticos/malha_de_setores_censitarios/censo_2022/base_de_faces_de_logradouros_versao_2022_censo_demografico/shp/SP_faces_de_logradouros_2022_shp.zip)
+
 ## Como propor a ampliação
 
 **É possível defender uma zona maior por trecho.** A lei exige que o parque tenha zona de amortecimento para reduzir os impactos das atividades humanas sobre a unidade. Os 500 m são a proposta do relatório em discussão. O SNUC permite definir os limites e as regras na criação do parque ou depois, sem fixar um raio obrigatório. O argumento para avançar a linha é mostrar que uma pressão de fora alcança o parque e explicar como uma regra específica naquele trecho reduziria o dano. [Lei 9.985/2000, arts. 2º, XVIII, 11, § 4º, 25 e 27](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm) · relatorio-tecnico [[p.236]].
 
-**Já existe uma alternativa para levar à discussão.** Em 17/09/2026, o grupo de trabalho da oficina sugeriu manter uma primeira faixa de 500 m e avançar até 3 km em pontos com vegetação secundária ou ocupação ainda não consolidada. Falta obter o desenho exato. O círculo de 3 km apresentado como área de estudo não permite reconstruir essa proposta. — evidência: relatorio-tecnico [[p.225]], [[p.235]], [[p.236]].
+**A oficina registrou outra alternativa.** Em 17/09/2026, o grupo de trabalho da oficina sugeriu manter uma primeira faixa de 500 m e avançar até 3 km em pontos com vegetação secundária ou ocupação ainda não consolidada. Falta obter o desenho exato. O círculo de 3 km apresentado como área de estudo não permite reconstruir essa proposta. — evidência: relatorio-tecnico [[p.225]], [[p.235]], [[p.236]].
 
-**Agenda conferida em 12/12/2026.** A [Prefeitura anunciou dois encontros](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara). A primeira data, 09/12, já passou. Ainda falta conferir seu registro e as contribuições recebidas. A segunda audiência está marcada para **16/12/2026, às 18h, na Sala Ponto MIS do Centro Cultural Brasital**. A convocação, por si só, não comprova realização ou aprovação do plano.
+
 
 ## Matas além dos 500 metros
 
-**Uma linha a 500 m corta manchas de mata que continuam para fora dela.** No intervalo seguinte, entre 500 e 1.000 m da divisa cadastral, duas bases históricas coincidem em **214,08 hectares de vegetação**. Desses, **101,31 ha** aparecem ligados à mata do parque pelo desenho dos polígonos. É onde vale verificar se a proteção de uma passagem estreita ou de uma margem de riacho evitaria o isolamento de áreas maiores.
+**Uma linha a 500 m corta manchas de mata que continuam para fora dela.** No intervalo seguinte, entre 500 e 1.000 m da divisa cadastral, duas bases históricas coincidem em **214,08 hectares de vegetação**. Desses, **101,31 ha** aparecem ligados à mata do parque quando a busca termina a 1 km. Essa é a base do mapa a seguir. No [teste com recorte maior](#ate-onde-a-mata-continua), a mesma faixa contém 104,62 ha ligados.
 
 [Explorar a simulação no mapa](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Comparar com o uso do solo](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&camada=pda-uso&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Conferir os números](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/faixas.json)
 
@@ -52,9 +139,9 @@ referencias_externas:
 | Nordeste | 39,79 ha | 0,45 ha | 0,98 km |
 | **Total** | **214,08 ha** | **101,31 ha** | **8,46 km** |
 
-Os quadrantes partem do centro geométrico do parque e servem para localizar vistorias. O relatório descreve três fragmentos a sudeste e um a noroeste. Uma mata pode atravessar vários quadrantes. Só o desenho original dos fragmentos permitirá associá-los aos valores da tabela. O total é calculado antes do arredondamento. — evidência: relatorio-tecnico [[p.154]], [[p.155]].
+Os quadrantes partem do centro geométrico do parque e servem para comparar áreas dos mapas. O relatório descreve três fragmentos a sudeste e um a noroeste. Uma mata pode atravessar vários quadrantes. Só o desenho original dos fragmentos permitirá associá-los aos valores da tabela. O total é calculado antes do arredondamento. — evidência: relatorio-tecnico [[p.154]], [[p.155]].
 
-**Onde começar.** A sudoeste e a noroeste, verificar as passagens entre manchas, as estradas e a presença atual de mata. A sudeste, seguir os cursos de água, confirmar o sentido da drenagem e confrontar o resultado com os fragmentos do relatório. A nordeste, as bases discordam em quase 33 ha. Rever as imagens e vistoriar antes de descartar o trecho. Ouvir os vizinhos sobre enxurradas, movimentação de animais e usos atuais. Registrar também onde a hipótese de ligação falhar.
+**Como interpretar os setores.** A sudoeste e a noroeste ficam as maiores áreas ligadas no corte de 1 km. O sudeste ganha destaque quando o caminho precisa resistir aos deslocamentos simulados. A nordeste as bases discordam em quase 33 ha, o que limita a interpretação da pequena área ligada.
 
 **Quanto depende de uma passagem estreita?** Recuamos as bordas da vegetação comum para dentro em 5, 10 e 20 m e repetimos o teste de continuidade. Os 101,31 ha passaram para 91,99 ha, 29,85 ha e 24,21 ha, respectivamente. Esse exercício retira superfície e pode romper ligações estreitas. As distâncias são escolhas de teste. Não medem perda observada, erro das bases ou espaço necessário a uma espécie.
 
@@ -72,11 +159,11 @@ Os quadrantes partem do centro geométrico do parque e servem para localizar vis
 | Além de 1 km | 4,59 ha |
 | **Subzona inteira na carta** | **264,26 ha** |
 
-**O que uma ampliação poderia proteger?** Dos 46,56 ha entre as duas linhas, **36,28 ha** aparecem nas duas bases de vegetação e têm continuidade desenhada até o parque. Já estão contados nos 101,31 ha da análise anterior. Se o campo confirmar a passagem e houver risco de interrupção, proteger ou restaurar os pontos estreitos pode manter a ligação. No teste de recuo de 5 m sobram 34,23 ha ligados. Com 10 m sobram apenas 0,22 ha e com 20 m a ligação desaparece. É preciso procurar cercas, estradas, clareiras e sinais de travessia antes de propor medidas. Nos 51,15 ha há ainda 1,19 km de drenagens desenhadas. Verificar o sentido do fluxo e acompanhar a água nas chuvas.
+**O que uma ampliação poderia proteger?** Dos 46,56 ha entre as duas linhas, **36,28 ha** aparecem nas duas bases de vegetação e têm continuidade desenhada até o parque. Já estão contados nos 101,31 ha da análise anterior. Proteger os pontos estreitos pode ajudar a manter a ligação. No teste de recuo de 5 m sobram 34,23 ha ligados. Com 10 m sobram apenas 0,22 ha e com 20 m a ligação desaparece. Nos 51,15 ha há ainda 1,19 km de drenagens desenhadas. A direção do fluxo e o efeito das chuvas ficam em aberto.
 
 **Por que conferir esse trecho?** Os [arts. 11 e 12, I, da LC 103/2020, pp. 10–11](../../../fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf#page=10) incluem a Mata da Câmara entre as subzonas prioritárias para biodiversidade e consideram vegetação, fauna, relevo, nascentes e drenagem. O [art. 13, I, p. 13](../../../fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf#page=13) prevê estudos, monitoramento da fauna, restauração de áreas de preservação permanente e orientação à população. O [quadro 8.3.1-2 do estudo municipal, p. 122](../../../fontes_externas/pda-2019/pda-2019-texto-integral.pdf#page=122) propõe controlar a supressão no entorno e acompanhar o escoamento e a qualidade da água de saída. Para justificar a ampliação, indicar quais riscos essas medidas já enfrentam e que proteção adicional a zona traria a cada trecho, com os custos e efeitos sobre os usos atuais.
 
-**Há uma pista anterior à revisão de 2026.** Na [audiência do PDA de 05/09/2018, folha 56, p. 2 do PDF](http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=155513#page=2), uma intervenção atribuiu à área da Secretaria de Agricultura e Abastecimento próxima à mata uma função de amortecimento de eventos hídricos extremos. A equipe informou que a área integrava a subzona apresentada. A ata também registra dificuldade de leitura da escala. Para testar o relato, pedir a planta apresentada, localizar a área com a Secretaria e ouvir moradores sobre enxurradas. A ata, por si só, não localiza essa área no quadrante noroeste nem comprova efeito hidrológico.
+**Há uma pista anterior à revisão de 2026.** Na [audiência do PDA de 05/09/2018, folha 56, p. 2 do PDF](http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=155513#page=2), uma intervenção atribuiu à área da Secretaria de Agricultura e Abastecimento próxima à mata uma função de amortecimento de eventos hídricos extremos. A equipe informou que a área integrava a subzona apresentada. A ata também registra dificuldade de leitura da escala. A ata, por si só, não localiza essa área no quadrante noroeste nem comprova efeito hidrológico.
 
 **Quanto confiar no contorno?** A [carta da Câmara](http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126213) é idêntica à cópia do projeto. As [tabelas do PDA, pp. 120–121](../../../fontes_externas/pda-2019/pda-2019-texto-integral.pdf#page=120) informam 264,13 ha para a subzona e 242,04 ha de vegetação nativa (91,63%) à época. O ajuste da carta pela grade deu 264,26 ha. Cerca de 3,06 ha do parque cadastrado ficam fora desse desenho. Com faixas experimentais de 490 e 510 m, a parte exterior da subzona varia de 52,32 a 49,95 ha. A reconstrução do portal resulta em 51,63 ha além de 500 m. As diferenças orientam a conferência da base, sem indicar redução do parque ou margem estatística de erro.
 
@@ -84,7 +171,7 @@ A carta pertence ao processo do projeto de lei de 2019. Ainda é preciso conferi
 
 ## Onde conferir as passagens
 
-**A e B são os primeiros trechos que vale visitar além dos 500 m.** Nos dois, mudar apenas o desenho da mata do lado de fora da faixa já restabelece uma ligação com o parque na simulação. Há também três lugares para comparar do lado de dentro. Se ainda houver passagens internas, é preciso avaliar juntas as alternativas. O relatório descreve um fragmento a noroeste, sem identificar por onde os animais passam. — evidência: relatorio-tecnico [[p.154]], [[p.155]], [medidas e janelas de vistoria](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/passagens.json).
+**A e B mostram como a posição do contorno muda o resultado além dos 500 m.** Nos dois, mudar apenas o desenho da mata do lado de fora da faixa já restabelece uma ligação com o parque na simulação. Há também três lugares para comparar do lado de dentro. Se ainda houver passagens internas, é preciso avaliar juntas as alternativas. O relatório descreve um fragmento a noroeste, sem identificar por onde os animais passam. — evidência: relatorio-tecnico [[p.154]], [[p.155]], [medidas e recortes](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/passagens.json).
 
 <!-- passagens-no -->
 
@@ -98,28 +185,32 @@ A carta pertence ao processo do projeto de lei de 2019. Ainda é preciso conferi
 
 **Como escolhemos os lugares.** Dividimos o recorte em 63 quadrados. Mudamos um por vez, mantendo o restante igual. Dentro de cada um, testamos aceitar o desenho de uma só base, ainda com recuo de 10 m, ou reduzir o recuo para 5 m na mata comum. Verificamos qual mudança voltava a ligar a mesma mancha de 31,85 ha ao parque. As cinco opções abaixo são alternativas para a mesma ligação. Não some suas áreas.
 
-- **A** tem 3,91 ha fora da faixa. A ligação reaparece ao usar o mapa municipal ou recuar só 5 m na parte externa. Procurar a passagem estreita, a drenagem e possíveis barreiras.
-- **B** tem 3,08 ha fora. A ligação reaparece com qualquer das bases separadamente, mesmo alterando só a parte externa. Verificar onde os limites de vegetação divergem e se há mata contínua.
+- **A** tem 3,91 ha fora da faixa. A ligação reaparece ao usar o mapa municipal ou recuar só 5 m na parte externa.
+- **B** tem 3,08 ha fora. A ligação reaparece com qualquer das bases separadamente, mesmo alterando só a parte externa.
 - **C, D e E** permitem testar caminhos internos indicados pela base municipal. E cruza a divisa cadastrada. Em todas as alternativas mantivemos o interior do parque inalterado.
 
-**A posição da grade influencia o resultado.** Ao deslocá-la 100 m para norte e leste, entre 48 quadrados inteiros restou uma alternativa externa, na região entre A e B, e três internas. Em campo, percorrer também o espaço entre os quadrados. As letras orientam vistorias e não representam cinco corredores comprovados.
+**A posição da grade influencia o resultado.** Ao deslocá-la 100 m para norte e leste, entre 48 quadrados inteiros restou uma alternativa externa, na região entre A e B, e três internas. As letras localizam testes no mapa. Não comprovam corredores de fauna.
 
-**O que as imagens permitem ver.** A cena de julho permite examinar a textura das copas e aberturas. Em novembro, a classificação automática marcou como vegetação todos os 100 pixels de 20 m de cada quadrado. Essa classe inclui vegetação baixa e pode esconder passagens estreitas, cercas e estradas. As cenas têm sensores e datas diferentes. Conferir em campo o uso pela fauna, a cobertura atual e a direção da água, ouvindo os moradores. [Cena do INPE](https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1/items/CBERS_4A_WPM_20260708_203_143_L4) · [Cena Sentinel-2C](https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_23KKQ_20261101_0_L2A) · [Conectividade estrutural e funcional, UICN, p. 4 impressa](https://portals.iucn.org/library/efiles/documents/PAG-030-En.pdf#page=20) · [Método e limites](../../../docs/passagens-noroeste.md).
+**O que as imagens permitem ver.** A cena de julho permite examinar a textura das copas e aberturas. Em novembro, a classificação automática marcou como vegetação todos os 100 pixels de 20 m de cada quadrado. Essa classe inclui vegetação baixa e pode esconder passagens estreitas, cercas e estradas. As cenas têm sensores e datas diferentes.
+
+**E fora dos cinco quadrados?** Na parcela ligada a noroeste, 1.076 dos 1.083 centros de pixel ficaram na classe de vegetação. Selecione **7 pixels** para ampliar as células classificadas como sem vegetação pelo Sentinel em 1º de novembro de 2026. Ao recortar a mata histórica pela área dos pixels de vegetação, **42,74 dos 43,03 ha** continuam ligados. Os 0,29 ha restantes consideram também frações de pixels na borda. A classificação não comprova desmatamento ou mata nativa. Só o noroeste tem cobertura integral dessa parcela nos recortes disponíveis. [Dados da classificação](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json).
+
+[Cena do INPE](https://data.inpe.br/bdc/stac/v1/collections/CB4A-WPM-L4-DN-1/items/CBERS_4A_WPM_20260708_203_143_L4) · [Cena Sentinel-2C](https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2C_23KKQ_20261101_0_L2A) · [Conectividade estrutural e funcional, UICN, p. 4 impressa](https://portals.iucn.org/library/efiles/documents/PAG-030-En.pdf#page=20) · [Método e limites](../../../docs/passagens-noroeste.md).
 
 ## O que o Painel Verde mostra além de 500 m
 
-**A primeira vistoria sugerida é a sudoeste.** Ali, na parte da mata que ainda aparece ligada ao parque nos dois mapas históricos, cerca de **471 m²** aparecem tanto em registros de autuação como em compromissos de reparação. É a mesma área contada uma vez. Vale conferir se a vegetação se recompôs e se os animais ainda conseguem chegar à água.
+**A sudoeste há sobreposição de dois tipos de registro.** Ali, na parte da mata que ainda aparece ligada ao parque nos dois mapas históricos, cerca de **471 m²** aparecem tanto em registros de autuação como em compromissos de reparação. É a mesma área contada uma vez. A coincidência não comprova recuperação ou passagem de animais.
 
-O [Painel Verde de São Paulo](https://datageo.ambiente.sp.gov.br/app/?ctx=PAINELVERDE) registra atos administrativos e projetos. Cruzamos os registros de 2019 até a consulta de 12/12/2026 com os **214,08 ha** de mata coincidente entre 500 m e 1 km. A área coberta por ao menos um dos quatro temas soma aproximadamente **3.303 m²**. Descontamos sobreposições antes de somar. Por arredondamento, os valores das linhas somam 1 m² a mais que o total. O resultado serve para escolher onde ir a campo.
+O [Painel Verde de São Paulo](https://datageo.ambiente.sp.gov.br/app/?ctx=PAINELVERDE) registra atos administrativos e projetos. Cruzamos os registros de 2019 até a consulta de 12/12/2026 com os **214,08 ha** de mata coincidente entre 500 m e 1 km. A área coberta por ao menos um dos quatro temas soma aproximadamente **3.303 m²**. Descontamos sobreposições antes de somar. Por arredondamento, os valores das linhas somam 1 m² a mais que o total. A comparação localiza registros na vegetação histórica.
 
-| Trecho | Área em comum com registros | O que verificar com os moradores |
+| Trecho | Área em comum com registros | O que os mapas deixam em aberto |
 |---|---:|---|
 | Sudoeste | 471 m² | A reparação manteve a passagem entre manchas? Há cercas ou vias interrompendo o trajeto? |
 | Sudeste | 1.477 m² | As áreas de reparação e autuação ainda têm mata? A drenagem alcança o parque? |
 | Nordeste | 1.356 m² | O que mudou depois das autorizações de supressão e do projeto de restauração? |
 | Noroeste | 0 m² | Mesmo sem coincidência, os 37,43 ha ligados no desenho ainda têm continuidade no terreno? |
 
-**Como testar o benefício.** Compare a mesma passagem em três cenários. Primeiro, com as obrigações ambientais já existentes. Depois, com as regras propostas até 500 m. Por fim, com uma extensão que inclua a ligação até o riacho. Se uma via interrompe o percurso, avaliar travessia e recuperação da margem com os usuários locais. Se a reparação já protege toda a ligação, indicar qual risco adicional a ampliação resolveria. Registrar o custo, o responsável e o que seria medido nas estações seca e chuvosa.
+**Como testar o benefício.** A sobreposição situa os registros em relação à mata. Não permite medir o benefício adicional de uma nova regra, o custo para os vizinhos ou o efeito de uma travessia sobre a fauna.
 
 O [estudo de Becker e colegas em São Paulo, p. 1](https://www.amphibiatree.org/sites/amphibiatree.org/files/BeckerETAL2010.pdf#page=1) distingue anfíbios que precisam de água na fase larval e os de desenvolvimento terrestre. Para os primeiros, procurar a conexão entre a mata e o ambiente de reprodução adequado à espécie. Uma linha azul no mapa não identifica sozinha esse ambiente. O estudo não estabelece quantos metros proteger em São Roque.
 
@@ -131,7 +222,7 @@ O [estudo de Becker e colegas em São Paulo, p. 1](https://www.amphibiatree.org/
 
 ## O que pode melhorar com a ampliação
 
-Se uma estrada ou supressão interromper o caminho entre um riacho e a mata usada por animais, proteger só a parte interna pode deixar de fora o trecho que mantém a ligação. Uma zona maior permitiria discutir ali medidas de conservação de vegetação, controle de sedimentos, recuperação de margens e travessias. Para cada medida, pedir a indicação do risco, do benefício adicional em relação às regras já existentes, dos responsáveis, dos custos para os vizinhos e de como o resultado será acompanhado.
+Se uma estrada ou supressão interromper o caminho entre um riacho e a mata usada por animais, proteger só a parte interna pode deixar de fora o trecho que mantém a ligação. Uma zona maior permitiria discutir ali medidas de conservação de vegetação, controle de sedimentos, recuperação de margens e travessias. Os mapas não quantificam os custos para os vizinhos ou a proteção adicional dessas medidas.
 
 **Um exemplo local são os anfíbios.** Na Mata Atlântica, [Becker e colaboradores, 2007](https://pubmed.ncbi.nlm.nih.gov/18079402/) encontraram menor riqueza de espécies com larvas aquáticas onde atividades humanas separaram a mata dos ambientes de reprodução. Esse mecanismo justifica procurar onde a ligação terra–água pode ser conservada ou restaurada. Em São Roque é preciso verificar o uso dos trechos externos e as barreiras em campo.
 
@@ -155,7 +246,7 @@ A segunda faixa da oficina era assimétrica. Aqui as distâncias são uniformes 
 | 1–2 km | 1.559,55 | 381,60 | 29,56 |
 | 2–3 km | 2.180,03 | 741,91 | 0,00 |
 
-As faixas têm áreas diferentes. Uma faixa mais ampla pode conter mais mata apenas por ocupar mais espaço. O zero na última coluna significa que o teste de contato contínuo não encontrou ligação nessa faixa. Animais podem atravessar espaços abertos, usar manchas intermediárias ou encontrar barreiras dentro de uma área aparentemente contínua. Também pode haver contribuição hídrica sem contato de copas.
+**O recorte varia por linha.** Os 101,31 ha na linha de 500 a 1.000 m excluem 3,31 ha ligados por fora do recorte de 1 km. Para somar, use o [teste cumulativo](#ate-onde-a-mata-continua). As faixas têm áreas diferentes. Uma faixa mais ampla pode conter mais mata apenas por ocupar mais espaço. O zero na última coluna significa que o teste de contato contínuo não encontrou ligação nessa faixa. Animais podem atravessar espaços abertos, usar manchas intermediárias ou encontrar barreiras dentro de uma área aparentemente contínua. Também pode haver contribuição hídrica sem contato de copas.
 
 **Como reproduzir.** Usamos o polígono do CNUC de agosto de 2025, em SIRGAS 2000 / UTM 23S. Cruzamos o vetor municipal associado à carta de vegetação do PDA (imagem de 2016) com a classe de Floresta Ombrófila Densa do [Inventário Florestal paulista de 2020](https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B9A45FE3D-C444-4E8D-AE3B-8037D38EF4B3%7D), escala 1:10.000 e imagens de 2017 a 2019. A área de 500 a 1.000 m tem 251,92 ha de floresta na base estadual e 271,29 ha de vegetação arbórea no vetor municipal. Só a sobreposição entra nos 214,08 ha. A divergência pode decorrer de data, escala ou classificação. Ela não mede desmatamento.
 
@@ -170,7 +261,11 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 - [Acervo de pesquisas locais](https://fernandosantiago.com.br/pubmataca.htm), [briófitas](https://fernandosantiago.com.br/tcc_leticia.pdf), [frutos e sementes](https://fernandosantiago.com.br/tcc_susi.pdf), [miriápodes](https://www.revistaifspsr.com/sv_v1_n2_2.pdf) e [trilha principal](https://fernandosantiago.com.br/tccescanhoela.pdf). Conferir o local de cada observação antes de atribuí-la a uma área externa.
 - [Catálogo de referências e assinaturas digitais](../../../territorio/fontes-za.json). Identifica versões, lacunas e materiais comparativos. A presença de um documento no catálogo não confirma suas conclusões.
 
-## Sugestão de fala e pedido escrito
+## Histórico de participação
+
+<!-- historico-inicio -->
+
+**Agenda conferida em 12/12/2026.** A [Prefeitura anunciou dois encontros](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara). A primeira data, 09/12, já passou. A segunda audiência está marcada para **16/12/2026, às 18h, na Sala Ponto MIS do Centro Cultural Brasital**. A convocação, por si só, não comprova realização ou aprovação do plano.
 
 > Peço que esta contribuição conste da ata e do processo do plano de manejo da Mata da Câmara. Antes de aprovar o plano, solicito que a Prefeitura compare os 500 metros propostos com a alternativa da oficina, que pode alcançar 3 km em alguns trechos, e amplie a zona onde a avaliação demonstrar necessidade de proteção.
 >
@@ -185,6 +280,8 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 **Para protocolar**, acrescente o local que você conhece, a data da observação e, se possível, uma foto ou um ponto de referência. Indique o processo municipal 511/2026 e o contrato FEPAF 074/2026 como referências da contratação. Peça o encaminhamento ao processo do plano e guarde o comprovante. O [portal municipal de serviços](https://www.saoroque.sp.gov.br/servicos-online) oferece o Protocolo Digital (1Doc) e o e-SIC. Confirme com a organização o canal e o prazo específicos da audiência. [Contrato, p. 2](https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/contratos/2026/302/arquivos/1#page=2).
 
 **Para obter documentos existentes**, use o e-SIC. Peça os desenhos vetoriais e o sistema de coordenadas, a avaliação por trecho da oficina, os pareceres sobre os 500 m, a ata e a gravação de 09/12, se disponíveis, e as atas do Conselho nomeado em novembro. Solicite a versão pública dos documentos. O pedido para produzir uma nova comparação pode seguir pelo protocolo, com fundamento no direito de petição. [Constituição, arts. 5º, XXXIV, a, e 225](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm) · [Lei de Acesso à Informação, arts. 10 e 11](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm).
+
+<!-- historico-fim -->
 
 ## Quem pode encaminhar e decidir
 
@@ -219,7 +316,7 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 - A fragilidade potencial de um bairro não pode ser determinada com segurança pela cor da carta do PDA de 2019. O relatório atribui 54,55% à classe forte. A tabela da carta da Câmara atribui esse percentual à classe média. A distribuição das cores ainda diverge de ambas. Falta esclarecer a classificação original. A oficina do parque usou outros critérios, como acesso e incêndios. — evidência: relatorio-tecnico [[p.224]], Mapa Fragilidade Potencial.pdf, p.1, camara-7-3-1-1-fragilidade-potencial.pdf, p.1 e pda-2019-texto-integral.pdf, p.112 (conferência das fontes)
 - Para ampliar a zona de amortecimento, o morador pode pedir ao Conselho Gestor uma recomendação em ata e à Prefeitura uma comparação dos riscos além da faixa proposta. A base legal está nos arts. 25 e 27 do SNUC e nos arts. 1º e 2º da Lei municipal 5.053/2019. O SNUC exige proteção do entorno do parque sem garantir uma metragem. A oficina já indicou trechos a investigar. — evidência: relatorio-tecnico [[p.225]], [[p.236]], anexo-vi [[p.12]], [SNUC](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm), [Lei 5.053/2019, pp. 1–2](../../../fontes_externas/legislacao/lei-5053-2019-conselho-gestor.pdf#page=1) (interpretação com fontes legais externas)
 - O levantamento de anfíbios do plano informa 18 espécies de anuros e aponta diferenças de amostragem entre setores. Os trabalhos do IFSP registram 12 e 14 espécies em versões diferentes. Não se pode somar essas listas nem atribuir os registros ao entorno sem localizar as observações. — evidência: relatorio-tecnico [[p.124]], [[p.125]], [[p.133]], [congresso do IFSP](https://ocs.ifsp.edu.br/conict/xconict/paper/download/5753/1393#page=1), [relatório do IFSP](https://fernandosantiago.com.br/icsapos.pdf#page=5) (confronto de levantamentos)
-- Há vegetação além dos 500 metros. Na simulação do projeto, entre 500 m e 1 km, as duas bases históricas coincidem em 214,08 ha. Em 101,31 ha há continuidade geométrica com a mata do parque. A passagem de fauna e o benefício de uma futura regra dependem de verificação local. A oficina sugeriu uma alternativa por trecho. — evidência: relatorio-tecnico [[p.225]] para a oficina, [medições do projeto](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/faixas.json) e [método](../../../ferramentas/comparar_matas.py) (simulação do projeto com fontes externas)
+- Há vegetação além dos 500 metros. Na simulação do projeto, entre 500 m e 1 km, as duas bases históricas coincidem em 214,08 ha. No corte de 1 km, 101,31 ha têm continuidade geométrica com a mata do parque. Ao permitir caminhos por fora do corte, a mesma faixa chega a 104,62 ha e a soma com os 29,56 ha mais distantes chega a 134,18 ha. O teste com 33 alinhamentos destaca sudoeste e sudeste. [Resultados por setor](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json). A oficina sugeriu uma alternativa por trecho. — evidência: relatorio-tecnico [[p.225]] para a oficina, [medições do projeto](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/faixas.json) e [método](../../../ferramentas/comparar_matas.py) (simulação do projeto com fontes externas)
 
 ## Relações entre eixos
 
@@ -230,7 +327,7 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 
 **Onde vale investigar além dos 500 metros?** Comece pela vegetação. Procure manchas que liguem a mata do parque a outros fragmentos. Depois acompanhe os cursos de água e observe as encostas e os usos do solo. Um local distante pode contribuir com água ou sedimentos. Confirmar essa ligação exige conhecer a direção do escoamento e verificar as condições em campo. — evidência: relatorio-tecnico [[p.63]], [[p.155]], [[p.224]], [[p.225]].
 
-As 21 cartas reunidas aqui pertencem ao acervo do Plano Diretor Ambiental de 2019. Seis permitem comparação no mapa. O ponto de referência identifica o parque. Abra **Camadas** para ver a legenda, alternar os temas ou voltar à vista municipal. As imagens são históricas e as datas das bases variam. Para decidir por trecho, confira a cobertura atual, os riscos, o uso pelos moradores e o que mudaria com cada alternativa. O roteiro paulista orienta essa análise em roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf, pp.49–51.
+As 21 cartas reunidas aqui pertencem ao acervo do Plano Diretor Ambiental de 2019. Seis permitem comparação no mapa. O ponto de referência identifica o parque. Abra **Camadas** para ver a legenda, alternar os temas ou voltar à vista municipal. As imagens são históricas e as datas das bases variam. O acervo não permite determinar o uso atual por imóvel. O roteiro paulista orienta essa análise em roteiro-metodologico-sp-2022-planos-de-manejo-ucs.pdf, pp.49–51.
 
 As duas edições da carta de fragilidade potencial ficam disponíveis como documentos. Há divergência entre as cores e o quadro de áreas, detalhada adiante. Nenhuma dessas cartas traça a zona de amortecimento da Mata da Câmara.
 
@@ -301,7 +398,7 @@ Se um trecho além de 500 m contiver uma conexão importante ou uma fonte de imp
 
 **O que a SEMIL informou em 2025.** O Requerimento de Informação ALESP nº 246/2025 e a resposta formal SEMIL (Processo SEI 001.00006578/2025-16), assinada em junho de 2025, acrescentam documentos do próprio processo FEHIDRO: pareceres de liberação de parcelas, Relatório da 2ª Etapa entregue pelo Município e parecer técnico consolidado. Este último informa acompanhamento pelo Consórcio LBR-COBRAPE-MMP desde agosto de 2024, três parcelas pagas (R$ 268.200), terceira prestação de contas ainda não apresentada, contrato FEPAF interrompido sem produto final e contratação substituta por dispensa indeferida; até a data do parecer não havia prazo formal para conclusão. As páginas impressas 158–164 do relatório anexo confirmam o total de 430,32 ha e descrevem a base 2011/2021, quatro fragmentos, ocupação e problemas ambientais. Isso responde parcialmente à investigação do processo, mas não contém a geometria da alternativa assimétrica, memória dos 165,03 ha, pontuação da oficina por setor nem resposta às contribuições. As falhas administrativas e técnicas são relatadas pela SEMIL; não permitem inferir dolo nem atribuir a terceiros responsabilidade além do que a fonte afirma. [Resposta oficial à ALESP, PDF integral, pp. 4–5 e 219–228](https://sempapel.al.sp.gov.br/Arquivo/Documents/RI/RI2462025/624781-202506181503511222476YVKYD.pdf?identificador=3200300038003900390037003A00540052004100) · [consulta SinFEHIDRO pelo código](https://sigam.ambiente.sp.gov.br/sigam3/Default.aspx?idPagina=16909)
 
-**Próxima diligência.** Solicitar/consultar no processo municipal 511/2026 (contrato FEPAF 074/2026), no SinFEHIDRO e no SEI 001.00006578/2025-16 o Termo de Referência, os produtos geoespaciais e pareceres completos; pedir à Prefeitura as atas, contribuições e devolutivas das duas audiências à medida que estiverem disponíveis. Solicitar à SEMIL o parecer FEHIDRO DMI/FF APAs CCJ 01/2022 integral, pareceres e anexos referidos nos IDs SEI citados, além de arquivos-fonte/memória de cálculo. [Contrato e processo municipal no PNCP](https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/contratos/2026/302/arquivos/1#page=2) · [Materiais municipais](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo)
+**Limites do acervo.** Os mapas não recuperam o desenho por trecho da oficina, pareceres ausentes ou respostas às audiências. [Contrato e processo municipal no PNCP](https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/contratos/2026/302/arquivos/1#page=2) · [Materiais municipais](https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo)
 
 No Município, a contratação da FEPAF está no **processo 511/2026, contrato administrativo 074/2026**. A cláusula 3.1 remete ao Termo de Referência para as condições de execução, entrega e recebimento definitivo. A cláusula 5.1.2 registra recursos do FEHIDRO e contrapartida municipal. Na consulta ao PNCP, o registro da contratação exibia a autorização e o registro do contrato exibia o instrumento assinado de 15 páginas. Esses arquivos permitem localizar o processo. O Termo de Referência integral, os pareceres de recebimento dos produtos, a matriz por trecho e os polígonos continuam a procurar nos autos. [Contrato assinado, cláusulas 3.1 e 5.1.2, p. 2](https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/contratos/2026/302/arquivos/1#page=2) · [Registro da contratação no PNCP](https://pncp.gov.br/app/editais/70946009000175/2026/218)
 
@@ -350,6 +447,6 @@ A imagem da tabela 7.3-1 discrimina nove classes ao longo de 8.558,87 **metros l
 
 ## Conclusão
 
-- Há base legal para propor uma zona maior. A prioridade é comparar trechos que protejam a água e a continuidade das matas e justificar as medidas adequadas a cada local. A recomendação da oficina permite começar esse exame. A extensão depende das verificações locais e da decisão municipal competente. — evidência: relatorio-tecnico [[p.155]], [[p.225]], [[p.236]] e [SNUC, arts. 25 e 27](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm).
+- Há base legal para propor uma zona maior. O cruzamento dos mapas destaca ligações a sudoeste e a sudeste e uma ligação sensível ao alinhamento a noroeste. A largura por trecho permanece em aberto. [Resultados do ensaio](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/alcance.json). — evidência: relatorio-tecnico [[p.155]], [[p.225]], [[p.236]] e [SNUC, arts. 25 e 27](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm).
 - A fonte legislativa primária registra em junho de 2025 a pendência da justificativa técnica dos 500 m e fornece contexto sobre a execução e o relatório entregue ao FEHIDRO. O mesmo processo confirma os 430,32 ha publicados na descrição metodológica da zona de 500 m, mas não resolve a contradição textual dos 165,03 ha. No relatório analisado, há descrição de atributos e pressões ambientais relevantes, porém não um comparativo reproduzível dos desenhos por setor.
 - Há evidência direta de que o anexo exibiu a revisão rejeitada e de que a equipe propôs 500 m após considerar uma proposta mais extensa. A evidência disponível não permite atribuir essa proposta à revisão urbana, inferir intenção dos autores ou declarar a faixa suficiente para toda a biodiversidade do entorno. A comparação ambiental e a devolutiva por setor são os documentos decisivos para avançar. — evidência: anexo-iii [[p.8]], anexo-iii [[p.9]], relatorio-tecnico [[p.225]], relatorio-tecnico [[p.235]], relatorio-tecnico [[p.236]]

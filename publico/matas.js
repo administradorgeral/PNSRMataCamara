@@ -14,12 +14,82 @@
     "500": { color: "#9c400d", weight: 2.6, fill: false },
     "1000": { color: "#47365d", weight: 2.5, dashArray: "7 5", fill: false }
   };
+  const ampliada = parametrosPortal.get("alcance") === "1500";
+  const arquivo = ampliada ? "alcance" : "triagem";
+  const verFaces = el("ver-faces");
+  const trechoFaces = el("trecho-faces");
+  let faces, realce;
+  function limparTrecho() {
+    if (realce) camada.removeLayer(realce);
+    realce = null;
+    trechoFaces.value = "";
+    el("texto-faces").textContent = "";
+  }
+  function prepararTrechos() {
+    const focos = faces.feature.properties.focos;
+    for (const [i, foco] of focos.entries()) {
+      trechoFaces.add(new Option(foco.nome, String(i)));
+    }
+    trechoFaces.disabled = false;
+    trechoFaces.onchange = () => {
+      const foco = focos[trechoFaces.value];
+      limparTrecho();
+      if (!foco) return enquadrar(false);
+      trechoFaces.value = String(focos.indexOf(foco));
+      if (!verFaces.checked) {
+        verFaces.checked = true;
+        verFaces.onchange();
+      }
+      realce = L.geoJSON(foco.geometry, {pane: "matas", interactive: false,
+        style: {color: "#ffef43", weight: 5, opacity: 1, fill: false}});
+      camada.addLayer(realce);
+      mapa.fitBounds(realce.getBounds(), {maxZoom: 17, padding: [46, 105], animate: false});
+      el("texto-faces").textContent = foco.ha.toFixed(2).replace(".", ",") +
+        " ha de mata a até 25 m dessas faces. " + (focos.indexOf(foco) < 2
+          ? "Salvetti e Engenho alcançam juntos 2,41 ha, dos quais 1,68 ha perto de ambos."
+          : "Outros logradouros podem alcançar a mesma área.");
+      legenda.querySelector("summary").textContent = "Em amarelo · " + foco.nome;
+      legenda.open = false;
+      legenda.querySelector("summary").focus({preventScroll: true});
+    };
+  }
+  if (ampliada) {
+    estilos.faces = {color: "#352539", weight: 1.2, opacity: .8, fill: false};
+    verFaces.checked = parametrosPortal.get("vias") === "1";
+    verFaces.onchange = () => {
+      if (!camada || !faces) return;
+      if (verFaces.checked) camada.addLayer(faces);
+      else {
+        camada.removeLayer(faces);
+        if (realce) enquadrar(false);
+      }
+      const url = new URL(location.href);
+      if (verFaces.checked) url.searchParams.set("vias", "1");
+      else url.searchParams.delete("vias");
+      history.replaceState(null, "", url);
+    };
+    el("opcao-faces").hidden = false;
+    estilos.base = estilos.interior;
+    estilos.referencia = {color: "#db9227", weight: 0, fillOpacity: .94};
+    estilos.comum = {...estilos.ligada, fillOpacity: 1};
+    estilos["1500"] = estilos["1000"];
+    for (const k of ["interior", "outra", "ligada", "1000"]) delete estilos[k];
+    legenda.classList.add("ampliada");
+    el("distancia-matas").textContent = "1,5 km";
+    el("ligacao-matas").textContent = "Caminho comum nos 33 alinhamentos";
+    el("restante-matas").textContent = "Restante da mata ligada no desenho original";
+    el("estudo-matas").hash = verFaces.checked ? "vias-turismo-e-protecao-da-paisagem" : "ate-onde-a-mata-continua";
+    const troca = el("trocar-matas");
+    troca.href = "?matas=1&estudo=zona-de-amortecimento-e-revisao-rejeitada";
+    troca.textContent = "Ver todas as matas até 1 km →";
+  }
   let camada, carregando, janela;
   function enquadrar(trecho) {
+    limparTrecho();
     const destino = trecho ? janela : camada.getBounds();
     mapa.fitBounds(destino, {paddingTopLeft: [10, 71], paddingBottomRight: [10, 102], animate: false});
     legenda.querySelector("summary").textContent = trecho
-      ? "Noroeste · simulação e legenda" : "Simulação de 500 m a 1 km · legenda";
+      ? "Noroeste · simulação e legenda" : ampliada ? "Ligações até 1,5 km · legenda" : "Simulação de 500 m a 1 km · legenda";
     legenda.open = false;
   }
   function mudarFoco(trecho) {
@@ -52,7 +122,7 @@
     estado.textContent = "Carregando a simulação…";
     try {
       if (!camada) {
-        carregando ??= fetch("dados/entorno/triagem.geojson?v=20261213.1").then(r => {
+        carregando ??= fetch("dados/entorno/" + arquivo + ".geojson?v=20261213.4").then(r => {
           if (!r.ok) throw Error(r.status);
           return r.json();
         }).then(d => {
@@ -61,12 +131,16 @@
           const [o, s, l, n] = d.features.find(f => f.properties.classe === "subzona").properties.janela_exterior;
           if (![o,s,l,n].every(Number.isFinite) || o >= l || s >= n) throw Error("Janela inválida");
           janela = L.latLngBounds([s,o],[n,l]);
-          return L.geoJSON(d, {
+          const simulacao = L.geoJSON(d, {
+            onEachFeature: (f, l) => { if (f.properties.classe === "faces") faces = l; },
             pane: "matas", interactive: false, smoothFactor: 0.2,
             style: f => estilos[f.properties.classe]
           });
+          if (faces && !verFaces.checked) simulacao.removeLayer(faces);
+          return simulacao;
         });
         camada = await carregando;
+        if (faces && !trechoFaces.options[1]) prepararTrechos();
       }
       if (!controle.checked) return;
       camada.addTo(mapa);

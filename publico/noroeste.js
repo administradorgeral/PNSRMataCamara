@@ -8,6 +8,7 @@
   const mapa = pegar(".no-mapa");
   const quadro = pegar("#no-cobertura"), cena = pegar("#no-cena");
   const frases = {
+    pixels: "O contorno branco marca sete pixels de 20 m classificados como sem vegetação pelo Sentinel em novembro. A imagem de julho permite comparar a mesma posição.",
     todos: "Cada quadrado mede 200 m de lado. O norte fica para cima.",
     A: "A · Teste além de 500 m. Confira a passagem estreita e a drenagem.",
     B: "B · Teste além de 500 m. Compare os dois desenhos e verifique por onde a mata segue.",
@@ -20,6 +21,12 @@
   }
   function escolher(botao) {
     const trecho = botao.dataset.trecho;
+    exibir(pegar("#no-pixels"), trecho === "pixels");
+    if (trecho === "pixels") {
+      cena.value = "sentinel";
+      quadro.value = "";
+    }
+    desenhar();
     mapa.setAttribute("viewBox", botao.dataset.vista);
     mapa.classList.toggle("no-detalhe", trecho !== "todos");
     botoes.forEach(b => b.setAttribute("aria-pressed", String(b === botao)));
@@ -40,11 +47,10 @@
     pegar("#no-verde span").textContent = teste ? "Ligada ao parque" : "Vegetação";
     pegar("#no-roxo").hidden = !teste;
     pegar("#no-desc").textContent = cena.selectedOptions[0].text + ". " +
-      quadro.selectedOptions[0].text + ". Norte para cima. Quadrado de 200 m de lado.";
+      quadro.selectedOptions[0].text + ". Norte para cima. " + (pegar("#no-pixels").getAttribute("display") === "inline" ? "Células de 20 m." : "Quadrado de 200 m de lado.");
   }
   botoes.forEach(b => b.addEventListener("click", () => escolher(b)));
   cena.onchange = quadro.onchange = desenhar;
   escolher(botoes[0]);
-  desenhar();
   pegar(".no-controles").hidden = false;
 })();

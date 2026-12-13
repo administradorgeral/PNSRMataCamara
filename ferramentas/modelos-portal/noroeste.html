@@ -20,7 +20,7 @@
     </div>
   </div>
   <svg class="no-mapa" viewBox="0 0 900 700" role="img" aria-labelledby="no-titulo no-desc" xmlns="http://www.w3.org/2000/svg">
-    <title id="no-titulo">Cinco quadrados para vistoria a noroeste do parque</title>
+    <title id="no-titulo">Cinco quadrados para comparação a noroeste do parque</title>
     <desc id="no-desc">A e B atravessam a linha dos 500 m. C, D e E ficam do lado do parque. Norte para cima.</desc>
     <image id="no-cbers" href="../dados/entorno/noroeste-cbers.png?v=20261213.1" width="900" height="700"/>
     <image id="no-sentinel" href="../dados/entorno/noroeste-sentinel.png?v=20261213.1" width="900" height="700" display="none"/>
@@ -34,6 +34,7 @@
       <path d="$faixa" stroke="#ffba49" stroke-width="3"/>
     </g>
     <g class="no-quadrados">$quadrados</g>
+    <g id="no-pixels" display="none" fill="#ec1980" fill-opacity=".1" stroke="#fff" stroke-width="1">$pixels</g>
   </svg>
   <div class="no-chave">
     <span><i class="no-faixa"></i>500 m</span><span><i class="no-parque"></i>Parque</span>
@@ -41,7 +42,6 @@
     <span id="no-roxo" hidden><i class="no-roxo"></i>Mancha separada</span>
   </div>
   <p id="no-situacao" aria-live="polite">Cada quadrado mede 200 m de lado. O norte fica para cima. A linha laranja mostra a simulação de 500 m.</p>
-  <figcaption>Janelas para vistoria, sem delimitação de imóveis. Os contornos históricos podem estar deslocados. Imagens recortadas de <a href="../dados/entorno/noroeste-cbers.png">INPE, CBERS-4A</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) e <a href="../dados/entorno/noroeste-sentinel.png">Sentinel-2C</a>. Contains modified Copernicus Sentinel data 2026.</figcaption>
+  <figcaption>Janelas de comparação, sem delimitação de imóveis. Os contornos históricos podem estar deslocados. Imagens recortadas de <a href="../dados/entorno/noroeste-cbers.png">INPE, CBERS-4A</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>) e <a href="../dados/entorno/noroeste-sentinel.png">Sentinel-2C</a>. Contains modified Copernicus Sentinel data 2026.</figcaption>
 </figure>
-<p><a href="../dados/entorno/ficha-noroeste.pdf" download>Baixar mapa e ficha de vistoria preenchível (PDF)</a></p>
-<script src="../noroeste.js?v=20261213.1" defer></script>
+<script src="../noroeste.js?v=20261213.3" defer></script>

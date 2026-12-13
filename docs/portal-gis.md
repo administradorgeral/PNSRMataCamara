@@ -175,3 +175,7 @@ O estudo apresenta as divergências entre o relatório e as duas cartas de fragi
 ### Imagens do noroeste e ficha de campo
 
 O marcador `<!-- passagens-no -->` inclui o comparador vetorial gerado pelo mesmo editorial dos estudos. A página inicial e a legenda da simulação levam à seção “Onde conferir as passagens”. O desenho de área, os recortes das cenas, as grades e o PDF são gerados pelas ferramentas em [passagens-noroeste.md](passagens-noroeste.md). Os controles alternam imagem e polígonos históricos. Sem JavaScript, a vista geral, os links das cenas, a explicação e o PDF continuam disponíveis. A sobreposição não participa do dossiê de imóveis. A IA do mapa continua recebendo somente os blocos do pacote D16.
+
+## Ligações de mata e faces de logradouros
+
+O endereço `mapa.html?matas=1&alcance=1500&vias=1&estudo=zona-de-amortecimento-e-revisao-rejeitada` abre a sobreposição das faces IBGE na legenda da simulação ampliada. Sem `vias=1` a camada pode ser ligada na legenda. A lista aproxima 13 grupos de faces e destaca em amarelo apenas os trechos a até 25 m da mata com caminho comum. A consulta por ponto não usa esses resultados. O modo anterior de 1 km conserva seus links. [Medidas e reprodução](alcance-matas.md). A ficha e o modelo de contribuição são documentos de arquivo. A verificação atual depende apenas de mapas.
