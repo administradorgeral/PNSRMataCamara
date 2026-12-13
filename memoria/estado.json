@@ -2,7 +2,7 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — Mata da Câmara, São Roque",
   "atualizado_em": "2026-12-13",
   "atualizado_por": "Codex",
-  "fase_atual": "D21. Lac-15 e lac-04 abertas. Estudo da continuidade no NO com cenas de 2026, comparador e ficha preenchível. 116 fontes no manifesto, 47 normas, sete lacunas abertas. Portal local aprovado. Conferir publicação e sincronizar Space.",
+  "fase_atual": "D21. Lac-15 e lac-04 abertas. Estudo da continuidade no NO com cenas de 2026, comparador e ficha preenchível. 116 fontes no manifesto, 47 normas, sete lacunas abertas. Publicado em 6aedace (Pages 49096148458). Space atualizado e relido, 53 blocos.",
   "tarefa_atual": "Verificar o benefício de ampliar a ZA por trecho. A carta do PLC 1/2019 aponta 51,15 ha da subzona além de 500 m do CNUC no NO. Dos 36,28 ha em comum na faixa 500–1.000 m, o recuo de 10 m deixa 32,07 ha, só 0,22 ha ligados geometricamente ao parque. Separadamente o Inventário mantém 33,12 ha ligados e o municipal 38,39 ha. A mancha de 31,85 ha perdeu contato só no teste, sem inferência de desmatamento.",
   "proxima_acao": "Usar a ficha para confrontar a região A–B, incluindo o espaço entre os quadrados, com C–E e os setores SO, SE e NE. Pedir bases originais e checar cobertura, barreiras, fauna, drenagem e efeitos para moradores. Procurar na Prefeitura plantas das leis 1.300/1982 e LC 103/2020, memorial e planta da audiência de 2018 (155513, fl. 56). Processo 511/2026 do manejo, FEPAF 074, Portaria 891/2026. Recuperar matriz, traçados das pp.225 e 236, manifestação do Conselho Gestor (Decreto 10.804/2026), COMDEMA e registro de 09/12. Depois de 16/12 verificar segunda audiência e respostas.",
   "bloqueios": [
@@ -12,6 +12,7 @@
   ],
   "notas": [
     "Ler docs/passagens-noroeste.md e docs/fontes-externas.md. GeoTIFFs e origens em territorio/cenas-noroeste.json. Usar .venv com requirements.txt. Rodar 07_fontes_externas.py --manifesto --versionados, cenas_noroeste.py, comparar_matas.py, ficha_noroeste.py, 04, 08, 09. teste_passagens.py reproduz o ensaio. Não incluir .kilo/ ou TCC avulso.",
-    "cenas_noroeste.py --consultar confirmou todos os pixels com os provedores. 68 pares e 49 referências externas em 08. Locais aprovados em 320, Edge 390 e 1280 px, leitor em 320 e Edge 390, teste_painel_verde.py --acervo e nove campos do PDF em memória. Telas emuladas. Prefeitura anunciou audiência em 16/12 às 18h na Sala Ponto MIS do Centro Cultural Brasital."
+    "cenas_noroeste.py --consultar confirmou todos os pixels com os provedores. 68 pares e 49 referências externas em 08. Locais aprovados em 320, Edge 390 e 1280 px, leitor em 320 e Edge 390, teste_painel_verde.py --acervo e nove campos do PDF em memória. Telas emuladas. Prefeitura anunciou audiência em 16/12 às 18h na Sala Ponto MIS do Centro Cultural Brasital.",
+    "Verificados 21 arquivos remotos byte a byte. No portal, comparador e download em Chromium 320 e Edge 390, leitor em Edge 390. Acesso pelo trecho #onde-conferir-as-passagens no estudo da ZA. Ficha em publico/dados/entorno/ficha-noroeste.pdf. Nenhuma visita de campo ou protocolo realizado."
   ]
 }
