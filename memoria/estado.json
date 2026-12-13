@@ -2,7 +2,7 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — Mata da Câmara, São Roque",
   "atualizado_em": "2026-12-13",
   "atualizado_por": "Codex",
-  "fase_atual": "D21. Lac-05 e lac-10 fechadas após conferência do acervo legislativo. Lac-04 e lac-15 abertas. 47 normas, 7 lacunas abertas, 8 fechadas. 21 cartas do PDA, 6 para comparação. Portal local e pedido para adaptação atualizados. Conferir publicação e sincronizar Space.",
+  "fase_atual": "D21. Lac-05 e lac-10 fechadas após conferência do acervo legislativo. Lac-04 e lac-15 abertas. 47 normas, 7 lacunas abertas, 8 fechadas. 21 cartas do PDA, 6 para comparação. Publicado em a2e9e66 (Pages 49085801027). Mapa e pedido para adaptar atualizados. Memória do Space sincronizada em 13/12, com 49 blocos.",
   "tarefa_atual": "Testar o ganho ambiental de uma ampliação por trecho. A carta 126213 do PLC 1/2019 desenha 51,15 ha da subzona de biodiversidade da Mata da Câmara além de 500 m do CNUC de agosto de 2025, todos a noroeste. Entre 500 m e 1 km, 36,28 ha em continuidade desenhada já estão nos 101,31 ha do entorno. Sobram 0,22 ha no recuo experimental de 10 m. Hipótese de campo, sem raio ótimo, incidência por imóvel ou traçado legal.",
   "proxima_acao": "Procurar na Prefeitura as plantas anexas à Lei 1.300/1982 e à LC 103/2020, memorial, perímetro da equipe e planta da audiência de 05/09/2018 (155513, fl. 56). No processo 511/2026 do manejo, contrato 074, Portaria 891/2026, obter a matriz da oficina, os traçados das pp.225 e 236 e as respostas. Verificar reunião do Conselho (Decreto 10.804/2026), oitiva do COMDEMA e registro de 09/12. Após 16/12 verificar segunda audiência e devolutivas. Priorizar vistoria de ligações e drenagens NO, passagens SO e cursos SE, discordâncias NE. Conferir barreiras, cobertura atual, fauna, direção de fluxo e efeitos para moradores.",
   "bloqueios": [
@@ -12,6 +12,7 @@
   ],
   "notas": [
     "Ler docs/fontes-externas.md e docs/lc-103-2020.md. Usar .venv. ferramentas/fontes_za.py --catalogo camara verifica 43 PDFs, 759 páginas. 10 novos originais, 6 já no projeto, 27 de apoio local. Manifesto com 113 arquivos. Não incluir .kilo/ ou TCC avulso.",
-    "07_fontes_externas.py --manifesto --versionados, 05_gis.py --cartas-pda, comparar_matas.py, conferir_fragilidade_pda.py e teste_painel_verde.py --acervo. 04, 08 e 09 aprovados, 68 pares internos e 49 referências externas. Testes de estudos 320, 390 e 1280 px e leitor 320 e 390 px aprovados localmente. Telas emuladas, sem aparelho físico."
+    "07_fontes_externas.py --manifesto --versionados, 05_gis.py --cartas-pda, comparar_matas.py, conferir_fragilidade_pda.py e teste_painel_verde.py --acervo. 04, 08 e 09 aprovados, 68 pares internos e 49 referências externas. Testes de estudos 320, 390 e 1280 px e leitor 320 e 390 px aprovados localmente. Telas emuladas, sem aparelho físico.",
+    "Conferidos 24 arquivos remotos, incluindo os dez novos PDFs. Percursos públicos aprovados em Chromium 320 e Edge 390 e leitor em Edge 390. Abrir mapa.html?matas=1&foco=noroeste&estudo=zona-de-amortecimento-e-revisao-rejeitada. Prefeitura confirmou a convocação de 16/12 às 18h na Sala Ponto MIS do Centro Cultural Brasital."
   ]
 }
