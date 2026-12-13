@@ -67,6 +67,26 @@ def verificar(browser, base, largura, captura):
     page.locator("#voltar-estudo").click()
     assert urlsplit(page.url).fragment == "apta-regional-de-sao-roque"
     page.goto(base)
+    page.get_by_role("link", name="Licenciamento 2025–2026").click()
+    expect(page.locator("#regime-de-licenciamento-20252026")).to_be_in_viewport()
+    expect(page.locator(".texto")).to_contain_text("15.190/2025")
+    expect(page.locator(".texto")).to_contain_text("3.704,49 m")
+    page.goto(base)
+    page.get_by_role("link", name="Morro do Saboó").click()
+    expect(page.locator("#morro-do-saboo")).to_be_in_viewport()
+    assert page.locator('img[src$="saboo.svg"]').evaluate("async i=>{await i.decode();return i.naturalHeight>0 && i.width<=innerWidth}")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    d25 = page.request.get(urljoin(base, "dados/entorno/d25.json")).json()
+    assert round(d25["parque"]["distancia_divisa_municipal_m"], 2) == 3704.49
+    assert d25["aneis_m"]["3000"]["fora_sao_roque_ha"] == 0.0
+    assert round(d25["saboo"]["distancia_parque_m"], 2) == 7334.01
+    assert d25["saboo"]["conectividade_parque"]["comum"]["intersecao_1km_ha"] == 0.0
+    assert d25["panoramax"]["imagens"] == 0
+    page.goto(base)
+    page.get_by_role("link", name="Imagens ao nível do solo").click()
+    expect(page.locator("#imagens-ao-nivel-do-solo")).to_be_in_viewport()
+    expect(page.locator(".texto")).to_contain_text("Panoramax")
+    page.goto(base)
     page.get_by_role("link", name="Brasital e Sítio Santo Antônio").click()
     expect(page.locator("#patrimonio-e-mata")).to_be_in_viewport()
     assert page.locator('img[src$="carta-viii-emenda-09.png"]').evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
@@ -371,6 +391,15 @@ def verificar(browser, base, largura, captura):
     page.locator("#qa-input").fill("APTA Regional CAVE")
     page.locator("#qa-btn").click()
     expect(page.locator("#qa-resultados")).to_contain_text("1,44 ha")
+    page.locator("#qa-input").fill("Lei 15.190 CETESB")
+    page.locator("#qa-btn").click()
+    expect(page.locator("#qa-resultados")).to_contain_text("15.190/2025")
+    page.locator("#qa-input").fill("Morro do Saboó")
+    page.locator("#qa-btn").click()
+    expect(page.locator("#qa-resultados")).to_contain_text("7,33 km")
+    page.locator("#qa-input").fill("Street View Panoramax")
+    page.locator("#qa-btn").click()
+    expect(page.locator("#qa-resultados")).to_contain_text("Panoramax")
     page.evaluate("qaDossie({lat:-23.520324, lng:-47.128168})")
     expect(page.locator("#qa-dossie")).to_contain_text("distância até o limite fica indeterminada")
     expect(page.locator("#qa-dossie")).not_to_contain_text("limite da RBCV mais próximo")

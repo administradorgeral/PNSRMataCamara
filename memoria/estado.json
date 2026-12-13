@@ -2,18 +2,19 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — Mata da Câmara, São Roque",
   "atualizado_em": "2026-12-13",
   "atualizado_por": "Antigravity",
-  "fase_atual": "D24. Concluída a revisão documental e cartográfica das 15 questões. Nove respondidas, quatro parciais (04, 11, 14, 15), uma com limite de evidência (12, visitação), uma excluída (07, comparação com projetos rejeitados).",
+  "fase_atual": "D25. Incorporados o regime de licenciamento 2025–2026 (Lei 15.190/2025, CETESB 017/2026/P, caducidade dos 3 km da CONAMA 428/473), o polo setentrional do Morro do Saboó (AEIA 2 / ZPPB, 7,33 km, sem conexão florestal contínua) e o protocolo de imagens ao nível do solo (Google Street View § 3.2.3 vs coleta aberta sob LDA/LGPD). Mantido o balanço das 15 questões (9 respondidas, 4 parciais, 1 limite, 1 exclusão).",
   "tarefa_atual": "Ampliar a proteção por trechos. Sudoeste e sudeste concentram a ligação mais estável além dos 500 m. Dos 134,18 ha iniciais, 65,42 ha mantêm o trajeto nos 33 desenhos. A noroeste, conservar as ligações frágeis junto à Estação Experimental. A Lei Orgânica, art. 279, I, II, IV e VI, e a Emenda 51/2025 dão proteção própria à Mata, adjacências, Brasital, APTA e paisagem. O SNUC, arts. 25 e 27, dá base à ZA. Nenhum raio automático.",
   "proxima_acao": "Sem diligência operacional pendente. Começar pelo estudo da ZA, seções de conclusão, APTA, água e balanço. Reabrir a questão pertinente somente com evidência nova ou mudança de escopo. Para melhorar o traçado, procurar a geometria das quatro matrículas e a alternativa da oficina. Usar só mapas e documentos, sem vistoria ou contato. Manter os projetos rejeitados de 2026 apenas no histórico.",
   "bloqueios": [
     "Sem largura ótima, passagem de fauna ou limite jurídico por imóvel. Atos do parque 127,8903 ha, relatório 120,05 ha. Faixa simulada 430,32 ha, texto 165,03 ha. PDA e RBCV reconstruídos só para contexto.",
     "DO 785 p. 19 do PDF, Emenda 51. APTA com cerca de 44 ha e matrículas 4.293, 5.180, 8.422 e 23.778. Sem polígonos, confrontação ou 81,8% de mata confirmados. Brasital sem tombamento federal demonstrado.",
-    "Boa Vista com 107,90 ha externos ao parque. Desconhecida a parte além de 500 m. Captação atual sem posição comprovada. APA a 4,78 km. Carmo sem ligação demonstrada. Fração de São Roque em APM/APRM indeterminada. CIIAGRO 112 com 5.141 dias e lacunas extensas."
+    "Boa Vista com 107,90 ha externos ao parque. Desconhecida a parte além de 500 m. Captação atual sem posição comprovada. APA a 4,78 km. Carmo sem ligação demonstrada. Fração de São Roque em APM/APRM indeterminada. CIIAGRO 112 com 5.141 dias e lacunas extensas.",
+    "D25 (2026-12-13): Lei 15.190/2025 retirou autorização vinculante do gestor e restringiu consulta à ADA com UC/ZA formal; anel de 3 km cabe em São Roque (divisa a 3.704,49 m), mas invade zonas urbanas consolidadas da LC 40/2006. No relatório, Leopardus/Puma são citações de 2015 não registradas em campo. Saboó sem UC no SNUC e sem conexão florestal contínua. Panoramax com 0 imagens em São Roque."
   ],
   "notas": [
-    "territorio/fontes-aguas.json agrupa os três DOCX, 312 entradas e 200 arquivos conferidos. Manifesto de 167 originais versionados. Ler docs/fontes-externas.md e docs/patrimonio-e-mata.md. Dados auxiliares locais conforme D21.",
-    "Reprodução no .venv com fontes_za.py --catalogo aguas, aguas.py --testar, patrimonio.py, teste_patrimonio.py, 05_gis.py --vetores e 04, 08, 09. 28 documentos válidos, 53 normas, 4 estudos e 42 achados. Citações conferidas em 80 pares internos e 70 externos.",
-    "https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#apta-regional-de-sao-roque e #agua-e-clima. No mapa, selecionar Ver vias entre APTA e parque.",
-    "Publicação 573fcfe, GitHub Pages 49165935252 concluído. Conferidos 85/85 arquivos da versão (20 no portal Pages e 65 no repositório) por SHA-256 e 562 links locais. Testes públicos em Chromium 320 e Edge 390 e leitor público em Edge 390 aprovados (larguras emuladas). Memória Space page_5167459a7dd88191801f21744d5d8393 pendente de sincronização (sem conector MCP Space neste ambiente)."
+    "territorio/fontes-aguas.json (312 entradas, 200 arquivos) e territorio/fontes-d25.json (421 URLs únicas, 14 arquivos — 10 versionados em fontes_externas/d25/ e 4 em apoio-za/d25/). Manifesto com 177 arquivos. Ver docs/fontes-externas.md e docs/d25-juridico-saboo-streetview.md.",
+    "Reprodução no .venv com entorno_d25.py --testar, fontes_za.py --catalogo d25 e aguas, aguas.py --testar, patrimonio.py, teste_patrimonio.py, 04, 08, 09. 28 documentos válidos, 61 normas, 16 relações em 12 entidades, 4 estudos e 47 achados. Citações conferidas em 82 pares internos e 76 externos.",
+    "https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#regime-de-licenciamento-20252026, #morro-do-saboo e #imagens-ao-nivel-do-solo.",
+    "Versão D25 em validação para publicação. Última publicação anterior 573fcfe. Memória Space page_5167459a7dd88191801f21744d5d8393."
   ]
 }

@@ -41,6 +41,14 @@
   "novas_copias_locais": 116,
   "nota": "Três índices de pesquisa. Inclui referências repetidas, não coletadas e uma sem endereço. Ver ferramentas/fontes_za.py --catalogo aguas."
  },
+ "bibliografia_d25": {
+  "catalogo": "territorio/fontes-d25.json",
+  "sha256": "952400cb75ee0020a11050d82bb59eb636760858909528786e4451fb499fa707",
+  "entradas": 440,
+  "arquivos_catalogados": 14,
+  "novas_copias_locais": 4,
+  "nota": "Três índices de pesquisa (licenciamento 2025-2026, Morro do Saboó e imagens ao nível do solo). Ver ferramentas/fontes_za.py --catalogo d25."
+ },
  "arquivos": [
   {
    "arquivo": "aguas/apa-itupararanga-semil.geojson",
@@ -510,6 +518,92 @@
    "sha256": "97d754c1e01881d5f94e2f9e465fa95fe37b58c24a3df46989c7b30a9bb93fc6",
    "proveniencia": "MMA, Cadastro Nacional de Unidades de Conservação, agosto de 2025 (polígonos e pontos)",
    "url": "https://dados.mma.gov.br/dataset/unidadesdeconservacao/resource/6ba9a557-87e8-4882-acb7-b3e0f0ea192d"
+  },
+  {
+   "arquivo": "d25/google-streetview-policies.html.bin",
+   "bytes": 210129,
+   "sha256_12": "4c5d974ab09c",
+   "sha256": "4c5d974ab09ce8ba24e649e5e2e9909af0af18ee1ac4da12adc4ff46363314a0",
+   "proveniencia": "Google Maps Platform. Policies and attributions for Street View Static API (consultado em 2026-12-13).",
+   "url": "https://developers.google.com/maps/documentation/streetview/policies"
+  },
+  {
+   "arquivo": "d25/ifsp-flora-sao-roque-2021.pdf",
+   "bytes": 907139,
+   "sha256_12": "2868ae1be04a",
+   "sha256": "2868ae1be04a3930c59341f5437f0b3e4b09062fbe1dd7cd27a972d5f000cb11",
+   "proveniencia": "IFSP Campus São Roque. Levantamento florístico na Estância Turística de São Roque-SP (inclui Área III Guaçu-Saboó).",
+   "url": "https://www.revistaifspsr.com/v19n48_3244.pdf",
+   "paginas": 15,
+   "abertura": "P á g i n a | 32 www.revistaifspsr.com Scientia Vitae | Volume 19 | número 48 | ano 12 | fev./mar./abr. 2025 Levantamento florístico dos Santos Fernando Santiago dos Santos1 IFSP, Campus São Roque Árv"
+  },
+  {
+   "arquivo": "d25/lei-estadual-17348-2021-icms-ambiental.html.bin",
+   "bytes": 14976,
+   "sha256_12": "b83d43379fc4",
+   "sha256": "b83d43379fc4b39f94acffd90fbffbc3d997c910d7d18732081ef471f5d9380c",
+   "proveniencia": "ALESP. Lei Estadual nº 17.348/2021 (altera a Lei nº 3.201/1981 — ICMS Ambiental).",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2021/lei-17348-12.03.2021.html"
+  },
+  {
+   "arquivo": "d25/lei-estadual-17892-2024-icms-ambiental.html.bin",
+   "bytes": 5655,
+   "sha256_12": "0071d917c9ec",
+   "sha256": "0071d917c9ecd0accb02c22f552cb8cab4d82dc778936b399d0cdb248fd77f06",
+   "proveniencia": "ALESP. Lei Estadual nº 17.892/2024 (amplia o ICMS Ambiental paulista para 3% do IPM).",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2024/lei-17892-02.04.2024.html"
+  },
+  {
+   "arquivo": "d25/lei-federal-13709-2018-lgpd.html.bin",
+   "bytes": 310252,
+   "sha256_12": "a099e14ed65e",
+   "sha256": "a099e14ed65e8a149caed04d2fe569a01a739512254f8481ad1ca423f978c9ad",
+   "proveniencia": "Presidência da República. Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD).",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm"
+  },
+  {
+   "arquivo": "d25/lei-federal-15190-2025-lgla.html.bin",
+   "bytes": 350027,
+   "sha256_12": "5a1be965ddfb",
+   "sha256": "5a1be965ddfbe097b56e995a4ce607b4632d1214740d0a9557b85a12d5833309",
+   "proveniencia": "Presidência da República. Lei Federal nº 15.190/2025 (Lei Geral do Licenciamento Ambiental — texto compilado com partes promulgadas).",
+   "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm"
+  },
+  {
+   "arquivo": "d25/lei-federal-9610-1998-lda.html.bin",
+   "bytes": 148434,
+   "sha256_12": "6a4eeb5bad6d",
+   "sha256": "6a4eeb5bad6dd21c76f45d9b6da96bb85fb2e40db9e6d2694290ff0984669a00",
+   "proveniencia": "Presidência da República. Lei Federal nº 9.610/1998 (Lei de Direitos Autorais, arts. 46, VII e 48).",
+   "url": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm"
+  },
+  {
+   "arquivo": "d25/panoramax-sao-roque-2026-12-13.json",
+   "bytes": 26,
+   "sha256_12": "0dd649549089",
+   "sha256": "0dd64954908904afec56dbab0752c22e79a6cb5c34a7e7aab12c50976c7a1da7",
+   "proveniencia": "Panoramax STAC API. Consulta de cobertura no recorte de São Roque (-47.22,-23.62,-47.04,-23.43) em 2026-12-13.",
+   "url": "https://api.panoramax.xyz/api/search?bbox=-47.22,-23.62,-47.04,-23.43&limit=20"
+  },
+  {
+   "arquivo": "d25/resolucao-cetesb-017-2026-p.pdf",
+   "bytes": 342653,
+   "sha256_12": "91dd4ce45732",
+   "sha256": "91dd4ce45732955e1dbb6af07ee3286bd07e66f8dd2794e9d64ac39e66421c96",
+   "proveniencia": "CETESB. Resolução nº 017/2026/P, de 20/03/2026 (adequação de procedimentos às Leis Federais nº 15.190/2025 e 15.300/2025).",
+   "url": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/9bf938f2-4eed-4636-9b29-96cf708c1685/items/9bf14bab-c0fc-4278-9779-c92d9f0724d3/renditions/c9c0af20-99d2-42bd-a2e4-b4cb0d09aaf8?binary=true",
+   "paginas": 3,
+   "abertura": "DIÁRIO OFICIAL DO ESTADO DE SÃO PAULO Publicado na Edição de 2 de abril de 2026 | Caderno Executivo | Seção Atos Normativos RESOLUÇÃO 017/2026/P DISPÕE SOBRE A ADEQUAÇÃO DOS PROCEDIMENTOS DA CETESB AO"
+  },
+  {
+   "arquivo": "d25/stf-ap-618-voto-andre-mendonca.pdf",
+   "bytes": 160366,
+   "sha256_12": "83e33574452c",
+   "sha256": "83e33574452c565a6365b68037b7f4c345e03b017a98a568243d088cd09800de",
+   "proveniencia": "STF. AP 618 ED-ED-EI/RJ — Voto-vogal do Min. André Mendonça (prazo decenal das Resoluções CONAMA 428/2010 e 473/2015).",
+   "url": "https://www.tribunanf.com.br/wp-content/uploads/sites/11/2025/03/conteudo.pdf",
+   "paginas": 8,
+   "abertura": "EMB.INFR. NOS EMB.DECL. NOS EMB.DECL. NA AÇÃO PENAL 618 RIO DE JANEIRO RELATOR : MIN. FLÁVIO DINO EMBTE.(S) : WASHINGTON REIS DE OLIVEIRA ADV.(A/S) : ANTÔNIO CARLOS ALMEIDA CASTRO ADV.(A/S) : LILIANE "
   },
   {
    "arquivo": "estudos-pdm-2026/ata-audiencia-canguera.pdf",

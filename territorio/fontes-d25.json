@@ -1,0 +1,3520 @@
+{
+  "data": "2026-12-13",
+  "nota": "Índice de descoberta D25. Os três DOCX funcionam apenas como pista bibliográfica; afirmações dependem da conferência das fontes primárias. Documentos com dados pessoais ou grande volume ficam em apoio-za/d25 (fora do Git, conforme D21).",
+  "indices": [
+    {
+      "id": "1",
+      "nome": "Proteção Jurídica_ Mata da Câmara.docx",
+      "sha256": "6a16f5455aacf3d156feefb654ac518fea6001262daa0db7727852967921f983",
+      "entradas": 115
+    },
+    {
+      "id": "2",
+      "nome": "Proteção do Morro do Saboó.docx",
+      "sha256": "cec63741910eda51b90602930e1b034f61495b562cc48f28beec98bd8ddc8dfc",
+      "entradas": 140
+    },
+    {
+      "id": "3",
+      "nome": "Street View na Conservação Urbana.docx",
+      "sha256": "c8cb4d1ac56a8dacd3b95d9a06c4989fa2ae410c20bc6619d567ea46774d5786",
+      "entradas": 185
+    }
+  ],
+  "referencias": [
+    {
+      "id": "1-001",
+      "indice": [
+        "1-001"
+      ],
+      "url_indicada": "https://administradorgeral.github.io/PNSRMataCamara/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-002",
+      "indice": [
+        "1-002",
+        "2-094"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-003",
+      "indice": [
+        "1-003"
+      ],
+      "url_indicada": "https://www.anjosbrandao.eco.br/blog/unidade-conservacao-zona-amortecimento-licenciamento",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-004",
+      "indice": [
+        "1-004"
+      ],
+      "url_indicada": "http://engemausp.submissao.com.br/23/anais/download.php?cod_trabalho=467",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-005",
+      "indice": [
+        "1-005",
+        "2-089"
+      ],
+      "url_indicada": "https://www.ipatrimonio.org/sao-roque-sede-do-sitio-santo-antonio/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "d25-ap618-mendonca",
+      "indice": [
+        "1-006"
+      ],
+      "url_indicada": "https://www.tribunanf.com.br/wp-content/uploads/sites/11/2025/03/conteudo.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-007",
+      "indice": [
+        "1-007"
+      ],
+      "url_indicada": "https://www.lorena.sp.gov.br/wordpress/wp-content/uploads/2025/11/LORENA_Etapa-2_P2-1_VS01-compressed.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-008",
+      "indice": [
+        "1-008"
+      ],
+      "url_indicada": "https://www.duartegarcia.com.br/br/noticias/exibir/1077",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-009",
+      "indice": [
+        "1-009"
+      ],
+      "url_indicada": "https://www.mayerbrown.com/pt/insights/publications/2025/08/conama-updates-rules-on-notification-of-management-authorities-of-conservation-units-in-environmental-licensing",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-010",
+      "indice": [
+        "1-010"
+      ],
+      "url_indicada": "https://buzaglodantas.adv.br/2025/10/16/breves-comentarios-acerca-da-resolucao-508-2025-do-conama/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-011",
+      "indice": [
+        "1-011"
+      ],
+      "url_indicada": "https://www.mosello.com.br/noticias/blog/2026/11/17/a-intervencao-de-orgaos-externos-no-licenciamento-ambiental-o-que-diz-o-art-42-da-lgla.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-012",
+      "indice": [
+        "1-012"
+      ],
+      "url_indicada": "https://blog.amblegis.com.br/legislacao-e-compliance/direito-ambiental-e-gestao-de-riscos/lei-15190-stf-renovacao-licenca-de-operacao/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-013",
+      "indice": [
+        "1-013",
+        "2-035"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/S%C3%A3o_Roque_(S%C3%A3o_Paulo)",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-014",
+      "indice": [
+        "1-014",
+        "2-036"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/S%C3%A3o_Roque_(S%C3%A3o_Paulo",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-015",
+      "indice": [
+        "1-015"
+      ],
+      "url_indicada": "https://www.researchgate.net/figure/Figura-1-Aspecto-geral-da-area-de-estudo-Mata-da-Camara-Sao-Roque-SP_fig1_330727133",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-016",
+      "indice": [
+        "1-016"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/icsapos.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-017",
+      "indice": [
+        "1-017",
+        "2-004"
+      ],
+      "url_indicada": "http://docs.google.com/unknown_url",
+      "situacao": "invalida"
+    },
+    {
+      "id": "1-018",
+      "indice": [
+        "1-018"
+      ],
+      "url_indicada": "https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=17730994&cdForo=0",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-019",
+      "indice": [
+        "1-019"
+      ],
+      "url_indicada": "https://pt.scribd.com/document/549497506/Licenciamento-Ambiental-5-Edicao-Eduardo-Fortunato-Bim",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-020",
+      "indice": [
+        "1-020",
+        "2-015"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-021",
+      "indice": [
+        "1-021",
+        "2-016"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-022",
+      "indice": [
+        "1-022",
+        "2-005"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_consolidacao_proposta_06100128.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-023",
+      "indice": [
+        "1-023",
+        "2-012"
+      ],
+      "url_indicada": "https://jeonline.com.br/noticia/37399/camara-sao-roque-rejeita-plano-diretor",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-024",
+      "indice": [
+        "1-024",
+        "2-102"
+      ],
+      "url_indicada": "https://www.mundon.com.br/materias-geral/c%C3%A2mara-de-s%C3%A3o-roque-rejeita-novo-plano-diretor",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-025",
+      "indice": [
+        "1-025"
+      ],
+      "url_indicada": "https://www.informasaoroque.com.br/informasaoroque/2026/10/22/revisao-do-plano-diretor/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-026",
+      "indice": [
+        "1-026"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-027",
+      "indice": [
+        "1-027"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/lc_39_2006_vigente_plano_diretor_21102031.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-028",
+      "indice": [
+        "1-028",
+        "2-066"
+      ],
+      "url_indicada": "http://www.aultimaarcadenoe.com.br/lista-de-aves-da-mata-da-camara/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-029",
+      "indice": [
+        "1-029",
+        "2-064"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/Parque_Natural_Municipal_de_S%C3%A3o_Roque_-_%E2%80%9CMata_da_C%C3%A2mara%E2%80%9D",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-030",
+      "indice": [
+        "1-030"
+      ],
+      "url_indicada": "https://www.ipef.br/publicacoes/stecnica/nr32/cap15.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-031",
+      "indice": [
+        "1-031"
+      ],
+      "url_indicada": "https://madronaadvogados.com.br/publicacoes/conhecimento-em-foco/resolucao-da-cetesb-ajusta-licenciamento-ambiental-a-nova-lei-geral-de-licenciamento-ambiental-2/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-032",
+      "indice": [
+        "1-032"
+      ],
+      "url_indicada": "https://dhg1h5j42swfq.cloudfront.net/2017/07/19110558/PDF-AMBIENTAL-OAB-2017.pptx",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-033",
+      "indice": [
+        "1-033"
+      ],
+      "url_indicada": "https://www.mpf.mp.br/o-mpf/unidades/pr-pi/noticias/justica-atende-pedido-do-mpf-e-suspende-lei-estadual-que-reduzia-protecao-ambiental-no-litoral-do-piaui/liminarmonumentonaturaldasitans-pdf-ab98ac8b/@@download/file/LiminarMonumentoNaturaldasItans.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-034",
+      "indice": [
+        "1-034"
+      ],
+      "url_indicada": "https://repositorio.ufsc.br/bitstream/handle/123456789/265886/PGEA0797-D.pdf?sequence=-1&isAllowed=y",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-035",
+      "indice": [
+        "1-035"
+      ],
+      "url_indicada": "https://www.mpf.mp.br/atuacao/meio-ambiente-e-patrimonio-historico/sessoes/revisao/sessoes/sessoes-anteriores/2024/arquivos/ata-645-publicada.pdf/@@download/file/ATA%20645%20PUBLICADA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-036",
+      "indice": [
+        "1-036"
+      ],
+      "url_indicada": "https://transparencia.mpf.mp.br/conteudo/diarios-e-boletins/diario-eletronico-dmpf-e/2024/DMPF-EXTRAJUDICIAL-2024-09-05.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-037",
+      "indice": [
+        "1-037"
+      ],
+      "url_indicada": "https://williamfreire.com.br/areas-do-direito/direito-ambiental/resolucao-conama-n-508-de-29-de-julho-de-2025/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-038",
+      "indice": [
+        "1-038"
+      ],
+      "url_indicada": "https://www.omniaonline.com.br/conama-atualiza-regra-para-reforcar-a-protecao-de-unidades-de-conservacao-no-licenciamento-ambiental-sga/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-039",
+      "indice": [
+        "1-039"
+      ],
+      "url_indicada": "https://escoladomeioambiente.com.br/blog/lei-geral-do-licenciamento-ambiental/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-040",
+      "indice": [
+        "1-040"
+      ],
+      "url_indicada": "https://www.sindiplast.org.br/noticias/licenciamento-ambiental-atualizacao-regulatoria/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-041",
+      "indice": [
+        "1-041"
+      ],
+      "url_indicada": "https://doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/resolucao-017-2026-p-202604011133161991747324",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-042",
+      "indice": [
+        "1-042"
+      ],
+      "url_indicada": "https://noticias.stf.jus.br/postsnoticias/partidos-e-associacoes-questionam-pontos-da-lei-geral-de-licenciamento-ambiental/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-043",
+      "indice": [
+        "1-043"
+      ],
+      "url_indicada": "https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-12-2/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-044",
+      "indice": [
+        "1-044"
+      ],
+      "url_indicada": "https://razuk.adv.br/mpf-se-manifesta-pela-inconstitucionalidade-parcial-da-lei-geral-do-licenciamento-ambiental-lei-no-15-190-2025/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-045",
+      "indice": [
+        "1-045"
+      ],
+      "url_indicada": "https://www12.senado.leg.br/radio/1/noticia/2026/08/26/lei-sobre-licenciamento-ambiental-tem-julgamento-adiado-pelo-stf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-046",
+      "indice": [
+        "1-046"
+      ],
+      "url_indicada": "https://areamb.com.br/stf-retira-pauta-virtual-lei-geral-licenciamento/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-047",
+      "indice": [
+        "1-047"
+      ],
+      "url_indicada": "https://lawletter.com.br/noticia/sem-decisao-do-stf-quem-usa-licenca-ambiental-simplificada-deve-guardar-provas-diz-advogado",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-048",
+      "indice": [
+        "1-048"
+      ],
+      "url_indicada": "https://editoraforum.com.br/noticias/coluna-regulacao-concessoes/a-infraestrutura-na-agenda-do-stf-sessoes-canceladas-tornaram-visivel-um-problema-estrutural-que-antecede-as-investigacao-ligadas-ao-banco-master/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-cetesb-017",
+      "indice": [
+        "1-049"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/9bf938f2-4eed-4636-9b29-96cf708c1685/items/9bf14bab-c0fc-4278-9779-c92d9f0724d3/renditions/c9c0af20-99d2-42bd-a2e4-b4cb0d09aaf8?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-050",
+      "indice": [
+        "1-050"
+      ],
+      "url_indicada": "https://legale.com.br/blog/licenciamento-ambiental-em-unidades-de-conservacao-guia-juridico-completo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-lgla-15190",
+      "indice": [
+        "1-051"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-052",
+      "indice": [
+        "1-052"
+      ],
+      "url_indicada": "https://mkt.estrategia.com/concursos/wp-content/uploads/sites/2/2026/03/ID-481-Descomplicando-a-Lei-Geral-do-Licenciamento-Ambiental.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-053",
+      "indice": [
+        "1-053"
+      ],
+      "url_indicada": "https://firjan.com.br/data/files/48/E1/38/37/093CC910B13359B9D8284EA8/10%20-%20Licenciamento%20-%20Maria%20do%20Socorro%20Castelo%20Branco%20CNI.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-054",
+      "indice": [
+        "1-054"
+      ],
+      "url_indicada": "https://buzaglodantas.adv.br/2026/01/15/lei-da-mata-atlantica-e-a-anuencia-previa-do-ibama/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-055",
+      "indice": [
+        "1-055"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/tcc_susi.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-056",
+      "indice": [
+        "1-056"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5053-2019",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-057",
+      "indice": [
+        "1-057",
+        "2-006"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-058",
+      "indice": [
+        "1-058"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/tabela_do_plano_diretor_29123010.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-059",
+      "indice": [
+        "1-059"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-060",
+      "indice": [
+        "1-060"
+      ],
+      "url_indicada": "https://mtcservicos.com/servicos/licenciamento-ambiental",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-061",
+      "indice": [
+        "1-061"
+      ],
+      "url_indicada": "https://petrolgroup.pro/normas-de-localizacao-para-postos-de-combustivel/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-062",
+      "indice": [
+        "1-062"
+      ],
+      "url_indicada": "https://www.mosello.com.br/conteudo/not/001/cont/arquivos/LGLA%20-%20Vetos%20-%20Mosello%2001.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-063",
+      "indice": [
+        "1-063"
+      ],
+      "url_indicada": "https://www.anamma.org.br/single-post/nota-p%C3%BAblica-da-anamma-sobre-a-lei-15-190-2025-leigeral-de-licenciamento-ambiental-lgla",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-064",
+      "indice": [
+        "1-064"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-065",
+      "indice": [
+        "1-065"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-066",
+      "indice": [
+        "1-066",
+        "2-010"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/plano-de-manejo-da-mata-da-camara-avanca-com-oficinas-participativas-em-sao-roque/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-067",
+      "indice": [
+        "1-067"
+      ],
+      "url_indicada": "https://www.scielo.br/j/rarv/a/cMKG7rrqnPGvNwjHnTjG9tw/?lang=pt",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-068",
+      "indice": [
+        "1-068"
+      ],
+      "url_indicada": "https://www.originalwisdom.com/wp-content/uploads/bsk-pdf-manager/2019/04/Norris-et-al_2006_Terrestrial-mammal-responses-to-edges-in-Amazonian-forest-patches-a-study-based-on-track-stations.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-069",
+      "indice": [
+        "1-069"
+      ],
+      "url_indicada": "https://www.scielo.br/j/bjb/a/LQVdVJ6nhSqc6BsksXj9DHS/?format=pdf&lang=en",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-070",
+      "indice": [
+        "1-070"
+      ],
+      "url_indicada": "https://cea-unesp.org.br/holos/article/download/8192/6349/48946",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-071",
+      "indice": [
+        "1-071"
+      ],
+      "url_indicada": "https://repositorio.unesp.br/bitstreams/8439e8ff-b271-4f51-95f7-a0dd566674a7/download",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-072",
+      "indice": [
+        "1-072"
+      ],
+      "url_indicada": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2026-12/09-ppf_semestral_jul-dez_2025.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-073",
+      "indice": [
+        "1-073"
+      ],
+      "url_indicada": "https://pt.scribd.com/document/694085025/PORTARIA-MMA-N%C2%BA-148-DE-7-DE-JUNHO-DE-2022-PORTARIA-MMA-N%C2%BA-148-DE-7-DE-JUNHO-DE-2022-DOU-Imprensa-Nacional",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-074",
+      "indice": [
+        "1-074"
+      ],
+      "url_indicada": "https://www.gov.br/mpa/pt-br/assuntos/pesca-amadora-e-esportiva/rede-pesca-brasil/comites-permanentes-de-gestao-cpgs/cpg-demersais-norte-e-nordeste/Ata1SessoOrdinriaCPGDemersaisNNE14e15dedezembrode2022.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-075",
+      "indice": [
+        "1-075"
+      ],
+      "url_indicada": "https://valpaebmstorage.blob.core.windows.net/eia/AGF_G1_VALE_EIA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-076",
+      "indice": [
+        "1-076"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2025/02/Avaliacao-Ambiental-2024-Tabatinga-Mococa-Atualizacao-2024b-2_Compressed-small.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-077",
+      "indice": [
+        "1-077"
+      ],
+      "url_indicada": "https://adusp.org.br/wp-content/uploads/2023/11/lvrverm20101.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-078",
+      "indice": [
+        "1-078"
+      ],
+      "url_indicada": "https://scispace.com/pdf/ecologia-da-jaguatirica-leopardus-pardalis-linnaeus-1758-na-57u8kdtbpg.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-079",
+      "indice": [
+        "1-079"
+      ],
+      "url_indicada": "https://www.preprints.org/manuscript/202405.1821",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-080",
+      "indice": [
+        "1-080"
+      ],
+      "url_indicada": "https://rodovias.motiva.com.br/content/dam/conteudo-multicanal/rodovias/conteudo/pt/midia/obras-ccr/ras_duplicacao_br_376.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-081",
+      "indice": [
+        "1-081"
+      ],
+      "url_indicada": "https://www.informasaoroque.com.br/informasaoroque/wp-content/uploads/2022/11/Vertebrados-da-Mata-da-Camara.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-082",
+      "indice": [
+        "1-082"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/tccescanhoela.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-083",
+      "indice": [
+        "1-083"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-marquinho-arruda-comemora-alargamento-da-rua-carlos-ghirardello-no-jardim-rene",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-084",
+      "indice": [
+        "1-084"
+      ],
+      "url_indicada": "https://www.guiasaoroque.com.br/imoveis/imovel/terreno-rua-carlos-ghirardello-no-bairro-jardim-rene-sao-roque-sp-148565",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-085",
+      "indice": [
+        "1-085"
+      ],
+      "url_indicada": "https://www.imovelweb.com.br/imoveis-venda-sao-roque-sp-drc-rua-carlos-ghirardello.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-086",
+      "indice": [
+        "1-086"
+      ],
+      "url_indicada": "https://dspace.doctum.edu.br/jspui/bitstream/123456789/3551/1/Luisa%20Carla.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-087",
+      "indice": [
+        "1-087"
+      ],
+      "url_indicada": "https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ITA?seq=1744364&tipo=0&nreg=201800261083&SeqCgrmaSessao&CodOrgaoJgdr&dt=20180829&formato=PDF&salvar=false",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-088",
+      "indice": [
+        "1-088"
+      ],
+      "url_indicada": "https://www.stj.jus.br/websecstj/cgi/revista/REJ.cgi/ITA?seq=1744364&tipo=0&nreg=201800261083&SeqCgrmaSessao=&CodOrgaoJgdr=&dt=20180829&formato=PDF&salvar=false",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-089",
+      "indice": [
+        "1-089"
+      ],
+      "url_indicada": "https://andere.adv.br/desapropriacao-indireta-app-esvaziamento-economico-iptu-tjsp/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-090",
+      "indice": [
+        "1-090",
+        "2-001"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2020/07/inventarioflorestal2020.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-091",
+      "indice": [
+        "1-091"
+      ],
+      "url_indicada": "https://jornalggn.com.br/politica/escritor-pedro-bandeira-faz-apelo-contra-mudanca-em-sao-roque-que-devasta-a-mata-atlantica/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-092",
+      "indice": [
+        "1-092",
+        "2-127"
+      ],
+      "url_indicada": "http://www.kleberpatricio.com.br/meio-ambiente-responsabilidade-social/sao-roque-lidera-desmatamento-da-mata-atlantica-em-sp/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-093",
+      "indice": [
+        "1-093",
+        "2-048"
+      ],
+      "url_indicada": "https://www.eca.usp.br/acervo/producao-academica/003010784.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-094",
+      "indice": [
+        "1-094"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Arquivo/369035",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-095",
+      "indice": [
+        "1-095"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=351231",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-096",
+      "indice": [
+        "1-096",
+        "2-007"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/39-2006",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-097",
+      "indice": [
+        "1-097"
+      ],
+      "url_indicada": "http://colecaotaipadepilao.yolasite.com/circuito-taypa-de-pilo.php",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-098",
+      "indice": [
+        "1-098"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/noticia/?id=306787",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-099",
+      "indice": [
+        "1-099"
+      ],
+      "url_indicada": "https://www.unilim.fr/trahs/index.php?id=2113&lang=fr",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-100",
+      "indice": [
+        "1-100"
+      ],
+      "url_indicada": "https://cdn-blog-cj.estrategia.com/portal/wp-content/uploads/2026/11/03115941/Prova-comentada-PC-MA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-101",
+      "indice": [
+        "1-101"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=201303257564&dt_publicacao=07/11/2016",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-102",
+      "indice": [
+        "1-102"
+      ],
+      "url_indicada": "https://planilha.tramitacaointeligente.com.br/blog/jurisprudencia/50045392820204020000-12082020-direito-ambiental-agravo-acao-civil-publica-liminar-empreendimento-imobiliario-duque-de-caxias-rebio-do-tingua-proximidade-corredor-ecologico-principio-da-precaucao",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-103",
+      "indice": [
+        "1-103"
+      ],
+      "url_indicada": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2024/23062024-Principio-da-precaucao-a-obrigacao-de-proteger-o-meio-ambiente-mesmo-quando-o-dano-e-incerto.aspx",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-104",
+      "indice": [
+        "1-104"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?livre=SUMULA+INPATH(TIPO)+AND+618+INPATH(NUM)&b=SUMU&p=false&l=10&i=1&ordenacao=-@NUM&h=true",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-105",
+      "indice": [
+        "1-105"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?livre=SUMULA+INPATH%28TIPO%29+AND+618+INPATH%28NUM%29&b=SUMU&p=false&l=10&i=1&ordenacao=-@NUM&h=true",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-106",
+      "indice": [
+        "1-106"
+      ],
+      "url_indicada": "https://ddsa.com.br/sumula-618-do-stj-inversao-do-onus-da-prova-em-acoes-de-reparacao-de-dano-ambiental/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-107",
+      "indice": [
+        "1-107"
+      ],
+      "url_indicada": "https://www.doe.sp.gov.br/executivo/ministerio-publico/aviso-n-275-2024-csmp-de-15-08-2024-2024081511414199516031",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-108",
+      "indice": [
+        "1-108"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2024/06/20/justica-determina-que-governo-estadual-crie-plano-de-manejo-para-preservacao-da-area-de-protecao-ambiental-em-cabreuva.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-109",
+      "indice": [
+        "1-109"
+      ],
+      "url_indicada": "https://mpsp.mp.br/w/decisao-judicial-atende-promotoria-e-impoe-prazo-para-plano-de-manejo-da-apa-cabreuva",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-110",
+      "indice": [
+        "1-110"
+      ],
+      "url_indicada": "https://api.tjsp.jus.br/Handlers/Handler/FileFetch.ashx?codigo=173911",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-111",
+      "indice": [
+        "1-111"
+      ],
+      "url_indicada": "https://planilha.tramitacaointeligente.com.br/blog/jurisprudencia/00039190220098260642-10112011-tjsp-apelacao-civel-0003919-0220098260642-rel-jose-renato-nalini-julgado-em-10112011",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-112",
+      "indice": [
+        "1-112"
+      ],
+      "url_indicada": "https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=17206118&cdForo=0",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-113",
+      "indice": [
+        "1-113"
+      ],
+      "url_indicada": "https://pdfcoffee.com/licenciamento-ambiental-5-ediao-eduardo-fortunato-bim-pdf-free.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-114",
+      "indice": [
+        "1-114"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=201702882675",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "1-115",
+      "indice": [
+        "1-115",
+        "2-099"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/09/04/apos-acao-popular-justica-suspende-votacao-do-plano-diretor-na-camara-de-sao-roque.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-002",
+      "indice": [
+        "2-002"
+      ],
+      "url_indicada": "https://pt.scribd.com/document/626051711/tabela-municipio-inventario-florestal-if-2020-1",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-003",
+      "indice": [
+        "2-003"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/portaleducacaoambiental/sites/11/2025/01/INVENTARIOflorestal_livroFINAL_compressed.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-008",
+      "indice": [
+        "2-008"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/guto-issa-confirma-aquisicao-do-morro-do-saboo-pelo-municipio/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-009",
+      "indice": [
+        "2-009"
+      ],
+      "url_indicada": "https://teses.usp.br/teses/disponiveis/100/100140/tde-03112025-172006/publico/TESE_versao_corrigida.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-011",
+      "indice": [
+        "2-011"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/camara-de-sao-roque-rejeita-projeto-ligado-a-revisao-do-plano-diretor-prefeitura-podera-reapresenta-lo-em-2027/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-013",
+      "indice": [
+        "2-013"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-014",
+      "indice": [
+        "2-014"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/apresentacao_1_audiencia_saboo_06063533.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-017",
+      "indice": [
+        "2-017"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-julio-mariano-comenta-o-morro-do-saboo-pede-socorro",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-ata-saboo",
+      "indice": [
+        "2-018"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/5-_ata_audiencia_saboo_28033825.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-019",
+      "indice": [
+        "2-019"
+      ],
+      "url_indicada": "https://attempo.net/queimadas/sp/sao-roque",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-020",
+      "indice": [
+        "2-020"
+      ],
+      "url_indicada": "https://www.guiasaoroque.com.br/empregos/operador-de-britagem-20765",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-021",
+      "indice": [
+        "2-021"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation//6114/deliberacao-304-parecer-catarina.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-022",
+      "indice": [
+        "2-022"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/6189-2026",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-023",
+      "indice": [
+        "2-023"
+      ],
+      "url_indicada": "https://www.sabesp.com.br/a-sabesp/central-noticias/noticias/sao-roque-tera-r-524-milhoes-em-investimentos-para-ampliar-agua-e-esgoto-ate-2029-26-08-2026",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-024",
+      "indice": [
+        "2-024"
+      ],
+      "url_indicada": "https://semil.sp.gov.br/icms-ambiental/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-025",
+      "indice": [
+        "2-025"
+      ],
+      "url_indicada": "https://www.turisaor.hospedasite.com/-morro-do-saboo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-026",
+      "indice": [
+        "2-026"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v1_07051332.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "d25-ifsp-flora-2021",
+      "indice": [
+        "2-027"
+      ],
+      "url_indicada": "https://www.revistaifspsr.com/v19n48_3244.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-028",
+      "indice": [
+        "2-028"
+      ],
+      "url_indicada": "https://sunrise.maplogs.com/pt/morro_do_sabo_s_o_roque_regi_o_metropolitana_de_sorocaba_s_o_paulo_brazil.518740.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-029",
+      "indice": [
+        "2-029"
+      ],
+      "url_indicada": "https://decaronacomsaoroque.wordpress.com/2016/05/20/roteiro-morro-do-saboo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-030",
+      "indice": [
+        "2-030"
+      ],
+      "url_indicada": "http://www.brasilvertical.com.br/index.php?view=article&catid=59:trekking&id=219:serra-do-ribeirao-travessia-saboo-sao-roque&format=pdf&option=com_content&Itemid=61",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-031",
+      "indice": [
+        "2-031"
+      ],
+      "url_indicada": "http://www.brasilvertical.com.br/index.php?view=article&catid=59%3Atrekking&id=219%3Aserra-do-ribeirao-travessia-saboo-sao-roque&format=pdf&option=com_content&Itemid=61",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-032",
+      "indice": [
+        "2-032"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/6728/4diagnstico-meio-fsico.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-033",
+      "indice": [
+        "2-033"
+      ],
+      "url_indicada": "https://www.guiasaoroque.com.br/guia/turismo/morro-do-saboo-3902-10869",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-034",
+      "indice": [
+        "2-034"
+      ],
+      "url_indicada": "https://decaronacomsaoroque.wordpress.com/2016/05/17/atrativos-naturais-de-sao-roque/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-037",
+      "indice": [
+        "2-037"
+      ],
+      "url_indicada": "https://www.descubrasaoroque.com.br/lugares/morro-do-saboo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-038",
+      "indice": [
+        "2-038"
+      ],
+      "url_indicada": "https://sitiodelazer.com.br/sobre-nos/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-039",
+      "indice": [
+        "2-039"
+      ],
+      "url_indicada": "https://foccusbr.com.br/plataformas-elevatorias-locais/em-sao-roque/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-040",
+      "indice": [
+        "2-040"
+      ],
+      "url_indicada": "https://repositorio.unesp.br/bitstream/handle/11449/102945/nogueira_fr_dr_rcla.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-041",
+      "indice": [
+        "2-041"
+      ],
+      "url_indicada": "https://www.arsgeologia.com.br/GEOLOGIA%20DA%20ENGENHARIA-4ed-2023.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-042",
+      "indice": [
+        "2-042"
+      ],
+      "url_indicada": "https://comiteat.sp.gov.br/wp-content/uploads/2020/03/FABHAT_MINU_VOL_3_PDPA_Sist_Isola.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-043",
+      "indice": [
+        "2-043"
+      ],
+      "url_indicada": "https://www.ige.unicamp.br/terraedidatica/v10_2/PDF10-2/Tdv10_2-92-4.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-044",
+      "indice": [
+        "2-044"
+      ],
+      "url_indicada": "https://rigeo.sgb.gov.br/bitstream/doc/25333/1/relatorio_atibaia.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-045",
+      "indice": [
+        "2-045"
+      ],
+      "url_indicada": "https://aventurebox.com/elas-outdoor/lendas-morro-do-saboo",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-046",
+      "indice": [
+        "2-046"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_completa_27031019.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-047",
+      "indice": [
+        "2-047"
+      ],
+      "url_indicada": "https://altamontanha.com/a-cachu-do-saboo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-049",
+      "indice": [
+        "2-049"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/documents/7000/mapadedemandas.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-050",
+      "indice": [
+        "2-050"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/6728/3diagnstico-meio-biotico.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-051",
+      "indice": [
+        "2-051"
+      ],
+      "url_indicada": "https://www.doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/portaria-do-gerente-de-gestao-de-outorgas-da-sp-aguas-de-14-de-setembro-de-2026-20260914113311722142123263",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-052",
+      "indice": [
+        "2-052"
+      ],
+      "url_indicada": "https://smastr20.blob.core.windows.net/conesan/Sao%20Roque_AE_DU_RS_2011.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-053",
+      "indice": [
+        "2-053"
+      ],
+      "url_indicada": "https://repositorio.ipen.br/bitstreams/18ec6818-8ca3-4a45-bda0-e13d4007f228/download",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-054",
+      "indice": [
+        "2-054"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126196",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-055",
+      "indice": [
+        "2-055"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v2_07051433.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-056",
+      "indice": [
+        "2-056"
+      ],
+      "url_indicada": "https://www.imovelweb.com.br/rurais-fazenda-venda-sao-paulo-4-quartos.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-057",
+      "indice": [
+        "2-057"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/4838-2018/Arquivos/1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-058",
+      "indice": [
+        "2-058"
+      ],
+      "url_indicada": "https://tratamentodeagua.com.br/artigo/entradas-antropicas-qualidade-aguas-superficiais-sp/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-059",
+      "indice": [
+        "2-059"
+      ],
+      "url_indicada": "https://jeonline.com.br/noticia/24721/prefeitura-de-sao-roque-inicia-2021-com-cerca-de-r-14-milhoes-livres-em-caixa",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-060",
+      "indice": [
+        "2-060"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/9116/protocolos-fehidro-2020.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-061",
+      "indice": [
+        "2-061"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5178-2021",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-062",
+      "indice": [
+        "2-062"
+      ],
+      "url_indicada": "http://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/08/Apresentacao-Audiencia-PDSR-09.08.2023-1.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-063",
+      "indice": [
+        "2-063"
+      ],
+      "url_indicada": "https://infosanbas.org.br/municipio/sao-roque-sp/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-065",
+      "indice": [
+        "2-065"
+      ],
+      "url_indicada": "https://caesegatos.com.br/bugio-ruivo-ameacado-de-extincao-e-resgatado-em-telhado-de-casa-em-piedade-sp/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-067",
+      "indice": [
+        "2-067"
+      ],
+      "url_indicada": "https://caesegatos.com.br/sao-roque-tera-passagem-ecologica-para-proteger-animais-silvestres-de-atropelamentos-e-outros-riscos-ambientais/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-068",
+      "indice": [
+        "2-068"
+      ],
+      "url_indicada": "https://girosa.com.br/gestao-municipal-de-sao-roque-investiga-morte-suspeita-de-onca-parda/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-069",
+      "indice": [
+        "2-069"
+      ],
+      "url_indicada": "https://www.portalporque.com.br/sorocaba-regiao/mestrado-de-professor-retrata-historia-da-resistencia-de-escravos-em-sao-roque/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-070",
+      "indice": [
+        "2-070"
+      ],
+      "url_indicada": "https://www.ipatrimonio.org/sao-roque-quilombo-carmo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-071",
+      "indice": [
+        "2-071"
+      ],
+      "url_indicada": "https://srq.ifsp.edu.br/component/content/article/97-comunicacao-social/comunicados/2206-cultura-e-patrimonio-uma-imersao-historica-por-sao-roque-com-o-grupo-serranias",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-072",
+      "indice": [
+        "2-072"
+      ],
+      "url_indicada": "https://girosa.com.br/sao-roque-morro-do-saboo-deve-ser-transformado-em-parque-municipal/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-073",
+      "indice": [
+        "2-073"
+      ],
+      "url_indicada": "https://tourjundiahy.com.br/serra-do-voturuna",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-074",
+      "indice": [
+        "2-074"
+      ],
+      "url_indicada": "https://acervo.socioambiental.org/acervo/noticias/construcao-de-aeroporto-ameaca-flora-e-fauna-de-mata-atlantica-no-interior-de-sao",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-075",
+      "indice": [
+        "2-075"
+      ],
+      "url_indicada": "https://www.ipatrimonio.org/sao-roque-serra-do-boturuna/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-076",
+      "indice": [
+        "2-076"
+      ],
+      "url_indicada": "https://buscarlicitacao.com.br/licitacoes/segmento/pavimentacao-infraestrutura-viaria/sao-roque/3550605",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-077",
+      "indice": [
+        "2-077"
+      ],
+      "url_indicada": "https://cms.sosma.org.br/wp-content/uploads/2023/08/Base-de-Dados_UCs-municipais_2022.xlsx",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-078",
+      "indice": [
+        "2-078"
+      ],
+      "url_indicada": "https://parquesereservas.com.br/unidade-de-conservacao/rppn-voturuna-v/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-079",
+      "indice": [
+        "2-079"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/Ara%C3%A7ariguama",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-080",
+      "indice": [
+        "2-080"
+      ],
+      "url_indicada": "http://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/04/ATA-67a-ASSEMBLEIA-GERAL-COMDEMA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-081",
+      "indice": [
+        "2-081"
+      ],
+      "url_indicada": "https://www.artesp.sp.gov.br/artesp/noticias/governo+de+sp+amplia+infraestrutura+rodoviaria+entre+sao+roque+e+aracariguama",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-082",
+      "indice": [
+        "2-082"
+      ],
+      "url_indicada": "https://grandesconstrucoes.com.br/noticias/?slug=governo-de-sp-investe-r-174-milhoes-em-rodovias-entre-sao-roque-e-aracariguama",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-083",
+      "indice": [
+        "2-083"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/48-2008",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-084",
+      "indice": [
+        "2-084"
+      ],
+      "url_indicada": "https://reservasdabiosfera.org.br/wp-content/uploads/2021/11/Livro-RBCV-Servic%CC%A7os-Ecossistemicos.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-085",
+      "indice": [
+        "2-085"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/noticia/?id=347271",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-086",
+      "indice": [
+        "2-086"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2019/02/Ata-37%C2%AA-Assembleia-Geral-do-COMDEMA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-087",
+      "indice": [
+        "2-087"
+      ],
+      "url_indicada": "https://redebrasilsustentavel.org.br/wp-content/uploads/2024/03/123-Projeto-de-Lei-34_2022-PL-34-2022-L.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-088",
+      "indice": [
+        "2-088"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/vereador-solicita-reativacao-do-conselho-de-patrimonio-historico/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-090",
+      "indice": [
+        "2-090"
+      ],
+      "url_indicada": "http://www.camarasaoroque.sp.gov.br/wp-content/uploads/2022/02/Ata-12a-Sessao-Ordinaria-de-2022-ata-12a-SO-25.04.2022.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-091",
+      "indice": [
+        "2-091"
+      ],
+      "url_indicada": "https://lucasdimario.com/2026/09/30/hoje-e-dia-de-celebrar-e-preservar-o-morro-do-saboo-um-dos-simbolos-de-sao-roque/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-092",
+      "indice": [
+        "2-092"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-093",
+      "indice": [
+        "2-093"
+      ],
+      "url_indicada": "https://www.jornalcruzeiro.com.br/sorocaba/informacao-livre/2022/06/695098-morro-do-saboo-deve-se-transformar-em-parque.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-095",
+      "indice": [
+        "2-095"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/portal/0/galeria-de-videos/575/cp-0042026---pavimentacao-de-acesso-ao-parque-do-saboo-no-municipio-de-sao-roquesp",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-096",
+      "indice": [
+        "2-096"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10614-2025",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-097",
+      "indice": [
+        "2-097"
+      ],
+      "url_indicada": "https://buscarlicitacao.com.br/licitacao/sp/sao-roque/70946009000175-1-000075/2026/edital-n-4-processo-220-2026",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-098",
+      "indice": [
+        "2-098"
+      ],
+      "url_indicada": "https://portaldatransparencia.gov.br/convenios/964031",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-100",
+      "indice": [
+        "2-100"
+      ],
+      "url_indicada": "https://www.granjaviana.com.br/noticia/atores-globais-contra-plano-diretor-e-o-desmatamento",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-101",
+      "indice": [
+        "2-101"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/todas/revisao-do-plano-diretor-avanca-para-etapa-legislativa-1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-103",
+      "indice": [
+        "2-103"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/9792-2022",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-104",
+      "indice": [
+        "2-104"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5023",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-105",
+      "indice": [
+        "2-105"
+      ],
+      "url_indicada": "https://empresas.serasaexperian.com.br/consulta-gratis/JOSE-EDUARDO-PEREIRA-09448609000526",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-106",
+      "indice": [
+        "2-106"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/morro-do-saboo-e-atingido-por-queimada/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-107",
+      "indice": [
+        "2-107"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=220592",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-108",
+      "indice": [
+        "2-108"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/incendio-florestal-atinge-111-mil-m%C2%B2-em-area-proxima-ao-paco-municipal-de-mairinque/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-109",
+      "indice": [
+        "2-109"
+      ],
+      "url_indicada": "https://calculadorarural.com.br/queimadas/sp",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-110",
+      "indice": [
+        "2-110"
+      ],
+      "url_indicada": "https://jeonline.com.br/noticia/34602/defesa-civil-sao-roque-participa-operacao-estadual",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-111",
+      "indice": [
+        "2-111"
+      ],
+      "url_indicada": "https://loucosportrilhassp.com.br/trilhas/por-do-sol-no-morro-do-saboo-sao-roque-sp",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-112",
+      "indice": [
+        "2-112"
+      ],
+      "url_indicada": "https://www.youtube.com/watch?v=wd45xFYsi-g",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-113",
+      "indice": [
+        "2-113"
+      ],
+      "url_indicada": "https://mulhercasadaviaja.com/8-atracoes-da-rota-do-vinho-de-sao-roque/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-114",
+      "indice": [
+        "2-114"
+      ],
+      "url_indicada": "https://runff.com.br/evento/14",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-115",
+      "indice": [
+        "2-115"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/em-1995-a-quilometrica-espera-pela-duplicacao-da-raposo-tavares-roque-paschoal-delegado-regional-e-erosao-do-morro-do-saboo/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-116",
+      "indice": [
+        "2-116"
+      ],
+      "url_indicada": "https://horasp.com.br/category/cidades/sao-roque/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-117",
+      "indice": [
+        "2-117"
+      ],
+      "url_indicada": "https://portaldenoticias.policiamilitar.sp.gov.br/helicoptero-aguia-resgata-mulher-ferida-em-trilha-no-morro-do-saboo-em-sao-roque-sp/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-118",
+      "indice": [
+        "2-118"
+      ],
+      "url_indicada": "https://www.olx.com.br/imoveis/terrenos/estado-sp/sao-roque/saboo",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-119",
+      "indice": [
+        "2-119"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2021/12/05/casal-de-empresarios-constroi-castelo-inspirado-na-idade-media-no-interior-de-sp-sonho-realizado.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-120",
+      "indice": [
+        "2-120"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2023/11/18/construido-durante-7-anos-castelo-em-sao-roque-resgata-estetica-medieval-e-oferece-experiencia-imersiva-no-estilo-game-of-thrones.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-121",
+      "indice": [
+        "2-121"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/4836-2018/13-07-2018",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-122",
+      "indice": [
+        "2-122"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5160-2020",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-123",
+      "indice": [
+        "2-123"
+      ],
+      "url_indicada": "https://www.aracariguama.sp.gov.br/portal/noticias/0/3/5630/rodovia-livio-tagliassachi-sera-totalmente-bloqueada-nesta-semana",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-124",
+      "indice": [
+        "2-124"
+      ],
+      "url_indicada": "https://www.parceriaseminvestimentos.sp.gov.br/sec-parcerias-investimentos/canaisComunicacao/noticias/governo+de+sp+entrega+1+trecho+da+duplicacao+da+rodovia+prefeito+livio+tagliassachi",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-125",
+      "indice": [
+        "2-125"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2019/03/21/justica-determina-paralisacao-de-obras-do-aterro-sanitario-de-aracariguama.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-126",
+      "indice": [
+        "2-126"
+      ],
+      "url_indicada": "https://mapadoourodobrasil.com.br/ouro/sp/aracariguama",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-128",
+      "indice": [
+        "2-128"
+      ],
+      "url_indicada": "https://m.folha.uol.com.br/ambiente/2017/05/1887852-ventos-desmataram-area-equivalente-a-700-campos-de-futebol-em-sp-em-2016.shtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-129",
+      "indice": [
+        "2-129"
+      ],
+      "url_indicada": "https://plataforma.alerta.mapbiomas.org/laudo/915784",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-130",
+      "indice": [
+        "2-130"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sao-paulo/noticia/2023/07/27/desmatamento-na-mata-atlantica-cai-42percent-no-pais-nos-primeiros-cinco-meses-do-ano-diz-relatorio.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-131",
+      "indice": [
+        "2-131"
+      ],
+      "url_indicada": "https://semil.sp.gov.br/2026/12/ranking-ambiental-paulista-ciclo-2025-2026/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-132",
+      "indice": [
+        "2-132"
+      ],
+      "url_indicada": "https://www.agenciasp.sp.gov.br/meio-ambiente/sao-roque-lidera-avaliacao-ambiental-paulista-entre-municipios-de-ate-100-mil-habitantes/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-133",
+      "indice": [
+        "2-133"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/09/bertioga-lidera-ranking-ambiental-paulista-entre-municipios-com-ate-100-mil-habitantes.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-134",
+      "indice": [
+        "2-134"
+      ],
+      "url_indicada": "https://www.visaonoticias.com/noticia/tupa-sobe-24-posicoes-no-ranking-ambiental-e-fica-entre-as-cinco-melhores-cidades-do-estado-em-sua-categoria-66728",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-135",
+      "indice": [
+        "2-135"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/cpla/sites/4/2023/01/repasse_2022_site.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-136",
+      "indice": [
+        "2-136"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/96-2018",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-137",
+      "indice": [
+        "2-137"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/wp-content/uploads/2023/07/Ata-70-comdema-18-05-23.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-138",
+      "indice": [
+        "2-138"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/0d0d4cc2-3db5-48ac-946a-788249133790/items/ccfc20a8-4110-405b-b980-d739ce981502/renditions/1c2f7354-a88a-493b-bf1b-8e5a57b9b1c4?binary=true",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-139",
+      "indice": [
+        "2-139"
+      ],
+      "url_indicada": "https://mpsp.mp.br/w/do-20-08-2026",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "2-140",
+      "indice": [
+        "2-140"
+      ],
+      "url_indicada": "https://marianacontipsol.com.br/mp-sp-determina-aprofundamento-de-investigacao-sobre-data-center-na-fazenda-pau-dalho-em-campinas/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-001",
+      "indice": [
+        "3-001"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/353900810_Street_view_imagery_in_urban_analytics_and_GIS_A_review",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-002",
+      "indice": [
+        "3-002"
+      ],
+      "url_indicada": "https://senseable.mit.edu/treepedia/treepedia_publication.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-003",
+      "indice": [
+        "3-003"
+      ],
+      "url_indicada": "https://modeloinicial.com.br/lei/L-9610-1998/lei-direitos-autorais/art-46",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-004",
+      "indice": [
+        "3-004"
+      ],
+      "url_indicada": "https://www.mobilize.org.br/midias/pesquisas/mpsp-vai-a-justica-contra-obra-viaria-em-sao-paulo.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-cgm-sp",
+      "indice": [
+        "3-005"
+      ],
+      "url_indicada": "https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/controladoria_geral/Decisao_CANTAREIRACOMERCIODEMATERIAISPARACONSTRUCAOLTDA_publicacao_12_03_2024.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-006",
+      "indice": [
+        "3-006"
+      ],
+      "url_indicada": "https://www.tandfonline.com/doi/full/10.1080/22797254.2022.2162441",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-007",
+      "indice": [
+        "3-007"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/400661371_A_Scoping_Review_of_Deep_Learning_for_Urban_Visual_Pollution_and_Proposal_of_a_Real-Time_Monitoring_Framework_with_a_Visual_Pollution_Index",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-008",
+      "indice": [
+        "3-008"
+      ],
+      "url_indicada": "https://www.cuhk.edu.hk/research/SED/publication/Gong_mapping%20sky.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-009",
+      "indice": [
+        "3-009"
+      ],
+      "url_indicada": "https://revistas.unifoa.edu.br/direitoeconsciencia/article/download/4172/2980",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-010",
+      "indice": [
+        "3-010"
+      ],
+      "url_indicada": "https://www.migalhas.com.br/quentes/468920/stj-print-de-tela-pode-ser-usado-como-prova-civil-sem-ata-notarial",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-011",
+      "indice": [
+        "3-011"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/leis/l6938.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-012",
+      "indice": [
+        "3-012"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/387290857_No_true_greenery_Deciphering_the_bias_of_satellite_and_street_view_imagery_in_urban_greenery_measurement",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-013",
+      "indice": [
+        "3-013"
+      ],
+      "url_indicada": "https://pesquisa.apps.tcu.gov.br/documento/ata-sessao/1801%252F2014/%2520/DTRELEVANCIA%2520desc/6",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-014",
+      "indice": [
+        "3-014"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo&acao=pesquisar&livre=@CNOT%3D'020706'",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-015",
+      "indice": [
+        "3-015"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo&acao=pesquisar&livre=@CNOT=%27020706%27",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-maringa-040",
+      "indice": [
+        "3-016"
+      ],
+      "url_indicada": "https://storage.maringa.pr.gov.br/1/9d852fca-5696-426d-961d-688d2b5bded8.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "d25-gsv-policies",
+      "indice": [
+        "3-017"
+      ],
+      "url_indicada": "https://developers.google.com/maps/documentation/streetview/policies",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-018",
+      "indice": [
+        "3-018"
+      ],
+      "url_indicada": "https://cufinder.io/blog/local-business-database/is-scraping-google-maps-legal/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-019",
+      "indice": [
+        "3-019"
+      ],
+      "url_indicada": "https://about.google/brand-resource-center/products-and-services/geo-guidelines",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-020",
+      "indice": [
+        "3-020"
+      ],
+      "url_indicada": "https://panoramax.fr/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-021",
+      "indice": [
+        "3-021"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/374333693_A_Global_Feature-Rich_Network_Dataset_of_Cities_and_Dashboard_for_Comprehensive_Urban_Analyses",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-022",
+      "indice": [
+        "3-022"
+      ],
+      "url_indicada": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/document/frances-open-source-lab-panoramax-utopia-public-infrastructure",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-023",
+      "indice": [
+        "3-023"
+      ],
+      "url_indicada": "https://koichiito.com/tag/urban-analytics/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-024",
+      "indice": [
+        "3-024"
+      ],
+      "url_indicada": "https://www.mdpi.com/2072-4292/14/1/228",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-025",
+      "indice": [
+        "3-025"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/385148435_From_Space_to_Street_A_Systematic_Review_of_the_Associations_between_Visible_Greenery_and_Bluespace_in_Street_View_Imagery_and_Mental_Health",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-026",
+      "indice": [
+        "3-026"
+      ],
+      "url_indicada": "https://www.mdpi.com/2072-4292/18/15/2490",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-027",
+      "indice": [
+        "3-027"
+      ],
+      "url_indicada": "https://arxiv.org/html/2604.03505v1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-028",
+      "indice": [
+        "3-028"
+      ],
+      "url_indicada": "https://livrepository.liverpool.ac.uk/3159241/1/SCSI-2022-Investigating%20pedestrian-level%20greenery%20in%20urban%20forms.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-029",
+      "indice": [
+        "3-029"
+      ],
+      "url_indicada": "https://www.cartografia.org.br/cbc/2017/trabalhos/6/fullpaper/CT06-5_1505493675.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-030",
+      "indice": [
+        "3-030"
+      ],
+      "url_indicada": "https://www.design.upenn.edu/people/xiaojiang-li",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-031",
+      "indice": [
+        "3-031"
+      ],
+      "url_indicada": "https://arxiv.org/html/2008.00229v1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-032",
+      "indice": [
+        "3-032"
+      ],
+      "url_indicada": "https://www.itr.ufrrj.br/sigabi/wp-content/uploads/8_sigabi/AVALIA%C3%87%C3%83O%20DO%20%C3%8DNDICE%20VISUAL%20DO%20VERDE%20DO%20BAIRRO%20ALTO%20DA%20RUA%20XV,%20CURITIBA,%20PARAN%C3%81.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-033",
+      "indice": [
+        "3-033"
+      ],
+      "url_indicada": "https://arxiv.org/html/1912.06199v1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-034",
+      "indice": [
+        "3-034"
+      ],
+      "url_indicada": "https://scispace.com/papers/street-view-imagery-in-urban-analytics-and-gis-a-review-3fxcntgyao",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-035",
+      "indice": [
+        "3-035"
+      ],
+      "url_indicada": "https://www.mdpi.com/2071-1050/18/21/11289",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-036",
+      "indice": [
+        "3-036"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/343414894_Standardized_Green_View_Index_and_Quantification_of_Different_Metrics_of_Urban_Green_Vegetation",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-037",
+      "indice": [
+        "3-037"
+      ],
+      "url_indicada": "https://www.alphaxiv.org/ja/@xiaojiang-li",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-038",
+      "indice": [
+        "3-038"
+      ],
+      "url_indicada": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090249/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-039",
+      "indice": [
+        "3-039"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/353571108_The_3-30-300_Rule_for_Urban_Forestry_and_Greener_Cities",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-040",
+      "indice": [
+        "3-040"
+      ],
+      "url_indicada": "https://nora.nerc.ac.uk/id/eprint/537535/1/N537535JA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-041",
+      "indice": [
+        "3-041"
+      ],
+      "url_indicada": "https://www.spacemoney.com.br/curiosidades/cidades-com-mais-arvores-nas-ruas/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-042",
+      "indice": [
+        "3-042"
+      ],
+      "url_indicada": "https://senseable.mit.edu/treepedia",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-043",
+      "indice": [
+        "3-043"
+      ],
+      "url_indicada": "https://ciberia.com.br/algoritmo-descobriu-qual-cidade-mais-verde-do-mundo-33669",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-044",
+      "indice": [
+        "3-044"
+      ],
+      "url_indicada": "https://newdiplomatng.com/ranked-the-worlds-cities-with-the-most-tree-coverage/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-045",
+      "indice": [
+        "3-045"
+      ],
+      "url_indicada": "https://www.weforum.org/stories/nature-and-biodiversity/the-12-cities-with-the-most-trees-around-the-world",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-046",
+      "indice": [
+        "3-046"
+      ],
+      "url_indicada": "https://www.semanticscholar.org/paper/From-Google-Maps-to-a-Fine-Grained-Catalog-of-trees-Branson-Wegner/17b6915e8c8f70657319070e936ed66df7c32d44",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-047",
+      "indice": [
+        "3-047"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/350213954_Mapping_trees_along_urban_street_networks_with_deep_learning_and_street-level_imagery",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-048",
+      "indice": [
+        "3-048"
+      ],
+      "url_indicada": "https://www.metropoles.com/conteudo-especial/sistema-inedito-no-brasil-usa-laser-3d-e-ia-para-catalogar-arvores",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-049",
+      "indice": [
+        "3-049"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/335184756_Google_Street_View_virtual_survey_and_in-person_field_surveys_an_exploratory_comparison_of_urban_tree_risk_assessment",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-050",
+      "indice": [
+        "3-050"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/310316616_Google_Street_View_shows_promise_for_virtual_street_tree_surveys",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-051",
+      "indice": [
+        "3-051"
+      ],
+      "url_indicada": "https://www.emergentmind.com/topics/changegpt",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-052",
+      "indice": [
+        "3-052"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/415930042_Resource-efficient_surveillance_of_invasive_plants_using_Sentinel-2_phenology_and_street_view_validation",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-053",
+      "indice": [
+        "3-053"
+      ],
+      "url_indicada": "https://arxiv.org/pdf/2609.00649",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-054",
+      "indice": [
+        "3-054"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/344606179_Evaluating_Google_Street_View_for_tracking_invasive_alien_plants_along_roads",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-055",
+      "indice": [
+        "3-055"
+      ],
+      "url_indicada": "https://publicacoes.amigosdanatureza.org.br/index.php/anap/article/download/4184/4024/9133",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-056",
+      "indice": [
+        "3-056"
+      ],
+      "url_indicada": "https://www.mdpi.com/2075-5309/15/1/123",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-057",
+      "indice": [
+        "3-057"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/323579396_Mapping_the_spatial_distribution_of_shade_provision_of_street_trees_in_Boston_using_Google_Street_View_panoramas",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-058",
+      "indice": [
+        "3-058"
+      ],
+      "url_indicada": "https://www.researchgate.net/figure/Comparison-between-Google-Street-View-GSV-images-and-panoramic-renders-for-observers_fig4_338830956",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-059",
+      "indice": [
+        "3-059"
+      ],
+      "url_indicada": "https://resume.fmorenovr.com/documents/articles/conferences/2025_IJCNN.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-060",
+      "indice": [
+        "3-060"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/351229662_Streetwise_Mapping_Citizens'_Perceived_Spatial_Qualities",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-061",
+      "indice": [
+        "3-061"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/351229662_Streetwise_Mapping_Citizens",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-062",
+      "indice": [
+        "3-062"
+      ],
+      "url_indicada": "https://arxiv.org/html/2602.09446v1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-063",
+      "indice": [
+        "3-063"
+      ],
+      "url_indicada": "https://escarpment.org/wp-content/uploads/2021/05/NEC-VIA-Technical-Criteria.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-064",
+      "indice": [
+        "3-064"
+      ],
+      "url_indicada": "https://www.emerald.com/books/monograph/11557/chapter/81435413/Visual-Pollution-Assessment",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-065",
+      "indice": [
+        "3-065"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/365343909_A_comprehensive_framework_for_evaluating_the_quality_of_street_view_imagery",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-066",
+      "indice": [
+        "3-066"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/388353277_Coverage_and_bias_of_street_view_imagery_in_mapping_the_urban_environment",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-067",
+      "indice": [
+        "3-067"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/367276148_Automated_urban_tree_survey_using_remote_sensing_data_Google_street_view_images_and_plant_species_recognition_apps",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-068",
+      "indice": [
+        "3-068"
+      ],
+      "url_indicada": "https://pure.eur.nl/ws/portalfiles/portal/156873956/9781003320586_web.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-069",
+      "indice": [
+        "3-069"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/408180841_Assessing_the_Availability_of_Crowdsourced_Street-Level_Imagery_for_Urban_Perception_Mapping",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-070",
+      "indice": [
+        "3-070"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/391857400_Artifacts_of_Idiosyncracy_in_Global_Street_View_Data",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-071",
+      "indice": [
+        "3-071"
+      ],
+      "url_indicada": "https://arxiv.org/html/2505.11046v1",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-072",
+      "indice": [
+        "3-072"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/387898838_An_investigation_of_the_use_of_Google_Street_View_for_identifying_gentrification_across_diverse_United_States_morphological_city_types",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-073",
+      "indice": [
+        "3-073"
+      ],
+      "url_indicada": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0303180",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-074",
+      "indice": [
+        "3-074"
+      ],
+      "url_indicada": "https://www.semanticscholar.org/paper/Street-view-imagery-in-urban-analytics-and-GIS%3A-A-Biljecki-Ito/db3b5a7c190afd33b38ef3d2992b534fc365522b",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-075",
+      "indice": [
+        "3-075"
+      ],
+      "url_indicada": "https://www.computer.org/csdl/proceedings-article/cvpr/2022/694600v1262/1H1hDA0i8rC",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-076",
+      "indice": [
+        "3-076"
+      ],
+      "url_indicada": "https://senseable.mit.edu/papers/pdf/20260930_Iacussi-etal_GreeneryScanner_UFUG.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-077",
+      "indice": [
+        "3-077"
+      ],
+      "url_indicada": "https://apremavi.org.br/wp-content/uploads/2022/02/lei-14285-app-area-urbana.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-078",
+      "indice": [
+        "3-078"
+      ],
+      "url_indicada": "https://www.revistadae.com.br/artigos/artigo_edicao_144_n_162.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-079",
+      "indice": [
+        "3-079"
+      ],
+      "url_indicada": "https://www.cavernas.org.br/documentos/constituicao-federal-art-216",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-080",
+      "indice": [
+        "3-080"
+      ],
+      "url_indicada": "https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/procuradoria_geral/CEJUR%20CLIPPING/50%C2%AA%20edi%C3%A7%C3%A3o/not%C3%ADcias%20do%20judici%C3%A1rio/7.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-081",
+      "indice": [
+        "3-081"
+      ],
+      "url_indicada": "https://www.camaralouveira.sp.gov.br/Siscam/Documentos/Details?handler=Arquivo&id=87716",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-082",
+      "indice": [
+        "3-082"
+      ],
+      "url_indicada": "https://www.tjdft.jus.br/institucional/imprensa/campanhas-e-produtos/direito-facil/edicao-semanal/poluicao-do-meio-ambiente",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-083",
+      "indice": [
+        "3-083"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1997/lei-9509-20.03.1997.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-084",
+      "indice": [
+        "3-084"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-085",
+      "indice": [
+        "3-085"
+      ],
+      "url_indicada": "https://conteudojuridico.com.br/consulta/artigo/69870/espao-urbano-e-meio-ambiente-a-proteo-ambiental-na-legislao-urbanstica",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-086",
+      "indice": [
+        "3-086"
+      ],
+      "url_indicada": "https://www.direitohd.com/lei10257",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-087",
+      "indice": [
+        "3-087"
+      ],
+      "url_indicada": "https://www.iplam.maceio.al.gov.br/servicos/pdf/EIV.RIV-Edif%C3%ADcioCoutinhoHall_V02.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-088",
+      "indice": [
+        "3-088"
+      ],
+      "url_indicada": "https://aprova.com.br/blog/estatuto-da-cidade",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-089",
+      "indice": [
+        "3-089"
+      ],
+      "url_indicada": "https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/meio_ambiente/arquivos/rivi/RIVI_Lote_1_da_Quadra_A_do_Loteamento_Jardim_das_Perdizes.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-090",
+      "indice": [
+        "3-090"
+      ],
+      "url_indicada": "https://www.mpsp.mp.br/portal/page/portal/documentacao_e_divulgacao/doc_biblioteca/bibli_servicos_produtos/bibli_boletim/bibli_bol_2006/RDAmb_n.82.06.PDF",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-091",
+      "indice": [
+        "3-091"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12651.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-092",
+      "indice": [
+        "3-092"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14285.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-093",
+      "indice": [
+        "3-093"
+      ],
+      "url_indicada": "https://www.felsberg.com.br/nova-lei-areas-de-preservacao-permanente-areas-urbanas-consolidadas/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-094",
+      "indice": [
+        "3-094"
+      ],
+      "url_indicada": "https://www.jota.info/opiniao-e-analise/artigos/lei-14-285-21-matas-ciliares-areas-urbanas-consolidadas",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-095",
+      "indice": [
+        "3-095"
+      ],
+      "url_indicada": "https://www.cpt.com.br/codigo-florestal/codigo-florestal-brasileiro-da-area-de-reserva-legal-do-regime-de-protecao-das-areas-verdes-urbanas",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-096",
+      "indice": [
+        "3-096"
+      ],
+      "url_indicada": "https://brancoerizzardi.com.br/blog/faixas-de-app-em-areas-urbanas-o-que-esta-em-discussao-no-stf-com-a-adi-7146/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-097",
+      "indice": [
+        "3-097"
+      ],
+      "url_indicada": "http://www.rbma.org.br/rbma/pdf/Caderno_33.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-098",
+      "indice": [
+        "3-098"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11428.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-099",
+      "indice": [
+        "3-099"
+      ],
+      "url_indicada": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/decreto-lei/del0025.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-100",
+      "indice": [
+        "3-100"
+      ],
+      "url_indicada": "https://memoriadigital.mpmg.mp.br/wp-content/uploads/tainacan-items/4829/50665/4_Marchesan.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-101",
+      "indice": [
+        "3-101"
+      ],
+      "url_indicada": "https://arquivistica.fci.unb.br/wp-content/uploads/tainacan-items/476350/1036142/Os-processos-da-preservacao-do-patrimonio-cultural-paulista-o-acervo-do-Condephaat.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-102",
+      "indice": [
+        "3-102"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/leis/l9605.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-103",
+      "indice": [
+        "3-103"
+      ],
+      "url_indicada": "https://concursos.estrategia.com/portal/resumo-da-lei-9-605-1998-3/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-104",
+      "indice": [
+        "3-104"
+      ],
+      "url_indicada": "https://www.barbieriadvogados.com/lei-crimes-ambientais-empresas/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-105",
+      "indice": [
+        "3-105"
+      ],
+      "url_indicada": "https://buscadordizerodireito.com.br/jurisprudencia/12717/a-falta-de-procedimentos-para-garantir-a-idoneidade-e-integridade-dos-dados-extraidos-de-um-celular-apreendido-resulta-na-quebra-da-cadeia-de-custodia-e-na-inadmissibilidade-da-prova-digital",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-106",
+      "indice": [
+        "3-106"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-107",
+      "indice": [
+        "3-107"
+      ],
+      "url_indicada": "https://pl775.com.br/documentos.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-108",
+      "indice": [
+        "3-108"
+      ],
+      "url_indicada": "https://oeco.org.br/dicionario-ambiental/28289-entenda-a-lei-de-crimes-ambientais/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-109",
+      "indice": [
+        "3-109"
+      ],
+      "url_indicada": "https://cnm.org.br/biblioteca/download/383",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-110",
+      "indice": [
+        "3-110"
+      ],
+      "url_indicada": "https://aprova.com.br/blog/arborizacao-urbana-prefeitura",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-111",
+      "indice": [
+        "3-111"
+      ],
+      "url_indicada": "https://bvp.adv.br/cidade-limpa-sp/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-112",
+      "indice": [
+        "3-112"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=201501079392&dt_publicacao=02/02/2016",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-113",
+      "indice": [
+        "3-113"
+      ],
+      "url_indicada": "https://planilha.tramitacaointeligente.com.br/blog/jurisprudencia/01262859720078260000-26032012-acao-declaratoria-pretendido-reconhecimento-incidental-da-inconstitucionalidade-da-lei-municipal-no-1423306-lei-cidade-limpa-inadmissibilidade-constitucionalidade-reconhecida-pelo-orgao-especial-deste-tribunal-sentenca-de-procedencia-recursos-providos",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-114",
+      "indice": [
+        "3-114"
+      ],
+      "url_indicada": "https://www.tjsp.jus.br/download/EPM/Publicacoes/CadernosJuridicos/48.02%20gorga.pdf?d=636970733448306078",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-115",
+      "indice": [
+        "3-115"
+      ],
+      "url_indicada": "https://modeloinicial.com.br/materia/direito-penal-ambiental-contra-ordenamento-urbano-patrimonio-cultural-crimes-poluicao-visual-areas-urbanas",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-116",
+      "indice": [
+        "3-116"
+      ],
+      "url_indicada": "https://www.cmdiadema.sp.gov.br/legislacao/leis_integra.php?chave=10045518",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-117",
+      "indice": [
+        "3-117"
+      ],
+      "url_indicada": "https://legislacao.prefeitura.sp.gov.br/lei-17794-de-27-de-abril-de-2022",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-118",
+      "indice": [
+        "3-118"
+      ],
+      "url_indicada": "https://www.legisweb.com.br/legislacao/?legislacao=430891",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-119",
+      "indice": [
+        "3-119"
+      ],
+      "url_indicada": "https://legislacao.prefeitura.sp.gov.br/lei-17794-de-27-de-abril-de-2022/detalhe",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-120",
+      "indice": [
+        "3-120"
+      ],
+      "url_indicada": "https://pl775.com.br/cronologia-completa.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-pmva-manual",
+      "indice": [
+        "3-121"
+      ],
+      "url_indicada": "https://semil.sp.gov.br/verdeazuldigital/wp-content/uploads/sites/3/2026/02/Manual-PMVA-Ciclo-2025.2026v1.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-122",
+      "indice": [
+        "3-122"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2026/07/Apresentacao-CONSEMA.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-123",
+      "indice": [
+        "3-123"
+      ],
+      "url_indicada": "https://semil.sp.gov.br/verdeazuldigital/wp-content/uploads/sites/3/2024/07/MANUAL_PMVA-2024_-1.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-124",
+      "indice": [
+        "3-124"
+      ],
+      "url_indicada": "https://coutoesasso.adv.br/stj-print-de-whatsapp-vale-como-prova-sem-ata-notarial/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-125",
+      "indice": [
+        "3-125"
+      ],
+      "url_indicada": "https://blog.verifact.com.br/print-nao-serve-3-motivos-de-rejeicao-de-prints-em-processos/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-126",
+      "indice": [
+        "3-126"
+      ],
+      "url_indicada": "https://data.queridodiario.ok.org.br/3550308/2025-03-20/90f2537fca216ca15548a53cec7c504f85fecb43.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-127",
+      "indice": [
+        "3-127"
+      ],
+      "url_indicada": "https://diegocastroadvogado.com.br/print-whatsapp-vale-como-prova/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-128",
+      "indice": [
+        "3-128"
+      ],
+      "url_indicada": "https://www.cadorim.com.br/blog/print-whatsapp-prova-processo-civil/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-129",
+      "indice": [
+        "3-129"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo&acao=pesquisar&livre=@CNOT%3D'022365'",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-130",
+      "indice": [
+        "3-130"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo&acao=pesquisar&livre=@CNOT=%27022365%27",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-131",
+      "indice": [
+        "3-131"
+      ],
+      "url_indicada": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar&livre=INFORMATIVO+811&operador=E&b=INFJ&tp=T",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-132",
+      "indice": [
+        "3-132"
+      ],
+      "url_indicada": "https://www.maurosilvalaw.com/artigos/prova-digital-processo-penal-cadeia-custodia.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-133",
+      "indice": [
+        "3-133"
+      ],
+      "url_indicada": "https://v3.cadernoscajuina.pro.br/index.php/revista/article/download/3282/2618/9941",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-134",
+      "indice": [
+        "3-134"
+      ],
+      "url_indicada": "https://blog.verifact.com.br/prova-digital-processo-penal-edicao-281-stj/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-135",
+      "indice": [
+        "3-135"
+      ],
+      "url_indicada": "https://www.trace-hub.com/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-136",
+      "indice": [
+        "3-136"
+      ],
+      "url_indicada": "https://repositorio.ufpb.br/jspui/handle/123456789/28663?mode=full&&&&&locale=pt_BR",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-137",
+      "indice": [
+        "3-137"
+      ],
+      "url_indicada": "https://transparencia.mpf.mp.br/conteudo/diarios-e-boletins/diario-eletronico-dmpf-e/2016/DMPF-EXTRAJUDICIAL-2016-05-11.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-138",
+      "indice": [
+        "3-138"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sao-paulo/noticia/2026/11/19/conpresp-analisa-62-tombamentos-na-santa-cecilia-apos-tres-imoveis-serem-demolidos-no-centro-de-sp.ghtml",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-139",
+      "indice": [
+        "3-139"
+      ],
+      "url_indicada": "https://planilha.tramitacaointeligente.com.br/blog/jurisprudencia/10061362420208260348-13022026-direito-civil-apelacao-usucapiao-pedido-julgado-improcedente",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-140",
+      "indice": [
+        "3-140"
+      ],
+      "url_indicada": "https://ufpi.br/images/CCLPRAD/Recurso%20PE%2090010-26%202sessao%20G-19%20FILADELFIA%20ROBERVALDO.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-141",
+      "indice": [
+        "3-141"
+      ],
+      "url_indicada": "https://planilha.tramitacaointeligente.com.br/blog/jurisprudencia/40490415720268260000-02062026-agravo-de-instrumento-cumprimento-de-sentenca-decisao-que-indeferiu-o-pedido-de-penhora-de-bens-na-residencia-da-executada-irresignacao-da-exequente-acolhimento-ausencia-de-obice-legal-para-o-pedido-de-constatacao-e-penhora-de-bens-que-guarnecem-a-residencia-da-devedora",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-142",
+      "indice": [
+        "3-142"
+      ],
+      "url_indicada": "https://www.technicalgis.com/2022/08/13/how-to-add-google-maps-and-openstreetmap-layers-to-qgis/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-143",
+      "indice": [
+        "3-143"
+      ],
+      "url_indicada": "https://lunainvites.com/blogs/news/wedding-map-inserts-artwork-labels-source-permissions",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-144",
+      "indice": [
+        "3-144"
+      ],
+      "url_indicada": "https://developers.google.com/maps/billing-and-pricing/pricing",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-145",
+      "indice": [
+        "3-145"
+      ],
+      "url_indicada": "https://mapatlas.eu/blog/google-maps-api-pricing-2026",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-146",
+      "indice": [
+        "3-146"
+      ],
+      "url_indicada": "https://developers.google.com/maps/billing-and-pricing/faq",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-147",
+      "indice": [
+        "3-147"
+      ],
+      "url_indicada": "https://developers.google.com/maps/billing-and-pricing/overview",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-148",
+      "indice": [
+        "3-148"
+      ],
+      "url_indicada": "https://www.google.com/nonprofits/offerings/google-earth-and-maps/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-149",
+      "indice": [
+        "3-149"
+      ],
+      "url_indicada": "https://developers.google.com/maps/documentation/earth/noncommercial-credits-terms",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-150",
+      "indice": [
+        "3-150"
+      ],
+      "url_indicada": "https://ioda.org.br/publicacoes/jurisprudencia-brasileira/direito-autoral-fotografia/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-151",
+      "indice": [
+        "3-151"
+      ],
+      "url_indicada": "https://reglab.com.br/mapeamento-global-de-leis-de-direitos-autorais-e-excecoes-para-mineracao-de-dados/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-152",
+      "indice": [
+        "3-152"
+      ],
+      "url_indicada": "https://mobyadvogados.com/ia-direitos-autorais-brasil-lei-9610-pl-2338-criadores/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-153",
+      "indice": [
+        "3-153"
+      ],
+      "url_indicada": "https://ia.wiki.br/direito-e-regulacao/direitos-autorais-e-ia",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-154",
+      "indice": [
+        "3-154"
+      ],
+      "url_indicada": "https://theshift.info/hot/direitos-autorais-cercam-a-busca-da-ia/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-155",
+      "indice": [
+        "3-155"
+      ],
+      "url_indicada": "https://www.latinatrade.com/blog/pl-2338-2023-marco-legal-ia-o-que-exige-das-empresas.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-156",
+      "indice": [
+        "3-156"
+      ],
+      "url_indicada": "https://www.gov.br/cultura/pt-br/assuntos/direitos-autorais/perguntas-frequentes/perguntas-frequentes",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "d25-lda-9610",
+      "indice": [
+        "3-157"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-158",
+      "indice": [
+        "3-158"
+      ],
+      "url_indicada": "https://www.youtube.com/watch?v=yvG3zyBNCtk",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-159",
+      "indice": [
+        "3-159"
+      ],
+      "url_indicada": "https://repositorio.unb.br/bitstream/10482/51476/1/AnaLuisaTarterNunes_TESE.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-160",
+      "indice": [
+        "3-160"
+      ],
+      "url_indicada": "https://www.migalhas.com.br/arquivos/2023/8/4D4C5827E13D17_acordao.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-161",
+      "indice": [
+        "3-161"
+      ],
+      "url_indicada": "https://coletto.adv.br/homem-que-teve-sua-imagem-divulgada-no-street-view-sera-indenizado-pelo-google/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-162",
+      "indice": [
+        "3-162"
+      ],
+      "url_indicada": "https://diegocastroadvogado.com.br/guia-completo-lgpd/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-163",
+      "indice": [
+        "3-163"
+      ],
+      "url_indicada": "https://juspodivmdigital.com.br/cdn/pdf/JUS3026-Degustacao.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-164",
+      "indice": [
+        "3-164"
+      ],
+      "url_indicada": "https://panoramax.fr/mentions-legales",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-165",
+      "indice": [
+        "3-165"
+      ],
+      "url_indicada": "https://julgar.pt/wp-content/uploads/2014/07/Tiago-Milheiro-A-Internet-2014.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-166",
+      "indice": [
+        "3-166"
+      ],
+      "url_indicada": "https://modeloinicial.com.br/lei/LGPD/lei-geral-protecao-dados-pessoais/art-7",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-167",
+      "indice": [
+        "3-167"
+      ],
+      "url_indicada": "https://educationet.com.br/wp-content/uploads/2018/09/L13709.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-168",
+      "indice": [
+        "3-168"
+      ],
+      "url_indicada": "http://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/web-guia-anpd-tratamento-de-dados-para-fins-academicos.pdf/@@display-file/file",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-169",
+      "indice": [
+        "3-169"
+      ],
+      "url_indicada": "https://portal.ifrn.edu.br/acesso-a-informacao/protecao-de-dados-pessoais/perguntas-frequentes-por-assunto/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-170",
+      "indice": [
+        "3-170"
+      ],
+      "url_indicada": "https://pge.ro.gov.br/wp-content/uploads/2024/04/GUIA-DE-BOAS-PRATICAS-LEI-GERAL-DE-PROTECAO-DE-DADOS-LGPD.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-171",
+      "indice": [
+        "3-171"
+      ],
+      "url_indicada": "https://forum.mapillary.com/t/from-mapillary-to-local-sovereignty-using-mapillary-tools-to-feed-a-local-panoramax-instance-for-disaster-resilience/10778",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-172",
+      "indice": [
+        "3-172"
+      ],
+      "url_indicada": "https://esaj.tjsp.jus.br/cjsg/getArquivo.do?cdAcordao=20012237&cdForo=0",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-173",
+      "indice": [
+        "3-173"
+      ],
+      "url_indicada": "https://bellingcat.gitbook.io/toolkit/more/all-tools/kartaview",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-174",
+      "indice": [
+        "3-174"
+      ],
+      "url_indicada": "https://www.aeroplanimetry.com/resources.html",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-175",
+      "indice": [
+        "3-175"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/387512270_ZenSVI_An_Open-Source_Software_for_the_Integrated_Acquisition_Processing_and_Analysis_of_Street_View_Imagery_Towards_Scalable_Urban_Science",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-176",
+      "indice": [
+        "3-176"
+      ],
+      "url_indicada": "https://atlas.co/data-sources/mapillary/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-177",
+      "indice": [
+        "3-177"
+      ],
+      "url_indicada": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/DATA_SOURCES.md",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-178",
+      "indice": [
+        "3-178"
+      ],
+      "url_indicada": "https://plugins.qgis.org/plugins/tags/mapillary/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-179",
+      "indice": [
+        "3-179"
+      ],
+      "url_indicada": "https://plugins.qgis.org/plugins/panoramax/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-180",
+      "indice": [
+        "3-180"
+      ],
+      "url_indicada": "https://erabim.com/wp-content/uploads/2026/11/Anais-9-Congresso-Internacional-A-ERA-BIM.pdf",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-181",
+      "indice": [
+        "3-181"
+      ],
+      "url_indicada": "https://qgis.com.br/os-10-plugins-essenciais-do-qgis-para-profissionais-brasileiros/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-182",
+      "indice": [
+        "3-182"
+      ],
+      "url_indicada": "https://brasil.mapbiomas.org/iniciativas-e-produtos/cobertura-e-uso-da-terra/cobertura-30m/cobertura/",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-183",
+      "indice": [
+        "3-183"
+      ],
+      "url_indicada": "https://portal.prodam.sp.gov.br/w/cobertura-vegetal-integra-mapa-digital-da-cidade",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-184",
+      "indice": [
+        "3-184"
+      ],
+      "url_indicada": "https://pesquisa.apps.tcu.gov.br/#/documento/ata-sessao/1139%252F2022/%2520/DTRELEVANCIA%2520desc/5/%2520",
+      "situacao": "somente-indice"
+    },
+    {
+      "id": "3-185",
+      "indice": [
+        "3-185"
+      ],
+      "url_indicada": "https://www.iat.pr.gov.br/sites/agua-terra/files/documento/2025-05/instrucao_normativa_21-2025_-_lic._amb._empreendimentos_imobiliarios_-_23.724.462-1.pdf",
+      "situacao": "somente-indice"
+    }
+  ],
+  "arquivos": [
+    {
+      "id": "d25-lgla-15190",
+      "arquivo": "d25/lei-federal-15190-2025-lgla.html.bin",
+      "origem": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm",
+      "bytes": 350027,
+      "sha256": "5a1be965ddfbe097b56e995a4ce607b4632d1214740d0a9557b85a12d5833309"
+    },
+    {
+      "id": "d25-cetesb-017",
+      "arquivo": "d25/resolucao-cetesb-017-2026-p.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/9bf938f2-4eed-4636-9b29-96cf708c1685/items/9bf14bab-c0fc-4278-9779-c92d9f0724d3/renditions/c9c0af20-99d2-42bd-a2e4-b4cb0d09aaf8?binary=true",
+      "bytes": 342653,
+      "sha256": "91dd4ce45732955e1dbb6af07ee3286bd07e66f8dd2794e9d64ac39e66421c96",
+      "paginas": 3
+    },
+    {
+      "id": "d25-icms-17348",
+      "arquivo": "d25/lei-estadual-17348-2021-icms-ambiental.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2021/lei-17348-12.03.2021.html",
+      "bytes": 14976,
+      "sha256": "b83d43379fc4b39f94acffd90fbffbc3d997c910d7d18732081ef471f5d9380c"
+    },
+    {
+      "id": "d25-icms-17892",
+      "arquivo": "d25/lei-estadual-17892-2024-icms-ambiental.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2024/lei-17892-02.04.2024.html",
+      "bytes": 5655,
+      "sha256": "0071d917c9ecd0accb02c22f552cb8cab4d82dc778936b399d0cdb248fd77f06"
+    },
+    {
+      "id": "d25-ap618-mendonca",
+      "arquivo": "d25/stf-ap-618-voto-andre-mendonca.pdf",
+      "origem": "https://www.tribunanf.com.br/wp-content/uploads/sites/11/2025/03/conteudo.pdf",
+      "bytes": 160366,
+      "sha256": "83e33574452c565a6365b68037b7f4c345e03b017a98a568243d088cd09800de",
+      "paginas": 8
+    },
+    {
+      "id": "d25-ifsp-flora-2021",
+      "arquivo": "d25/ifsp-flora-sao-roque-2021.pdf",
+      "origem": "https://www.revistaifspsr.com/v19n48_3244.pdf",
+      "bytes": 907139,
+      "sha256": "2868ae1be04a3930c59341f5437f0b3e4b09062fbe1dd7cd27a972d5f000cb11",
+      "paginas": 15
+    },
+    {
+      "id": "d25-lda-9610",
+      "arquivo": "d25/lei-federal-9610-1998-lda.html.bin",
+      "origem": "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+      "bytes": 148434,
+      "sha256": "6a4eeb5bad6dd21c76f45d9b6da96bb85fb2e40db9e6d2694290ff0984669a00"
+    },
+    {
+      "id": "d25-lgpd-13709",
+      "arquivo": "d25/lei-federal-13709-2018-lgpd.html.bin",
+      "origem": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "bytes": 310252,
+      "sha256": "a099e14ed65e8a149caed04d2fe569a01a739512254f8481ad1ca423f978c9ad"
+    },
+    {
+      "id": "d25-gsv-policies",
+      "arquivo": "d25/google-streetview-policies.html.bin",
+      "origem": "https://developers.google.com/maps/documentation/streetview/policies",
+      "bytes": 210129,
+      "sha256": "4c5d974ab09ce8ba24e649e5e2e9909af0af18ee1ac4da12adc4ff46363314a0"
+    },
+    {
+      "id": "d25-panoramax-sr",
+      "arquivo": "d25/panoramax-sao-roque-2026-12-13.json",
+      "origem": "https://api.panoramax.xyz/api/search?bbox=-47.22,-23.62,-47.04,-23.43&limit=20",
+      "bytes": 26,
+      "sha256": "0dd64954908904afec56dbab0752c22e79a6cb5c34a7e7aab12c50976c7a1da7"
+    },
+    {
+      "id": "d25-ata-saboo",
+      "arquivo": "apoio-za/d25/ata-audiencia-saboo-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/5-_ata_audiencia_saboo_28033825.pdf",
+      "bytes": 169088,
+      "sha256": "55040aa89cea7697d85f6dbeb6c86be101f1f7ff5661dd4bb3ece824ff40f8f8",
+      "paginas": 11
+    },
+    {
+      "id": "d25-maringa-040",
+      "arquivo": "apoio-za/d25/maringa-comdema-040-2026.pdf",
+      "origem": "https://storage.maringa.pr.gov.br/1/9d852fca-5696-426d-961d-688d2b5bded8.pdf",
+      "bytes": 220451,
+      "sha256": "d121c2ff203d4f2c197f8ef5612e712a5474993ed1b756e27abf2aff559188d1",
+      "paginas": 11
+    },
+    {
+      "id": "d25-cgm-sp",
+      "arquivo": "apoio-za/d25/cgm-sp-2024.pdf",
+      "origem": "https://www.prefeitura.sp.gov.br/cidade/secretarias/upload/controladoria_geral/Decisao_CANTAREIRACOMERCIODEMATERIAISPARACONSTRUCAOLTDA_publicacao_12_03_2024.pdf",
+      "bytes": 314444,
+      "sha256": "c05b6c511ee163724c5729d19115dd1edb89a1711a2d0ca68811d3b79b868ea7",
+      "paginas": 17
+    },
+    {
+      "id": "d25-pmva-manual",
+      "arquivo": "apoio-za/d25/pmva-manual-2025-2026.pdf",
+      "origem": "https://semil.sp.gov.br/verdeazuldigital/wp-content/uploads/sites/3/2026/02/Manual-PMVA-Ciclo-2025.2026v1.pdf",
+      "bytes": 8205005,
+      "sha256": "c90348c35c56df38a04af7bd4ac2a4f8cd3e5ca0e8f75550e16658779bb734c8",
+      "paginas": 152
+    }
+  ]
+}

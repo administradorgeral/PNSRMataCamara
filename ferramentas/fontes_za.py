@@ -45,7 +45,7 @@ def obter(p, item, http_catalogado=False):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--catalogo", choices=("za", "lacunas", "camara", "aguas"), default="za")
+    cli.add_argument("--catalogo", choices=("za", "lacunas", "camara", "aguas", "d25"), default="za")
     cli.add_argument("--obter", action="store_true", help="Baixar apenas os ausentes com URL catalogada e SHA conferido")
     cli.add_argument("--http-catalogado", action="store_true",
                      help="Aceitar também endereços de origem HTTP com assinatura já registrada")
@@ -57,16 +57,17 @@ def main():
     if total and [r["n"] for r in dados["referencias"]] != list(range(1, total + 1)):
         raise ValueError("Bibliografia incompleta")
     ids = {a["id"] for a in dados["arquivos"]}
-    if args.catalogo == "aguas":
+    if args.catalogo in ("aguas", "d25"):
         if args.ref:
-            cli.error("Para o catálogo aguas, consulte o índice composto no JSON ou use --buscar.")
+            cli.error(f"Para o catálogo {args.catalogo}, consulte o índice composto no JSON ou use --buscar.")
         previstos = {f"{d['id']}-{n:03}" for d in dados["indices"] for n in range(1,d["entradas"]+1)}
         refs = [n for r in dados["referencias"] for n in r["indice"]]
+        sits = ("coletada", "anterior") if args.catalogo == "aguas" else ("coletada",)
         if (len(refs) != len(previstos) or set(refs) != previstos
-                or any(r["id"] not in ids for r in dados["referencias"] if r["situacao"] in ("coletada","anterior"))):
+                or any(r["id"] not in ids for r in dados["referencias"] if r["situacao"] in sits)):
             raise ValueError("Conferir referências cruzadas dos três índices")
     if (len(ids) != len(dados["arquivos"])
-            or (args.catalogo != "aguas" and any(a["ref"] < 1 or (total and a["ref"] > total) for a in dados["arquivos"]))):
+            or (args.catalogo not in ("aguas", "d25") and any(a["ref"] < 1 or (total and a["ref"] > total) for a in dados["arquivos"]))):
         raise ValueError("Verificar identificadores das fontes")
     soma = paginas = 0
     erros = []

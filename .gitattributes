@@ -11,3 +11,5 @@ fontes_externas/ibge-faces/* binary
 fontes_externas/patrimonio/*.xlsx binary
 territorio/fontes-aguas.json text eol=lf
 fontes_externas/aguas/** binary
+territorio/fontes-d25.json text eol=lf
+fontes_externas/d25/** binary

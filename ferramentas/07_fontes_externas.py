@@ -79,6 +79,47 @@ ORIGINAIS["legislacao/stf-adpf-749-merito-2021.pdf"] = (
     "https://static.portaldaindustria.com.br/media/filer_public/c4/89/c489ab86-eab6-417f-b503-38f593d74607/adpf_749_-_decisao_de_julgamento.pdf",
 )
 
+ORIGINAIS["d25/lei-federal-15190-2025-lgla.html.bin"] = (
+    "Presidência da República. Lei Federal nº 15.190/2025 (Lei Geral do Licenciamento Ambiental — texto compilado com partes promulgadas).",
+    "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm",
+)
+ORIGINAIS["d25/resolucao-cetesb-017-2026-p.pdf"] = (
+    "CETESB. Resolução nº 017/2026/P, de 20/03/2026 (adequação de procedimentos às Leis Federais nº 15.190/2025 e 15.300/2025).",
+    "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/9bf938f2-4eed-4636-9b29-96cf708c1685/items/9bf14bab-c0fc-4278-9779-c92d9f0724d3/renditions/c9c0af20-99d2-42bd-a2e4-b4cb0d09aaf8?binary=true",
+)
+ORIGINAIS["d25/lei-estadual-17348-2021-icms-ambiental.html.bin"] = (
+    "ALESP. Lei Estadual nº 17.348/2021 (altera a Lei nº 3.201/1981 — ICMS Ambiental).",
+    "https://www.al.sp.gov.br/repositorio/legislacao/lei/2021/lei-17348-12.03.2021.html",
+)
+ORIGINAIS["d25/lei-estadual-17892-2024-icms-ambiental.html.bin"] = (
+    "ALESP. Lei Estadual nº 17.892/2024 (amplia o ICMS Ambiental paulista para 3% do IPM).",
+    "https://www.al.sp.gov.br/repositorio/legislacao/lei/2024/lei-17892-02.04.2024.html",
+)
+ORIGINAIS["d25/stf-ap-618-voto-andre-mendonca.pdf"] = (
+    "STF. AP 618 ED-ED-EI/RJ — Voto-vogal do Min. André Mendonça (prazo decenal das Resoluções CONAMA 428/2010 e 473/2015).",
+    "https://www.tribunanf.com.br/wp-content/uploads/sites/11/2025/03/conteudo.pdf",
+)
+ORIGINAIS["d25/ifsp-flora-sao-roque-2021.pdf"] = (
+    "IFSP Campus São Roque. Levantamento florístico na Estância Turística de São Roque-SP (inclui Área III Guaçu-Saboó).",
+    "https://www.revistaifspsr.com/v19n48_3244.pdf",
+)
+ORIGINAIS["d25/lei-federal-9610-1998-lda.html.bin"] = (
+    "Presidência da República. Lei Federal nº 9.610/1998 (Lei de Direitos Autorais, arts. 46, VII e 48).",
+    "https://www.planalto.gov.br/ccivil_03/leis/l9610.htm",
+)
+ORIGINAIS["d25/lei-federal-13709-2018-lgpd.html.bin"] = (
+    "Presidência da República. Lei Federal nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais — LGPD).",
+    "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+)
+ORIGINAIS["d25/google-streetview-policies.html.bin"] = (
+    "Google Maps Platform. Policies and attributions for Street View Static API (consultado em 2026-12-13).",
+    "https://developers.google.com/maps/documentation/streetview/policies",
+)
+ORIGINAIS["d25/panoramax-sao-roque-2026-12-13.json"] = (
+    "Panoramax STAC API. Consulta de cobertura no recorte de São Roque (-47.22,-23.62,-47.04,-23.43) em 2026-12-13.",
+    "https://api.panoramax.xyz/api/search?bbox=-47.22,-23.62,-47.04,-23.43&limit=20",
+)
+
 PROVENIENCIA = {
     "pda-2019": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
@@ -279,6 +320,17 @@ def main():
             if sha256_de(FONTE / rel) != item["sha256"]:
                 raise ValueError(f"Rever original em {rel}")
             novas[rel] = item
+    anteriores_aguas = len(apoio)
+    quinto = RAIZ / "territorio/fontes-d25.json"
+    d25 = json.loads(quinto.read_text("utf8"))
+    for item in d25["arquivos"]:
+        rel = item["arquivo"]
+        if rel.startswith("apoio-za/"):
+            if apoio.setdefault(rel, item)["sha256"] != item["sha256"]:
+                raise ValueError(f"Conflito de edição em {rel}")
+        elif rel.startswith("d25/"):
+            if sha256_de(FONTE / rel) != item["sha256"]:
+                raise ValueError(f"Rever original em {rel}")
     cenas = json.loads((RAIZ / "territorio/cenas-noroeste.json").read_text("utf8"))
     recortes = {c["arquivo"]: c for c in cenas["camadas"].values()}
     versionados = None
@@ -366,8 +418,15 @@ def main():
             "catalogo": quarto.relative_to(RAIZ).as_posix(), "sha256": sha256_de(quarto),
             "entradas": sum(a["entradas"] for a in aguas["indices"]),
             "arquivos_catalogados": len(aguas["arquivos"]),
-            "novas_copias_locais": len(apoio) - anteriores_camara,
+            "novas_copias_locais": anteriores_aguas - anteriores_camara,
             "nota": "Três índices de pesquisa. Inclui referências repetidas, não coletadas e uma sem endereço. Ver ferramentas/fontes_za.py --catalogo aguas."
+        },
+        "bibliografia_d25": {
+            "catalogo": quinto.relative_to(RAIZ).as_posix(), "sha256": sha256_de(quinto),
+            "entradas": sum(a["entradas"] for a in d25["indices"]),
+            "arquivos_catalogados": len(d25["arquivos"]),
+            "novas_copias_locais": len(apoio) - anteriores_aguas,
+            "nota": "Três índices de pesquisa (licenciamento 2025-2026, Morro do Saboó e imagens ao nível do solo). Ver ferramentas/fontes_za.py --catalogo d25."
         },
         "arquivos": entradas,
     }

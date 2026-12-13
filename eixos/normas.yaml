@@ -100,7 +100,7 @@ normas:
       em AEIS. A Lei 4.988/2019 e o Decreto 9.059/2019 tratam de crédito suplementar.
     citacoes: []
     eixos: [juridico-territorial, gestao]
-    base: plano diretor vigente do município; qualifica o território no entorno do parque e baseia o PDA 2019
+    base: plano diretor vigente do município; qualifica o território no entorno do parque, cria a AEIA 2 (Morro do Saboó, arts. 69, II, 71 e 100, III) e a AEIA 4 (Mata da Câmara) e baseia o PDA 2019
     fonte_externa: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf
     observacoes: >-
       NÃO citado no acervo do PNMSR — entra pela corrente externa (D11);
@@ -298,7 +298,8 @@ normas:
       que conserva mananciais, controla erosão, forma corredores ou protege o entorno de UCs.
     citacoes: []
     eixos: [ambiental, juridico-territorial]
-    base: o PNMSR é remanescente de Mata Atlântica; o regime do bioma é restrição "fora do mapa" que alcança o parque mesmo fora da APA (ver eixos/contexto-territorial.yaml)
+    base: >-
+      o PNMSR é remanescente de Mata Atlântica; o regime do bioma é restrição "fora do mapa" que alcança o parque mesmo fora da APA (ver eixos/contexto-territorial.yaml). O art. 66, III, da Lei 15.190/2025 revogou os §§ 1º e 2º do art. 14, mantendo o caput do art. 14 e o art. 11.
     fonte_externa: fontes_externas/legislacao/lei-federal-11428-2006-mata-atlantica.pdf (11 p., espelho CETESB-SP do texto oficial)
     observacoes: >-
       mapa oficial da área de aplicação da lei arquivado em
@@ -486,7 +487,7 @@ normas:
       e plano de manejo que abranja o entorno protegido (arts. 2º, XVIII, 11, 25 e 27).
       O art. 49, parágrafo único, trata da transformação em zona urbana após a definição formal.
     fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l9985.htm
-    observacoes: O art. 41 trata de Reserva da Biosfera. A obrigação de elaborar plano de manejo decorre do art. 27.
+    observacoes: O art. 41 trata de Reserva da Biosfera. A obrigação de elaborar plano de manejo decorre do art. 27, e o art. 28 vincula o uso na UC e na ZA. O art. 61 da Lei 15.190/2025 alterou o art. 36, § 3º, suprimindo a autorização vinculante do órgão gestor e mantendo a compensação ambiental.
     citacoes:
       - {slug: relatorio-tecnico, p: 16}
       - {slug: relatorio-tecnico, p: 18}
@@ -828,3 +829,109 @@ normas:
     observacoes: >-
       a entrada bibliográfica o associa à Lei 2.499/1999 — associação confusa;
       a norma instituidora do PDM atual não consta no acervo
+
+  - id: lei-federal-15190-2025-lgla
+    tipo: lei
+    esfera: federal
+    numero: "15.190"
+    data: "2025-08-08"
+    assunto: Lei Geral do Licenciamento Ambiental (arts. 9º, 17, 22, IV, e, 42, 43, 44, 61, 66, III, 67 e Anexo).
+    citacoes: []
+    eixos: [juridico-territorial, ambiental, gestao]
+    base: >-
+      vigente após 180 dias (fev/2026); ADIs 7.913, 7.916, 7.919 e ADC 102 pendentes no STF sem cautelar.
+      Manifestação de autoridade envolvida é não vinculante (art. 42) e restrita à ADA contendo UC ou ZA formal (arts. 43, III e 44, III).
+      Anexo de distâncias incide sobre TIs e quilombos (inciso I). Dispensa certidão municipal (art. 17) e atividades agropecuárias regulares (art. 9º); torna mais urgente definir a ZA no art. 28 do SNUC.
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15190.htm
+
+  - id: resolucao-cetesb-017-2026-p
+    tipo: resolucao
+    esfera: estadual
+    numero: "017/2026/P"
+    data: "2026-03-20"
+    assunto: Adequa os procedimentos da CETESB às Leis Federais nº 15.190/2025 e nº 15.300/2025 (arts. 9º, 10 e 11).
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: >-
+      dispensa apresentação prévia da certidão municipal de uso do solo no licenciamento estadual (art. 9º),
+      mas impõe condicionante obrigatória de atendimento integral ao zoneamento municipal (art. 9º, § 2º)
+      e preserva a condicionante de prévia aprovação do art. 46 do SNUC (art. 11).
+    fonte_externa: fontes_externas/d25/resolucao-cetesb-017-2026-p.pdf
+
+  - id: stf-ap-618-conama-428
+    tipo: decisao-judicial
+    esfera: federal
+    numero: "AP 618 ED-ED-EI/RJ"
+    data: "2025-03-01"
+    assunto: Voto-vogal do Min. André Mendonça no STF sobre o prazo decenal das Resoluções CONAMA nº 428/2010 e nº 473/2015.
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: >-
+      explicita que, decorridos os dez anos (5 + 5 anos), as regras transitórias de 3.000 m no entorno de UCs sem ZA
+      deixaram de vigorar automaticamente (p. 1 do voto). A Resolução CONAMA nº 508/2025 manteve apenas ciência até 2 km sem EIA/RIMA.
+    fonte_externa: fontes_externas/d25/stf-ap-618-voto-andre-mendonca.pdf
+
+  - id: lei-estadual-17348-2021-icms-ambiental
+    tipo: lei
+    esfera: estadual
+    numero: "17.348"
+    data: "2021-03-12"
+    assunto: Reestrutura o ICMS Ambiental paulista (altera a Lei nº 3.201/1981) com índices IAP e IVEG.
+    citacoes: []
+    eixos: [juridico-territorial, gestao, ambiental]
+    base: >-
+      elevou de 0,5% para 2% a parcela ambiental do IPM antes da ampliação de 2024;
+      o componente IAP remunera exclusivamente UCs criadas pelo Estado, enquanto o IVEG remunera vegetação nativa.
+    fonte_externa: https://www.al.sp.gov.br/repositorio/legislacao/lei/2021/lei-17348-12.03.2021.html
+
+  - id: lei-estadual-17892-2024-icms-ambiental
+    tipo: lei
+    esfera: estadual
+    numero: "17.892"
+    data: "2024-04-02"
+    assunto: Amplia para 3% do IPM a parcela ambiental do ICMS paulista (1% IAP + 1% IVEG com mínimo de 30% de vegetação nativa, APRM ou APA).
+    citacoes: []
+    eixos: [juridico-territorial, gestao, ambiental]
+    base: >-
+      com efeitos financeiros a partir do ano-base 2023 (repasses em 2025), reforça o incentivo fiscal para conservar
+      a cobertura florestal nativa de São Roque (Saboó e entorno do parque), embora o IAP siga restrito a UCs estaduais.
+    fonte_externa: https://www.al.sp.gov.br/repositorio/legislacao/lei/2024/lei-17892-02.04.2024.html
+
+  - id: lei-federal-9610-1998-lda
+    tipo: lei
+    esfera: federal
+    numero: "9.610"
+    data: "1998-02-19"
+    assunto: Lei de Direitos Autorais. Art. 46, VII (prova judiciária ou administrativa) e art. 48 (liberdade de panorama em logradouros públicos).
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: >-
+      ampara a juntada de capturas como prova em processos (art. 46, VII) sem afastar as vedações contratuais de scraping,
+      cache permanente e treino de IA do Google Street View (§ 3.2.3); o art. 48 garante autonomia em fotos próprias de rua.
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/leis/l9610.htm
+
+  - id: lei-federal-13709-2018-lgpd
+    tipo: lei
+    esfera: federal
+    numero: "13.709"
+    data: "2018-08-14"
+    assunto: Lei Geral de Proteção de Dados Pessoais — LGPD (arts. 4º, 7º, III, IV e VI, 12 e 23).
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: >-
+      exige anonimização irreversível (rostos, menores, placas e interiores) para divulgação pública de imagens de rua (art. 12)
+      e disciplina bases legais de políticas públicas, estudos por órgão de pesquisa e exercício regular de direitos.
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
+
+  - id: lei-federal-13105-2015-cpc
+    tipo: lei
+    esfera: federal
+    numero: "13.105"
+    data: "2015-03-16"
+    assunto: Código de Processo Civil (arts. 9º, 10, 300, 369, 384 e 422 — provas eletrônicas, contraditório e tutela de urgência).
+    citacoes: []
+    eixos: [juridico-territorial]
+    base: >-
+      disciplina a fotografia e reprodução eletrônica (art. 422), a ata notarial facultativa (art. 384; STJ REsp 2.277.583-RS,
+      Inf. 911/2026) e a vedação de decisão-surpresa na consulta ex officio de imagens sem oitiva prévia das partes (arts. 9º e 10).
+    fonte_externa: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm

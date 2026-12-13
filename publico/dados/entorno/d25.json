@@ -1,0 +1,152 @@
+{
+  "epsg": 31983,
+  "parque": {
+    "area_ha": 120.05,
+    "perimetro_m": 8601.06,
+    "distancia_divisa_municipal_m": 3704.49
+  },
+  "aneis_m": {
+    "500": {
+      "total_ha": 430.32,
+      "em_sao_roque_ha": 430.32,
+      "fora_sao_roque_ha": 0.0,
+      "zonas_lc40_ha": {
+        "ZUE-DT": 406.47,
+        "ZDB": 23.85
+      }
+    },
+    "1000": {
+      "total_ha": 981.86,
+      "em_sao_roque_ha": 981.86,
+      "fora_sao_roque_ha": 0.0,
+      "zonas_lc40_ha": {
+        "ZUE-DT": 847.45,
+        "ZDB": 96.44,
+        "ZDM": 25.28,
+        "ZC": 11.18,
+        "ZDA": 1.51
+      }
+    },
+    "1500": {
+      "total_ha": 1684.65,
+      "em_sao_roque_ha": 1684.65,
+      "fora_sao_roque_ha": 0.0,
+      "zonas_lc40_ha": {
+        "ZUE-DT": 1322.92,
+        "ZDB": 184.5,
+        "ZDM": 88.23,
+        "ZC": 56.07,
+        "ZDA": 32.95
+      }
+    },
+    "2000": {
+      "total_ha": 2541.4,
+      "em_sao_roque_ha": 2541.4,
+      "fora_sao_roque_ha": 0.0,
+      "zonas_lc40_ha": {
+        "ZUE-DT": 1836.24,
+        "ZDB": 347.63,
+        "ZDM": 214.52,
+        "ZC": 79.26,
+        "ZDA": 43.38,
+        "ZR": 15.14,
+        "ZCU": 5.2
+      }
+    },
+    "3000": {
+      "total_ha": 4721.43,
+      "em_sao_roque_ha": 4721.43,
+      "fora_sao_roque_ha": 0.0,
+      "zonas_lc40_ha": {
+        "ZUE-DT": 2822.33,
+        "ZDB": 543.53,
+        "ZDM": 531.87,
+        "ZR": 338.73,
+        "ZP": 166.83,
+        "ZCU": 142.75,
+        "ZC": 79.26,
+        "ZDA": 50.06,
+        "ZI": 46.0
+      }
+    },
+    "5000": {
+      "total_ha": 10961.02,
+      "em_sao_roque_ha": 10536.52,
+      "fora_sao_roque_ha": 424.49,
+      "zonas_lc40_ha": {
+        "ZUE-DT": 4491.83,
+        "ZR": 3595.38,
+        "ZDM": 787.85,
+        "ZDB": 549.25,
+        "ZP": 521.13,
+        "ZCU": 328.3,
+        "ZI": 85.91,
+        "ZC": 79.26,
+        "ZUE-CSJN": 59.43,
+        "ZDA": 50.06,
+        "ZUE-CM": 3.35
+      }
+    }
+  },
+  "saboo": {
+    "coordenada_ref": [
+      -23.474722,
+      -47.1625
+    ],
+    "dentro_municipio": true,
+    "distancia_parque_m": 7334.01,
+    "distancia_apa_m": 8700.17,
+    "distancia_divisa_municipal_m": 1827.03,
+    "ugrhi": 10,
+    "subbacia": "rio tiete",
+    "zona_lc40": "ZR",
+    "classe_pda_reconstrucao": "ZPBIO",
+    "janelas_m": {
+      "250": {
+        "area_ha": 19.63,
+        "municipal_ha": 0.0,
+        "estadual_ha": 0.84,
+        "comum_ha": 0.0
+      },
+      "500": {
+        "area_ha": 78.54,
+        "municipal_ha": 22.65,
+        "estadual_ha": 28.64,
+        "comum_ha": 20.32
+      },
+      "1000": {
+        "area_ha": 314.16,
+        "municipal_ha": 166.48,
+        "estadual_ha": 165.58,
+        "comum_ha": 150.0
+      }
+    },
+    "conectividade_parque": {
+      "municipal": {
+        "rede_ligada_parque_ha": 3160.8,
+        "distancia_ate_cume_m": 2827.6,
+        "intersecao_1km_ha": 0.0
+      },
+      "estadual": {
+        "rede_ligada_parque_ha": 2256.19,
+        "distancia_ate_cume_m": 2822.4,
+        "intersecao_1km_ha": 0.0
+      },
+      "comum": {
+        "rede_ligada_parque_ha": 443.91,
+        "distancia_ate_cume_m": 6129.6,
+        "intersecao_1km_ha": 0.0
+      }
+    }
+  },
+  "panoramax": {
+    "data_consulta": "2026-12-13",
+    "bbox": [
+      -47.22,
+      -23.62,
+      -47.04,
+      -23.43
+    ],
+    "imagens": 0
+  }
+}

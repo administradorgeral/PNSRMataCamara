@@ -117,11 +117,11 @@ function qaInterpretar(consulta) {
   const toks = new Set(qaTokenizar(consulta));
   const tem = (...palavras) => palavras.some((w) => q.includes(w));
   const forcar = [];
-  if (tem("posso", "pode", "permitido", "permitida", "construir", "constru", "desmatar", "supress", "licen", "lote", "edificar", "ocupar")) forcar.push("juridico-territorial");
+  if (tem("posso", "pode", "permitido", "permitida", "construir", "constru", "desmatar", "supress", "licen", "lote", "edificar", "ocupar", "15.190", "lgla", "cetesb", "conama", "street view", "panoramax", "lgpd")) forcar.push("juridico-territorial");
   if (tem("população", "populacao", "espera", "deseja", "morador", "vizinho", "visita", "participa")) forcar.push("social");
-  if (tem("água", "agua", "nascente", "córrego", "corrego", "bacia", "drenagem", "abastecimento", "inunda")) forcar.push("fisico");
-  if (tem("fauna", "flora", "espécie", "especie", "ave", "vegeta", "mata", "conserva")) forcar.push("ambiental");
-  if (tem("trilha", "uso público", "uso publico", "infraestrutura", "gestão", "gestao", "programa", "amortecimento", "zoneamento")) forcar.push("gestao");
+  if (tem("água", "agua", "nascente", "córrego", "corrego", "bacia", "drenagem", "abastecimento", "inunda", "chuva", "clima", "manancia")) forcar.push("fisico");
+  if (tem("fauna", "flora", "espécie", "especie", "ave", "vegeta", "mata", "conserva", "saboó", "saboo")) forcar.push("ambiental");
+  if (tem("trilha", "uso público", "uso publico", "infraestrutura", "gestão", "gestao", "programa", "amortecimento", "zoneamento", "icms", "saboó", "saboo")) forcar.push("gestao");
   const hits = new Map();
   for (const e of QA.pack.eixos || []) {
     let s = 0;

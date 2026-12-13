@@ -8,8 +8,9 @@
 #   - id é a chave primária: estável, minúsculas, hifenizado, nunca reaproveitado
 #     para outra entidade.
 #   - tipo é vocabulário fechado: unidade-conservacao, area-protegida-estadual,
-#     bacia-hidrografica, curso-dagua, sistema-hidrico, territorio-municipal,
-#     bioma, reserva-biosfera, macrozona, sistema-verde-proposto.
+#     area-especial-ambiental, bacia-hidrografica, curso-dagua, sistema-hidrico,
+#     territorio-municipal, bioma, reserva-biosfera, macrozona,
+#     sistema-verde-proposto.
 #   - toda entidade tem `base` e `evidencia` (acervo `slug [[p.N]]` ou externa
 #     `arquivo.pdf, p.N`).
 versao: 1
@@ -80,3 +81,10 @@ entidades:
     nome: Estrutura verde municipal proposta (PDM 2026 — Pedreira, Morro do Saboó, Alagados do Carmo, corredores)
     base: rede de áreas verdes demandada nas audiências, da qual o PNMSR é o elemento existente mais maduro; morreu com a rejeição dos PL-C, permanece como demanda social registrada
     evidencia: fontes_externas/estudos-pdm-2026/ata-audiencia-centro.pdf, p.4; consolidacao-da-proposta.pdf, p.32-37 (fontes externas)
+
+  - id: morro-do-saboo
+    tipo: area-especial-ambiental
+    nome: Morro do Saboó (AEIA 2 / Subzona ZPPB)
+    base: >-
+      maciço quartzítico no setor norte de São Roque (referência 23°28'29"S, 47°09'45"O, 7,33 km da divisa da Mata da Câmara). Enquadrado como AEIA 2 na LC 39/2006 (arts. 69, II, 71 e 100, III) e Subzona ZPPB na LC 103/2020 (art. 12, I). Sem enquadramento formal no SNUC ou tombamento confirmado.
+    evidencia: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, pp.14-15, 20; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-123; publico/dados/entorno/d25.json

@@ -89,7 +89,7 @@ relacoes:
     sujeito: apa-itupararanga
     predicado: sobreposto-a
     objeto: sao-roque-municipio
-    base: a APA Itupararanga é parcialmente sobreposta ao território de São Roque — o PM oficial a define como compreendida pelos municípios de Alumínio, Cotia, Ibiúna, Mairinque, Piedade, São Roque, Vargem Grande Paulista e Votorantim; sobreposição PARTIAL (o sul do município), enquanto o PNMSR fica inteiramente fora
+    base: a APA Itupararanga é parcialmente sobreposta ao território de São Roque — o PM oficial a define como compreendida pelos municípios de Alumínio, Cotia, Ibiúna, Mairinque, Piedade, São Roque, Vargem Grande Paulista e Votorantim; sobreposição PARCIAL (o sul do município), enquanto o PNMSR fica inteiramente fora
     evidencia: fontes_externas/referenciais/plano-de-manejo-oficial-apa-itupararanga-fundacao-florestal.pdf, p.4 (fonte externa)
     confianca: alta
 
@@ -108,3 +108,35 @@ relacoes:
     base: a estrutura verde demandada nas audiências (Pedreira, Morro do Saboó, Alagados do Carmo, corredores) teria o PNMSR como âncora de conectividade; proposta rejeitada com os PL-C — permanece como demanda social registrada e lacuna de planejamento
     evidencia: fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.32-37; ata-audiencia-centro.pdf, p.4 (fontes externas)
     confianca: media
+
+  - id: ctx-morro-saboo-contido-sao-roque
+    sujeito: morro-do-saboo
+    predicado: contido-em
+    objeto: sao-roque-municipio
+    base: o ponto de referência do Morro do Saboó fica dentro de São Roque, a 1,83 km da divisa municipal norte, em Zona Rural (LC 40/2006) e ZPPB (reconstrução PDA 2019).
+    evidencia: publico/dados/entorno/d25.json; fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, pp.14-15
+    confianca: alta
+
+  - id: ctx-morro-saboo-contido-ugrhi-10
+    sujeito: morro-do-saboo
+    predicado: contido-em
+    objeto: ugrhi-10
+    base: ambas as bases hidrográficas estaduais situam o Morro do Saboó na UGRHI 10 (sub-bacia do Rio Tietê / Médio Tietê Superior).
+    evidencia: publico/dados/entorno/d25.json, ugrhi.geojson e sub-bacias-2013.geojson
+    confianca: alta
+
+  - id: ctx-morro-saboo-fora-apa-itupararanga
+    sujeito: morro-do-saboo
+    predicado: fora-de
+    objeto: apa-itupararanga
+    base: o ponto de referência do Morro do Saboó fica a 8,70 km ao norte da divisa da APA Itupararanga.
+    evidencia: publico/dados/entorno/d25.json, SEMIL/SIAP 1910132
+    confianca: alta
+
+  - id: ctx-morro-saboo-papel-polo-norte
+    sujeito: morro-do-saboo
+    predicado: exerce-papel-de
+    objeto: papel:polo-de-conservacao-norte-complementar-ao-pnmsr
+    base: a 7,33 km da Mata da Câmara e sem conexão florestal contínua nas duas bases de vegetação (0,00 ha em 1 km), o maciço atua como polo de conservação setentrional com dinâmica hídrica, fundiária e de gestão própria (AEIA 2 / ZPPB, sem UC formal no SNUC).
+    evidencia: publico/dados/entorno/d25.json; fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.49; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-123
+    confianca: alta
