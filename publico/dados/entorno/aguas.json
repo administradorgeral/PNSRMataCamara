@@ -1,0 +1,2788 @@
+{
+  "epsg": 31983,
+  "municipio_ha": 30701.55,
+  "parque_ha": 120.05,
+  "apa": {
+    "id": 1910132,
+    "distancia_m": 4779.97,
+    "controle_anterior_m": 4791.5,
+    "controle_wfs_m": 4779.97,
+    "diferenca_wfs_m2": 36.45,
+    "no_municipio_ha": 10829.54,
+    "no_parque_ha": 0.0,
+    "no_recorte_3km_ha": 0.0
+  },
+  "ug": {
+    "na_06_ha": 195.65,
+    "na_10_ha": 30505.89,
+    "parque_na_06_ha": 0.0,
+    "parque_na_10_ha": 120.05
+  },
+  "sb": {
+    "na_06_ha": 3439.48,
+    "na_10_ha": 27262.07,
+    "parque_na_06_ha": 0.0,
+    "parque_na_10_ha": 120.05
+  },
+  "discordancia_06_ha": 3423.04,
+  "apmA": {
+    "pixels_extensao": [
+      1498,
+      1635,
+      1600,
+      1900
+    ],
+    "envelope_intersecta_municipio": false
+  },
+  "apmB": {
+    "pixels_extensao": null
+  },
+  "carmo": {
+    "distancia_min_via_m": 9508,
+    "cruzamentos_m": [
+      9986,
+      10176,
+      10258,
+      10299,
+      10305
+    ],
+    "na_apa": 5
+  },
+  "clima": {
+    "estacao": 112,
+    "local": "São Roque",
+    "inicio": "2000-01",
+    "fim": "2026-11",
+    "dias": 5141,
+    "meses": {
+      "2000-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 87.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-02": {
+        "dias": 0,
+        "esperados": 29,
+        "mensal_mm": 10.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 16.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 7.3,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 3.3,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 28.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 75.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 75.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 115.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 58.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 98.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2000-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 214.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 167.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": 188.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 133.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 21.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 69.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 38.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 53.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 23.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 51.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 174.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 143.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2001-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 264.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 263.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": 151.3,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 121.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 68.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 42.9,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 31.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 37.9,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 47.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 86.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 254.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2002-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 179.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 411.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": 101.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 124.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 71.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 40.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 8.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 5.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 26.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 31.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 98.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": 99.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2003-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": 124.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2004-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 261.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 261.6,
+        "diferenca_mm": 0.0
+      },
+      "2004-02": {
+        "dias": 29,
+        "esperados": 29,
+        "mensal_mm": 204.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 204.8,
+        "diferenca_mm": 0.0
+      },
+      "2004-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 139.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 139.8,
+        "diferenca_mm": 0.0
+      },
+      "2004-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 49.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 49.6,
+        "diferenca_mm": 0.0
+      },
+      "2004-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 55.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 55.0,
+        "diferenca_mm": 0.0
+      },
+      "2004-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 40.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 40.2,
+        "diferenca_mm": 0.0
+      },
+      "2004-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 1.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 1.8,
+        "diferenca_mm": 0.0
+      },
+      "2004-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2004-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2004-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 1.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 1.2,
+        "diferenca_mm": 0.0
+      },
+      "2004-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 52.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 52.0,
+        "diferenca_mm": 0.0
+      },
+      "2004-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 12.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 12.6,
+        "diferenca_mm": 0.0
+      },
+      "2005-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 53.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 53.0,
+        "diferenca_mm": 0.0
+      },
+      "2005-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 34.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 34.6,
+        "diferenca_mm": 0.0
+      },
+      "2005-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 101.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 101.8,
+        "diferenca_mm": 0.0
+      },
+      "2005-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 17.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 17.4,
+        "diferenca_mm": 0.0
+      },
+      "2005-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 68.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 68.8,
+        "diferenca_mm": 0.0
+      },
+      "2005-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 28.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 28.8,
+        "diferenca_mm": 0.0
+      },
+      "2005-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 36.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 36.0,
+        "diferenca_mm": 0.0
+      },
+      "2005-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2005-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2005-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.6,
+        "diferenca_mm": 0.0
+      },
+      "2005-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 75.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 75.2,
+        "diferenca_mm": 0.0
+      },
+      "2005-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 172.1,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 172.1,
+        "diferenca_mm": 0.0
+      },
+      "2006-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 295.1,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 295.1,
+        "diferenca_mm": 0.0
+      },
+      "2006-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 117.7,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 117.7,
+        "diferenca_mm": 0.0
+      },
+      "2006-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 233.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 233.4,
+        "diferenca_mm": 0.0
+      },
+      "2006-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 21.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 21.8,
+        "diferenca_mm": 0.0
+      },
+      "2006-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 5.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 5.0,
+        "diferenca_mm": 0.0
+      },
+      "2006-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 8.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 8.2,
+        "diferenca_mm": 0.0
+      },
+      "2006-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 88.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 88.0,
+        "diferenca_mm": 0.0
+      },
+      "2006-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 13.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 13.0,
+        "diferenca_mm": 0.0
+      },
+      "2006-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 121.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 121.0,
+        "diferenca_mm": 0.0
+      },
+      "2006-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 138.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 138.6,
+        "diferenca_mm": 0.0
+      },
+      "2006-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 146.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 146.8,
+        "diferenca_mm": 0.0
+      },
+      "2006-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 223.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 223.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 316.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 316.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 172.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 172.8,
+        "diferenca_mm": 0.0
+      },
+      "2007-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 124.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 124.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 61.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 61.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 45.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 45.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 32.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 32.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 198.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 198.2,
+        "diferenca_mm": 0.0
+      },
+      "2007-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 77.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 77.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 138.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 138.0,
+        "diferenca_mm": 0.0
+      },
+      "2007-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 290.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 290.2,
+        "diferenca_mm": 0.0
+      },
+      "2008-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 334.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 334.4,
+        "diferenca_mm": 0.0
+      },
+      "2008-02": {
+        "dias": 29,
+        "esperados": 29,
+        "mensal_mm": 119.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 119.0,
+        "diferenca_mm": 0.0
+      },
+      "2008-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 81.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 81.6,
+        "diferenca_mm": 0.0
+      },
+      "2008-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 76.9,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 76.9,
+        "diferenca_mm": 0.0
+      },
+      "2008-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 73.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 73.5,
+        "diferenca_mm": 0.0
+      },
+      "2008-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 62.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 62.0,
+        "diferenca_mm": 0.0
+      },
+      "2008-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2008-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 44.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 44.4,
+        "diferenca_mm": 0.0
+      },
+      "2008-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 84.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 84.8,
+        "diferenca_mm": 0.0
+      },
+      "2008-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 137.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 137.2,
+        "diferenca_mm": 0.0
+      },
+      "2008-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 141.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 141.0,
+        "diferenca_mm": 0.0
+      },
+      "2008-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 151.3,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 151.3,
+        "diferenca_mm": 0.0
+      },
+      "2009-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 153.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 153.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 256.7,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 256.7,
+        "diferenca_mm": 0.0
+      },
+      "2009-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 121.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 121.4,
+        "diferenca_mm": 0.0
+      },
+      "2009-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 35.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 35.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 55.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 55.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 21.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 21.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 235.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 235.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 51.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 51.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 199.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 199.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 124.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 124.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 144.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 144.0,
+        "diferenca_mm": 0.0
+      },
+      "2009-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 373.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 373.8,
+        "diferenca_mm": 0.0
+      },
+      "2010-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 374.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 374.2,
+        "diferenca_mm": 0.0
+      },
+      "2010-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 150.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 150.0,
+        "diferenca_mm": 0.0
+      },
+      "2010-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 201.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 201.2,
+        "diferenca_mm": 0.0
+      },
+      "2010-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 91.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 91.0,
+        "diferenca_mm": 0.0
+      },
+      "2010-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 47.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 47.0,
+        "diferenca_mm": 0.0
+      },
+      "2010-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 27.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 27.0,
+        "diferenca_mm": 0.0
+      },
+      "2010-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 61.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 61.6,
+        "diferenca_mm": 0.0
+      },
+      "2010-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2010-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 52.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 52.2,
+        "diferenca_mm": 0.0
+      },
+      "2010-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 111.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 111.2,
+        "diferenca_mm": 0.0
+      },
+      "2010-11": {
+        "dias": 29,
+        "esperados": 30,
+        "mensal_mm": 111.2,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 111.2,
+        "diferenca_mm": 0.0
+      },
+      "2010-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 271.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 271.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 379.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 379.8,
+        "diferenca_mm": 0.0
+      },
+      "2011-02": {
+        "dias": 27,
+        "esperados": 28,
+        "mensal_mm": 55.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 55.8,
+        "diferenca_mm": 0.0
+      },
+      "2011-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 63.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 63.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 63.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 63.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 4.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 4.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-06": {
+        "dias": 29,
+        "esperados": 30,
+        "mensal_mm": 58.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 58.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 6.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 6.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 81.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 81.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 187.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 187.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 179.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 179.0,
+        "diferenca_mm": 0.0
+      },
+      "2011-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 75.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 75.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 325.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 325.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-02": {
+        "dias": 28,
+        "esperados": 29,
+        "mensal_mm": 194.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 194.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 68.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 68.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 148.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 148.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 17.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 17.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 292.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 292.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 132.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 132.8,
+        "diferenca_mm": 0.0
+      },
+      "2012-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 0.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 0.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-09": {
+        "dias": 28,
+        "esperados": 30,
+        "mensal_mm": 25.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 25.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 111.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 111.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 149.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 149.0,
+        "diferenca_mm": 0.0
+      },
+      "2012-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 190.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 190.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 241.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 241.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 186.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 186.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 172.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 172.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 103.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 103.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 24.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 24.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 254.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 254.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 69.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 69.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 9.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 9.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 25.3,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 25.3,
+        "diferenca_mm": 0.0
+      },
+      "2013-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 48.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 48.0,
+        "diferenca_mm": 0.0
+      },
+      "2013-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 111.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 111.6,
+        "diferenca_mm": 0.0
+      },
+      "2013-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 95.9,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 95.9,
+        "diferenca_mm": 0.0
+      },
+      "2014-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2014-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2015-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-02": {
+        "dias": 0,
+        "esperados": 29,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2016-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2017-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2018-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2019-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-02": {
+        "dias": 0,
+        "esperados": 29,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2020-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-10": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-11": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2021-12": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-01": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-02": {
+        "dias": 0,
+        "esperados": 28,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-03": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-04": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-05": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-06": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-07": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-08": {
+        "dias": 0,
+        "esperados": 31,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-09": {
+        "dias": 0,
+        "esperados": 30,
+        "mensal_mm": null,
+        "zeros_sem_dias": true,
+        "soma_dias_mm": null,
+        "diferenca_mm": null
+      },
+      "2022-10": {
+        "dias": 12,
+        "esperados": 31,
+        "mensal_mm": 58.42,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 58.418,
+        "diferenca_mm": -0.002
+      },
+      "2022-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 107.45,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 107.45,
+        "diferenca_mm": 0.0
+      },
+      "2022-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 217.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 217.5,
+        "diferenca_mm": 0.0
+      },
+      "2023-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 219.96,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 219.962,
+        "diferenca_mm": 0.002
+      },
+      "2023-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 317.53,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 317.532,
+        "diferenca_mm": 0.002
+      },
+      "2023-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 118.63,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 118.626,
+        "diferenca_mm": -0.004
+      },
+      "2023-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 131.83,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 131.834,
+        "diferenca_mm": 0.004
+      },
+      "2023-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 11.96,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 11.956,
+        "diferenca_mm": -0.004
+      },
+      "2023-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 53.59,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 53.592,
+        "diferenca_mm": 0.002
+      },
+      "2023-07": {
+        "dias": 29,
+        "esperados": 31,
+        "mensal_mm": 8.78,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 8.778,
+        "diferenca_mm": -0.002
+      },
+      "2023-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 37.33,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 37.334,
+        "diferenca_mm": 0.004
+      },
+      "2023-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 59.94,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 59.94,
+        "diferenca_mm": 0.0
+      },
+      "2023-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 322.89,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 322.888,
+        "diferenca_mm": -0.002
+      },
+      "2023-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 152.91,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 152.906,
+        "diferenca_mm": -0.004
+      },
+      "2023-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 45.46,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 45.462,
+        "diferenca_mm": 0.002
+      },
+      "2024-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 180.35,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 180.346,
+        "diferenca_mm": -0.004
+      },
+      "2024-02": {
+        "dias": 29,
+        "esperados": 29,
+        "mensal_mm": 190.5,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 190.502,
+        "diferenca_mm": 0.002
+      },
+      "2024-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 90.42,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 90.424,
+        "diferenca_mm": 0.004
+      },
+      "2024-04": {
+        "dias": 29,
+        "esperados": 30,
+        "mensal_mm": 66.8,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 66.8,
+        "diferenca_mm": 0.0
+      },
+      "2024-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 33.27,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 33.274,
+        "diferenca_mm": 0.004
+      },
+      "2024-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 2.29,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 2.286,
+        "diferenca_mm": -0.004
+      },
+      "2024-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 61.47,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 61.47,
+        "diferenca_mm": 0.0
+      },
+      "2024-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 52.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 52.6,
+        "diferenca_mm": 0.0
+      },
+      "2024-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 33.78,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 33.776,
+        "diferenca_mm": -0.004
+      },
+      "2024-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 125.98,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 125.982,
+        "diferenca_mm": 0.002
+      },
+      "2024-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 176.78,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 176.784,
+        "diferenca_mm": 0.004
+      },
+      "2024-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 200.41,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 200.41,
+        "diferenca_mm": 0.0
+      },
+      "2025-01": {
+        "dias": 30,
+        "esperados": 31,
+        "mensal_mm": 176.28,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 176.278,
+        "diferenca_mm": -0.002
+      },
+      "2025-02": {
+        "dias": 27,
+        "esperados": 28,
+        "mensal_mm": 136.65,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 136.65,
+        "diferenca_mm": 0.0
+      },
+      "2025-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 81.6,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 81.6,
+        "diferenca_mm": 0.0
+      },
+      "2025-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 70.87,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 70.866,
+        "diferenca_mm": -0.004
+      },
+      "2025-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 12.44,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 12.444,
+        "diferenca_mm": 0.004
+      },
+      "2025-06": {
+        "dias": 29,
+        "esperados": 30,
+        "mensal_mm": 94.49,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 94.488,
+        "diferenca_mm": -0.002
+      },
+      "2025-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 18.28,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 18.284,
+        "diferenca_mm": 0.004
+      },
+      "2025-08": {
+        "dias": 30,
+        "esperados": 31,
+        "mensal_mm": 5.33,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 5.334,
+        "diferenca_mm": 0.004
+      },
+      "2025-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 50.55,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 50.546,
+        "diferenca_mm": -0.004
+      },
+      "2025-10": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 98.0,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 98.0,
+        "diferenca_mm": 0.0
+      },
+      "2025-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 87.12,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 87.122,
+        "diferenca_mm": 0.002
+      },
+      "2025-12": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 203.46,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 203.464,
+        "diferenca_mm": 0.004
+      },
+      "2026-01": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 217.69,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 217.692,
+        "diferenca_mm": 0.002
+      },
+      "2026-02": {
+        "dias": 28,
+        "esperados": 28,
+        "mensal_mm": 166.61,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 166.608,
+        "diferenca_mm": -0.002
+      },
+      "2026-03": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 169.18,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 169.178,
+        "diferenca_mm": -0.002
+      },
+      "2026-04": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 56.4,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 56.396,
+        "diferenca_mm": -0.004
+      },
+      "2026-05": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 75.18,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 75.184,
+        "diferenca_mm": 0.004
+      },
+      "2026-06": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 116.59,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 116.59,
+        "diferenca_mm": 0.0
+      },
+      "2026-07": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 24.39,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 24.388,
+        "diferenca_mm": -0.002
+      },
+      "2026-08": {
+        "dias": 31,
+        "esperados": 31,
+        "mensal_mm": 24.12,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 24.124,
+        "diferenca_mm": 0.004
+      },
+      "2026-09": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 302.01,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 302.01,
+        "diferenca_mm": 0.0
+      },
+      "2026-10": {
+        "dias": 29,
+        "esperados": 31,
+        "mensal_mm": 204.22,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 204.224,
+        "diferenca_mm": 0.004
+      },
+      "2026-11": {
+        "dias": 30,
+        "esperados": 30,
+        "mensal_mm": 172.73,
+        "zeros_sem_dias": false,
+        "soma_dias_mm": 172.728,
+        "diferenca_mm": -0.002
+      }
+    },
+    "anos": {
+      "2004": {
+        "dias": 366,
+        "faltam": 0,
+        "soma_observada_mm": 818.6,
+        "maxima_observada_mm": 83.0,
+        "datas_maxima": [
+          "2004-01-26"
+        ]
+      },
+      "2005": {
+        "dias": 365,
+        "faltam": 0,
+        "soma_observada_mm": 588.3,
+        "maxima_observada_mm": 49.8,
+        "datas_maxima": [
+          "2005-05-25"
+        ]
+      },
+      "2006": {
+        "dias": 365,
+        "faltam": 0,
+        "soma_observada_mm": 1411.6,
+        "maxima_observada_mm": 73.0,
+        "datas_maxima": [
+          "2006-01-04"
+        ]
+      },
+      "2007": {
+        "dias": 365,
+        "faltam": 0,
+        "soma_observada_mm": 1454.2,
+        "maxima_observada_mm": 77.0,
+        "datas_maxima": [
+          "2007-03-19"
+        ]
+      },
+      "2008": {
+        "dias": 366,
+        "faltam": 0,
+        "soma_observada_mm": 1306.1,
+        "maxima_observada_mm": 120.0,
+        "datas_maxima": [
+          "2008-01-21"
+        ]
+      },
+      "2009": {
+        "dias": 365,
+        "faltam": 0,
+        "soma_observada_mm": 1768.9,
+        "maxima_observada_mm": 110.0,
+        "datas_maxima": [
+          "2009-12-08"
+        ]
+      },
+      "2010": {
+        "dias": 364,
+        "faltam": 1,
+        "soma_observada_mm": 1497.6,
+        "maxima_observada_mm": 72.0,
+        "datas_maxima": [
+          "2010-02-25"
+        ]
+      },
+      "2011": {
+        "dias": 363,
+        "faltam": 2,
+        "soma_observada_mm": 1151.6,
+        "maxima_observada_mm": 85.0,
+        "datas_maxima": [
+          "2011-10-16"
+        ]
+      },
+      "2012": {
+        "dias": 363,
+        "faltam": 3,
+        "soma_observada_mm": 1651.8,
+        "maxima_observada_mm": 150.0,
+        "datas_maxima": [
+          "2012-02-13"
+        ]
+      },
+      "2013": {
+        "dias": 365,
+        "faltam": 0,
+        "soma_observada_mm": 1338.8,
+        "maxima_observada_mm": 95.0,
+        "datas_maxima": [
+          "2013-06-26"
+        ]
+      },
+      "2022": {
+        "dias": 73,
+        "faltam": 292,
+        "soma_observada_mm": 383.368,
+        "maxima_observada_mm": 38.1,
+        "datas_maxima": [
+          "2022-10-31"
+        ]
+      },
+      "2023": {
+        "dias": 363,
+        "faltam": 2,
+        "soma_observada_mm": 1480.81,
+        "maxima_observada_mm": 89.2,
+        "datas_maxima": [
+          "2023-10-08"
+        ]
+      },
+      "2024": {
+        "dias": 365,
+        "faltam": 1,
+        "soma_observada_mm": 1214.654,
+        "maxima_observada_mm": 82.8,
+        "datas_maxima": [
+          "2024-02-14"
+        ]
+      },
+      "2025": {
+        "dias": 361,
+        "faltam": 4,
+        "soma_observada_mm": 1035.076,
+        "maxima_observada_mm": 107.7,
+        "datas_maxima": [
+          "2025-12-10"
+        ]
+      },
+      "2026": {
+        "dias": 332,
+        "faltam": 2,
+        "soma_observada_mm": 1529.122,
+        "maxima_observada_mm": 64.01,
+        "datas_maxima": [
+          "2026-10-25"
+        ]
+      }
+    },
+    "meses_fora_do_corte": [
+      "2026-12"
+    ],
+    "meses_sem_linha": 48,
+    "meses_zerados_sem_dias": 57,
+    "meses_com_valor": 218,
+    "meses_dias_completos": 157
+  }
+}

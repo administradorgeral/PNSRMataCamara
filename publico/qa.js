@@ -476,13 +476,13 @@ function qaDossie(latlng) {
 
     const apa = (achados["apa-itupararanga"] || [])[0];
     html += linha("APA Itupararanga:", apa
-      ? `DENTRO — ${esc(apa.descricao || "")} ${apa.implicacao_juridica ? `<small>${esc(apa.implicacao_juridica)}</small>` : ""}`
+      ? `Dentro no mapa · ${esc(apa.descricao || "")} ${apa.implicacao_juridica ? `<small>${esc(apa.implicacao_juridica)}</small>` : ""}`
       : (() => {
           let melhor = Infinity;
           for (const f of (gjs["apa-itupararanga"] || { features: [] }).features || []) {
             melhor = Math.min(melhor, qaDistAGeometriaMetros(lat, lon, f.geometry));
           }
-          return `FORA${melhor < Infinity ? ` · limite mais próximo ≈ ${(melhor / 1000).toFixed(1)} km` : ""} <small>(teste espacial do repositório: o parque é inteiramente fora; parte do município está na APA — PM APA p.4)</small>`;
+          return `Fora no mapa${melhor < Infinity ? ` · limite mais próximo ≈ ${(melhor / 1000).toFixed(1)} km` : ""} <small>(SEMIL/SIAP, escala regional. A divisa da APA fica a cerca de 4,78 km do parque. A distância acima é a do ponto consultado.)</small>`;
         })());
 
     html += linha("Reserva da Biosfera (RBCV/UNESCO)",

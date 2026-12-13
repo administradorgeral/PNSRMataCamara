@@ -33,6 +33,25 @@ def verificar(browser, base, largura, captura):
         expect(linhas.nth(i)).to_contain_text(l.get("sintese") or l["descricao"])
     assert not page.locator("#em-aberto").count()
     page.goto(base)
+    page.get_by_role("link", name="Água e clima").click()
+    expect(page.locator("#agua-e-clima")).to_be_in_viewport()
+    assert page.locator('img[src$="aguas.svg"]').evaluate("async i=>{await i.decode();return i.naturalHeight>0 && i.width<=innerWidth}")
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+    dados = page.request.get(urljoin(base, "dados/entorno/aguas.json")).json()
+    assert dados["apa"]["no_recorte_3km_ha"] == 0 and round(dados["apa"]["distancia_m"]/1000, 2) == 4.78
+    assert dados["clima"]["dias"] == 5141 and dados["clima"]["meses_zerados_sem_dias"] == 57
+    assert dados["clima"]["meses"]["2018-01"]["mensal_mm"] is None
+    for rotulo in ["Abrir a APA no mapa", "Abrir a drenagem do parque"]:
+        page.get_by_role("link", name=rotulo).click()
+        page.wait_for_url("**/mapa.html?camada=*", wait_until="domcontentloaded")
+        page.wait_for_function("""() => typeof camadas !== "undefined" && camadas.filter(c=>c.visivel).length === 1
+                              && camadas.find(c=>c.visivel).cfg.id === parametrosPortal.get("camada")""")
+        if "APA" in rotulo:
+            page.wait_for_function("""() => mapa.hasLayer(localizador) && mapa.getBounds().contains(pontoParque)
+                    && porId("apa-itupararanga").overlay.getLayers()[0]?.feature.properties.OBJECTID === 1910132""")
+        page.locator("#voltar-estudo").click()
+        expect(page.locator("#agua-e-clima")).to_be_in_viewport()
+    page.goto(base)
     page.get_by_role("link", name="APTA Regional de São Roque").click()
     expect(page.locator("#apta-regional-de-sao-roque")).to_be_in_viewport()
     page.get_by_role("link", name="Abrir a APTA no mapa").click()
@@ -40,6 +59,11 @@ def verificar(browser, base, largura, captura):
     expect(page.locator("#apta-teste")).to_contain_text("33 de 33")
     expect(page.locator("#pat-conta")).to_contain_text("1,44 ha")
     expect(page.locator("#pat-fontes")).to_have_attribute("href", urljoin(base, "estudos/zona-de-amortecimento-e-revisao-rejeitada.html#apta-regional-de-sao-roque"))
+    page.locator("#apta-vias").click()
+    expect(page.locator(".leaflet-tooltip")).to_have_text(["APTA","Mata da Câmara"])
+    for classe in ["via-mario","via-silveira"]:
+        expect(page.locator(".leaflet-matas-pane path." + classe).first).to_be_visible()
+    assert page.evaluate("mapa.getBounds().contains(pontoParque) && mapa.getBounds().contains([-23.520324,-47.128168])")
     page.locator("#voltar-estudo").click()
     assert urlsplit(page.url).fragment == "apta-regional-de-sao-roque"
     page.goto(base)

@@ -59,7 +59,13 @@ def testar():
     j = extra["apta"]["janelas"]["250"]
     assert (j["menor_ha"],j["maior_ha"],j["mesma_area_ha"]) == (1.26,1.57,.90)
     assert j["sentinel"]["continua_na_classe_4_ha"] == j["ligada_ha"] == 1.44
-    assert len(geo["features"]) == 21
+    assert len(geo["features"]) == 23
+    assert {"silveira_vieira","mario_andrade"} <= {f["properties"]["classe"] for f in geo["features"]}
+    vias = extra["apta"]["vias_art279"]
+    assert vias["mario_andrade"]["ate_parque_m"] == 7
+    assert vias["mario_andrade"]["ate_endereco_m"] == 323
+    assert vias["mario_andrade"]["entre_faces_mais_proximas_m"] > 500
+    assert vias["silveira_vieira"]["ate_endereco_m"] == 277
     assert all(shape(g["geometry"]).is_valid for g in geo["features"])
     assert sum(g["properties"]["classe"] == "janela" for g in geo["features"]) == 9
     print("OK · IPHAN, CNEFE local, cartas, 27 leituras, APTA, 33 alinhamentos, áreas e separação. Arquivos reproduzidos.")

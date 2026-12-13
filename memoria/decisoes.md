@@ -204,3 +204,7 @@ Por orientação do usuário, a análise usa cartografia do acervo, que pode rec
 ## D23 [2026-12-13] Encerramento do estudo por mapas
 
 A conclusão do trabalho e a suficiência da evidência são campos distintos. Aplicar os quatro desfechos documentados em docs/eixos-de-conhecimento.md. A lac-15 tem resposta parcial. Não calcular delta com a revisão rejeitada. Não atribuir limites por endereço, classificação de preservação à APTA, metragem obrigatória à ZA ou distância cadastral à reconstrução da RBCV. Uma nova edição requer evidência identificada ou mudança de escopo.
+
+## D24 [2026-12-13] Lei Orgânica e proteção da água
+
+Aplicar o art. 279 com a Emenda 51/2025. Manter separados o interesse ambiental municipal, a garantia do patrimônio de pesquisa e o perímetro da ZA. As vias são referências. As matrículas não têm geometria neste acervo. Usar o SIAP por identificador para a APA e o CNUC para o parque. Distinguir a microbacia, as unidades hidrográficas e os regimes de proteção dos mananciais. Excluir meses sem dados ou com todos os campos zerados sem dias subjacentes. Desfechos 11 e 14 passam a parciais. A visitação continua sem série. Ver docs/fontes-externas.md e docs/patrimonio-e-mata.md.

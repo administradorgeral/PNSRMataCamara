@@ -33,7 +33,468 @@
   "novas_copias_locais": 27,
   "nota": "Conferir com fontes_za.py --catalogo camara. As peças do processo de 2019 são distintas da lei publicada."
  },
+ "bibliografia_aguas": {
+  "catalogo": "territorio/fontes-aguas.json",
+  "sha256": "19dcf9685a2acf031a051974d6c7135fa85a1a7887e1b1134b7fa0bb359e5536",
+  "entradas": 312,
+  "arquivos_catalogados": 200,
+  "novas_copias_locais": 116,
+  "nota": "Três índices de pesquisa. Inclui referências repetidas, não coletadas e uma sem endereço. Ver ferramentas/fontes_za.py --catalogo aguas."
+ },
  "arquivos": [
+  {
+   "arquivo": "aguas/apa-itupararanga-semil.geojson",
+   "bytes": 69164,
+   "sha256_12": "6b34d292e6d2",
+   "sha256": "6b34d292e6d27eb1b0a268d7d24a15f04bdaf56dc1208dd4d66a2a8d41f7c931",
+   "proveniencia": "SEMIL, SIGAM, OBJECTID 1910132",
+   "url": "https://mapas.semil.sp.gov.br/server/rest/services/SIGAM/Areas_Protegidas_US_DG/MapServer/0/query?objectIds=1910132&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+   "feicoes": 1,
+   "crs": "CRS84 (lon/lat)"
+  },
+  {
+   "arquivo": "aguas/apa-itupararanga-wfs.geojson",
+   "bytes": 46221,
+   "sha256_12": "ce43c8ef7f62",
+   "sha256": "ce43c8ef7f62dff5304e1d0ceea656947fb1f16d8d93670698114bca703b5000",
+   "proveniencia": "DataGEO, conferência por nome. totalFeatures inconsistente",
+   "url": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:Areas_Protegidas_US_DG_UCs_Uso_Sustentavel&CQL_FILTER=Unidade%20ILIKE%20%27%25Itupararanga%25%27",
+   "feicoes": 1,
+   "crs": "urn:ogc:def:crs:EPSG::4326"
+  },
+  {
+   "arquivo": "aguas/cbh-at-2025.pdf",
+   "bytes": 3800268,
+   "sha256_12": "e08b05d968ee",
+   "sha256": "e08b05d968ee886116b1072f6bb867ccad8385a461521da5352cd2df57d58dd7",
+   "proveniencia": "CBH-AT, Relatório de Situação 2025, ano-base 2024",
+   "url": "https://comiteat.sp.gov.br/wp-content/uploads/2026/05/Deliberacao-CBH-AT-n%C2%B0-215-de-15.12.2025-Anexo-I-Relatorio-de-Situacao-2025.pdf",
+   "paginas": 88,
+   "abertura": "RELATÓRIO DE SITUAÇÃO DOS RECURSOS HÍDRICOS 2025 BACIA HIDROGRÁFICA DO ALTO TIETÊ UGRHI-06 ANO BASE 2024 Dezembro/2025"
+  },
+  {
+   "arquivo": "aguas/ciiagro/chuva-2000.html.bin",
+   "bytes": 38153,
+   "sha256_12": "1d266a58f954",
+   "sha256": "1d266a58f954068154842b4873e21007ffeb2cfca9cff6a71308ec318d568242",
+   "proveniencia": "CIIAGRO, consulta mensal São Roque",
+   "url": "https://www.ciiagro.org.br/cpmensal/pmensal",
+   "post": {
+    "inicio": "01/2000",
+    "fim": "12/2008",
+    "estacao1": "112",
+    "estacao2": ""
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/chuva-2009.html.bin",
+   "bytes": 25671,
+   "sha256_12": "9c18dafecc28",
+   "sha256": "9c18dafecc282eabfe088f8c609e86c7b852bcd2a01d2c47f62a413ddec44b43",
+   "proveniencia": "CIIAGRO, consulta mensal São Roque",
+   "url": "https://www.ciiagro.org.br/cpmensal/pmensal",
+   "post": {
+    "inicio": "01/2009",
+    "fim": "12/2017",
+    "estacao1": "112",
+    "estacao2": ""
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/chuva-2014.html.bin",
+   "bytes": 7477,
+   "sha256_12": "f50cd429876b",
+   "sha256": "f50cd429876b9d4cb2f757a359ce5b89d51a9a9435ae4c7dc49de5e1d7a3c8c8",
+   "proveniencia": "CIIAGRO, consulta mensal São Roque",
+   "url": "https://www.ciiagro.org.br/cpmensal/pmensal",
+   "post": {
+    "inicio": "01/2014",
+    "fim": "12/2017",
+    "estacao1": "112",
+    "estacao2": ""
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/chuva-2018.html.bin",
+   "bytes": 33017,
+   "sha256_12": "d69ba9391e22",
+   "sha256": "d69ba9391e22b961a2b4de7b4594528b4591a04a639d759e01402d3659bbfe36",
+   "proveniencia": "CIIAGRO, consulta mensal São Roque",
+   "url": "https://www.ciiagro.org.br/cpmensal/pmensal",
+   "post": {
+    "inicio": "01/2018",
+    "fim": "12/2025",
+    "estacao1": "112",
+    "estacao2": ""
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/chuva-2026.html.bin",
+   "bytes": 13365,
+   "sha256_12": "25c891753a3f",
+   "sha256": "25c891753a3fa1bf4d6f9b9960efc706245781d1f08ec0e12b54972db9a83753",
+   "proveniencia": "CIIAGRO, consulta mensal São Roque",
+   "url": "https://www.ciiagro.org.br/cpmensal/pmensal",
+   "post": {
+    "inicio": "01/2026",
+    "fim": "11/2026",
+    "estacao1": "112",
+    "estacao2": ""
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2004.html.bin",
+   "bytes": 135078,
+   "sha256_12": "7f300b2b0b01",
+   "sha256": "7f300b2b0b01b4aa87ec48291b408a59773058b37bc97f39a5a44154499cc9fd",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2004",
+    "final": "31/12/2004"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2005.html.bin",
+   "bytes": 134506,
+   "sha256_12": "6b51f53ea3c3",
+   "sha256": "6b51f53ea3c3bc9ec8ff5d8c6dc2acfb1e681ef669314aa0a3a5fecc8c03b49b",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2005",
+    "final": "31/12/2005"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2006.html.bin",
+   "bytes": 130476,
+   "sha256_12": "17df7eff0045",
+   "sha256": "17df7eff004533e38abfa3c2e4ec8c0420045b82c7e9b559b66afa70998d8be4",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2006",
+    "final": "31/12/2006"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2007.html.bin",
+   "bytes": 130667,
+   "sha256_12": "c7bf136ac078",
+   "sha256": "c7bf136ac078374c7bf5f1134d6ce9d5da5c9c24167739a49ada6f2ceebbba60",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2007",
+    "final": "31/12/2007"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2008.html.bin",
+   "bytes": 131078,
+   "sha256_12": "7b3cd215240e",
+   "sha256": "7b3cd215240e115745fc64d3846719185a87cb2d4df59db9a3b0543c8c02ddaa",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2008",
+    "final": "31/12/2008"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2009.html.bin",
+   "bytes": 130644,
+   "sha256_12": "234a551ced9d",
+   "sha256": "234a551ced9db4226e9db0b10c9b3c6bfc5755ac9e3bce74c2b71285d7fd6a62",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2009",
+    "final": "31/12/2009"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2010.html.bin",
+   "bytes": 130342,
+   "sha256_12": "5dd7e4eecb8d",
+   "sha256": "5dd7e4eecb8d95cb4f23ee5bf094f400f5227c8093e287c0da76d16fb085d00a",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2010",
+    "final": "31/12/2010"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2011.html.bin",
+   "bytes": 129793,
+   "sha256_12": "9e319c1e2ea7",
+   "sha256": "9e319c1e2ea7d3f0437deb064db3acf5de6a5661dcdd9b8b2d1513e18e166137",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2011",
+    "final": "31/12/2011"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2012.html.bin",
+   "bytes": 129584,
+   "sha256_12": "68de87e4e9b7",
+   "sha256": "68de87e4e9b7032b1fdb054813d0f65640e4683343ded7e32cbaa6140d313901",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2012",
+    "final": "31/12/2012"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2013.html.bin",
+   "bytes": 130175,
+   "sha256_12": "d6ab2fc46533",
+   "sha256": "d6ab2fc4653302a21933c934296e81276aff7199018d86f15dc76dcada0121c9",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2013",
+    "final": "31/12/2013"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2014.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2014",
+    "final": "31/12/2014"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2015.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2015",
+    "final": "31/12/2015"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2016.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2016",
+    "final": "31/12/2016"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2017.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2017",
+    "final": "31/12/2017"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2018.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2018",
+    "final": "31/12/2018"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2019.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2019",
+    "final": "31/12/2019"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2020.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2020",
+    "final": "31/12/2020"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2021.html.bin",
+   "bytes": 7480,
+   "sha256_12": "0455a548fd80",
+   "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2021",
+    "final": "31/12/2021"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2022.html.bin",
+   "bytes": 36496,
+   "sha256_12": "4f656f4294b6",
+   "sha256": "4f656f4294b65f64f3247b7b900dc66825441bbc6a098589c763c163207c9789",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2022",
+    "final": "31/12/2022"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2023.html.bin",
+   "bytes": 137416,
+   "sha256_12": "f5cf0e6de634",
+   "sha256": "f5cf0e6de63477bbc23349a4aa8bb9fb12d19682453c2e85f4f1ee91acb8b7a2",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2023",
+    "final": "31/12/2023"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2024.html.bin",
+   "bytes": 137994,
+   "sha256_12": "6a09ca6394c0",
+   "sha256": "6a09ca6394c094e00abc912bacf8648bbf2a4c6d069ed29f461ea24b93e08c20",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2024",
+    "final": "31/12/2024"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2025.html.bin",
+   "bytes": 136334,
+   "sha256_12": "ab2e42647aea",
+   "sha256": "ab2e42647aea5824123bd38787e9045b44ab0d121061ea8b95f5423bd8075f3a",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2025",
+    "final": "31/12/2025"
+   }
+  },
+  {
+   "arquivo": "aguas/ciiagro/diario-2026.html.bin",
+   "bytes": 126754,
+   "sha256_12": "aee934c47e7f",
+   "sha256": "aee934c47e7f14a596c1dc39a625fa0bcd0a2d7ec67882ddc5bff6231c9315ab",
+   "proveniencia": "CIIAGRO, consulta diária São Roque",
+   "url": "https://www.ciiagro.org.br/diario/cperiodo",
+   "post": {
+    "estacao_id[]": "112",
+    "inicio": "01/01/2026",
+    "final": "30/11/2026"
+   }
+  },
+  {
+   "arquivo": "aguas/constituicao-estadual.html.bin",
+   "bytes": 597219,
+   "sha256_12": "079627ff8f98",
+   "sha256": "079627ff8f98dab651f190cd516d79c1e5ffdb0c7c16e0fa63b0a441ca941245",
+   "proveniencia": "ALESP, Constituição do Estado de São Paulo, art. 272",
+   "url": "https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html"
+  },
+  {
+   "arquivo": "aguas/emplasa-a.png",
+   "bytes": 36137,
+   "sha256_12": "47d0c96ae5ec",
+   "sha256": "47d0c96ae5ec37b0a523613de46de02b80cdce0d62180ab99580e0bdb6ba650e",
+   "proveniencia": "DataGEO, EMPLASA, parte A",
+   "url": "https://datageo.ambiente.sp.gov.br/geoimage/datageoimg/ows?service=WMS&request=GetMap&version=1.1.1&layers=datageoimg:APM_areas_1a_2a_categorias_A&bbox=-47.3000,-23.7200,-46.9800,-23.3400&srs=EPSG:4326&styles=&width=1600&height=1900&format=image/png&transparent=true"
+  },
+  {
+   "arquivo": "aguas/emplasa-b.png",
+   "bytes": 20375,
+   "sha256_12": "b746740f58e8",
+   "sha256": "b746740f58e8672c7e5c5333f3232947a99f990de8ec8c5de281565b0fcde351",
+   "proveniencia": "DataGEO, EMPLASA, parte B",
+   "url": "https://datageo.ambiente.sp.gov.br/geoimage/datageoimg/ows?service=WMS&request=GetMap&version=1.1.1&layers=datageoimg:APM_areas_1a_2a_categorias_B&bbox=-47.3000,-23.7200,-46.9800,-23.3400&srs=EPSG:4326&styles=&width=1600&height=1900&format=image/png&transparent=true"
+  },
+  {
+   "arquivo": "aguas/proposta-emenda-82-2025.pdf",
+   "bytes": 368602,
+   "sha256_12": "4d7ead28792a",
+   "sha256": "4d7ead28792aa738366b4a0ff8e4ebfb7f88b948afea65fac26ceb9eea51a27b",
+   "proveniencia": "Câmara, proposta 82/2025-L de 29/10/2025, pp. 1 a 3. Antecedente da Emenda 51.",
+   "url": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=359498",
+   "paginas": 4,
+   "abertura": "Câmara Municipal da Estância Turística de São Roque Rua São Paulo, nº 355 | Taboão, São Roque (SP) | CEP 18135-125 50.804.079/0001-81 | (11) 4784-8444 www.camarasaoroque.sp.gov.br | camarasaoroque@cam"
+  },
+  {
+   "arquivo": "aguas/sub-bacias-2013.geojson",
+   "bytes": 1220937,
+   "sha256_12": "4d66d74c90dd",
+   "sha256": "4d66d74c90ddb6bf71b00d435ad7129334c32391577cca883e6599e0db0e51ab",
+   "proveniencia": "DataGEO, LimiteSubBacias2013",
+   "url": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:LimiteSubBacias2013&bbox=-47.30,-23.72,-46.98,-23.34,EPSG:4326",
+   "feicoes": 153,
+   "crs": "urn:ogc:def:crs:EPSG::4326"
+  },
+  {
+   "arquivo": "aguas/ugrhi.geojson",
+   "bytes": 34257,
+   "sha256_12": "59bd1b5c431f",
+   "sha256": "59bd1b5c431f1ae654214981924f779cac20be739fadcdd2591acaab2db72386",
+   "proveniencia": "DataGEO, LimiteUGRHI",
+   "url": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:LimiteUGRHI&bbox=-47.30,-23.72,-46.98,-23.34,EPSG:4326",
+   "feicoes": 2,
+   "crs": "urn:ogc:def:crs:EPSG::4326"
+  },
   {
    "arquivo": "cnuc/cnuc_2026_07.csv",
    "bytes": 1394424,

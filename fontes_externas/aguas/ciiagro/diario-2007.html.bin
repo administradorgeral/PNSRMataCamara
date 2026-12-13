@@ -1,0 +1,4297 @@
+<!DOCTYPE html>  
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comitê de Bacia Hidográfica do Rio Pardo - Portal Agrometeorológico e Hidrológico do Estado de São Paulo">
+    <meta name="author" content="emaxxi">
+    <!-- Le styles -->
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap-responsive.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/docs.css" rel="stylesheet">
+    <!-- JQuery -->
+    <script src="https://www.ciiagro.org.br/assets/js/jquery.js"></script>
+    <!-- Google -->
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/attc.googleCharts.js"></script>
+    <style>
+      body{padding-top: 40px;}
+    </style>
+<script type="text/javascript">
+var comboGoogleTradutor = null; //Varialvel global
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es',
+        layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+    }, 'google_translate_element');
+
+    comboGoogleTradutor = document.getElementById("google_translate_element").querySelector(".goog-te-combo");
+}
+
+function changeEvent(el) {
+    if (el.fireEvent) {
+        el.fireEvent('onchange');
+    } else {
+        var evObj = document.createEvent("HTMLEvents");
+
+        evObj.initEvent("change", false, true);
+        el.dispatchEvent(evObj);
+    }
+}
+
+function trocarIdioma(sigla) {
+    if (comboGoogleTradutor) {
+        comboGoogleTradutor.value = sigla;
+        changeEvent(comboGoogleTradutor); //Dispara a troca
+    }
+}
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+  </head>
+
+  <body>
+    <table>
+    <tr>
+    <td width="34"><a href="https://facebook.com/ciiagro" target="_blank"> <img src="/assets/ico/facebook.png" width="30" height="30"></a></td>
+    <td width="34"><a href="https://www.instagram.com/ciiagro" target="_blank"><img src="/assets/ico/instagram.png" width="30" height="30"></td>
+    <td width="34"><a href="https://www.linkedin.com/company/ciiagro" target="_blank"><img src="/assets/ico/linkedin.png" width="30" height="30"></a></td>
+    <td> </td>
+    </tr></table>
+<div id="google_translate_element" class="boxTradutor" style="margin-top: 5px;"></div>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <div class="nav-collapse collapse">
+          <ul class="nav">
+            <li class="active"><a href="https://www.ciiagro.org.br/">Início</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">Ferramentas <b class="caret"></b></a>
+              <ul class="dropdown-menu">
+                <li class="nav-header">Conceitos</li>
+                <li><a href="https://www.ciiagro.org.br/objetivo"> Objetivos</a></li>
+                <li><a href="https://www.ciiagro.org.br/definicao"> Definições</a></li>
+                
+                <li class="nav-header">Consultas</li>
+                <li><a href="https://www.ciiagro.org.br/diario/periodo"> Consulta por período</a></li>
+                <li><a href="https://www.ciiagro.org.br/diario"> Dados diários</a></li>
+                <li><a href="https://www.ciiagro.org.br/mensal"> Dados mensais</a></li>
+                <li class="nav-header">Hidrologia</li>
+                <li><a href="https://www.ciiagro.org.br/piezometria"> Piezometria</a></li>
+                <li><a href="https://www.ciiagro.org.br/piezometria/diario"> Piezometria -Diário</a></li>
+                <li><a href="https://www.ciiagro.org.br/qualidade"> Qualidade da água</a></li>
+                
+                <li class="nav-header">Ferramentas</li>
+                <li><a href="https://www.ciiagro.org.br/balancohidrico"> Balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/estimativabh"> Estimativa de balanços hídricos médios</a></li>
+                <li><a href="https://www.ciiagro.org.br/calendario"> Calendário agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/estiagem"> Estiagem</a></li>
+                <li><a href="https://www.ciiagro.org.br/indiceseca"> Índice de seca</a></li>
+                <li><a href="https://www.ciiagro.org.br/isagricola"> Índice de seca agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/climatico"> Monitoramento climático</a></li>
+                <li><a href="https://www.ciiagro.org.br/agroclimatico"> Monitoramento agrometeorológico</a></li>
+                <li><a href="https://www.ciiagro.org.br/prognostico"> Prognóstico do balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/resenha"> Resenha mensal</a></li>
+              </ul>
+            </li>
+          </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+  
+    <section>
+      <div class="container">
+        
+        <h3>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</h3>
+        
+        <div class="row"> 
+          <div class="span12">
+            
+  <div class="well">
+    <div class="btn-group">
+      <a href="https://www.ciiagro.org.br/diario/periodo" class="btn btn-primary">Nova consulta</a>
+      <a href="https://www.ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+
+    
+  <script type="text/javascript">
+      // Load the Visualization API and the piechart package.
+      google.load('visualization', '1.0', {'packages':['corechart']});
+
+      // Set a callback to run when the Google Visualization API is loaded.
+      google.setOnLoadCallback(drawChart);
+
+      // Callback that creates and populates a data table,
+      // instantiates the pie chart, passes in the data and
+      // draws it.
+      function drawChart() {
+
+        // Create the data table.
+        var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Local');
+        data.addColumn('number', 'Mínima');
+        data.addColumn('number', 'Média');
+        data.addColumn('number', 'Máxima');
+    
+    var data2 = new google.visualization.DataTable();
+        data2.addColumn('string', 'Local');
+        data2.addColumn('number', 'Precipitação');
+        
+    var data3 = new google.visualization.DataTable();
+        data3.addColumn('string', 'Local');
+        data3.addColumn('number', 'Mínima');
+        data3.addColumn('number', 'Média');
+        data3.addColumn('number', 'Máxima');
+    
+    
+    data.addRows([
+    ['São Roque',13.53,20.78,28.04],    ]);
+
+    data2.addRows([
+    ['São Roque',1454.2],    ]);
+    
+    data3.addRows([
+    ['São Roque',0.00,0.00,0.00],    ]);
+    
+        // Set chart options
+        var options = {'title':'Temperatura média do perído'};
+        var options2 = {'title':'Precipitação acumulada no período'};
+        var options3 = {'title':'Umidade relativa no período'};
+
+        // Instantiate and draw our chart, passing in some options.
+        var chart = new google.visualization.LineChart(document.getElementById('chart_div'));
+        var chart2 = new google.visualization.ColumnChart(document.getElementById('chart_div2'));
+        var chart3 = new google.visualization.ColumnChart(document.getElementById('chart_div3'));
+        chart.draw(data, options);
+        chart2.draw(data2, options2);
+        chart3.draw(data3, options3);
+      }
+    </script>
+
+  <table class="table">
+    <legend>Resumo - Período da consulta: 01-01-2007 a 31-12-2007</legend>
+    <thead>
+      <tr>
+        <th rowspan="2">Local</th>
+        <th colspan="3">Temperatura média (°C)</th>
+        <th colspan="3">Umidade relativa do ar (%)</th>
+        <th rowspan="2">Precipitação<br />acumulada(mm)</th>
+      </tr>
+      <tr>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+      </tr>
+    </thead>
+    <tbody class="notranslate">
+            <tr>
+        <td>São Roque</td>
+        <td class="number">13.53</td>
+        <td class="number">20.78</td>
+        <td class="number">28.04</td>
+        
+        <td class="number">0.00</td>
+        <td class="number">0.00</td>
+        <td class="number">0.00</td>
+        
+        <td class="number">1,454.20</td>
+      </tr>
+          </tbody>
+    </tbody>
+  </table>
+  
+  <div id="chart_div"></div>
+  
+  <div id="chart_div2"></div>
+  
+  <div id="chart_div3"></div>
+  
+  <table class="table">
+    <legend>Detalhamento dos período - Período da consulta: 01-01-2007 a 31-12-2007</legend>
+    <thead>
+      <tr>
+        <th rowspan="2">Local</th>
+        <th rowspan="2">Data</th>
+        <th colspan="3">Temperatura (°C)</th>
+        <th colspan="3">Umidade do ar (%)</th>
+        <th rowspan="2">Precipitação (mm)</th>
+      </tr>
+      <tr>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+      </tr>
+    </thead>
+    
+    <tbody>
+            <tr>
+        <td>São Roque</td>
+        <td>01-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">22.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">37</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">21</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">12</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-01-2007</td>
+        <td class="number">19</td>
+        <td class="number">23</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">13</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-01-2007</td>
+        <td class="number">19.4</td>
+        <td class="number">22.7</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">15</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-01-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">22.2</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">60</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">20</td>
+        <td class="number">22</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">23</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-01-2007</td>
+        <td class="number">19</td>
+        <td class="number">22.5</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">55</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-01-2007</td>
+        <td class="number">18.2</td>
+        <td class="number">22.1</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-01-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">23.2</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-01-2007</td>
+        <td class="number">14.4</td>
+        <td class="number">23.2</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">21.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-01-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">23.2</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-01-2007</td>
+        <td class="number">15.5</td>
+        <td class="number">22.75</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">21.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">6</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-01-2007</td>
+        <td class="number">15</td>
+        <td class="number">22.25</td>
+        <td class="number">29.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-01-2007</td>
+        <td class="number">16.7</td>
+        <td class="number">21.85</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-01-2007</td>
+        <td class="number">14.2</td>
+        <td class="number">19.1</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">34</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">22.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">6</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">23</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">23</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-01-2007</td>
+        <td class="number">16</td>
+        <td class="number">20</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">23</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-01-2007</td>
+        <td class="number">15.4</td>
+        <td class="number">21.2</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-01-2007</td>
+        <td class="number">15</td>
+        <td class="number">23</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-01-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">23.7</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-01-2007</td>
+        <td class="number">18.9</td>
+        <td class="number">24.45</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">23.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">23.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">23.2</td>
+        <td class="number">28.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">28</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-01-2007</td>
+        <td class="number">19.4</td>
+        <td class="number">23.7</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">25</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-01-2007</td>
+        <td class="number">18</td>
+        <td class="number">24</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-02-2007</td>
+        <td class="number">20</td>
+        <td class="number">26</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-02-2007</td>
+        <td class="number">18</td>
+        <td class="number">24</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-02-2007</td>
+        <td class="number">15</td>
+        <td class="number">22</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-02-2007</td>
+        <td class="number">16</td>
+        <td class="number">23</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-02-2007</td>
+        <td class="number">15</td>
+        <td class="number">23</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-02-2007</td>
+        <td class="number">19.4</td>
+        <td class="number">24.7</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">58</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-02-2007</td>
+        <td class="number">19</td>
+        <td class="number">24.6</td>
+        <td class="number">30.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-02-2007</td>
+        <td class="number">20.2</td>
+        <td class="number">23.6</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">24</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-02-2007</td>
+        <td class="number">19</td>
+        <td class="number">25.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">30</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-02-2007</td>
+        <td class="number">19.4</td>
+        <td class="number">24.2</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-02-2007</td>
+        <td class="number">18.3</td>
+        <td class="number">24.15</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-02-2007</td>
+        <td class="number">16</td>
+        <td class="number">20.6</td>
+        <td class="number">25.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-02-2007</td>
+        <td class="number">13</td>
+        <td class="number">19.5</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-02-2007</td>
+        <td class="number">13</td>
+        <td class="number">20.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-02-2007</td>
+        <td class="number">15</td>
+        <td class="number">24.5</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-02-2007</td>
+        <td class="number">16</td>
+        <td class="number">24.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-02-2007</td>
+        <td class="number">22</td>
+        <td class="number">27.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-02-2007</td>
+        <td class="number">21</td>
+        <td class="number">25</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-02-2007</td>
+        <td class="number">18</td>
+        <td class="number">25.3</td>
+        <td class="number">32.6</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-02-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-02-2007</td>
+        <td class="number">18.6</td>
+        <td class="number">24.8</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-02-2007</td>
+        <td class="number">19</td>
+        <td class="number">25.6</td>
+        <td class="number">32.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">50</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-02-2007</td>
+        <td class="number">16.3</td>
+        <td class="number">23.85</td>
+        <td class="number">31.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-02-2007</td>
+        <td class="number">16</td>
+        <td class="number">24.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-02-2007</td>
+        <td class="number">17</td>
+        <td class="number">24.6</td>
+        <td class="number">32.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-02-2007</td>
+        <td class="number">19.3</td>
+        <td class="number">25.75</td>
+        <td class="number">32.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0.8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-02-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">22.7</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-02-2007</td>
+        <td class="number">16.2</td>
+        <td class="number">23.1</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-03-2007</td>
+        <td class="number">15.4</td>
+        <td class="number">23.7</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-03-2007</td>
+        <td class="number">18.5</td>
+        <td class="number">25.25</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-03-2007</td>
+        <td class="number">18.5</td>
+        <td class="number">26.25</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-03-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">26.2</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-03-2007</td>
+        <td class="number">19.2</td>
+        <td class="number">26.1</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-03-2007</td>
+        <td class="number">14</td>
+        <td class="number">23.65</td>
+        <td class="number">33.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-03-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">24.85</td>
+        <td class="number">33.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-03-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">25.7</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-03-2007</td>
+        <td class="number">17.4</td>
+        <td class="number">25.2</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-03-2007</td>
+        <td class="number">18.3</td>
+        <td class="number">25.65</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-03-2007</td>
+        <td class="number">17.4</td>
+        <td class="number">25.2</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-03-2007</td>
+        <td class="number">18</td>
+        <td class="number">25</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-03-2007</td>
+        <td class="number">13</td>
+        <td class="number">23</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">10</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-03-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">23.9</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-03-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">16</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-03-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">22.9</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">7</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-03-2007</td>
+        <td class="number">15</td>
+        <td class="number">22</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-03-2007</td>
+        <td class="number">14.4</td>
+        <td class="number">21.4</td>
+        <td class="number">28.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-03-2007</td>
+        <td class="number">18</td>
+        <td class="number">21.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">77</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-03-2007</td>
+        <td class="number">15.4</td>
+        <td class="number">15.85</td>
+        <td class="number">16.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-03-2007</td>
+        <td class="number">12</td>
+        <td class="number">20</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-03-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">20.7</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-03-2007</td>
+        <td class="number">16.3</td>
+        <td class="number">25.15</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-03-2007</td>
+        <td class="number">21</td>
+        <td class="number">27.2</td>
+        <td class="number">33.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-03-2007</td>
+        <td class="number">22</td>
+        <td class="number">27</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-03-2007</td>
+        <td class="number">15</td>
+        <td class="number">23.75</td>
+        <td class="number">32.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-03-2007</td>
+        <td class="number">15.5</td>
+        <td class="number">24.15</td>
+        <td class="number">32.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-03-2007</td>
+        <td class="number">15</td>
+        <td class="number">23.9</td>
+        <td class="number">32.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-03-2007</td>
+        <td class="number">14.3</td>
+        <td class="number">23.65</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">6</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-03-2007</td>
+        <td class="number">15.4</td>
+        <td class="number">24.7</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-03-2007</td>
+        <td class="number">16</td>
+        <td class="number">25.7</td>
+        <td class="number">35.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-04-2007</td>
+        <td class="number">16</td>
+        <td class="number">24.7</td>
+        <td class="number">33.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-04-2007</td>
+        <td class="number">17</td>
+        <td class="number">24.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-04-2007</td>
+        <td class="number">19</td>
+        <td class="number">25.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-04-2007</td>
+        <td class="number">19</td>
+        <td class="number">24</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-04-2007</td>
+        <td class="number">19</td>
+        <td class="number">21.5</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-04-2007</td>
+        <td class="number">18</td>
+        <td class="number">24.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-04-2007</td>
+        <td class="number">17</td>
+        <td class="number">22.65</td>
+        <td class="number">28.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-04-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">22.2</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-04-2007</td>
+        <td class="number">16</td>
+        <td class="number">22</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">19</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-04-2007</td>
+        <td class="number">14.4</td>
+        <td class="number">20.7</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-04-2007</td>
+        <td class="number">15.4</td>
+        <td class="number">22.2</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-04-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-04-2007</td>
+        <td class="number">17.2</td>
+        <td class="number">23.6</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-04-2007</td>
+        <td class="number">14</td>
+        <td class="number">23.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-04-2007</td>
+        <td class="number">16</td>
+        <td class="number">23</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-04-2007</td>
+        <td class="number">14.4</td>
+        <td class="number">21.7</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">24</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-04-2007</td>
+        <td class="number">15</td>
+        <td class="number">22</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-04-2007</td>
+        <td class="number">14</td>
+        <td class="number">22</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-04-2007</td>
+        <td class="number">14</td>
+        <td class="number">21.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-04-2007</td>
+        <td class="number">14</td>
+        <td class="number">21</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-04-2007</td>
+        <td class="number">13</td>
+        <td class="number">21.5</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-04-2007</td>
+        <td class="number">15</td>
+        <td class="number">22.5</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-04-2007</td>
+        <td class="number">15.5</td>
+        <td class="number">22.75</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-04-2007</td>
+        <td class="number">18</td>
+        <td class="number">24</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-04-2007</td>
+        <td class="number">14</td>
+        <td class="number">21.25</td>
+        <td class="number">28.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-04-2007</td>
+        <td class="number">16.5</td>
+        <td class="number">22.95</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-04-2007</td>
+        <td class="number">18</td>
+        <td class="number">21.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">18</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-04-2007</td>
+        <td class="number">13.4</td>
+        <td class="number">21.7</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-04-2007</td>
+        <td class="number">13</td>
+        <td class="number">18.5</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-04-2007</td>
+        <td class="number">13</td>
+        <td class="number">19.5</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-05-2007</td>
+        <td class="number">12.5</td>
+        <td class="number">19.25</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-05-2007</td>
+        <td class="number">10.4</td>
+        <td class="number">19.7</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-05-2007</td>
+        <td class="number">13</td>
+        <td class="number">20.3</td>
+        <td class="number">27.6</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-05-2007</td>
+        <td class="number">12.8</td>
+        <td class="number">20.4</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-05-2007</td>
+        <td class="number">13.4</td>
+        <td class="number">21.2</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-05-2007</td>
+        <td class="number">16.5</td>
+        <td class="number">22.75</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-05-2007</td>
+        <td class="number">10.4</td>
+        <td class="number">19.2</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-05-2007</td>
+        <td class="number">10.2</td>
+        <td class="number">17.8</td>
+        <td class="number">25.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-05-2007</td>
+        <td class="number">14</td>
+        <td class="number">14.5</td>
+        <td class="number">15</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">7</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-05-2007</td>
+        <td class="number">8</td>
+        <td class="number">13.5</td>
+        <td class="number">19</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-05-2007</td>
+        <td class="number">11</td>
+        <td class="number">18</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-05-2007</td>
+        <td class="number">17</td>
+        <td class="number">23</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-05-2007</td>
+        <td class="number">19</td>
+        <td class="number">22.2</td>
+        <td class="number">25.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-05-2007</td>
+        <td class="number">10.4</td>
+        <td class="number">15.7</td>
+        <td class="number">21</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-05-2007</td>
+        <td class="number">13.8</td>
+        <td class="number">19.5</td>
+        <td class="number">25.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-05-2007</td>
+        <td class="number">12.2</td>
+        <td class="number">20.1</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-05-2007</td>
+        <td class="number">10.2</td>
+        <td class="number">19.1</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-05-2007</td>
+        <td class="number">10</td>
+        <td class="number">19</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-05-2007</td>
+        <td class="number">12</td>
+        <td class="number">20</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-05-2007</td>
+        <td class="number">11</td>
+        <td class="number">19.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-05-2007</td>
+        <td class="number">10</td>
+        <td class="number">19</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-05-2007</td>
+        <td class="number">13</td>
+        <td class="number">20.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-05-2007</td>
+        <td class="number">15</td>
+        <td class="number">15.9</td>
+        <td class="number">16.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">35</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-05-2007</td>
+        <td class="number">9.2</td>
+        <td class="number">18.1</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-05-2007</td>
+        <td class="number">4</td>
+        <td class="number">13.5</td>
+        <td class="number">23</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">3</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-05-2007</td>
+        <td class="number">12</td>
+        <td class="number">19</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-05-2007</td>
+        <td class="number">14</td>
+        <td class="number">18</td>
+        <td class="number">22</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-05-2007</td>
+        <td class="number">4.2</td>
+        <td class="number">12.1</td>
+        <td class="number">20</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-05-2007</td>
+        <td class="number">9</td>
+        <td class="number">14.1</td>
+        <td class="number">19.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-05-2007</td>
+        <td class="number">6.4</td>
+        <td class="number">10.1</td>
+        <td class="number">13.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-05-2007</td>
+        <td class="number">8.8</td>
+        <td class="number">13.9</td>
+        <td class="number">19</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-06-2007</td>
+        <td class="number">8</td>
+        <td class="number">14</td>
+        <td class="number">20</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-06-2007</td>
+        <td class="number">8</td>
+        <td class="number">16</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-06-2007</td>
+        <td class="number">9</td>
+        <td class="number">17</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-06-2007</td>
+        <td class="number">3</td>
+        <td class="number">16.2</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">30</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-06-2007</td>
+        <td class="number">3.3</td>
+        <td class="number">14.65</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-06-2007</td>
+        <td class="number">3.2</td>
+        <td class="number">14.6</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-06-2007</td>
+        <td class="number">3.2</td>
+        <td class="number">14.6</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-06-2007</td>
+        <td class="number">10</td>
+        <td class="number">19.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-06-2007</td>
+        <td class="number">12</td>
+        <td class="number">20.25</td>
+        <td class="number">28.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-06-2007</td>
+        <td class="number">11</td>
+        <td class="number">19.6</td>
+        <td class="number">28.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-06-2007</td>
+        <td class="number">10</td>
+        <td class="number">19.1</td>
+        <td class="number">28.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-06-2007</td>
+        <td class="number">8.2</td>
+        <td class="number">14.6</td>
+        <td class="number">21</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-06-2007</td>
+        <td class="number">8</td>
+        <td class="number">16.7</td>
+        <td class="number">25.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-06-2007</td>
+        <td class="number">8.2</td>
+        <td class="number">17.3</td>
+        <td class="number">26.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-06-2007</td>
+        <td class="number">9.3</td>
+        <td class="number">19.15</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-06-2007</td>
+        <td class="number">11</td>
+        <td class="number">20</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-06-2007</td>
+        <td class="number">10</td>
+        <td class="number">18.6</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-06-2007</td>
+        <td class="number">10</td>
+        <td class="number">18.6</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-06-2007</td>
+        <td class="number">9.2</td>
+        <td class="number">17.6</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-06-2007</td>
+        <td class="number">8.4</td>
+        <td class="number">18.2</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-06-2007</td>
+        <td class="number">9.2</td>
+        <td class="number">17.25</td>
+        <td class="number">25.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-06-2007</td>
+        <td class="number">7.4</td>
+        <td class="number">17.7</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-06-2007</td>
+        <td class="number">11</td>
+        <td class="number">19.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-06-2007</td>
+        <td class="number">9</td>
+        <td class="number">17</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-06-2007</td>
+        <td class="number">8</td>
+        <td class="number">18</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-06-2007</td>
+        <td class="number">11</td>
+        <td class="number">20.25</td>
+        <td class="number">29.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-06-2007</td>
+        <td class="number">12.5</td>
+        <td class="number">19.75</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-06-2007</td>
+        <td class="number">12</td>
+        <td class="number">19.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-06-2007</td>
+        <td class="number">12</td>
+        <td class="number">19</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-06-2007</td>
+        <td class="number">15</td>
+        <td class="number">21</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-07-2007</td>
+        <td class="number">12</td>
+        <td class="number">17.5</td>
+        <td class="number">23</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-07-2007</td>
+        <td class="number">5</td>
+        <td class="number">13.6</td>
+        <td class="number">22.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-07-2007</td>
+        <td class="number">5</td>
+        <td class="number">14.7</td>
+        <td class="number">24.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-07-2007</td>
+        <td class="number">6.5</td>
+        <td class="number">15.45</td>
+        <td class="number">24.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-07-2007</td>
+        <td class="number">6.1</td>
+        <td class="number">16.55</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-07-2007</td>
+        <td class="number">9</td>
+        <td class="number">19</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-07-2007</td>
+        <td class="number">9</td>
+        <td class="number">18.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-07-2007</td>
+        <td class="number">8</td>
+        <td class="number">17.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-07-2007</td>
+        <td class="number">9</td>
+        <td class="number">18.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-07-2007</td>
+        <td class="number">8</td>
+        <td class="number">17.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-07-2007</td>
+        <td class="number">8</td>
+        <td class="number">17.6</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-07-2007</td>
+        <td class="number">9.3</td>
+        <td class="number">17.15</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-07-2007</td>
+        <td class="number">9.4</td>
+        <td class="number">19.2</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-07-2007</td>
+        <td class="number">12</td>
+        <td class="number">18.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-07-2007</td>
+        <td class="number">11</td>
+        <td class="number">18</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-07-2007</td>
+        <td class="number">11</td>
+        <td class="number">13.5</td>
+        <td class="number">16</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">13</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-07-2007</td>
+        <td class="number">13</td>
+        <td class="number">15.5</td>
+        <td class="number">18</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">21</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-07-2007</td>
+        <td class="number">11</td>
+        <td class="number">14.5</td>
+        <td class="number">18</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-07-2007</td>
+        <td class="number">9</td>
+        <td class="number">14.7</td>
+        <td class="number">20.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">7</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-07-2007</td>
+        <td class="number">5</td>
+        <td class="number">14.25</td>
+        <td class="number">23.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-07-2007</td>
+        <td class="number">12</td>
+        <td class="number">17.75</td>
+        <td class="number">23.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-07-2007</td>
+        <td class="number">14</td>
+        <td class="number">19.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-07-2007</td>
+        <td class="number">8.3</td>
+        <td class="number">13.15</td>
+        <td class="number">18</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">10</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-07-2007</td>
+        <td class="number">12</td>
+        <td class="number">15</td>
+        <td class="number">18</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">48</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-07-2007</td>
+        <td class="number">13.2</td>
+        <td class="number">19.5</td>
+        <td class="number">25.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">51.2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-07-2007</td>
+        <td class="number">13.2</td>
+        <td class="number">14.6</td>
+        <td class="number">16</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">48</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-07-2007</td>
+        <td class="number">5.4</td>
+        <td class="number">14.7</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-07-2007</td>
+        <td class="number">6</td>
+        <td class="number">13.5</td>
+        <td class="number">21</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-07-2007</td>
+        <td class="number">4.5</td>
+        <td class="number">11.75</td>
+        <td class="number">19</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-07-2007</td>
+        <td class="number">5</td>
+        <td class="number">8.2</td>
+        <td class="number">11.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-07-2007</td>
+        <td class="number">5</td>
+        <td class="number">13.6</td>
+        <td class="number">22.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-08-2007</td>
+        <td class="number">6.1</td>
+        <td class="number">16.8</td>
+        <td class="number">27.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-08-2007</td>
+        <td class="number">11.3</td>
+        <td class="number">18.65</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">17</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-08-2007</td>
+        <td class="number">5</td>
+        <td class="number">14.5</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">17.1</td>
+        <td class="number">26.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-08-2007</td>
+        <td class="number">8.4</td>
+        <td class="number">17.2</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-08-2007</td>
+        <td class="number">9</td>
+        <td class="number">18.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-08-2007</td>
+        <td class="number">11</td>
+        <td class="number">18</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-08-2007</td>
+        <td class="number">10</td>
+        <td class="number">18.7</td>
+        <td class="number">27.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-08-2007</td>
+        <td class="number">10</td>
+        <td class="number">19</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">16.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">15</td>
+        <td class="number">22</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-08-2007</td>
+        <td class="number">9</td>
+        <td class="number">21.5</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-08-2007</td>
+        <td class="number">15</td>
+        <td class="number">20.1</td>
+        <td class="number">25.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-08-2007</td>
+        <td class="number">7.4</td>
+        <td class="number">16.2</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-08-2007</td>
+        <td class="number">7</td>
+        <td class="number">15.5</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">16.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-08-2007</td>
+        <td class="number">7</td>
+        <td class="number">16.25</td>
+        <td class="number">25.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-08-2007</td>
+        <td class="number">9</td>
+        <td class="number">18</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-08-2007</td>
+        <td class="number">9</td>
+        <td class="number">17.6</td>
+        <td class="number">26.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-08-2007</td>
+        <td class="number">10.1</td>
+        <td class="number">15.55</td>
+        <td class="number">21</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-08-2007</td>
+        <td class="number">9.4</td>
+        <td class="number">17.3</td>
+        <td class="number">25.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-08-2007</td>
+        <td class="number">11.4</td>
+        <td class="number">20.2</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-08-2007</td>
+        <td class="number">8.2</td>
+        <td class="number">19.6</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">19.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-08-2007</td>
+        <td class="number">7.5</td>
+        <td class="number">19.75</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-08-2007</td>
+        <td class="number">8</td>
+        <td class="number">18</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-08-2007</td>
+        <td class="number">12</td>
+        <td class="number">14.1</td>
+        <td class="number">16.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-08-2007</td>
+        <td class="number">10.6</td>
+        <td class="number">13.8</td>
+        <td class="number">17</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-08-2007</td>
+        <td class="number">10</td>
+        <td class="number">16</td>
+        <td class="number">22</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-08-2007</td>
+        <td class="number">12</td>
+        <td class="number">19.6</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-09-2007</td>
+        <td class="number">13</td>
+        <td class="number">20.5</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-09-2007</td>
+        <td class="number">13.6</td>
+        <td class="number">20.85</td>
+        <td class="number">28.1</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-09-2007</td>
+        <td class="number">14.2</td>
+        <td class="number">20.75</td>
+        <td class="number">27.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-09-2007</td>
+        <td class="number">12.8</td>
+        <td class="number">20.4</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">21</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-09-2007</td>
+        <td class="number">12.4</td>
+        <td class="number">21.2</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-09-2007</td>
+        <td class="number">12.4</td>
+        <td class="number">20.7</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-09-2007</td>
+        <td class="number">12.3</td>
+        <td class="number">20.15</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-09-2007</td>
+        <td class="number">9</td>
+        <td class="number">20</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-09-2007</td>
+        <td class="number">8.2</td>
+        <td class="number">17.6</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">20</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-09-2007</td>
+        <td class="number">12.4</td>
+        <td class="number">20.8</td>
+        <td class="number">29.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-09-2007</td>
+        <td class="number">12.6</td>
+        <td class="number">20.8</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-09-2007</td>
+        <td class="number">11</td>
+        <td class="number">21.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-09-2007</td>
+        <td class="number">11</td>
+        <td class="number">21</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-09-2007</td>
+        <td class="number">11</td>
+        <td class="number">21</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">20</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">18.5</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-09-2007</td>
+        <td class="number">13.2</td>
+        <td class="number">20.1</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-09-2007</td>
+        <td class="number">13</td>
+        <td class="number">21.5</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-09-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-09-2007</td>
+        <td class="number">10</td>
+        <td class="number">22</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">23</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-09-2007</td>
+        <td class="number">14</td>
+        <td class="number">20.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">19.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-09-2007</td>
+        <td class="number">11</td>
+        <td class="number">14.5</td>
+        <td class="number">18</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">20.1</td>
+        <td class="number">28.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-09-2007</td>
+        <td class="number">13.4</td>
+        <td class="number">19.2</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-09-2007</td>
+        <td class="number">11.3</td>
+        <td class="number">17.65</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-09-2007</td>
+        <td class="number">12</td>
+        <td class="number">19.5</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">20</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">20</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-10-2007</td>
+        <td class="number">9.4</td>
+        <td class="number">19.4</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-10-2007</td>
+        <td class="number">9</td>
+        <td class="number">19.2</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-10-2007</td>
+        <td class="number">10</td>
+        <td class="number">22</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-10-2007</td>
+        <td class="number">11.5</td>
+        <td class="number">22.75</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-10-2007</td>
+        <td class="number">12</td>
+        <td class="number">21.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">21</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-10-2007</td>
+        <td class="number">15</td>
+        <td class="number">23</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">21.5</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-10-2007</td>
+        <td class="number">12</td>
+        <td class="number">20.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">22</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-10-2007</td>
+        <td class="number">12</td>
+        <td class="number">22</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-10-2007</td>
+        <td class="number">11</td>
+        <td class="number">22.2</td>
+        <td class="number">33.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">18</td>
+        <td class="number">23</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-10-2007</td>
+        <td class="number">17</td>
+        <td class="number">23</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">22.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-10-2007</td>
+        <td class="number">14</td>
+        <td class="number">23.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-10-2007</td>
+        <td class="number">14</td>
+        <td class="number">23.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-10-2007</td>
+        <td class="number">13</td>
+        <td class="number">22.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-10-2007</td>
+        <td class="number">14</td>
+        <td class="number">24.15</td>
+        <td class="number">34.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-10-2007</td>
+        <td class="number">13.4</td>
+        <td class="number">21.2</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-10-2007</td>
+        <td class="number">12</td>
+        <td class="number">15.5</td>
+        <td class="number">19</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-10-2007</td>
+        <td class="number">14</td>
+        <td class="number">16.5</td>
+        <td class="number">19</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">14</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-10-2007</td>
+        <td class="number">14</td>
+        <td class="number">21.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">25</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-10-2007</td>
+        <td class="number">15</td>
+        <td class="number">23.5</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-10-2007</td>
+        <td class="number">16</td>
+        <td class="number">24</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-10-2007</td>
+        <td class="number">15</td>
+        <td class="number">22.5</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-10-2007</td>
+        <td class="number">16</td>
+        <td class="number">24.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">25</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-10-2007</td>
+        <td class="number">16.2</td>
+        <td class="number">24.5</td>
+        <td class="number">32.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-10-2007</td>
+        <td class="number">17.6</td>
+        <td class="number">25.2</td>
+        <td class="number">32.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-11-2007</td>
+        <td class="number">14</td>
+        <td class="number">24</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-11-2007</td>
+        <td class="number">17.8</td>
+        <td class="number">25.9</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">28.4</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-11-2007</td>
+        <td class="number">16.7</td>
+        <td class="number">24.45</td>
+        <td class="number">32.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">20.6</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-11-2007</td>
+        <td class="number">17.2</td>
+        <td class="number">24.4</td>
+        <td class="number">31.6</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">24.2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-11-2007</td>
+        <td class="number">18.2</td>
+        <td class="number">20.75</td>
+        <td class="number">23.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-11-2007</td>
+        <td class="number">16.2</td>
+        <td class="number">19.6</td>
+        <td class="number">23</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-11-2007</td>
+        <td class="number">15.2</td>
+        <td class="number">24.3</td>
+        <td class="number">33.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-11-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">25.4</td>
+        <td class="number">32.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">11.2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-11-2007</td>
+        <td class="number">19.2</td>
+        <td class="number">24.2</td>
+        <td class="number">29.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-11-2007</td>
+        <td class="number">17.9</td>
+        <td class="number">23.75</td>
+        <td class="number">29.6</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">12</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-11-2007</td>
+        <td class="number">18.2</td>
+        <td class="number">24.2</td>
+        <td class="number">30.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5.2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-11-2007</td>
+        <td class="number">18</td>
+        <td class="number">24.1</td>
+        <td class="number">30.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-11-2007</td>
+        <td class="number">14.8</td>
+        <td class="number">21</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-11-2007</td>
+        <td class="number">16.8</td>
+        <td class="number">22</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-11-2007</td>
+        <td class="number">15.2</td>
+        <td class="number">22.4</td>
+        <td class="number">29.6</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">19.2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-11-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">21.3</td>
+        <td class="number">26.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-11-2007</td>
+        <td class="number">16.8</td>
+        <td class="number">22.8</td>
+        <td class="number">28.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-11-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">24.9</td>
+        <td class="number">31.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-11-2007</td>
+        <td class="number">19.4</td>
+        <td class="number">26.1</td>
+        <td class="number">32.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">12</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-11-2007</td>
+        <td class="number">12.6</td>
+        <td class="number">19.9</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-11-2007</td>
+        <td class="number">12.2</td>
+        <td class="number">20.2</td>
+        <td class="number">28.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-11-2007</td>
+        <td class="number">12.2</td>
+        <td class="number">20.8</td>
+        <td class="number">29.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-11-2007</td>
+        <td class="number">16.8</td>
+        <td class="number">24.3</td>
+        <td class="number">31.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-11-2007</td>
+        <td class="number">18.6</td>
+        <td class="number">24.3</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-11-2007</td>
+        <td class="number">18.4</td>
+        <td class="number">24.7</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-11-2007</td>
+        <td class="number">12.8</td>
+        <td class="number">20.8</td>
+        <td class="number">28.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-11-2007</td>
+        <td class="number">16.2</td>
+        <td class="number">22.9</td>
+        <td class="number">29.6</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5.2</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-11-2007</td>
+        <td class="number">10.8</td>
+        <td class="number">18.6</td>
+        <td class="number">26.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-11-2007</td>
+        <td class="number">10.2</td>
+        <td class="number">20.6</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-11-2007</td>
+        <td class="number">17</td>
+        <td class="number">24</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-12-2007</td>
+        <td class="number">12</td>
+        <td class="number">22.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-12-2007</td>
+        <td class="number">12</td>
+        <td class="number">22.5</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-12-2007</td>
+        <td class="number">11</td>
+        <td class="number">22.15</td>
+        <td class="number">33.3</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-12-2007</td>
+        <td class="number">17</td>
+        <td class="number">25</td>
+        <td class="number">33</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-12-2007</td>
+        <td class="number">17.2</td>
+        <td class="number">20.6</td>
+        <td class="number">24</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">4.4</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-12-2007</td>
+        <td class="number">19</td>
+        <td class="number">23</td>
+        <td class="number">27</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-12-2007</td>
+        <td class="number">18</td>
+        <td class="number">26</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">62</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-12-2007</td>
+        <td class="number">19</td>
+        <td class="number">26.5</td>
+        <td class="number">34</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-12-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.5</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-12-2007</td>
+        <td class="number">17</td>
+        <td class="number">23</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">70</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-12-2007</td>
+        <td class="number">20</td>
+        <td class="number">24.5</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">1</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-12-2007</td>
+        <td class="number">19</td>
+        <td class="number">21.7</td>
+        <td class="number">24.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">47</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-12-2007</td>
+        <td class="number">15</td>
+        <td class="number">20.5</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">20</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-12-2007</td>
+        <td class="number">16</td>
+        <td class="number">21</td>
+        <td class="number">26</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-12-2007</td>
+        <td class="number">14</td>
+        <td class="number">21</td>
+        <td class="number">28</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-12-2007</td>
+        <td class="number">13</td>
+        <td class="number">21</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-12-2007</td>
+        <td class="number">15</td>
+        <td class="number">21.1</td>
+        <td class="number">27.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-12-2007</td>
+        <td class="number">15.4</td>
+        <td class="number">21.8</td>
+        <td class="number">28.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-12-2007</td>
+        <td class="number">17.3</td>
+        <td class="number">19.35</td>
+        <td class="number">21.4</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-12-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">20.7</td>
+        <td class="number">25</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">55.8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-12-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.1</td>
+        <td class="number">30.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">12</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-12-2007</td>
+        <td class="number">19.4</td>
+        <td class="number">26.3</td>
+        <td class="number">33.2</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-12-2007</td>
+        <td class="number">19.6</td>
+        <td class="number">24.7</td>
+        <td class="number">29.8</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-12-2007</td>
+        <td class="number">14.6</td>
+        <td class="number">21.8</td>
+        <td class="number">29</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-12-2007</td>
+        <td class="number">13</td>
+        <td class="number">22</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-12-2007</td>
+        <td class="number">12</td>
+        <td class="number">21</td>
+        <td class="number">30</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">5</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-12-2007</td>
+        <td class="number">16.4</td>
+        <td class="number">23.7</td>
+        <td class="number">31</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-12-2007</td>
+        <td class="number">16</td>
+        <td class="number">23.75</td>
+        <td class="number">31.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-12-2007</td>
+        <td class="number">16.2</td>
+        <td class="number">24.1</td>
+        <td class="number">32</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-12-2007</td>
+        <td class="number">16.5</td>
+        <td class="number">24.5</td>
+        <td class="number">32.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-12-2007</td>
+        <td class="number">17</td>
+        <td class="number">24.75</td>
+        <td class="number">32.5</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+        <td class="number"></td>
+        <td class="number">0</td>
+      </tr>
+          </tbody>
+    </tbody>
+  </table>
+  					</div>
+				  
+				</div>
+			</div>
+<div class="well">
+    <div class="btn-group">
+      <a href="javascript:history.back()" class="btn btn-primary">Voltar</a> <a
+href="http://ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+		</section>
+
+
+    <!-- Footer
+    ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="pull-right">
+			<img src="/assets/ico/logo.png">
+			<a href="http://www.daee.sp.gov.br/"><img src="/assets/img/daee.jpg"></a>
+			<a href="http://fehidro.sigrh.sp.gov.br/fehidro/"><img src="/assets/img/fehidro.png"></a>
+			<a href="http://www.fundag.br"><img src="/assets/img/fundag.png" width="150" height="103"></a>
+		</p>
+		
+		<p>Comitê de Bacias Hidrográficas Pardo</p>
+        <p>Portal Agrometeorológico</p>
+        <p>2026 - Todos os direitos reservados.</p>
+        <ul class="footer-links">
+			
+			<li><a href="https://www.ciiagro.org.br">CIIAGRO - Instituto Agronômico</a> - <a href="https://www.fundag.br">Fundag</a></li>
+        </ul>
+      </div>
+    </footer>
+	 <!-- Le javascript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-alert.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-dropdown.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-button.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-affix.js"></script>
+  </body>
+</html>

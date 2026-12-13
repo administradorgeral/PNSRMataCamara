@@ -2,18 +2,18 @@
   "projeto": "Diagnóstico Ambiental e Plano de Manejo do PNMSR — Mata da Câmara, São Roque",
   "atualizado_em": "2026-12-13",
   "atualizado_por": "Codex",
-  "fase_atual": "D23. Estudo cartográfico e documental encerrado em 2026-12-13. 15 questões encerradas na versão 2 de eixos/lacunas.yaml. Nove respondidas, duas parciais (04, 15), três com limite de evidência (11, 12, 14), uma excluída (07).",
-  "tarefa_atual": "Recomendar ampliação por trechos. Dos 134,18 ha de vegetação ligada fora de 500 m, 65,42 ha mantêm caminho comum nos 33 alinhamentos. SO 38,63 ha, SE 26,55 ha, NO 0,24 ha. No NO, APTA/CAVE 95491362 a 1.185 m da divisa. Na janela de 250 m, 1,44 ha ligados no original, de 1,26 a 1,57 ha nos 33 desenhos, 0,90 ha na mesma posição e sem trajeto fixo. A hipótese de confrontação entre imóveis não foi comprovada.",
-  "proxima_acao": "Sem tarefa operacional de pesquisa pendente. Ler primeiro a conclusão e o balanço no estudo da ZA. Em eventual revisão por nova evidência, registrar procedência e desfechos afetados. Manter comparações por mapas e documentos, sem contatos ou vistoria. Projetos rejeitados de 2026 só no histórico.",
+  "fase_atual": "D24. Concluída a revisão documental e cartográfica das 15 questões. Nove respondidas, quatro parciais (04, 11, 14, 15), uma com limite de evidência (12, visitação), uma excluída (07, comparação com projetos rejeitados).",
+  "tarefa_atual": "Ampliar a proteção por trechos. Sudoeste e sudeste concentram a ligação mais estável além dos 500 m. Dos 134,18 ha iniciais, 65,42 ha mantêm o trajeto nos 33 desenhos. A noroeste, conservar as ligações frágeis junto à Estação Experimental. A Lei Orgânica, art. 279, I, II, IV e VI, e a Emenda 51/2025 dão proteção própria à Mata, adjacências, Brasital, APTA e paisagem. O SNUC, arts. 25 e 27, dá base à ZA. Nenhum raio automático.",
+  "proxima_acao": "Sem diligência operacional pendente. Começar pelo estudo da ZA, seções de conclusão, APTA, água e balanço. Reabrir a questão pertinente somente com evidência nova ou mudança de escopo. Para melhorar o traçado, procurar a geometria das quatro matrículas e a alternativa da oficina. Usar só mapas e documentos, sem vistoria ou contato. Manter os projetos rejeitados de 2026 apenas no histórico.",
   "bloqueios": [
-    "Sem largura ótima, limite legal por imóvel ou passagem de fauna demonstrados. 1,5 km é o primeiro corte testado a captar toda a rede comum original. Não substitui a alternativa da oficina, o memorial nem o ato competente. Atos do parque 127,8903 ha, relatório 120,05 ha. Faixa de 500 m simulada 430,32 ha, texto 165,03 ha.",
-    "APTA é endereço e área de pesquisa, sem poligonal ou estado de conservação certificados. Brasital sem tombamento federal comprovado. IPHAN registra casa e capela do Sítio de Santo Antônio e forro da capela do Sítio Querubim. Sem delimitações por endereço.",
-    "Reconstruções do PDA e RBCV só para contexto. Sem edição promulgada do anexo da LC 103 confirmada. Clima recente, visitação em série e fração municipal em APM/APRM indeterminados. Não transferir o percentual da APA."
+    "Sem largura ótima, passagem de fauna ou limite jurídico por imóvel. Atos do parque 127,8903 ha, relatório 120,05 ha. Faixa simulada 430,32 ha, texto 165,03 ha. PDA e RBCV reconstruídos só para contexto.",
+    "DO 785 p. 19 do PDF, Emenda 51. APTA com cerca de 44 ha e matrículas 4.293, 5.180, 8.422 e 23.778. Sem polígonos, confrontação ou 81,8% de mata confirmados. Brasital sem tombamento federal demonstrado.",
+    "Boa Vista com 107,90 ha externos ao parque. Desconhecida a parte além de 500 m. Captação atual sem posição comprovada. APA a 4,78 km. Carmo sem ligação demonstrada. Fração de São Roque em APM/APRM indeterminada. CIIAGRO 112 com 5.141 dias e lacunas extensas."
   ],
   "notas": [
-    "Manifesto de 130 arquivos, incluindo boletim APTA e acórdãos de mérito ADPF 747 e 749. 50 normas, 4 estudos, 38 achados. Ver docs/fontes-externas.md, docs/patrimonio-e-mata.md e docs/eixos-de-conhecimento.md.",
-    "Portal em https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#conclusao-do-estudo e #balanco-do-estudo. Mapa ?matas=1&patrimonio=apta&estudo=zona-de-amortecimento-e-revisao-rejeitada.",
-    "Reprodução .venv com patrimonio.py, teste_patrimonio.py, conferir_reconstrucoes.py --testar, teste_alcance.py, teste_passagens.py, teste_painel_verde.py. Validados 28 documentos, 78 pares de citações internas e 64 externas, 27 leituras no mapa, 248 destinos e nove pranchas.",
-    "Publicação 4b3563d, GitHub Pages 49146843630 concluído. Conferidos os 48 arquivos da versão. Testes do portal público em Chromium 320 e Edge 390, leitor público em Edge 390, larguras emuladas. Memória Space page_5167459a7dd88191801f21744d5d8393 confirmada com 68 blocos."
+    "territorio/fontes-aguas.json agrupa os três DOCX, 312 entradas e 200 arquivos conferidos. Manifesto de 167 originais versionados. Ler docs/fontes-externas.md e docs/patrimonio-e-mata.md. Dados auxiliares locais conforme D21.",
+    "Reprodução no .venv com fontes_za.py --catalogo aguas, aguas.py --testar, patrimonio.py, teste_patrimonio.py, 05_gis.py --vetores e 04, 08, 09. 28 documentos válidos, 53 normas, 4 estudos e 42 achados. Citações conferidas em 80 pares internos e 70 externos.",
+    "https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#apta-regional-de-sao-roque e #agua-e-clima. No mapa, selecionar Ver vias entre APTA e parque.",
+    "Versão D24 em validação para publicação. Última publicação anterior 4b3563d. Memória Space page_5167459a7dd88191801f21744d5d8393."
   ]
 }

@@ -363,11 +363,11 @@ VETORES = [
     {
         "id": "apa-itupararanga",
         "nome": "APA Itupararanga (estadual)",
-        "titulo": "Lei Estadual 11.579/2003 — mananciais, sul do município (o PNMSR fica FORA da APA)",
-        "fonte": "fontes_externas/geodados/geojson/apa-itupararanga-sao-roque.geojson",
+        "titulo": "APA Itupararanga e entorno regional. O parque fica fora da APA. Lei Estadual 11.579/2003",
+        "fonte": "fontes_externas/aguas/apa-itupararanga-semil.geojson",
         "campo_classe": "nome",
         "campo_cor": "cor_hex",
-        "procedencia": "Integração do hub pd2 sobre a Lei Estadual 11.579/2003 (texto arquivado em fontes_externas/legislacao/); teste espacial 09/12/2026: 0/6.542 pontos do parque dentro da APA — ver eixos/contexto-territorial.yaml",
+        "procedencia": "SEMIL, SIGAM/SIAP, feição 1910132. Distância mínima do parque de aproximadamente 4,78 km. A APA tem regime distinto de APM e APRM.",
     },
     {
         "id": "zoneamento-ambiental-pda-2019",
@@ -431,6 +431,13 @@ def gerar_vetores() -> list:
             print(f"AVISO: vetor ausente: {v['fonte']}")
             continue
         dados_g = json.loads(origem.read_text(encoding="utf-8"))
+        if v["id"] == "apa-itupararanga":
+            feicao, = dados_g["features"]
+            props = feicao["properties"]
+            if props["OBJECTID"] != 1910132:
+                raise ValueError("Conferir limite estadual da APA Itupararanga")
+            props.update(nome=props["nomUnidade"], cor_hex="#237c86",
+                         descricao="APA Itupararanga, SEMIL/SIAP. Leitura regional, sem precisão cadastral.")
         (d_vetores / f"{v['id']}.geojson").write_text(
             json.dumps(dados_g, ensure_ascii=False), encoding="utf-8")
         saida.append({

@@ -1,0 +1,278 @@
+<!DOCTYPE html>  
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comitê de Bacia Hidográfica do Rio Pardo - Portal Agrometeorológico e Hidrológico do Estado de São Paulo">
+    <meta name="author" content="emaxxi">
+    <!-- Le styles -->
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap-responsive.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/docs.css" rel="stylesheet">
+    <!-- JQuery -->
+    <script src="https://www.ciiagro.org.br/assets/js/jquery.js"></script>
+    <!-- Google -->
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/attc.googleCharts.js"></script>
+    <style>
+      body{padding-top: 40px;}
+    </style>
+<script type="text/javascript">
+var comboGoogleTradutor = null; //Varialvel global
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es',
+        layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+    }, 'google_translate_element');
+
+    comboGoogleTradutor = document.getElementById("google_translate_element").querySelector(".goog-te-combo");
+}
+
+function changeEvent(el) {
+    if (el.fireEvent) {
+        el.fireEvent('onchange');
+    } else {
+        var evObj = document.createEvent("HTMLEvents");
+
+        evObj.initEvent("change", false, true);
+        el.dispatchEvent(evObj);
+    }
+}
+
+function trocarIdioma(sigla) {
+    if (comboGoogleTradutor) {
+        comboGoogleTradutor.value = sigla;
+        changeEvent(comboGoogleTradutor); //Dispara a troca
+    }
+}
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+  </head>
+
+  <body>
+    <table>
+    <tr>
+    <td width="34"><a href="https://facebook.com/ciiagro" target="_blank"> <img src="/assets/ico/facebook.png" width="30" height="30"></a></td>
+    <td width="34"><a href="https://www.instagram.com/ciiagro" target="_blank"><img src="/assets/ico/instagram.png" width="30" height="30"></td>
+    <td width="34"><a href="https://www.linkedin.com/company/ciiagro" target="_blank"><img src="/assets/ico/linkedin.png" width="30" height="30"></a></td>
+    <td> </td>
+    </tr></table>
+<div id="google_translate_element" class="boxTradutor" style="margin-top: 5px;"></div>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <div class="nav-collapse collapse">
+          <ul class="nav">
+            <li class="active"><a href="https://www.ciiagro.org.br/">Início</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">Ferramentas <b class="caret"></b></a>
+              <ul class="dropdown-menu">
+                <li class="nav-header">Conceitos</li>
+                <li><a href="https://www.ciiagro.org.br/objetivo"> Objetivos</a></li>
+                <li><a href="https://www.ciiagro.org.br/definicao"> Definições</a></li>
+                
+                <li class="nav-header">Consultas</li>
+                <li><a href="https://www.ciiagro.org.br/diario/periodo"> Consulta por período</a></li>
+                <li><a href="https://www.ciiagro.org.br/diario"> Dados diários</a></li>
+                <li><a href="https://www.ciiagro.org.br/mensal"> Dados mensais</a></li>
+                <li class="nav-header">Hidrologia</li>
+                <li><a href="https://www.ciiagro.org.br/piezometria"> Piezometria</a></li>
+                <li><a href="https://www.ciiagro.org.br/piezometria/diario"> Piezometria -Diário</a></li>
+                <li><a href="https://www.ciiagro.org.br/qualidade"> Qualidade da água</a></li>
+                
+                <li class="nav-header">Ferramentas</li>
+                <li><a href="https://www.ciiagro.org.br/balancohidrico"> Balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/estimativabh"> Estimativa de balanços hídricos médios</a></li>
+                <li><a href="https://www.ciiagro.org.br/calendario"> Calendário agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/estiagem"> Estiagem</a></li>
+                <li><a href="https://www.ciiagro.org.br/indiceseca"> Índice de seca</a></li>
+                <li><a href="https://www.ciiagro.org.br/isagricola"> Índice de seca agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/climatico"> Monitoramento climático</a></li>
+                <li><a href="https://www.ciiagro.org.br/agroclimatico"> Monitoramento agrometeorológico</a></li>
+                <li><a href="https://www.ciiagro.org.br/prognostico"> Prognóstico do balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/resenha"> Resenha mensal</a></li>
+              </ul>
+            </li>
+          </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+  
+    <section>
+      <div class="container">
+        
+        <h3>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</h3>
+        
+        <div class="row"> 
+          <div class="span12">
+            
+<div class="well">
+<div class="btn-group">
+<a href="https://www.ciiagro.org.br/cpmensal" class="btn btn-primary">Nova consulta</a>
+<a href="https://www.ciiagro.org.br/" class="btn btn-primary">Início</a>
+</div>
+</div>
+
+<h4>Período:01/2026 a 11/2026</h4>
+  
+<script type="text/javascript">
+  // Load the Visualization API and the piechart package.
+  google.load('visualization', '1.0', {'packages':['corechart']});
+
+  // Set a callback to run when the Google Visualization API is loaded.
+  google.setOnLoadCallback(drawChart);
+
+  // Callback that creates and populates a data table,
+  // instantiates the pie chart, passes in the data and
+  // draws it.
+  function drawChart() {
+    // Create the data table.
+    var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Data');
+  data.addColumn('number', 'Mínima São Roque');
+        data.addColumn('number', 'Máxima São Roque');
+        data.addColumn('number', 'Mínima ');
+        data.addColumn('number', 'Máxima ');
+    
+    var data2 = new google.visualization.DataTable();
+        data2.addColumn('string', 'Data');
+        data2.addColumn('number', 'São Roque Precipitação');
+        data2.addColumn('number', ' Precipitação');
+    
+    var data3 = new google.visualization.DataTable();
+        data3.addColumn('string', 'Data');
+        data3.addColumn('number', 'Mínima São Roque');
+        data3.addColumn('number', 'Máxima São Roque');
+        data3.addColumn('number', 'Mínima ');
+        data3.addColumn('number', 'Máxima ');
+        
+  data.addRows([
+  ['1/2026',19.18,30.68,0,0],['2/2026',20.31,31.06,0,0],['3/2026',17.70,31.16,0,0],['4/2026',16.68,30.41,0,0],['5/2026',14.37,26.25,0,0],['6/2026',11.20,24.26,0,0],['7/2026',10.75,26.73,0,0],['8/2026',14.19,29.20,0,0],['9/2026',15.50,25.89,0,0],['10/2026',17.01,27.68,0,0],['11/2026',19.02,30.04,0,0],['12/2026',19.59,28.74,0,0],  ]);
+
+     data2.addRows([
+     ['1/2026',217.69,0],['2/2026',166.61,0],['3/2026',169.18,0],['4/2026',56.40,0],['5/2026',75.18,0],['6/2026',116.59,0],['7/2026',24.39,0],['8/2026',24.12,0],['9/2026',302.01,0],['10/2026',204.22,0],['11/2026',172.73,0],['12/2026',110.24,0],     ]);
+    
+     data3.addRows([
+     ['1/2026',52.59,87.39,0,0],['2/2026',55.50,88.24,0,0],['3/2026',48.24,88.92,0,0],['4/2026',48.69,88.75,0,0],['5/2026',56.25,88.43,0,0],['6/2026',54.53,89.06,0,0],['7/2026',45.51,88.97,0,0],['8/2026',44.15,88.23,0,0],['9/2026',59.59,87.95,0,0],['10/2026',56.44,87.44,0,0],['11/2026',55.08,87.84,0,0],['12/2026',62.06,86.98,0,0],     ]);
+    
+       // Set chart options
+    var options = {'title':'Temperatura'};
+    var options2 = {'title':'Precipitação',colors:['green', 'orange']};
+    var options3 = {'title':'Umidade do ar'};
+
+    // Instantiate and draw our chart, passing in some options.
+    var chart = new google.visualization.LineChart(document.getElementById('chart_div'));
+    var chart2 = new google.visualization.ColumnChart(document.getElementById('chart_div2'));
+    var chart3 = new google.visualization.LineChart(document.getElementById('chart_div3'));
+        chart.draw(data, options);
+        chart2.draw(data2, options2);
+        chart3.draw(data3, options3);
+  }
+</script>
+
+<table class="table">
+  <tbody>
+  <tr><td>
+<table class="table">
+<thead>
+<tr>
+<th colspan="5" class="notranslate"><center>São Roque</center></th>
+<tr>
+<th rowspan="2"><center>Mês/Ano</center></th>
+<th colspan="2"><center>Temperatura(°C)</center></th>
+<th colspan="2"><center>Umidade do ar(%)</center></th>
+<th rowspan="2"><center>Precipitação(mm)</center></th>
+</tr><tr><th>Mínima Média</th><th>Máxima Média</th><th>Mínima Média</th><th>Máxima Média</th></tr></thead><tbody>
+<tr>
+<td class="number">1/2026</td>
+<td class="number">19.18</td><td class="number">30.68</td><td class="number">52.59</td><td class="number">87.39</td><td class="number">217.69</td></tr>
+<tr>
+<td class="number">2/2026</td>
+<td class="number">20.31</td><td class="number">31.06</td><td class="number">55.50</td><td class="number">88.24</td><td class="number">166.61</td></tr>
+<tr>
+<td class="number">3/2026</td>
+<td class="number">17.70</td><td class="number">31.16</td><td class="number">48.24</td><td class="number">88.92</td><td class="number">169.18</td></tr>
+<tr>
+<td class="number">4/2026</td>
+<td class="number">16.68</td><td class="number">30.41</td><td class="number">48.69</td><td class="number">88.75</td><td class="number">56.40</td></tr>
+<tr>
+<td class="number">5/2026</td>
+<td class="number">14.37</td><td class="number">26.25</td><td class="number">56.25</td><td class="number">88.43</td><td class="number">75.18</td></tr>
+<tr>
+<td class="number">6/2026</td>
+<td class="number">11.20</td><td class="number">24.26</td><td class="number">54.53</td><td class="number">89.06</td><td class="number">116.59</td></tr>
+<tr>
+<td class="number">7/2026</td>
+<td class="number">10.75</td><td class="number">26.73</td><td class="number">45.51</td><td class="number">88.97</td><td class="number">24.39</td></tr>
+<tr>
+<td class="number">8/2026</td>
+<td class="number">14.19</td><td class="number">29.20</td><td class="number">44.15</td><td class="number">88.23</td><td class="number">24.12</td></tr>
+<tr>
+<td class="number">9/2026</td>
+<td class="number">15.50</td><td class="number">25.89</td><td class="number">59.59</td><td class="number">87.95</td><td class="number">302.01</td></tr>
+<tr>
+<td class="number">10/2026</td>
+<td class="number">17.01</td><td class="number">27.68</td><td class="number">56.44</td><td class="number">87.44</td><td class="number">204.22</td></tr>
+<tr>
+<td class="number">11/2026</td>
+<td class="number">19.02</td><td class="number">30.04</td><td class="number">55.08</td><td class="number">87.84</td><td class="number">172.73</td></tr>
+<tr>
+<td class="number">12/2026</td>
+<td class="number">19.59</td><td class="number">28.74</td><td class="number">62.06</td><td class="number">86.98</td><td class="number">110.24</td></tr>
+</tbody></table>
+</td></tbody></table>
+</td></tr><td>Obs: Linhas "zeradas" indicam que houve falha na coleta do mês correspondente</td>
+</tr></tbody></table>
+<div id="chart_div"></div>
+  <div id="chart_div2"></div>
+  <div id="chart_div3"></div>
+      </div>
+  </div>
+</div>
+					</div>
+				  
+				</div>
+			</div>
+<div class="well">
+    <div class="btn-group">
+      <a href="javascript:history.back()" class="btn btn-primary">Voltar</a> <a
+href="http://ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+		</section>
+
+
+    <!-- Footer
+    ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="pull-right">
+			<img src="/assets/ico/logo.png">
+			<a href="http://www.daee.sp.gov.br/"><img src="/assets/img/daee.jpg"></a>
+			<a href="http://fehidro.sigrh.sp.gov.br/fehidro/"><img src="/assets/img/fehidro.png"></a>
+			<a href="http://www.fundag.br"><img src="/assets/img/fundag.png" width="150" height="103"></a>
+		</p>
+		
+		<p>Comitê de Bacias Hidrográficas Pardo</p>
+        <p>Portal Agrometeorológico</p>
+        <p>2026 - Todos os direitos reservados.</p>
+        <ul class="footer-links">
+			
+			<li><a href="https://www.ciiagro.org.br">CIIAGRO - Instituto Agronômico</a> - <a href="https://www.fundag.br">Fundag</a></li>
+        </ul>
+      </div>
+    </footer>
+	 <!-- Le javascript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-alert.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-dropdown.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-button.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-affix.js"></script>
+  </body>
+</html>

@@ -130,6 +130,9 @@
         "stf-adpf-747-749-2021",
         "resolucao-conama-303-2002",
         "resolucao-conama-428-2010",
+        "lei-organica-sao-roque-1801-1990",
+        "constituicao-estadual-sp-1989",
+        "lei-estadual-16568-2017-alto-cotia",
         "lei-estadual-9866-1997-apm-mananciais",
         "plano-de-manejo-apa-itupararanga",
         "deliberacao-consema-16-2010",
@@ -213,6 +216,7 @@
         "lei-federal-12651-2012-codigo-florestal",
         "stf-adpf-747-749-2021",
         "resolucao-conama-303-2002",
+        "lei-organica-sao-roque-1801-1990",
         "plano-de-manejo-apa-itupararanga",
         "ganem-2015-zonas-de-amortecimento"
       ],
@@ -319,6 +323,9 @@
         "lei-estadual-12780-2007",
         "plano-diretor-ambiental-2019",
         "resolucao-conama-428-2010",
+        "lei-organica-sao-roque-1801-1990",
+        "constituicao-estadual-sp-1989",
+        "lei-estadual-16568-2017-alto-cotia",
         "lei-estadual-9866-1997-apm-mananciais",
         "plano-de-manejo-apa-itupararanga",
         "deliberacao-consema-16-2010",
@@ -332,6 +339,18 @@
     }
   },
   "normas": [
+    {
+      "id": "constituicao-estadual-sp-1989",
+      "tipo": "constituicao",
+      "esfera": "estadual",
+      "data": "1989-10-05",
+      "assunto": "Garantias sobre alienação ou transferência de patrimônio de institutos e centros de pesquisa da administração pública (art. 272 e parágrafo único).",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
     {
       "id": "constituicao-federal-1988",
       "tipo": "constituicao",
@@ -645,6 +664,18 @@
       ]
     },
     {
+      "id": "lei-estadual-16568-2017-alto-cotia",
+      "tipo": "lei",
+      "esfera": "estadual",
+      "data": "2017-11-10",
+      "assunto": "A APRM do Alto Cotia compreende parte do Município de Cotia (art. 1º, § 2º).",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ]
+    },
+    {
       "id": "lei-estadual-18379-2025-estancias",
       "tipo": "lei",
       "esfera": "estadual",
@@ -894,6 +925,19 @@
       "citacoes": [],
       "eixos": [
         "juridico-territorial"
+      ]
+    },
+    {
+      "id": "lei-organica-sao-roque-1801-1990",
+      "tipo": "lei",
+      "esfera": "municipal",
+      "data": "1990-04-05",
+      "assunto": "Lei Orgânica do Município de São Roque. Art. 279, caput, incisos I, II, IV e VI e parágrafo único. A Emenda 51/2025 identifica a Estação Experimental do Cambará.",
+      "citacoes": [],
+      "eixos": [
+        "juridico-territorial",
+        "ambiental",
+        "gestao"
       ]
     },
     {
@@ -1237,10 +1281,10 @@
       "confianca": "alta"
     },
     {
-      "id": "ctx-pnmsr-contido-microbacia-boa-vista",
+      "id": "ctx-pnmsr-contido-ugrhi-10",
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "contido-em",
-      "objeto": "microbacia-corrego-boa-vista",
+      "objeto": "ugrhi-10",
       "eixos": null,
       "confianca": "alta"
     },
@@ -1261,18 +1305,18 @@
       "confianca": "alta"
     },
     {
-      "id": "ctx-pnmsr-montante-captacao-aracai",
-      "sujeito": "pnmsr-mata-da-camara",
-      "predicado": "montante-de",
-      "objeto": "sistema-produtor-aracai",
-      "eixos": null,
-      "confianca": "media"
-    },
-    {
       "id": "ctx-pnmsr-significa-para-sao-roque",
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "significa-para",
       "objeto": "sao-roque-municipio",
+      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-sobreposto-microbacia-boa-vista",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "sobreposto-a",
+      "objeto": "microbacia-corrego-boa-vista",
       "eixos": null,
       "confianca": "alta"
     },
@@ -1301,12 +1345,12 @@
       ],
       "parcial": [
         "lac-04-validar-reconstrucoes-pda-rbcv",
+        "lac-11-clima-em-serie",
+        "lac-14-apm-sao-roque-e-decreto-apa",
         "lac-15-criterios-do-perimetro-da-za"
       ],
       "limite": [
-        "lac-11-clima-em-serie",
-        "lac-12-visitação-em-serie",
-        "lac-14-apm-sao-roque-e-decreto-apa"
+        "lac-12-visitação-em-serie"
       ],
       "excluida": [
         "lac-07-comparativo-500m-vigente-proposto"

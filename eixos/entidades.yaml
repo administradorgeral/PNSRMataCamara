@@ -30,7 +30,7 @@ entidades:
   - id: microbacia-corrego-boa-vista
     tipo: bacia-hidrografica
     nome: Microbacia do Córrego Boa Vista
-    base: a microbacia que contém o parque — 209,95 ha, dos quais 102,05 ha no PNMSR; 16 nascentes mapeadas a campo (GPS), 6,98 km de drenagem
+    base: a microbacia que se sobrepõe a parte do parque — 209,95 ha, dos quais 102,05 ha no PNMSR; 16 nascentes mapeadas a campo (GPS), 6,98 km de drenagem
     evidencia: relatorio-tecnico [[p.37]]
 
   - id: bacia-corrego-aracai
@@ -48,8 +48,8 @@ entidades:
   - id: ugrhi-10
     tipo: sistema-hidrico
     nome: UGRHI 10 (Médio Tietê-Sorocaba)
-    base: unidade de gerenciamento de recursos hídricos do Estado à qual pertence o município (denominação completa externa ao acervo); a pluviometria do relatório é reportada por UGRHI 10
-    evidencia: relatorio-tecnico [[p.31]]
+    base: unidade de gerenciamento de recursos hídricos do Estado que abrange o parque e parte do município; a pluviometria do relatório é reportada por UGRHI 10
+    evidencia: relatorio-tecnico [[p.31]] e publico/dados/entorno/aguas.json
 
   - id: apa-itupararanga
     tipo: area-protegida-estadual

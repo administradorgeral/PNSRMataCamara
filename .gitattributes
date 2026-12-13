@@ -9,3 +9,5 @@ territorio/fontes-lacunas.json text eol=lf
 territorio/fontes-camara.json text eol=lf
 fontes_externas/ibge-faces/* binary
 fontes_externas/patrimonio/*.xlsx binary
+territorio/fontes-aguas.json text eol=lf
+fontes_externas/aguas/** binary

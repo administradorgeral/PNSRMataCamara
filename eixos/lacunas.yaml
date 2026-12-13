@@ -31,9 +31,10 @@ lacunas:
     status: fechada
     desfecho: respondida
     sintese: >-
-      O teste com o polígono disponível situa o parque fora da APA Itupararanga.
+      A APA Itupararanga fica a cerca de 4,78 km da divisa do parque. A simulação de 3 km não a alcança.
     fechada_em: 2026-12-09
-    fechada_com: resposta NEGATIVA por teste espacial (0/6.542 amostras de ~5 m dentro do polígono; parque ~2,9 km ao norte do limite da APA; ZA 500 m não alcança) — ver eixos/contexto-territorial.yaml (ctx-pnmsr-fora-apa-itupararanga); Lei Estadual 11.579/2003 arquivada em fontes_externas/legislacao/ e camada da APA no portal
+    fechada_com: ferramentas/aguas.py, CNUC 5060.35.3845 e SIGAM 1910132. Menor distância 4.779,97 m em planta, confirmada pelo WFS. Lei estadual 11.579/2003, art. 1º.
+    revisao: Em 2026-12-13 os polígonos substituíram a estimativa anterior de 2,9 km da malha de 09/12. A conclusão de não incidência se manteve.
 
   - id: lac-03-anexo-8311-oficial-pda
     eixo: gestao
@@ -149,7 +150,7 @@ lacunas:
     sintese: >-
       O relatório identifica o córrego Boa Vista como tributário do Aracaí.
     fechada_em: 2026-12-09
-    fechada_com: leitura do acervo respondeu com evidência primária — curso principal é o Córrego Boa Vista, tributário do Córrego Aracaí (junção Aracaí+Carambeí), microbacia de 209,95 ha (102,05 ha no parque), 16 nascentes mapeadas a campo, 6,98 km de drenagem, e o recurso hídrico já abasteceu a cidade no passado (relatorio-tecnico [[p.37]], [[p.38]]) — registrado em eixos/entidades.yaml e eixos/contexto-territorial.yaml (ctx-pnmsr-contido-microbacia-boa-vista, ctx-microbacia-boa-vista-contida-bacia-aracai, ctx-pnmsr-montante-captacao-aracai)
+    fechada_com: leitura do acervo respondeu com evidência primária — curso principal é o Córrego Boa Vista, tributário do Córrego Aracaí (junção Aracaí+Carambeí), microbacia de 209,95 ha (102,05 ha no parque), 16 nascentes mapeadas a campo, 6,98 km de drenagem, e o recurso hídrico já abasteceu a cidade no passado (relatorio-tecnico [[p.37]], [[p.38]]) — registrado em eixos/entidades.yaml e eixos/contexto-territorial.yaml (ctx-pnmsr-sobreposto-microbacia-boa-vista, ctx-microbacia-boa-vista-contida-bacia-aracai). Revisão de 2026-12-13 excluiu a inferência sobre a localização da captação atual.
 
   - id: lac-10-texto-lc-103-2020
     eixo: gestao
@@ -170,11 +171,13 @@ lacunas:
     descricao: o acervo traz climatologia estática (Köppen Cfb, normal CLIMATE-DATA.ORG, pluviometria UGRHI 10 de 2016 — [[p.29]]-[[p.33]]), não séries históricas recentes nem eventos extremos (estiagens, chuvas intensas) — sem série, o julgamento de risco (incêndio [[p.178]]-[[p.180]], [[p.234]]; solos e sua suscetibilidade [[p.43]]-[[p.45]]) fica sem insumo atual
     origem: levantamento da gama de conhecimento do plano de manejo (09/12/2026)
     status: fechada
-    desfecho: limite
+    desfecho: parcial
     sintese: >-
-      Os mapas não medem a evolução de chuvas extremas ou de estiagens no parque.
+      A estação de São Roque tem 5.141 observações diárias de chuva. As interrupções impedem concluir uma tendência de extremos no parque.
     fechada_em: 2026-12-13
     fechada_com: >-
+      CIIAGRO, estação 112, consultas mensais desde 2000 e diárias de 2004 a novembro de 2026. Apenas 157 meses completos em dias. Entre janeiro de 2014 e setembro de 2022 há 48 meses sem linha e 57 com cinco campos zerados sem confirmação diária. Ver territorio/fontes-aguas.json e publico/dados/entorno/aguas.json.
+    evidencia_anterior: >-
       Relatório técnico [[p.29]] a [[p.33]], catálogo territorio/fontes-lacunas.json, refs. 21b e 112. A climatologia e a janela de seis horas não permitem estimar tendência local. O estudo exclui esse cálculo.
     criterio_anterior: >-
       tentativa INMET API (apitempo.inmet.gov.br) em 09/12/2026: rotas
@@ -229,11 +232,13 @@ lacunas:
       PM consolidado
     origem: fechamento de lac-08 (o PM oficial consolida o perímetro; o regime APM permanece por verificar)
     status: fechada
-    desfecho: limite
+    desfecho: parcial
     sintese: >-
-      A fração de São Roque em área de proteção de mananciais é indeterminada. A APA Itupararanga tem outro fundamento.
+      A APRM do Alto Cotia abrange parte de Cotia. A fração de São Roque sob outros regimes de mananciais segue indeterminada.
     fechada_em: 2026-12-13
     fechada_com: >-
+      Lei estadual 16.568/2017, art. 1º, § 2º, CBH-AT 2025 p. 10, recortes de duas bases de bacias e imagens EMPLASA. Ambas situam o parque na UGRHI 10. A ausência de pixels não certifica ausência de regime legal. Sem decreto adicional da APA comprovado. Ver territorio/fontes-aguas.json e publico/dados/entorno/aguas.json.
+    evidencia_anterior: >-
       Lei estadual 9.866/1997, arts. 4º e 18, Lei 10.100/1998 com redação da 11.579/2003, art. 1º, e https://semil.sp.gov.br/sma/portalmananciais/. O portal regional não exaure as hipóteses estaduais. Sem delimitação de APM ou APRM aplicável comprovada nem decreto adicional da APA confirmado. Nenhuma área atribuída por analogia.
     criterio_anterior: >-
       obter mapa/ato da APM (SEMIL/portal mananciais ou DAEE) e confrontar com
@@ -268,7 +273,7 @@ lacunas:
       Há fundamento para ampliar a proteção a sudoeste e sudeste e conservar ligações frágeis no noroeste, perto da APTA. A largura ideal e o limite legal seguem indeterminados.
     fechada_em: 2026-12-13
     fechada_com: >-
-      Relatório técnico [[p.225]] e [[p.236]], Lei 9.985/2000, arts. 25 e 27, publico/dados/entorno/alcance.json e patrimonio.json. Além de 500 m, 134,18 ha ligados no desenho inicial e 65,42 ha com trajeto comum nos 33 alinhamentos. Sem traçado oficial da oficina, ato final confirmado ou comprovação de trânsito de fauna.
+      Relatório técnico [[p.225]] e [[p.236]], Lei 9.985/2000, arts. 25 e 27, publico/dados/entorno/alcance.json e patrimonio.json. Além de 500 m, 134,18 ha ligados no desenho inicial e 65,42 ha com trajeto comum nos 33 alinhamentos. Sem traçado oficial da oficina, ato final confirmado ou comprovação de trânsito de fauna. O art. 279, I e IV, da Lei Orgânica identifica o manancial, adjacências até as estradas públicas e a Estação Experimental. A Emenda 51/2025, DO 785, p. 19, aponta quatro matrículas e cerca de 44 ha, sem geometria. A via comum tem pontos de aproximação distintos. O art. 272 da Constituição paulista não fixa a zona. Nenhuma ligação hídrica do Carmo ao parque foi demonstrada. Ver territorio/fontes-aguas.json e publico/dados/entorno/aguas.json.
     criterio_anterior: >-
       Confrontar os trechos próximos de vias com as cartas de relevo e
       uso do solo do acervo. As faces do IBGE localizam proximidade, sem

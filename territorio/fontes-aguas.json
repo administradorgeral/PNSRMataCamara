@@ -1,0 +1,3905 @@
+{
+  "data": "2026-12-13",
+  "nota": "Índice de descoberta. Impressão digital e existência de resposta HTTP não comprovam pertinência, autenticidade ou validade. As páginas HTML ficam inertes. Consultas do CIIAGRO são POST. As demais são GET. Fontes da revisão rejeitada têm uso apenas documental.",
+  "indices": [
+    {
+      "id": "1",
+      "nome": "Fechamento das Lacunas do PNMSR.docx",
+      "sha256": "f7a06d6841b785e8917f98ebc8e18975b3a1e428c3baa371cf9a3e5da4a6ca60",
+      "entradas": 115
+    },
+    {
+      "id": "2",
+      "nome": "Diagnóstico da Microbacia Boa Vista.docx",
+      "sha256": "8649a579b5711c55d3683ddd68925cbcd1fe1fb065a66b65e63b75ff50875061",
+      "entradas": 107
+    },
+    {
+      "id": "3",
+      "nome": "Alagados do Carmo_ Conexões Ecológicas.docx",
+      "sha256": "5cff602996b102d3ec5566766e029caad23b9e6b747e5db798bea3d5887f833d",
+      "entradas": 90
+    }
+  ],
+  "referencias": [
+    {
+      "id": "1-001",
+      "indice": [
+        "1-001"
+      ],
+      "url_indicada": "https://www.ciiagro.org.br/cpmensal",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-002",
+      "indice": [
+        "1-002"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events//CBH-SMT/10734/monitoramento-ugrhi-10---smt-cob-10-v4.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "1-003",
+      "indice": [
+        "1-003"
+      ],
+      "url_indicada": "https://portal.inmet.gov.br/dadoshistoricos",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-004",
+      "indice": [
+        "1-004"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10100-01.12.1998.html",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-005",
+      "indice": [
+        "1-005"
+      ],
+      "url_indicada": "https://mapas.semil.sp.gov.br/portal/apps/dashboards/5e7f57ac0d0e489fa9f32d11fa209ae3",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-006",
+      "indice": [
+        "1-006"
+      ],
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B563C2F26-F4E4-433F-89C8-6E605BF82D02%7D",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-007",
+      "indice": [
+        "1-007"
+      ],
+      "url_indicada": "https://comiteat.sp.gov.br/areas-de-mananciais/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-008",
+      "indice": [
+        "1-008"
+      ],
+      "url_indicada": "https://stor.cdhu.sp.gov.br/sites-portais/publico/DOCUMENTOS/publicacoes/pduh/ENCONTROS%20REGIONAIS%202025%20-%20EM%20ANDAMENTO/Sintese%20Regional%20Itapeva-Sorocaba.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-009",
+      "indice": [
+        "1-009"
+      ],
+      "url_indicada": "https://parquesereservas.com.br/unidade-de-conservacao/parque-natural-municipal-de-sao-roque/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-010",
+      "indice": [
+        "1-010",
+        "2-011",
+        "3-040"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/tccescanhoela.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-011",
+      "indice": [
+        "1-011"
+      ],
+      "url_indicada": "https://www.eca.usp.br/acervo/producao-academica/003010784.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-012",
+      "indice": [
+        "1-012"
+      ],
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B8724CBD5-DDD8-4311-B851-08CDEE64118C%7D",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-013",
+      "indice": [
+        "1-013"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-014",
+      "indice": [
+        "1-014",
+        "2-099"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/sao-roque-realiza-audiencias-publicas-sobre-plano-de-manejo-da-mata-da-camara/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-015",
+      "indice": [
+        "1-015",
+        "2-027",
+        "3-022"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/plano-de-manejo-da-mata-da-camara-avanca-com-oficinas-participativas-em-sao-roque/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-016",
+      "indice": [
+        "1-016",
+        "2-025"
+      ],
+      "url_indicada": "https://www.guiasaoroque.com.br/agenda/evento/1792-audiencias-publicas-plano-de-manejo-da-mata-da-camara",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-017",
+      "indice": [
+        "1-017"
+      ],
+      "url_indicada": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-lucio-costa/mestrado-profissional/dissertacoes-1/arquivos/EDUARDOMOURA.pdf/@@display-file/file",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-018",
+      "indice": [
+        "1-018"
+      ],
+      "url_indicada": "https://www.ipatrimonio.org/sitio-querubim-forro-da-capela-forro-da-capela-do-sitio-querubim/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-019",
+      "indice": [
+        "1-019"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/S%C3%ADtio_Querubim",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-020",
+      "indice": [
+        "1-020"
+      ],
+      "url_indicada": "https://storageproac.blob.core.windows.net/uploads/2025/07/SITE-2054-BLOCO_1751464903578.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-021",
+      "indice": [
+        "1-021"
+      ],
+      "url_indicada": "https://repositorio.ufmg.br/bitstreams/65c77cee-cf4d-49e2-b2f4-297db061d6e0/download",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-022",
+      "indice": [
+        "1-022"
+      ],
+      "url_indicada": "https://storageproac.blob.core.windows.net/uploads/2025/07/PAUTA-DE-RELATORIA_2127-SITE-DOE%20(1)_1751467655338.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-023",
+      "indice": [
+        "1-023"
+      ],
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BF98D920F-7E17-4A69-BE07-C5FB7403499B%7D",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-024",
+      "indice": [
+        "1-024"
+      ],
+      "url_indicada": "https://datageo.ambiente.sp.gov.br/geoserver/ows?service=wms&version=1.1.1&request=GetCapabilities",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-025",
+      "indice": [
+        "1-025",
+        "2-092",
+        "3-045"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/103-2020",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-026",
+      "indice": [
+        "1-026"
+      ],
+      "url_indicada": "https://comiteat.sp.gov.br/wp-content/uploads/2026/05/Deliberacao-CBH-AT-n%C2%B0-215-de-15.12.2025-Anexo-I-Relatorio-de-Situacao-2025.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-027",
+      "indice": [
+        "1-027"
+      ],
+      "url_indicada": "http://www.ciiagro.org.br/janeladofruticultor/estacao.php?id=112",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-028",
+      "indice": [
+        "1-028"
+      ],
+      "url_indicada": "https://www.ciiagro.org.br/diario",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-029",
+      "indice": [
+        "1-029"
+      ],
+      "url_indicada": "http://www.ciiagro.org.br/diario/periodo",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-030",
+      "indice": [
+        "1-030"
+      ],
+      "url_indicada": "http://www.ciiagro.org.br/mensal",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-031",
+      "indice": [
+        "1-031"
+      ],
+      "url_indicada": "https://pdfs.semanticscholar.org/4710/b4d46916d735c89fc129dea1377502d159b2.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-032",
+      "indice": [
+        "1-032"
+      ],
+      "url_indicada": "http://www.ciiagro.org.br/ema/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-033",
+      "indice": [
+        "1-033"
+      ],
+      "url_indicada": "https://apps.spaguas.sp.gov.br/sibh/graficos?station_type=plu",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-034",
+      "indice": [
+        "1-034"
+      ],
+      "url_indicada": "https://cth.daee.sp.gov.br/sibh/graficos?station_type=plu",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-035",
+      "indice": [
+        "1-035"
+      ],
+      "url_indicada": "https://cth.daee.sp.gov.br/sibh/mapa",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-036",
+      "indice": [
+        "1-036"
+      ],
+      "url_indicada": "https://www.abaixodezero.com/index.php?/topic/6519-sudoeste-paulista/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-037",
+      "indice": [
+        "1-037",
+        "2-015",
+        "3-001"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-038",
+      "indice": [
+        "1-038"
+      ],
+      "url_indicada": "https://www.cps.sp.gov.br/mais-duas-etecs-ganham-estacao-meteorologica-para-estudar-o-clima/",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "1-039",
+      "indice": [
+        "1-039"
+      ],
+      "url_indicada": "https://resources.cemaden.gov.br/graficos/interativo/grafico_CEMADEN.php?idpcd=8140&uf=SP",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-040",
+      "indice": [
+        "1-040"
+      ],
+      "url_indicada": "http://www2.cemaden.gov.br/wp-content/uploads/2020/11/8-Anexo-F-rotas.xlsx",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-041",
+      "indice": [
+        "1-041"
+      ],
+      "url_indicada": "https://mapainterativo.cemaden.gov.br/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-042",
+      "indice": [
+        "1-042"
+      ],
+      "url_indicada": "https://rigeo.sgb.gov.br/handle/doc/22154",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-043",
+      "indice": [
+        "1-043"
+      ],
+      "url_indicada": "https://rigeo.sgb.gov.br/bitstream/doc/22154/1/SP_Sao_Roque_Relatorio_IDF_2019.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-044",
+      "indice": [
+        "1-044"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/4566/12plano-bacia-relatorio-iii-prognstico-parteiii.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "1-045",
+      "indice": [
+        "1-045"
+      ],
+      "url_indicada": "http://ph.daee.sp.gov.br/Pluviometricos",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-046",
+      "indice": [
+        "1-046",
+        "2-031",
+        "3-055"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/6728/4diagnstico-meio-fsico.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "1-047",
+      "indice": [
+        "1-047"
+      ],
+      "url_indicada": "https://portal.inmet.gov.br/uploads/notastecnicas/BoletimSP_-verao_prog_outono_2021.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-048",
+      "indice": [
+        "1-048"
+      ],
+      "url_indicada": "https://agenciasertao.com/tempo/estacao-a713/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-049",
+      "indice": [
+        "1-049"
+      ],
+      "url_indicada": "https://fr.scribd.com/document/495422834/Estacoes-Conv-e-Aut-do-INMET",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-050",
+      "indice": [
+        "1-050"
+      ],
+      "url_indicada": "https://portal.inmet.gov.br/uploads/notastecnicas/BoletimSP_inverno_prog_primavera_2021_final.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-051",
+      "indice": [
+        "1-051"
+      ],
+      "url_indicada": "https://www.jornalcruzeiro.com.br/sorocaba/noticias/2024/03/730836-inmet-confirma-fim-da-estacao-meteorologica-convencional-da-fatec.html",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-052",
+      "indice": [
+        "1-052"
+      ],
+      "url_indicada": "https://area.org.br/wp-content/uploads/2026/09/manual-projetos-loteamentos-sinduscon-pdf.pdf",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-053",
+      "indice": [
+        "1-053"
+      ],
+      "url_indicada": "http://datageo.ambiente.sp.gov.br/datageofiles/Estudos/Biota_Fapesp_2008.pdf",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "1-054",
+      "indice": [
+        "1-054"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2020/decreto-65274-26.10.2020.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-055",
+      "indice": [
+        "1-055"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2009/decreto-54079-04.03.2009.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-056",
+      "indice": [
+        "1-056"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2023/decreto-68175-09.12.2023.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-057",
+      "indice": [
+        "1-057"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2025/decreto-69317-16.01.2025.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-058",
+      "indice": [
+        "1-058"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/fundacaoflorestal/2012/02/aaapaaitupararangaaconvidaaentidadesadaasociedadea_arquivo.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-059",
+      "indice": [
+        "1-059"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16568-10.11.2017.html",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-060",
+      "indice": [
+        "1-060"
+      ],
+      "url_indicada": "https://smastr20.blob.core.windows.net/mananciais/PDPA%20APM%20Alto%20Juqui%C3%A1.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-061",
+      "indice": [
+        "1-061"
+      ],
+      "url_indicada": "https://www.change.org/p/diga-n%C3%A3o-ao-pl-da-desidrata%C3%A7%C3%A3o",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-062",
+      "indice": [
+        "1-062"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-898-18.12.1975.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-063",
+      "indice": [
+        "1-063"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1976/lei-1172-17.11.1976.html",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-064",
+      "indice": [
+        "1-064"
+      ],
+      "url_indicada": "https://www.igc.sp.gov.br/habit_igc/Produtos/listagem%20emplasa",
+      "situacao": "TLS"
+    },
+    {
+      "id": "1-065",
+      "indice": [
+        "1-065"
+      ],
+      "url_indicada": "https://teses.usp.br/teses/disponiveis/16/16135/tde-25102019-123732/publico/MEANACAROLINAAYRESGIMENEZ_rev.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-066",
+      "indice": [
+        "1-066"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/S%C3%A3o_Roque_(S%C3%A3o_Paulo)",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-067",
+      "indice": [
+        "1-067"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/reuniao_rms_19_03_25_03050812.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-068",
+      "indice": [
+        "1-068"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/portalmananciais/sites/209/2021/12/mapa_apm_aprm_portal-1.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-069",
+      "indice": [
+        "1-069",
+        "2-083"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/1977/decreto-10755-22.11.1977.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-070",
+      "indice": [
+        "1-070"
+      ],
+      "url_indicada": "https://comiteat.sp.gov.br/a-bacia/caracterizacao-geral/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-071",
+      "indice": [
+        "1-071"
+      ],
+      "url_indicada": "http://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BB5F98C53-360A-47C2-B7C2-F1FB85396481%7D",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-072",
+      "indice": [
+        "1-072",
+        "2-056"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-073",
+      "indice": [
+        "1-073"
+      ],
+      "url_indicada": "https://emsaoroque.com.br/locais/mata-da-camara/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-074",
+      "indice": [
+        "1-074"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/terceiro-setor/publicacoes-3-setor",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-075",
+      "indice": [
+        "1-075",
+        "2-057"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/10498-2025/Arquivos/1",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-076",
+      "indice": [
+        "1-076"
+      ],
+      "url_indicada": "https://observatoriofatecsaoroque.com/indicadores",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-077",
+      "indice": [
+        "1-077",
+        "2-026"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-078",
+      "indice": [
+        "1-078"
+      ],
+      "url_indicada": "https://www.guarulhoshoje.com.br/2023/07/24/sao-roque-turismo-rural-e-roteiro-de-vinhos-atrai-600-mil-pessoas-por-ano/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-079",
+      "indice": [
+        "1-079"
+      ],
+      "url_indicada": "https://www.correiobraziliense.com.br/cbradar/com-10-km-de-roteiro-do-vinho-e-20-milhoes-de-litros-por-an-essa-estancia-turistica-paulista-virou-refugio-oficial-de-quem-ama-degustar/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-080",
+      "indice": [
+        "1-080",
+        "2-091"
+      ],
+      "url_indicada": "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-sao-roque",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-081",
+      "indice": [
+        "1-081"
+      ],
+      "url_indicada": "http://www.rbma.org.br/rbma/pdf/Caderno_02.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-082",
+      "indice": [
+        "1-082"
+      ],
+      "url_indicada": "https://www.infraestruturameioambiente.sp.gov.br/institutoflorestal/o-instituto/rbcv/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-083",
+      "indice": [
+        "1-083"
+      ],
+      "url_indicada": "https://reservasdabiosfera.org.br/reserva/rb-cinturao-verde/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-084",
+      "indice": [
+        "1-084",
+        "2-002"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-085",
+      "indice": [
+        "1-085"
+      ],
+      "url_indicada": "http://www.camarasaoroque.sp.gov.br/wp-content/uploads/2016/03/PLE-2017-055-1.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-086",
+      "indice": [
+        "1-086",
+        "2-001"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126196",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-087",
+      "indice": [
+        "1-087"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/8831-2018/Arquivos/1",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-088",
+      "indice": [
+        "1-088"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126192",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-089",
+      "indice": [
+        "1-089"
+      ],
+      "url_indicada": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-090",
+      "indice": [
+        "1-090"
+      ],
+      "url_indicada": "https://leijuris.com.br/lei/snuc/lsnuc-art-49-caput",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-091",
+      "indice": [
+        "1-091",
+        "3-044"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisComplementares/39-2006",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-092",
+      "indice": [
+        "1-092",
+        "2-079"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-093",
+      "indice": [
+        "1-093",
+        "3-016"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/2001/2020/03/b-parecer-tecnico-cetesb-053_20_ie.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-094",
+      "indice": [
+        "1-094"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_completa_27031019.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-095",
+      "indice": [
+        "1-095"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/apresentacao_6_audiencia_centro_03042339.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-096",
+      "indice": [
+        "1-096",
+        "2-053"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999/19-03-1999",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-097",
+      "indice": [
+        "1-097",
+        "2-010"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/2499-1999",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-098",
+      "indice": [
+        "1-098"
+      ],
+      "url_indicada": "https://cms.sosma.org.br/wp-content/uploads/2023/08/Base-de-Dados_UCs-municipais_2022.xlsx",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-099",
+      "indice": [
+        "1-099",
+        "3-053"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5053-2019",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "1-100",
+      "indice": [
+        "1-100"
+      ],
+      "url_indicada": "https://saoroque.sp.gov.br/diariooficial?mes=11&ano=2026",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-101",
+      "indice": [
+        "1-101"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-102",
+      "indice": [
+        "1-102"
+      ],
+      "url_indicada": "https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/compras/2026/301/arquivos/1",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-103",
+      "indice": [
+        "1-103"
+      ],
+      "url_indicada": "https://mapas.semil.sp.gov.br/portal/apps/experiencebuilder/experience?id=ede801f60edc4586a8dcf40e10b7dde0",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-104",
+      "indice": [
+        "1-104"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-105",
+      "indice": [
+        "1-105"
+      ],
+      "url_indicada": "https://storageproac.blob.core.windows.net/uploads/2026/09/Deliberac%CC%A7o%CC%83es%20Condephaat%20PDA-BASE%2048_1790703793950.xlsx",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-106",
+      "indice": [
+        "1-106"
+      ],
+      "url_indicada": "https://revistaarqurb.com.br/arqurb/article/download/27/20/35",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-107",
+      "indice": [
+        "1-107"
+      ],
+      "url_indicada": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-108",
+      "indice": [
+        "1-108"
+      ],
+      "url_indicada": "https://www.ipatrimonio.org/sao-roque-sede-do-sitio-santo-antonio/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "1-109",
+      "indice": [
+        "1-109"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation/CBH-SMT/17500/relatorio-situacao-cbh-smt-2019-2018_versao_final.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "1-110",
+      "indice": [
+        "1-110",
+        "2-096"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/ckfinder/files/ativos%20fehidro(1).pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "1-111",
+      "indice": [
+        "1-111"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=351231",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-112",
+      "indice": [
+        "1-112"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=128516",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-113",
+      "indice": [
+        "1-113"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/190827",
+      "situacao": "coletada"
+    },
+    {
+      "id": "1-114",
+      "indice": [
+        "1-114"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/propositura/pesquisa?listaIdTipoProcesso=8&__ncforminfo=n2jF3kqDCwi8fUVenuCOLm6PRTz2gwsyTi5rzaOBctFixezEg2MCG0MLJcCGNpQ-W_JV5_RpllDHrVQB7HhbQLy6nb5VjzM2&idAutor=10592",
+      "situacao": "anterior"
+    },
+    {
+      "id": "1-115",
+      "indice": [
+        "1-115"
+      ],
+      "url_indicada": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102192.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-003",
+      "indice": [
+        "2-003"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/9116/protocolos-fehidro-2020.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-004",
+      "indice": [
+        "2-004",
+        "3-060"
+      ],
+      "url_indicada": "https://agenciasmt.com.br/userfiles/files/RS_UGRHI_10_2025-2024.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-005",
+      "indice": [
+        "2-005"
+      ],
+      "url_indicada": "https://smastr20.blob.core.windows.net/conesan/Sao%20Roque_AE_DU_RS_2011.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-006",
+      "indice": [
+        "2-006",
+        "3-042"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v1_07051332.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-007",
+      "indice": [
+        "2-007"
+      ],
+      "url_indicada": "https://noticias.itapevi.sp.gov.br/wp-content/uploads/2019/06/PMGIRS-Itapevi-Final_alt.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-008",
+      "indice": [
+        "2-008"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v2_07051433.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-009",
+      "indice": [
+        "2-009"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=59564",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-012",
+      "indice": [
+        "2-012"
+      ],
+      "url_indicada": "https://decaronacomsaoroque.wordpress.com/2016/05/17/atrativos-naturais-de-sao-roque/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-013",
+      "indice": [
+        "2-013",
+        "3-007"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-julio-mariano-apoia-projeto-que-visa-reativar-mata-da-camara",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-014",
+      "indice": [
+        "2-014",
+        "3-041"
+      ],
+      "url_indicada": "https://pt.wikipedia.org/wiki/Parque_Natural_Municipal_de_S%C3%A3o_Roque_-_%E2%80%9CMata_da_C%C3%A2mara%E2%80%9D",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-016",
+      "indice": [
+        "2-016"
+      ],
+      "url_indicada": "https://www.agbbauru.org.br/publicacoes/Mobilizar2ed/pdf/Mobilizar2ed-01.pdf",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-017",
+      "indice": [
+        "2-017",
+        "3-008"
+      ],
+      "url_indicada": null,
+      "situacao": "sem endereço"
+    },
+    {
+      "id": "2-018",
+      "indice": [
+        "2-018"
+      ],
+      "url_indicada": "https://rigeo.sgb.gov.br/bitstream/doc/24888/1/carta_geomorfologica_MG_Serra_da_Canastra.pdf",
+      "situacao": "excluída, Serra da Canastra em Minas Gerais"
+    },
+    {
+      "id": "2-019",
+      "indice": [
+        "2-019"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation//COFEHIDRO/31929/anexo-delib-281-2026.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-020",
+      "indice": [
+        "2-020"
+      ],
+      "url_indicada": "http://planorural.piracicaba.sp.gov.br/wp-content/uploads/2020/10/Mapa-das-Bacias-Hidrogr%C3%A1ficas-Rurais.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-021",
+      "indice": [
+        "2-021"
+      ],
+      "url_indicada": "https://idaf.es.gov.br/media/Documentos/Legisla%C3%A7%C3%A3o/GETCAR/Lei%20Estadual%2010.600_2016.pdf?v=1767708517000",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-022",
+      "indice": [
+        "2-022"
+      ],
+      "url_indicada": "http://www.scielo.org.co/scielo.php?script=sci_arttext&pid=S0121-215X2022000200324",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-023",
+      "indice": [
+        "2-023"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/e963979e-bcd1-428f-87cd-dc0c597cfca8/items/2ac39d62-b2d3-4dda-b9f5-015ab0c5c79f/renditions/2400f25c-83fc-4a80-a231-6846a07aca69?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-024",
+      "indice": [
+        "2-024",
+        "3-056"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/86a8c53e-b2d6-4f03-baf5-19f491c4afd9/items/3c97df6d-9228-4869-b303-65fe33ec862e/renditions/8c97ca50-91d1-464e-a12b-baadc0e31f0e?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-028",
+      "indice": [
+        "2-028"
+      ],
+      "url_indicada": "https://pt-br.topographic-map.com/map-wttfnx/S%C3%A3o-Roque/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-029",
+      "indice": [
+        "2-029",
+        "3-068"
+      ],
+      "url_indicada": "https://www.revistaifspsr.com/v19n48_3244.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-030",
+      "indice": [
+        "2-030"
+      ],
+      "url_indicada": "https://www.ibge.gov.br/cidades-e-estados/sp/sao-roque.html",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "2-032",
+      "indice": [
+        "2-032"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/DecretosMunicipais/8194-2015",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "2-033",
+      "indice": [
+        "2-033"
+      ],
+      "url_indicada": "https://www.agenciasmt.com.br/admportal_arquivos/RELATORIO%20DE%20SITUA%C3%87%C3%83O%202018%202017.compressed.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-034",
+      "indice": [
+        "2-034"
+      ],
+      "url_indicada": "https://www.scielo.br/j/rarv/a/cMKG7rrqnPGvNwjHnTjG9tw/?lang=pt",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "2-035",
+      "indice": [
+        "2-035"
+      ],
+      "url_indicada": "https://www.agenciasmt.com.br/noticias.aspx?not=75",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-036",
+      "indice": [
+        "2-036",
+        "3-054"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/tcc_susi.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-037",
+      "indice": [
+        "2-037"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/4301-2014",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "2-038",
+      "indice": [
+        "2-038"
+      ],
+      "url_indicada": "https://legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5683-2023/Arquivos/1",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "2-039",
+      "indice": [
+        "2-039"
+      ],
+      "url_indicada": "https://www.vivareal.com.br/guia-de-bairros/sp/sao-roque/jardim-boa-vista/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-040",
+      "indice": [
+        "2-040"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5486-2022",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "2-041",
+      "indice": [
+        "2-041"
+      ],
+      "url_indicada": "https://www.guiasaoroque.com.br/noticias/wanderlei-da-qualiser-solicita-a-sabesp-ampliacao-das-redes-319",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-042",
+      "indice": [
+        "2-042"
+      ],
+      "url_indicada": "https://g1.globo.com/sao-paulo/sorocaba-jundiai/noticia/2016/12/chuva-alaga-casas-e-deixa-moradores-desabrigados-em-sao-roque.html",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-043",
+      "indice": [
+        "2-043"
+      ],
+      "url_indicada": "https://diariojundiai.com.br/familias-desalojadas-e-quedas-de-muros-tempestade-causa-estragos-em-bairros-de-aluminio-e-sao-roque/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-044",
+      "indice": [
+        "2-044"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/apos-oficio-do-vereador-diego-costa-prefeito-embarga-obra-no-boa-vista",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "2-045",
+      "indice": [
+        "2-045"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=332959",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-046",
+      "indice": [
+        "2-046"
+      ],
+      "url_indicada": "https://teses.usp.br/teses/disponiveis/44/44131/tde-23062015-135405/publico/Morales_Mestrado.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-047",
+      "indice": [
+        "2-047"
+      ],
+      "url_indicada": "https://file.leilaoimovel.com.br/be4026ef672f074d2da3e380544e28a1d771d6c2.pdf",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-048",
+      "indice": [
+        "2-048"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/366369192_Determinacao_do_potencial_de_contaminacao_de_aquiferos_no_municipio_de_Artur_Nogueira_Sao_Paulo_Brasil_por_meio_de_atributos_geoambientais",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-049",
+      "indice": [
+        "2-049"
+      ],
+      "url_indicada": "https://tratamentodeagua.com.br/artigo/entradas-antropicas-qualidade-aguas-superficiais-sp/",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-050",
+      "indice": [
+        "2-050"
+      ],
+      "url_indicada": "https://teses.usp.br/teses/disponiveis/85/85134/tde-18022019-141549/publico/2018LimaDeterminacao.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-051",
+      "indice": [
+        "2-051"
+      ],
+      "url_indicada": "https://www.odemocrata.com.br/em-1925-o-medico-julio-arantes-de-freitas-foi-eleito-prefeito-de-sao-roque-em-uma-votacao-entre-os-vereadores/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-052",
+      "indice": [
+        "2-052",
+        "3-010"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/relatorio_visita_eta_05052426.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-054",
+      "indice": [
+        "2-054"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990",
+      "situacao": "HTTP 403",
+      "conferencia": [
+        "lom279",
+        "pelo82",
+        "elo51"
+      ],
+      "compilacao": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990/21-11-2024/m3?Export=Pdf#page=36",
+      "nota": "A consulta original foi bloqueada. Compilação consultada por índice web, com referência explícita à Emenda 51. O caminho da URL contém data anterior à redação exibida. Prevalece o Diário Oficial."
+    },
+    {
+      "id": "2-055",
+      "indice": [
+        "2-055",
+        "3-038"
+      ],
+      "url_indicada": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/2026/09/319012-sao-roque-segue-com-plano-de-manejo-de-mata.html",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-058",
+      "indice": [
+        "2-058",
+        "3-021"
+      ],
+      "url_indicada": "https://www.redalyc.org/pdf/488/48813382019.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-059",
+      "indice": [
+        "2-059"
+      ],
+      "url_indicada": "https://www.doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/portaria-da-coordenadora-do-medio-tiete-de-18-de-setembro-de-2026-20260921113311212142141471",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-060",
+      "indice": [
+        "2-060"
+      ],
+      "url_indicada": "https://www.esalq.usp.br/departamentos/leb/disciplinas/Fernando/leb1440/Aula%208/As%20aguas%20subterraneas%20do%20Estado%20de%20Sao%20Paulo.pdf",
+      "situacao": "TLS"
+    },
+    {
+      "id": "2-061",
+      "indice": [
+        "2-061"
+      ],
+      "url_indicada": "http://engemausp.submissao.com.br/23/anais/download.php?cod_trabalho=467",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-062",
+      "indice": [
+        "2-062"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=101877",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-063",
+      "indice": [
+        "2-063"
+      ],
+      "url_indicada": "https://www.camarasaoroque.sp.gov.br/noticias/bairros-cambara-santo-antonio-e-vila-moraes-recebem-melhorias-apos-pedido-de-alexandre-pierroni",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-064",
+      "indice": [
+        "2-064"
+      ],
+      "url_indicada": "https://apqc.org.br/projeto-do-governo-do-estado-de-sp-propoe-a-venda-de-areas-de-pesquisa-agropecuaria/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-065",
+      "indice": [
+        "2-065"
+      ],
+      "url_indicada": "https://adusp.org.br/servico-publico/reacao-pl938/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-066",
+      "indice": [
+        "2-066"
+      ],
+      "url_indicada": "https://srq.ifsp.edu.br/index.php/biblioteca/avisos-comunicados-e-publicacoes/1299-publicacoes-do-ifsp-sao-roque-sobre-a-mata-da-camara",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-067",
+      "indice": [
+        "2-067"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/cipatec_micoteca_COM_AUTORES.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-068",
+      "indice": [
+        "2-068",
+        "3-003"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/icsapos.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-069",
+      "indice": [
+        "2-069",
+        "3-071"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/tcc_leticia.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-070",
+      "indice": [
+        "2-070"
+      ],
+      "url_indicada": "https://moovitapp.com/index/pt-br/transporte_p%C3%BAblico-Jardim_Boa_Vista-Sorocaba-site_43021762-3320",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-071",
+      "indice": [
+        "2-071"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_anexos_15050758.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-072",
+      "indice": [
+        "2-072",
+        "3-015"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-073",
+      "indice": [
+        "2-073"
+      ],
+      "url_indicada": "https://www.imoveissaoroque.com.br/imovel/terreno-sao-roque-200-m/TE0048-SRIM",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-074",
+      "indice": [
+        "2-074"
+      ],
+      "url_indicada": "https://www.jundiaionline.com.br/imoveis/imovel/terreno-a-venda-no-bairro-boa-vista-156187",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-075",
+      "indice": [
+        "2-075"
+      ],
+      "url_indicada": "https://www.folhavitoria.com.br/geral/temporal-interdita-casas-e-deixa-20-desabrigados-em-sao-roque-sp/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-076",
+      "indice": [
+        "2-076"
+      ],
+      "url_indicada": "https://g1.globo.com/sp/sorocaba-jundiai/noticia/2026/11/25/tempestade-causa-estragos-em-aluminio-e-sao-roque.ghtml",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-077",
+      "indice": [
+        "2-077"
+      ],
+      "url_indicada": "https://www.sabesp.com.br/a-sabesp/central-noticias/noticias/sabesp-inicia-obras-de-esgoto-e-amplia-acesso-ao-saneamento-em-sao-roque-14-10-2026",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-078",
+      "indice": [
+        "2-078"
+      ],
+      "url_indicada": "https://www.scielo.br/j/ambiagua/a/7mk3RnmmmKywgPMrr99nPdz/?lang=pt",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-080",
+      "indice": [
+        "2-080"
+      ],
+      "url_indicada": "https://www.aguaesaneamento.org.br/municipios-e-saneamento/sp/sao-roque",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-081",
+      "indice": [
+        "2-081",
+        "3-043"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/documents//CBH-SMT/28988/rs_ugrhi_10_2024-ano_base-2023-com-papi-compactado.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-082",
+      "indice": [
+        "2-082"
+      ],
+      "url_indicada": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Vereadores/Proposituras/58?documento=252",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-084",
+      "indice": [
+        "2-084"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/documents/7406/fundamentacao_cobranca_smt.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-085",
+      "indice": [
+        "2-085"
+      ],
+      "url_indicada": "https://www.escavador.com/sobre/8325399/eddy-bruno-dos-santos",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-086",
+      "indice": [
+        "2-086"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/52f187cd-ea37-450e-8d48-5e4f7dcfc57f/items/619b48ac-9397-4fd0-9b5e-5be151aa04f8/renditions/69f34a79-3b83-4440-8794-7adc4e2dabea?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-087",
+      "indice": [
+        "2-087"
+      ],
+      "url_indicada": "https://www.camaratiete.sp.gov.br/novo_site/temp/25102026102102PL_77.2025.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-088",
+      "indice": [
+        "2-088"
+      ],
+      "url_indicada": "https://www.researchgate.net/publication/361221254_Qualidade_da_agua_do_rio_Parana_em_regiao_de_balneabilidade_discussao_sobre_os_impactos_potenciais_do_lancamento_de_efluentes_provenientes_de_tratamento_secundario",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-089",
+      "indice": [
+        "2-089"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events//CBH-SMT/9267/2-relatrio-de-situao2020-2019-v-final.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-090",
+      "indice": [
+        "2-090"
+      ],
+      "url_indicada": "https://nevgeologia.com.br/geologo-em-sao-roque",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-093",
+      "indice": [
+        "2-093",
+        "3-019"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_consolidacao_proposta_06100128.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "2-094",
+      "indice": [
+        "2-094"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/deliberation//3784/deliberacao-179-06-0.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-095",
+      "indice": [
+        "2-095"
+      ],
+      "url_indicada": "https://institutoaua.org.br/instituto-aua/historia-instituto-aua-ahpce/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-097",
+      "indice": [
+        "2-097"
+      ],
+      "url_indicada": "https://www.oqueacontecesaoroque.com.br/noticias/populacao-de-sao-roque-e-convocada-para-participar-de-oficinas-que-definirao-o-futuro-da-mata-da-cam",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-098",
+      "indice": [
+        "2-098"
+      ],
+      "url_indicada": "https://www.guiasaoroque.com.br/noticias/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-428",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "2-100",
+      "indice": [
+        "2-100"
+      ],
+      "url_indicada": "https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/5178-2021",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "2-101",
+      "indice": [
+        "2-101"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/consulta-e-audiencia-publica-para-revisao-do-plano-municipal-de-saneamento-basico-62",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-102",
+      "indice": [
+        "2-102"
+      ],
+      "url_indicada": "https://www.cobrape.com.br/det_portfolio.php?id=614",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-103",
+      "indice": [
+        "2-103"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events//CBH-SMT/9186/proposta-de-hierarquizacao-fehidro-2020.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "2-104",
+      "indice": [
+        "2-104"
+      ],
+      "url_indicada": "https://www.agenciasp.sp.gov.br/meio-ambiente/sao-roque-lidera-avaliacao-ambiental-paulista-entre-municipios-de-ate-100-mil-habitantes/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-105",
+      "indice": [
+        "2-105"
+      ],
+      "url_indicada": "https://semil.sp.gov.br/2026/12/municipios-paulistas-sao-reconhecidos-por-acoes-ambientais-no-premio-municipio-verdeazul-2025-2026/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-106",
+      "indice": [
+        "2-106"
+      ],
+      "url_indicada": "https://semil.sp.gov.br/2026/12/ranking-ambiental-paulista-ciclo-2025-2026/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "2-107",
+      "indice": [
+        "2-107"
+      ],
+      "url_indicada": "https://cth.daee.sp.gov.br/soe/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-002",
+      "indice": [
+        "3-002"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/cartas_pl_(1)_29093803.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-004",
+      "indice": [
+        "3-004"
+      ],
+      "url_indicada": "https://jeonline.com.br/noticia/35610/sao-roque-recebe-1a-edicao-do-curso-de-observacao-aves-na-apta-regional",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-005",
+      "indice": [
+        "3-005"
+      ],
+      "url_indicada": "https://br.somemaps.com/satellite/brasil/sao-paulo/sao-roque/bairro-do-carmo/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-006",
+      "indice": [
+        "3-006"
+      ],
+      "url_indicada": "https://www.scielo.br/j/rarv/a/cMKG7rrqnPGvNwjHnTjG9tw/?lang=pt&format=pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-009",
+      "indice": [
+        "3-009"
+      ],
+      "url_indicada": "https://repositorio.ipen.br/bitstreams/18ec6818-8ca3-4a45-bda0-e13d4007f228/download",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-011",
+      "indice": [
+        "3-011"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/fundacaoflorestal/2025/09/3.4_Cartilha_APA_Itupararanga_e_PEJU_sem_ONG_SOS_Itupararanga.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-012",
+      "indice": [
+        "3-012"
+      ],
+      "url_indicada": "https://m.youtube.com/shorts/uQSnBBxnruQ",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-013",
+      "indice": [
+        "3-013"
+      ],
+      "url_indicada": "http://www.aultimaarcadenoe.com.br/lista-de-aves-da-mata-da-camara/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-014",
+      "indice": [
+        "3-014"
+      ],
+      "url_indicada": "http://www.aultimaarcadenoe.com.br/aves-dos-alagados-de-sao-roque/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-017",
+      "indice": [
+        "3-017"
+      ],
+      "url_indicada": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/06/a-implantacao-da-apa-de-itupararanga-e-seus-reflexos-nas-politicas-publicas-e-na-conservacao-dos-recursos-naturais.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-018",
+      "indice": [
+        "3-018"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-020",
+      "indice": [
+        "3-020"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/pubmataca.htm",
+      "situacao": "anterior"
+    },
+    {
+      "id": "3-023",
+      "indice": [
+        "3-023"
+      ],
+      "url_indicada": "https://parquesereservas.com.br/unidade-de-conservacao/area-de-protecao-ambiental-itupararanga/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-024",
+      "indice": [
+        "3-024"
+      ],
+      "url_indicada": "https://repositorio.unesp.br/bitstreams/6a885231-2ed7-4fbe-a5a8-cb08ae0ef210/download",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-025",
+      "indice": [
+        "3-025"
+      ],
+      "url_indicada": "https://sositupararanga.org/nova-mineracao-ameaca-o-rio-sorocamirim/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-026",
+      "indice": [
+        "3-026"
+      ],
+      "url_indicada": "https://www.doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/portaria-da-diretora-da-sp-aguas-de-16-de-janeiro-de-2025-20250116113211215825104",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-027",
+      "indice": [
+        "3-027"
+      ],
+      "url_indicada": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8550-30.12.1993.html",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-028",
+      "indice": [
+        "3-028"
+      ],
+      "url_indicada": "https://www.casasdecampo.com.br/galeria-de-fotos",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-029",
+      "indice": [
+        "3-029"
+      ],
+      "url_indicada": "https://seer.ufrgs.br/index.php/PesquisasemGeociencias/article/download/129338/89079/576936",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "3-030",
+      "indice": [
+        "3-030"
+      ],
+      "url_indicada": "https://www.saaesorocaba.com.br/downloads/pmsb.pdf",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-031",
+      "indice": [
+        "3-031"
+      ],
+      "url_indicada": "https://mapadeconflitos.ensp.fiocruz.br/conflito/sp-quilombolas-do-carmo-lutam-para-que-seja-concluido-o-rtid-e-seus-direitos-territoriais-sejam-respeitados-de-fato/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-032",
+      "indice": [
+        "3-032"
+      ],
+      "url_indicada": "https://www.revistaifspsr.com/v7n23p50-67.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-033",
+      "indice": [
+        "3-033"
+      ],
+      "url_indicada": "https://apublica.org/2026/09/quilombolas-lutam-por-territorio-ancestral-contra-imobiliaria-no-interior-de-sao-paulo/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-034",
+      "indice": [
+        "3-034"
+      ],
+      "url_indicada": "https://apublica.org/2024/05/condominio-de-luxo-avanca-contra-quilombo-em-sao-roque-sp/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-035",
+      "indice": [
+        "3-035"
+      ],
+      "url_indicada": "https://slowfoodbrasil.org.br/2026/09/nota-do-quilombo-revolucionario-do-carmo-em-sao-roque-sobre-a-retomada-da-fazenda-icarai/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-036",
+      "indice": [
+        "3-036"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/arquivos/todas_sugestoes_registradas_20052804.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-037",
+      "indice": [
+        "3-037"
+      ],
+      "url_indicada": "https://jornalcotiaagora.com.br/sos-itupararanga-alerta-condema-sobre-aterro-em-area-de-varzea-na-bunjiro-nakao/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-039",
+      "indice": [
+        "3-039"
+      ],
+      "url_indicada": "https://residencialviladamata.com.br/conheca-reserva-mata-da-camara/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-046",
+      "indice": [
+        "3-046"
+      ],
+      "url_indicada": "https://www.saoroque.sp.gov.br/secretarias/divisao-de-meio-ambiente",
+      "situacao": "anterior"
+    },
+    {
+      "id": "3-047",
+      "indice": [
+        "3-047"
+      ],
+      "url_indicada": "https://leijuris.com.br/lei/snuc/lsnuc-art-13-caput",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-048",
+      "indice": [
+        "3-048"
+      ],
+      "url_indicada": "https://www.scielo.br/j/sn/a/xpr8cQdtJhcGk5nSTXxrhQM/?format=pdf&lang=pt",
+      "situacao": "anterior"
+    },
+    {
+      "id": "3-049",
+      "indice": [
+        "3-049"
+      ],
+      "url_indicada": "https://sevenresiduos.com.br/lei-9985-2000-snuc-unidades-conservacao-industria-protocolo-seven/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-050",
+      "indice": [
+        "3-050"
+      ],
+      "url_indicada": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/02/riqueza-e-distribuicao-de-macrofitas-aquaticas-no-reservatorio-de-itupararanga-bacia-do-rio-sorocaba.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-051",
+      "indice": [
+        "3-051"
+      ],
+      "url_indicada": "https://sigrh.sp.gov.br/public/uploads/events/CBH-SMT/6728/3diagnstico-meio-biotico.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "3-052",
+      "indice": [
+        "3-052"
+      ],
+      "url_indicada": "https://infosanbas.org.br/municipio/sao-roque-sp/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-057",
+      "indice": [
+        "3-057"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/47172f5a-6802-420a-8ef3-69c015d54943/items/9b725b64-3153-4db9-b01c-bf243f8a7c01/renditions/55ef4e02-36ad-4e38-a0a7-ce46f4ed2c36?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-058",
+      "indice": [
+        "3-058"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/52f187cd-ea37-450e-8d48-5e4f7dcfc57f/items/028f29f3-805d-4869-a8dd-4e8cfccdea80/renditions/649f9674-09ee-4bd3-ae29-a08774b56926?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-059",
+      "indice": [
+        "3-059"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/5ae7e3b6-11f6-40e0-aaf4-38300aa4cf33/items/a0e1194e-9b6e-47b7-883b-59b85618b5b1/renditions/9429b620-c7ba-4cb5-aa25-8f152370c556?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-061",
+      "indice": [
+        "3-061"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/209ffdf6-880f-49a5-81e9-6a62f251f83f/items/ddb6a767-4c46-4058-8844-97c42189c2e7/renditions/3fbfb771-a7a4-4e52-b916-63a571217e78?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-062",
+      "indice": [
+        "3-062"
+      ],
+      "url_indicada": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/52f187cd-ea37-450e-8d48-5e4f7dcfc57f/items/f267e23b-ee92-4c20-b722-d643e6116132/renditions/a98dad6d-fb3e-40d5-b696-14fe45e852a9?binary=true",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-063",
+      "indice": [
+        "3-063"
+      ],
+      "url_indicada": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/02/avaliacao-da-qualidade-da-agua-do-reservatorio-de-itupararanga-bacia-do-alto-sorocaba-sp.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-064",
+      "indice": [
+        "3-064"
+      ],
+      "url_indicada": "https://web.trf3.jus.br/noticias-sjsp/Noticiar/ExibirNoticia/2211-justica-federal-determina-a-prefeitura-de-sao-roque",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "3-065",
+      "indice": [
+        "3-065"
+      ],
+      "url_indicada": "https://www.sabesp.com.br/a-sabesp/central-noticias/noticias/sao-roque-tera-r-524-milhoes-em-investimentos-para-ampliar-agua-e-esgoto-ate-2029-26-08-2026",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-066",
+      "indice": [
+        "3-066"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2020/07/inventarioflorestal2020.pdf",
+      "situacao": "anterior"
+    },
+    {
+      "id": "3-067",
+      "indice": [
+        "3-067"
+      ],
+      "url_indicada": "https://smastr16.blob.core.windows.net/home/2020/07/tabela-municipio-inventario-florestal-if-2020.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-069",
+      "indice": [
+        "3-069"
+      ],
+      "url_indicada": "https://www.revistaifspsr.com/v2n7_5.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-070",
+      "indice": [
+        "3-070"
+      ],
+      "url_indicada": "https://pt.scribd.com/document/238235848/Gazeta-de-Votorantim-83",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-072",
+      "indice": [
+        "3-072"
+      ],
+      "url_indicada": "https://www.scielo.br/j/alb/a/bhzHFVVTbL8tVz6BWxz9QzS/abstract/?lang=pt",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-073",
+      "indice": [
+        "3-073"
+      ],
+      "url_indicada": "https://www.jornalcruzeiro.com.br/cultura/presenca/2021/12/685872-tbt-itupararanga.html",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-074",
+      "indice": [
+        "3-074"
+      ],
+      "url_indicada": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/02/especies-invasoras-e-com-potencial-de-invasao-na-represa-de-itupararanga.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-075",
+      "indice": [
+        "3-075"
+      ],
+      "url_indicada": "https://janaganamana.net/Birds/names?lat=-21.7864512&lng=-46.568123",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-076",
+      "indice": [
+        "3-076"
+      ],
+      "url_indicada": "https://www.youtube.com/shorts/pnSV8yaloXc",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-077",
+      "indice": [
+        "3-077"
+      ],
+      "url_indicada": "https://birdier.com/bird/tringa-flavipes/69387d69e46d6",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-078",
+      "indice": [
+        "3-078"
+      ],
+      "url_indicada": "https://guiadoviajante.com/2671/sao-roque-sp/",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-079",
+      "indice": [
+        "3-079"
+      ],
+      "url_indicada": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/mata-atlantica/lista-de-ucs/rppn-meandros-iii/arquivos/plano_de_manejo_rppn_meandros_1_2plano.pdf/@@download/file",
+      "situacao": "tempo esgotado"
+    },
+    {
+      "id": "3-080",
+      "indice": [
+        "3-080"
+      ],
+      "url_indicada": "https://repositorio.unesp.br/bitstreams/e1c77848-0ec0-4c5f-a915-c4647b9590a4/download",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-081",
+      "indice": [
+        "3-081"
+      ],
+      "url_indicada": "https://guiadeareasprotegidas.sp.gov.br/ap/area-de-protecao-ambiental-itupararanga/",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-082",
+      "indice": [
+        "3-082"
+      ],
+      "url_indicada": "https://fernandosantiago.com.br/coleopteros_plantas_revisado.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-083",
+      "indice": [
+        "3-083"
+      ],
+      "url_indicada": "https://www.scielo.br/j/sn/a/xpr8cQdtJhcGk5nSTXxrhQM/?lang=pt",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-084",
+      "indice": [
+        "3-084"
+      ],
+      "url_indicada": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=470768&ori=1",
+      "situacao": "HTTP 403"
+    },
+    {
+      "id": "3-085",
+      "indice": [
+        "3-085"
+      ],
+      "url_indicada": "https://jurishand.com/lei-9985-de-18-julho-2000/artigo-13",
+      "situacao": "somente índice"
+    },
+    {
+      "id": "3-086",
+      "indice": [
+        "3-086"
+      ],
+      "url_indicada": "https://acervo.socioambiental.org/sites/default/files/documents/N0D00114.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-087",
+      "indice": [
+        "3-087"
+      ],
+      "url_indicada": "https://acervo.socioambiental.org/acervo/documentos/parecer-n-001752021cparpfe-icmbiopgfagu-sobreposicao-entre-unidade-de-conservacao",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-088",
+      "indice": [
+        "3-088"
+      ],
+      "url_indicada": "https://www.gov.br/mda/pt-br/assuntos/povos-e-comunidades-tradicionais/repositorio-de-marcos-regulatorios-de-regularizacao-fundiaria-de-povos-e-comunidades-tradicionais/federais/orgaos-publicos/agu-2021_parecer_compatibilidade-comunidades-tradicionais-e-unidade-de-conservacao-de-protecao-integral.pdf",
+      "situacao": "coletada"
+    },
+    {
+      "id": "3-089",
+      "indice": [
+        "3-089"
+      ],
+      "url_indicada": "https://www.sigrh.sp.gov.br/public/uploads/events/CBH-SMT/3009/plano-de-manejo-apa-itupararanga.pdf",
+      "situacao": "HTTP 503"
+    },
+    {
+      "id": "3-090",
+      "indice": [
+        "3-090"
+      ],
+      "url_indicada": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/legislacao/legislacaoambientalvolume1.pdf",
+      "situacao": "coletada"
+    }
+  ],
+  "arquivos": [
+    {
+      "id": "1-001",
+      "arquivo": "apoio-za/aguas/1-001.html.bin",
+      "origem": "https://www.ciiagro.org.br/cpmensal",
+      "sha256": "a23fffc0201b75b26cb1a1908e51ce1957f2e9cd5fb540413ed199ce934d676e",
+      "bytes": 42589
+    },
+    {
+      "id": "1-003",
+      "arquivo": "apoio-za/aguas/1-003.html.bin",
+      "origem": "https://portal.inmet.gov.br/dadoshistoricos",
+      "sha256": "e3ec50c7cada1356216dde1a4066ef4ff9a0c3bb2a58c4464a1af537bee98b1b",
+      "bytes": 64328
+    },
+    {
+      "id": "1-004",
+      "arquivo": "apoio-za/lacunas/documentos/4.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1998/lei-10100-01.12.1998.html",
+      "sha256": "58dfe05041ff8de831b7356cd02d0defb52e1469f0ad09d8648cd9721f49fc39",
+      "bytes": 6116
+    },
+    {
+      "id": "1-005",
+      "arquivo": "apoio-za/aguas/1-005.html.bin",
+      "origem": "https://mapas.semil.sp.gov.br/portal/apps/dashboards/5e7f57ac0d0e489fa9f32d11fa209ae3",
+      "sha256": "0b93b62a5148387802e3ed7b04890d31bc2427293a1c92dfe916d0ae6b55658a",
+      "bytes": 1714
+    },
+    {
+      "id": "1-006",
+      "arquivo": "apoio-za/aguas/1-006.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B563C2F26-F4E4-433F-89C8-6E605BF82D02%7D",
+      "sha256": "bd9301a1a279a08c8fd55ecd9ce7f080fe9b69702851dc9594ff3d11154ca259",
+      "bytes": 18949
+    },
+    {
+      "id": "1-007",
+      "arquivo": "apoio-za/aguas/1-007.html.bin",
+      "origem": "https://comiteat.sp.gov.br/areas-de-mananciais/",
+      "sha256": "82e40be02eb14b3d274237c12deef003bea89eea5155905d4c12519a2975343d",
+      "bytes": 159234
+    },
+    {
+      "id": "1-008",
+      "arquivo": "apoio-za/aguas/1-008.pdf",
+      "origem": "https://stor.cdhu.sp.gov.br/sites-portais/publico/DOCUMENTOS/publicacoes/pduh/ENCONTROS%20REGIONAIS%202025%20-%20EM%20ANDAMENTO/Sintese%20Regional%20Itapeva-Sorocaba.pdf",
+      "sha256": "3f35f639c9308594ff1f1c0da896d5959f93331b1f74344ce21c0914999fde2f",
+      "bytes": 5306359,
+      "paginas": 30
+    },
+    {
+      "id": "1-010",
+      "arquivo": "apoio-za/campo/002-trilha-escanhoela.pdf",
+      "origem": "https://fernandosantiago.com.br/tccescanhoela.pdf",
+      "sha256": "c6c01b0bf3e0d63287d4c0318b4eb78034d13beafcfccf041f51bfcbacf0f0ac",
+      "bytes": 5771599,
+      "paginas": 93
+    },
+    {
+      "id": "1-011",
+      "arquivo": "apoio-za/lacunas/territorio/42.pdf",
+      "origem": "https://www.eca.usp.br/acervo/producao-academica/003010784.pdf",
+      "sha256": "94f33f512f43e236d2d31cd729b4aa84dd833e3ef22d18c2ea416f0c5fcc3ae8",
+      "bytes": 6930550,
+      "paginas": 245
+    },
+    {
+      "id": "1-012",
+      "arquivo": "apoio-za/lacunas/territorio/36.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7B8724CBD5-DDD8-4311-B851-08CDEE64118C%7D",
+      "sha256": "5f74d251c8bfc1f21c134543b3529a6bf2f83e011bbac685167e627ac020d832",
+      "bytes": 15962
+    },
+    {
+      "id": "1-013",
+      "arquivo": "apoio-za/lacunas/documentos/14.html.bin",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/116171",
+      "sha256": "86444ff8480cab375382f4145fbbe67ff7473114027791a1d41e7bcbaa55a8c7",
+      "bytes": 68574
+    },
+    {
+      "id": "1-014",
+      "arquivo": "apoio-za/lacunas/documentos/16.html.bin",
+      "origem": "https://www.odemocrata.com.br/sao-roque-realiza-audiencias-publicas-sobre-plano-de-manejo-da-mata-da-camara/",
+      "sha256": "113e84577a10197804f2601d50a0b96e0082b20423bd6a0dfe6d6063794aff84",
+      "bytes": 72515
+    },
+    {
+      "id": "1-015",
+      "arquivo": "apoio-za/lacunas/documentos/26.html.bin",
+      "origem": "https://www.odemocrata.com.br/plano-de-manejo-da-mata-da-camara-avanca-com-oficinas-participativas-em-sao-roque/",
+      "sha256": "36790d39248a0f733fa81a2fdee7aa82166d8044f43ae8c1d07bc60ecf2d7afc",
+      "bytes": 67704
+    },
+    {
+      "id": "1-017",
+      "arquivo": "apoio-za/aguas/1-017.html.bin",
+      "origem": "https://www.gov.br/iphan/pt-br/unidades-especiais/centro-lucio-costa/mestrado-profissional/dissertacoes-1/arquivos/EDUARDOMOURA.pdf/@@display-file/file",
+      "sha256": "34fecafb2df72e583fda8cd01f4784f66335bf5f6a046ebb794f9411f527df9e",
+      "bytes": 167582
+    },
+    {
+      "id": "1-020",
+      "arquivo": "apoio-za/aguas/1-020.pdf",
+      "origem": "https://storageproac.blob.core.windows.net/uploads/2025/07/SITE-2054-BLOCO_1751464903578.pdf",
+      "sha256": "df0b6d7d368e29baffd5b18b16aa44f592170de160d4ccd606798e4b1ab5f1c2",
+      "bytes": 794272,
+      "paginas": 34
+    },
+    {
+      "id": "1-021",
+      "arquivo": "apoio-za/aguas/1-021.pdf",
+      "origem": "https://repositorio.ufmg.br/bitstreams/65c77cee-cf4d-49e2-b2f4-297db061d6e0/download",
+      "sha256": "960928bca67d9ab714b35a4b72cb4649dac4265f4401d55289c64569d130715a",
+      "bytes": 5176521,
+      "paginas": 374
+    },
+    {
+      "id": "1-022",
+      "arquivo": "apoio-za/aguas/1-022.pdf",
+      "origem": "https://storageproac.blob.core.windows.net/uploads/2025/07/PAUTA-DE-RELATORIA_2127-SITE-DOE%20(1)_1751467655338.pdf",
+      "sha256": "a0eb886a444888f9d99ae6ebf43bfc9c539f442963d7d4131c60ae8425b9d8a7",
+      "bytes": 599808,
+      "paginas": 4
+    },
+    {
+      "id": "1-023",
+      "arquivo": "apoio-za/aguas/1-023.html.bin",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BF98D920F-7E17-4A69-BE07-C5FB7403499B%7D",
+      "sha256": "fe51d238b49e226e0ee38318a4b03c772409981332103e7cba83992d5555745d",
+      "bytes": 17868
+    },
+    {
+      "id": "1-024",
+      "arquivo": "apoio-za/lacunas/territorio/69.xml",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/ows?service=wms&version=1.1.1&request=GetCapabilities",
+      "sha256": "f62404fa76813ceb63fdef1cd9496a39010a1f65e10698a48cfe0f09784edcb9",
+      "bytes": 1458863
+    },
+    {
+      "id": "1-026",
+      "arquivo": "aguas/cbh-at-2025.pdf",
+      "origem": "https://comiteat.sp.gov.br/wp-content/uploads/2026/05/Deliberacao-CBH-AT-n%C2%B0-215-de-15.12.2025-Anexo-I-Relatorio-de-Situacao-2025.pdf",
+      "sha256": "e08b05d968ee886116b1072f6bb867ccad8385a461521da5352cd2df57d58dd7",
+      "bytes": 3800268,
+      "paginas": 88
+    },
+    {
+      "id": "1-027",
+      "arquivo": "apoio-za/aguas/1-027.html.bin",
+      "origem": "http://www.ciiagro.org.br/janeladofruticultor/estacao.php?id=112",
+      "sha256": "32726caaab64e62cf9a37f2a16a503ac3dcb6a7fb1cf8ab07e43ae998f1d4005",
+      "bytes": 23169
+    },
+    {
+      "id": "1-028",
+      "arquivo": "apoio-za/lacunas/fisico/95.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario",
+      "sha256": "ded664ca3284ed5397c6bec13a90ec2d8ebef52e3e0e630e39822550a07f2329",
+      "bytes": 125650
+    },
+    {
+      "id": "1-029",
+      "arquivo": "apoio-za/aguas/1-029.html.bin",
+      "origem": "http://www.ciiagro.org.br/diario/periodo",
+      "sha256": "dc4260ef7dd354cbcf4e598fe0ebab2fa244e1a922b1e354814b670ab44f2881",
+      "bytes": 49520
+    },
+    {
+      "id": "1-030",
+      "arquivo": "apoio-za/aguas/1-030.html.bin",
+      "origem": "http://www.ciiagro.org.br/mensal",
+      "sha256": "5b51dc03ef9b6cdfdb1dd84f4278a54292119dd8ae83fdf0095e9ee2f35fdebc",
+      "bytes": 49593
+    },
+    {
+      "id": "1-031",
+      "arquivo": "apoio-za/aguas/1-031.pdf",
+      "origem": "https://pdfs.semanticscholar.org/4710/b4d46916d735c89fc129dea1377502d159b2.pdf",
+      "sha256": "ff862bdb0978be98e839e04950d930ef04bfac1d1333ac76913622724facc055",
+      "bytes": 405686,
+      "paginas": 7
+    },
+    {
+      "id": "1-032",
+      "arquivo": "apoio-za/aguas/1-032.html.bin",
+      "origem": "http://www.ciiagro.org.br/ema/",
+      "sha256": "cfbad7201834673d4480b8df37a7eda981ef2ee430f205923782abcf5013e196",
+      "bytes": 29600
+    },
+    {
+      "id": "1-033",
+      "arquivo": "apoio-za/aguas/1-033.html.bin",
+      "origem": "https://apps.spaguas.sp.gov.br/sibh/graficos?station_type=plu",
+      "sha256": "f12e385d5f5fb3ae060e6c8063c37f38a26e29ab057e2dbe7c96bf10495d74fb",
+      "bytes": 12251
+    },
+    {
+      "id": "1-034",
+      "arquivo": "apoio-za/aguas/1-034.html.bin",
+      "origem": "https://cth.daee.sp.gov.br/sibh/graficos?station_type=plu",
+      "sha256": "ce17ef5f5116d1c30ab5ffd87650f26a8e3aa04b8be89748c66761e24955cd2c",
+      "bytes": 12251
+    },
+    {
+      "id": "1-035",
+      "arquivo": "apoio-za/aguas/1-035.html.bin",
+      "origem": "https://cth.daee.sp.gov.br/sibh/mapa",
+      "sha256": "f74aaa2b93111fcf7241e3841b141a960ea37d57f42090795ce11254e64fd163",
+      "bytes": 12646
+    },
+    {
+      "id": "1-037",
+      "arquivo": "apoio-za/historico-urbano/080-sugestoes-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf",
+      "sha256": "58f1c0b6096880190287d44e446c67bc6db99582ebb90695f80a1370dcca355e",
+      "bytes": 51335866,
+      "paginas": 1724
+    },
+    {
+      "id": "1-039",
+      "arquivo": "apoio-za/aguas/1-039.html.bin",
+      "origem": "https://resources.cemaden.gov.br/graficos/interativo/grafico_CEMADEN.php?idpcd=8140&uf=SP",
+      "sha256": "9ef3823bf61b61b661989799d07cc45539fd5692b2180fb5d12d8233c2290b21",
+      "bytes": 9609
+    },
+    {
+      "id": "1-040",
+      "arquivo": "apoio-za/aguas/1-040.xlsx",
+      "origem": "http://www2.cemaden.gov.br/wp-content/uploads/2020/11/8-Anexo-F-rotas.xlsx",
+      "sha256": "0f77cd950045010a70ac996f951a084d107be99980dd7aa68aed62a6e104d766",
+      "bytes": 526027
+    },
+    {
+      "id": "1-041",
+      "arquivo": "apoio-za/aguas/1-041.html.bin",
+      "origem": "https://mapainterativo.cemaden.gov.br/",
+      "sha256": "06e50ae62205d12ad4f4c5a7b5993706a803d7f1f74b6a9c6ace4fde50aa9499",
+      "bytes": 35309
+    },
+    {
+      "id": "1-042",
+      "arquivo": "apoio-za/lacunas/fisico/98.html.bin",
+      "origem": "https://rigeo.sgb.gov.br/handle/doc/22154",
+      "sha256": "81ee24a7fe571ad4209968a6720985ff5bde7550246c66e37f86f94b06297bcc",
+      "bytes": 467863
+    },
+    {
+      "id": "1-043",
+      "arquivo": "apoio-za/fisico/063-sao-roque-chuvas-idf.pdf",
+      "origem": "https://rigeo.sgb.gov.br/bitstream/doc/22154/1/SP_Sao_Roque_Relatorio_IDF_2019.pdf",
+      "sha256": "8464ee042779613cc7ba7a8150f22a95c76a9ec300730523bd78db735b06be16",
+      "bytes": 5007657,
+      "paginas": 14
+    },
+    {
+      "id": "1-045",
+      "arquivo": "apoio-za/lacunas/fisico/100.html.bin",
+      "origem": "http://ph.daee.sp.gov.br/Pluviometricos",
+      "sha256": "026c7e9df7d0e691002c95c8d6da802569284fc78c6f4a9223c815188a3aa676",
+      "bytes": 5572018
+    },
+    {
+      "id": "1-047",
+      "arquivo": "apoio-za/aguas/1-047.pdf",
+      "origem": "https://portal.inmet.gov.br/uploads/notastecnicas/BoletimSP_-verao_prog_outono_2021.pdf",
+      "sha256": "046a1ec010d1a816c3230785ea82e197c53247a33a2980d3900a29e6ec911b5d",
+      "bytes": 1411551,
+      "paginas": 6
+    },
+    {
+      "id": "1-050",
+      "arquivo": "apoio-za/aguas/1-050.pdf",
+      "origem": "https://portal.inmet.gov.br/uploads/notastecnicas/BoletimSP_inverno_prog_primavera_2021_final.pdf",
+      "sha256": "f583f3fe3d7425265471ce6449fc47dfa9e82c8b44223257dbb6160750939d1f",
+      "bytes": 1440382,
+      "paginas": 8
+    },
+    {
+      "id": "1-054",
+      "arquivo": "apoio-za/aguas/1-054.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2020/decreto-65274-26.10.2020.html",
+      "sha256": "a0e232e73bcbc4f0537b21a4cae488de38b44d84465a588e5575cabcb639de0e",
+      "bytes": 27389
+    },
+    {
+      "id": "1-055",
+      "arquivo": "apoio-za/aguas/1-055.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2009/decreto-54079-04.03.2009.html",
+      "sha256": "50085dfe37a5e36ff6c91691fb4c81b4823d5704f5760401d6c72a2b5a489529",
+      "bytes": 46191
+    },
+    {
+      "id": "1-056",
+      "arquivo": "apoio-za/aguas/1-056.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2023/decreto-68175-09.12.2023.html",
+      "sha256": "2987407736da88657cd83845ea764796d6b52332261feb1316d941a7fd961a20",
+      "bytes": 13980
+    },
+    {
+      "id": "1-057",
+      "arquivo": "apoio-za/aguas/1-057.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/2025/decreto-69317-16.01.2025.html",
+      "sha256": "643ff82d3f2306a7a0d4df7613e55712a8b69be31d2d05b3eefb28cec7d510d9",
+      "bytes": 14066
+    },
+    {
+      "id": "1-058",
+      "arquivo": "apoio-za/lacunas/documentos/55.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/fundacaoflorestal/2012/02/aaapaaitupararangaaconvidaaentidadesadaasociedadea_arquivo.pdf",
+      "sha256": "941c18978f103e2135602880ff8f9b35c2d7983fdbccbceeaa791d8a88d433e8",
+      "bytes": 240197,
+      "paginas": 5
+    },
+    {
+      "id": "1-059",
+      "arquivo": "apoio-za/lacunas/documentos/5.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16568-10.11.2017.html",
+      "sha256": "cd8cefdc1302a6812eb31cd45b46adf1a6ec00797aa6ce111f57104d7a8bf419",
+      "bytes": 38735
+    },
+    {
+      "id": "1-060",
+      "arquivo": "apoio-za/lacunas/territorio/67.pdf",
+      "origem": "https://smastr20.blob.core.windows.net/mananciais/PDPA%20APM%20Alto%20Juqui%C3%A1.pdf",
+      "sha256": "b79a68222be9b254da6123127681fb134885e0cb467351a0923aa376135066bb",
+      "bytes": 48456957,
+      "paginas": 167
+    },
+    {
+      "id": "1-062",
+      "arquivo": "apoio-za/aguas/1-062.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1975/lei-898-18.12.1975.html",
+      "sha256": "ab88fd018398fef94bbde37fc842b1a5034b7ce584a780e76124a8257ad80572",
+      "bytes": 25573
+    },
+    {
+      "id": "1-063",
+      "arquivo": "apoio-za/lacunas/documentos/63.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1976/lei-1172-17.11.1976.html",
+      "sha256": "8ea2cf1fd38bcf3b6cf6c48939bd08f1704467ebadc320002210849de0967db9",
+      "bytes": 55845
+    },
+    {
+      "id": "1-065",
+      "arquivo": "apoio-za/aguas/1-065.pdf",
+      "origem": "https://teses.usp.br/teses/disponiveis/16/16135/tde-25102019-123732/publico/MEANACAROLINAAYRESGIMENEZ_rev.pdf",
+      "sha256": "c5eead7cd381b6bd81d1b6299bd0847051d0843381c1e3df1c90299da0374c55",
+      "bytes": 5649549,
+      "paginas": 274
+    },
+    {
+      "id": "1-067",
+      "arquivo": "apoio-za/aguas/1-067.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/reuniao_rms_19_03_25_03050812.pdf",
+      "sha256": "8ad055d7dedb7409ac50229a7ca7b73903df9eb458e5f7ecbac18bdfe65af8da",
+      "bytes": 480374,
+      "paginas": 6
+    },
+    {
+      "id": "1-068",
+      "arquivo": "apoio-za/lacunas/territorio/58.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/portalmananciais/sites/209/2021/12/mapa_apm_aprm_portal-1.pdf",
+      "sha256": "1b7057d4778eefb8ef4d17811a8b81d0a2ce1e40cc56fb23992fa4f401eb2838",
+      "bytes": 1080615,
+      "paginas": 1
+    },
+    {
+      "id": "1-069",
+      "arquivo": "apoio-za/aguas/1-069.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/decreto/1977/decreto-10755-22.11.1977.html",
+      "sha256": "4755b50148df90a53bad22b577d1417229e1a101df1a17c4983b076d750648af",
+      "bytes": 61271
+    },
+    {
+      "id": "1-070",
+      "arquivo": "apoio-za/lacunas/territorio/62.html.bin",
+      "origem": "https://comiteat.sp.gov.br/a-bacia/caracterizacao-geral/",
+      "sha256": "5b689bbb9badca6f8e48bee4551bd5e2fd8c43a951b72c22bcb1ccc072a1f8c4",
+      "bytes": 88048
+    },
+    {
+      "id": "1-071",
+      "arquivo": "apoio-za/aguas/1-071.html.bin",
+      "origem": "http://datageo.ambiente.sp.gov.br/geoportal/catalog/search/resource/details.page?uuid=%7BB5F98C53-360A-47C2-B7C2-F1FB85396481%7D",
+      "sha256": "36bc16fd50f6e4a6a86f700a63579a4d6c7e91027f7ce3a46d268c146a720241",
+      "bytes": 20029
+    },
+    {
+      "id": "1-072",
+      "arquivo": "apoio-za/campo/033-aranhas-guia.pdf",
+      "origem": "https://fernandosantiago.com.br/ARANHAS_MATA_DA_CAMARA_ebook_versaoFINAL.pdf",
+      "sha256": "da6fe9a0d3c1a8d25a99be9e5eeb9d19782b2bbea822d3cf7a32f29e38313771",
+      "bytes": 4489691,
+      "paginas": 48
+    },
+    {
+      "id": "1-074",
+      "arquivo": "apoio-za/aguas/1-074.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/terceiro-setor/publicacoes-3-setor",
+      "sha256": "2c8986a85504e163fc6a8a688715a3973c3cf0f74e76acdcf2affbcf75443644",
+      "bytes": 158186
+    },
+    {
+      "id": "1-077",
+      "arquivo": "apoio-za/lacunas/documentos/29.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/planodemanejo",
+      "sha256": "3e6ec19fa04962466cf0db0587e1dfcd23a753c5e46584a2e8907915aed3cfc3",
+      "bytes": 130948
+    },
+    {
+      "id": "1-080",
+      "arquivo": "apoio-za/aguas/1-080.html.bin",
+      "origem": "https://plataforma.turismo.sp.gov.br/conheca-o-municipio-turistico-de-sao-roque",
+      "sha256": "ea2c8f312d70e08de3d56fcb4d396704d00eacae176799e3a6296a6e31198ce3",
+      "bytes": 62615
+    },
+    {
+      "id": "1-081",
+      "arquivo": "apoio-za/aguas/1-081.pdf",
+      "origem": "http://www.rbma.org.br/rbma/pdf/Caderno_02.pdf",
+      "sha256": "0deb59793eedc0bf8abf7f0c940b0c02d2e2bca7b5338f64d8cdd32bd1e6875a",
+      "bytes": 276727,
+      "paginas": 26
+    },
+    {
+      "id": "1-082",
+      "arquivo": "apoio-za/aguas/1-082.html.bin",
+      "origem": "https://www.infraestruturameioambiente.sp.gov.br/institutoflorestal/o-instituto/rbcv/",
+      "sha256": "fa590275b0e1cb695b9a77dc365139dcf97f13833b7f8e377e75b5b8779dfefa",
+      "bytes": 92265
+    },
+    {
+      "id": "1-083",
+      "arquivo": "apoio-za/lacunas/territorio/70.html.bin",
+      "origem": "https://reservasdabiosfera.org.br/reserva/rb-cinturao-verde/",
+      "sha256": "eb76dd629222100f43866ffa2d2e3494778a41007e4212514d87787a47cb2aae",
+      "bytes": 554333
+    },
+    {
+      "id": "1-084",
+      "arquivo": "apoio-za/processo/053-pda-minuta-2019.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/77228_Minuta%20S%C3%A3o%20Roque%20final.pdf",
+      "sha256": "1f390b51d7ca1e2656feb4ac1552879168f34aabedf05ffc65c621b44e5c3ef0",
+      "bytes": 986304,
+      "paginas": 44
+    },
+    {
+      "id": "1-085",
+      "arquivo": "apoio-za/aguas/1-085.pdf",
+      "origem": "http://www.camarasaoroque.sp.gov.br/wp-content/uploads/2016/03/PLE-2017-055-1.pdf",
+      "sha256": "163e13bd3e3e137caa3e742df84c3c376491f285f2d91c237298015c4210910c",
+      "bytes": 1768890,
+      "paginas": 14
+    },
+    {
+      "id": "1-086",
+      "arquivo": "pda-2019/camara-4-2-5-1-hidrografico.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126196",
+      "sha256": "d9e76280edbcc59615122e5acda3739621bbc542207d75218d32c5890defcf40",
+      "bytes": 1579313,
+      "paginas": 1
+    },
+    {
+      "id": "1-088",
+      "arquivo": "apoio-za/aguas/1-088.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=126192",
+      "sha256": "d4ddacb1da10f79b24085929af84ea5b1aceb5c09284f027aaa3d8ad8d2b68a3",
+      "bytes": 1089626,
+      "paginas": 51
+    },
+    {
+      "id": "1-089",
+      "arquivo": "apoio-za/aguas/1-089.html.bin",
+      "origem": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+      "sha256": "2d0d3f8f84ad4ac891321dbd7d4bf755e2c25c29ac08ced86cbded73db7f6d95",
+      "bytes": 90134
+    },
+    {
+      "id": "1-092",
+      "arquivo": "estudos-pdm-2026/estudos-preliminares.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/2-1_estudos_preliminares_07122123.pdf",
+      "sha256": "4d037abbca862ae36febfca75274c758f6ac02c9df1b38237d1350f80e6df9b3",
+      "bytes": 17698912,
+      "paginas": 183
+    },
+    {
+      "id": "1-093",
+      "arquivo": "apoio-za/lacunas/territorio/40.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/2001/2020/03/b-parecer-tecnico-cetesb-053_20_ie.pdf",
+      "sha256": "34c3219cdaaf775b77be3043022e734c45e9509730f7006fa3e195f0fa1b184a",
+      "bytes": 4218712,
+      "paginas": 120
+    },
+    {
+      "id": "1-094",
+      "arquivo": "apoio-za/lacunas/historico-urbano/37.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_completa_27031019.pdf",
+      "sha256": "598fa9ab5d0eab416d9f4387cd7a8570f18400cb3f925f86eec1624c1d2b13f1",
+      "bytes": 7068165,
+      "paginas": 167
+    },
+    {
+      "id": "1-095",
+      "arquivo": "apoio-za/aguas/1-095.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/apresentacao_6_audiencia_centro_03042339.pdf",
+      "sha256": "0c2c903666874782cd70e83e33e4d72a6df7433203ba7fd7bb31efe91b4f8626",
+      "bytes": 3663162,
+      "paginas": 41
+    },
+    {
+      "id": "1-098",
+      "arquivo": "apoio-za/regional/027-sos-mata-atlantica-ucs-municipais.xlsx",
+      "origem": "https://cms.sosma.org.br/wp-content/uploads/2023/08/Base-de-Dados_UCs-municipais_2022.xlsx",
+      "sha256": "49b77ef16adfa4d24918ddf99f07f60b53b9807c35cfc439336a0cef4e9a3e69",
+      "bytes": 226187
+    },
+    {
+      "id": "1-100",
+      "arquivo": "apoio-za/aguas/1-100.html.bin",
+      "origem": "https://saoroque.sp.gov.br/diariooficial?mes=11&ano=2026",
+      "sha256": "b4f36a44c70fc77c672d735bf889d40fabb6f73a6b9f637a75b4bec7f4ec8e0b",
+      "bytes": 326794
+    },
+    {
+      "id": "1-101",
+      "arquivo": "apoio-za/aguas/1-101.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente",
+      "sha256": "69e675fd2935df448f3b0bb99ad69efae5678f445f94583909953a6e22ec1687",
+      "bytes": 120964
+    },
+    {
+      "id": "1-102",
+      "arquivo": "apoio-za/aguas/1-102.pdf",
+      "origem": "https://pncp.gov.br/pncp-api/v1/orgaos/70946009000175/compras/2026/301/arquivos/1",
+      "sha256": "ca19ef03c09f82a9a049441743bc3938350b153eedc8da3488057956d82308f3",
+      "bytes": 744440,
+      "paginas": 96
+    },
+    {
+      "id": "1-103",
+      "arquivo": "apoio-za/aguas/1-103.html.bin",
+      "origem": "https://mapas.semil.sp.gov.br/portal/apps/experiencebuilder/experience?id=ede801f60edc4586a8dcf40e10b7dde0",
+      "sha256": "5ffbedd162093add9efba8e049a3fb8505617dec0a4ff28e8430fbed1e9d0c9c",
+      "bytes": 4930
+    },
+    {
+      "id": "1-104",
+      "arquivo": "patrimonio/carta-viii-2006-emenda-09.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/carta_viii_(p_aei)_emenda_09_21102031.pdf",
+      "sha256": "c4ac87d5e7daedf91b831a85b5593f3e58e1a24a31b51c1e8afa87907cc9dd22",
+      "bytes": 742313,
+      "paginas": 1
+    },
+    {
+      "id": "1-105",
+      "arquivo": "apoio-za/aguas/1-105.xlsx",
+      "origem": "https://storageproac.blob.core.windows.net/uploads/2026/09/Deliberac%CC%A7o%CC%83es%20Condephaat%20PDA-BASE%2048_1790703793950.xlsx",
+      "sha256": "c2f4867c78492c83b5b5e3a3bd16103097571277502067f24e94c1ff85db92c3",
+      "bytes": 442407
+    },
+    {
+      "id": "1-107",
+      "arquivo": "apoio-za/aguas/1-107.html.bin",
+      "origem": "https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file",
+      "sha256": "915f7667a298099a47447ed85db600d95e5f714f66e1f442e544273e357d4d3f",
+      "bytes": 167583
+    },
+    {
+      "id": "1-111",
+      "arquivo": "apoio-za/lacunas/documentos/128.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=351231",
+      "sha256": "147021379be193d23168e492d33df68c244dda0f541ac6a5f2e8a7edb04ccd44",
+      "bytes": 115894,
+      "paginas": 5
+    },
+    {
+      "id": "1-112",
+      "arquivo": "apoio-za/processo/004-expediente-camara.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=128516",
+      "sha256": "58870ec645ca72143aec5ff2b074c5905753e29f62b22e993bead32d656e8969",
+      "bytes": 32881,
+      "paginas": 1
+    },
+    {
+      "id": "1-113",
+      "arquivo": "apoio-za/aguas/1-113.html.bin",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Documentos/Documento/190827",
+      "sha256": "1a4a569d1113bc53c6f2aafdd32c1304b0391dc16fd740535a889506c86ec6b3",
+      "bytes": 41369
+    },
+    {
+      "id": "1-114",
+      "arquivo": "apoio-za/lacunas/documentos/38.html.bin",
+      "origem": "https://www.al.sp.gov.br/propositura/pesquisa?listaIdTipoProcesso=8&__ncforminfo=n2jF3kqDCwi8fUVenuCOLm6PRTz2gwsyTi5rzaOBctFixezEg2MCG0MLJcCGNpQ-W_JV5_RpllDHrVQB7HhbQLy6nb5VjzM2&idAutor=10592",
+      "sha256": "45b22abc820b91873a5d7074a5c531314925081c08f28615f5b22d4f01fc053f",
+      "bytes": 7359
+    },
+    {
+      "id": "1-115",
+      "arquivo": "apoio-za/aguas/1-115.pdf",
+      "origem": "https://biblioteca.ibge.gov.br/visualizacao/livros/liv102192.pdf",
+      "sha256": "c17dd31630001f4ff8faf863a48e48e09cdc3a7f924cc075f97a62413b5f8367",
+      "bytes": 10624395,
+      "paginas": 372
+    },
+    {
+      "id": "2-004",
+      "arquivo": "apoio-za/aguas/2-004.pdf",
+      "origem": "https://agenciasmt.com.br/userfiles/files/RS_UGRHI_10_2025-2024.pdf",
+      "sha256": "526cf5f47098ecedcfaed2dc70c897947c55e6706f095fd5d0ab6e5b14cab5f0",
+      "bytes": 10284988,
+      "paginas": 132
+    },
+    {
+      "id": "2-005",
+      "arquivo": "apoio-za/aguas/2-005.pdf",
+      "origem": "https://smastr20.blob.core.windows.net/conesan/Sao%20Roque_AE_DU_RS_2011.pdf",
+      "sha256": "57edeb4902860b7fd4ef74f6a69613b13fd196bf448f2a262fb9515223a5003d",
+      "bytes": 2451388,
+      "paginas": 162
+    },
+    {
+      "id": "2-006",
+      "arquivo": "apoio-za/aguas/2-006.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v1_07051332.pdf",
+      "sha256": "a3d39c2152e1bdb4c905f07a54019e528aacdfd5df4ba57055bacd362721e3bd",
+      "bytes": 58104507,
+      "paginas": 241
+    },
+    {
+      "id": "2-007",
+      "arquivo": "apoio-za/aguas/2-007.pdf",
+      "origem": "https://noticias.itapevi.sp.gov.br/wp-content/uploads/2019/06/PMGIRS-Itapevi-Final_alt.pdf",
+      "sha256": "53aa05417c5cc794035e226c0834d76868ea971976c502c032dc654d95164acf",
+      "bytes": 6245274,
+      "paginas": 236
+    },
+    {
+      "id": "2-008",
+      "arquivo": "apoio-za/fisico/062-sao-roque-ipt-riscos-volume-2.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/relatorio_ipt_143-347-205_v2_07051433.pdf",
+      "sha256": "9dce9b2332dc43909a64df763a26ad4143a0a6e25e1722d513b136687d3ca609",
+      "bytes": 21806121,
+      "paginas": 137
+    },
+    {
+      "id": "2-009",
+      "arquivo": "apoio-za/aguas/2-009.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=59564",
+      "sha256": "8b4bb905cebe78efe391bee4df3d9508c5dafff58945074464dbb4402a1f80a7",
+      "bytes": 528112,
+      "paginas": 5
+    },
+    {
+      "id": "2-013",
+      "arquivo": "apoio-za/lacunas/documentos/25.html.bin",
+      "origem": "https://www.camarasaoroque.sp.gov.br/noticias/vereador-julio-mariano-apoia-projeto-que-visa-reativar-mata-da-camara",
+      "sha256": "283b0f88db2eb1b80a26d9e762df588c9232358072d00de01d9045db5542024c",
+      "bytes": 129873
+    },
+    {
+      "id": "2-020",
+      "arquivo": "apoio-za/aguas/2-020.pdf",
+      "origem": "http://planorural.piracicaba.sp.gov.br/wp-content/uploads/2020/10/Mapa-das-Bacias-Hidrogr%C3%A1ficas-Rurais.pdf",
+      "sha256": "59ecd5f3903ed49f5b4b6e29f5c4a90b8a24acdfc51d2b92f926d5e90001ce0b",
+      "bytes": 12875782,
+      "paginas": 1
+    },
+    {
+      "id": "2-021",
+      "arquivo": "apoio-za/aguas/2-021.pdf",
+      "origem": "https://idaf.es.gov.br/media/Documentos/Legisla%C3%A7%C3%A3o/GETCAR/Lei%20Estadual%2010.600_2016.pdf?v=1767708517000",
+      "sha256": "f2f0312ad62099400579de8b128f4c1bdfe96cca559d2589a2822a933e535335",
+      "bytes": 672085,
+      "paginas": 113
+    },
+    {
+      "id": "2-023",
+      "arquivo": "apoio-za/aguas/2-023.zip",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/e963979e-bcd1-428f-87cd-dc0c597cfca8/items/2ac39d62-b2d3-4dda-b9f5-015ab0c5c79f/renditions/2400f25c-83fc-4a80-a231-6846a07aca69?binary=true",
+      "sha256": "07d27f9d7cf976afa1ebe9f5edbd43f18e79966a69c47cc7a511f2329b691b41",
+      "bytes": 717358
+    },
+    {
+      "id": "2-024",
+      "arquivo": "apoio-za/aguas/2-024.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/86a8c53e-b2d6-4f03-baf5-19f491c4afd9/items/3c97df6d-9228-4869-b303-65fe33ec862e/renditions/8c97ca50-91d1-464e-a12b-baadc0e31f0e?binary=true",
+      "sha256": "184cf51ce80491ddda17d7913e2c06a0d8642c1c01acc9a0a44e1cf9ece2da0b",
+      "bytes": 611382,
+      "paginas": 60
+    },
+    {
+      "id": "2-029",
+      "arquivo": "apoio-za/aguas/2-029.pdf",
+      "origem": "https://www.revistaifspsr.com/v19n48_3244.pdf",
+      "sha256": "2868ae1be04a3930c59341f5437f0b3e4b09062fbe1dd7cd27a972d5f000cb11",
+      "bytes": 907139,
+      "paginas": 15
+    },
+    {
+      "id": "2-033",
+      "arquivo": "apoio-za/aguas/2-033.pdf",
+      "origem": "https://www.agenciasmt.com.br/admportal_arquivos/RELATORIO%20DE%20SITUA%C3%87%C3%83O%202018%202017.compressed.pdf",
+      "sha256": "3be5128a1ac4b81797add49d44fdde358dab5ed93e227cb276aeb1067e094831",
+      "bytes": 9229650,
+      "paginas": 54
+    },
+    {
+      "id": "2-035",
+      "arquivo": "apoio-za/aguas/2-035.html.bin",
+      "origem": "https://www.agenciasmt.com.br/noticias.aspx?not=75",
+      "sha256": "f5a474b21bbaa833b0004a91a1de511d4d3c45196291c77e1cec582cdccba0b8",
+      "bytes": 83744
+    },
+    {
+      "id": "2-036",
+      "arquivo": "apoio-za/campo/029-frutos-sementes-moura.pdf",
+      "origem": "https://fernandosantiago.com.br/tcc_susi.pdf",
+      "sha256": "7d45b9ad6cd1267254e0cc6f1cc23f6c410543d68ba9eba247d6f40434a5c593",
+      "bytes": 2644957,
+      "paginas": 47
+    },
+    {
+      "id": "2-045",
+      "arquivo": "apoio-za/aguas/2-045.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=332959",
+      "sha256": "fd544c492922937f5d1ce4b26078217ed7298af8864f02263f7a3bb329a8d37f",
+      "bytes": 282290,
+      "paginas": 8
+    },
+    {
+      "id": "2-046",
+      "arquivo": "apoio-za/aguas/2-046.pdf",
+      "origem": "https://teses.usp.br/teses/disponiveis/44/44131/tde-23062015-135405/publico/Morales_Mestrado.pdf",
+      "sha256": "391dfef8e1c1904d3e935829c6d42333ad3b8c6d9869f4b116d1d46bb9e6a31f",
+      "bytes": 22118891,
+      "paginas": 177
+    },
+    {
+      "id": "2-049",
+      "arquivo": "apoio-za/lacunas/fisico/102.html.bin",
+      "origem": "https://tratamentodeagua.com.br/artigo/entradas-antropicas-qualidade-aguas-superficiais-sp/",
+      "sha256": "faca92c0f27d9b4a64f6b3e0134d81b4d3997e609c70722b21b4df34f38fbb49",
+      "bytes": 361233
+    },
+    {
+      "id": "2-050",
+      "arquivo": "apoio-za/aguas/2-050.pdf",
+      "origem": "https://teses.usp.br/teses/disponiveis/85/85134/tde-18022019-141549/publico/2018LimaDeterminacao.pdf",
+      "sha256": "d04ee87317157d4ae773da5629d31ff0f88239a8007858041f5ebea71b7f6ec0",
+      "bytes": 2863486,
+      "paginas": 91
+    },
+    {
+      "id": "2-052",
+      "arquivo": "estudos-pdm-2026/relatorio-visita-eta.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/relatorio_visita_eta_05052426.pdf",
+      "sha256": "958064a51003598b30fb68e6f79b4d2f4d4e4b16ef90877ea5d815190319dc84",
+      "bytes": 204189,
+      "paginas": 5
+    },
+    {
+      "id": "2-055",
+      "arquivo": "apoio-za/lacunas/documentos/24.html.bin",
+      "origem": "https://www.correiodamanha.com.br/nacional/sao-paulo/campinas/interior-de-sao-paulo/2026/09/319012-sao-roque-segue-com-plano-de-manejo-de-mata.html",
+      "sha256": "1b8ee26d2455f263c3439a52f618670051a8bf1e00e78366f472abb20f1a3fb1",
+      "bytes": 54446
+    },
+    {
+      "id": "2-058",
+      "arquivo": "apoio-za/aguas/2-058.pdf",
+      "origem": "https://www.redalyc.org/pdf/488/48813382019.pdf",
+      "sha256": "399a2cab491abbd64fc5d90e0fa373cb12199a30a12e4fd108bf2704d4fd19e4",
+      "bytes": 409755,
+      "paginas": 14
+    },
+    {
+      "id": "2-059",
+      "arquivo": "apoio-za/aguas/2-059.html.bin",
+      "origem": "https://www.doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/portaria-da-coordenadora-do-medio-tiete-de-18-de-setembro-de-2026-20260921113311212142141471",
+      "sha256": "5ae54479bbf88ee0d8fbbbdd88fdadebd2276c7dafd08a42efbf6063da8e0f14",
+      "bytes": 20453
+    },
+    {
+      "id": "2-062",
+      "arquivo": "apoio-za/aguas/2-062.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=101877",
+      "sha256": "8a985b26352233e5400be6b7420b7020019b70df417a01f2cc45c31eb1533702",
+      "bytes": 1371379,
+      "paginas": 7
+    },
+    {
+      "id": "2-063",
+      "arquivo": "apoio-za/aguas/2-063.html.bin",
+      "origem": "https://www.camarasaoroque.sp.gov.br/noticias/bairros-cambara-santo-antonio-e-vila-moraes-recebem-melhorias-apos-pedido-de-alexandre-pierroni",
+      "sha256": "ab4843efdf780de2b0fcad39bd3ffaa52085ed6f0e503b500e4dd5a50750beb0",
+      "bytes": 129594
+    },
+    {
+      "id": "2-064",
+      "arquivo": "apoio-za/aguas/2-064.html.bin",
+      "origem": "https://apqc.org.br/projeto-do-governo-do-estado-de-sp-propoe-a-venda-de-areas-de-pesquisa-agropecuaria/",
+      "sha256": "93c2e75019a69e693be9b86a6f1d36bf368d97607bb30a0b29e35742b5ac29d5",
+      "bytes": 121998
+    },
+    {
+      "id": "2-066",
+      "arquivo": "apoio-za/aguas/2-066.html.bin",
+      "origem": "https://srq.ifsp.edu.br/index.php/biblioteca/avisos-comunicados-e-publicacoes/1299-publicacoes-do-ifsp-sao-roque-sobre-a-mata-da-camara",
+      "sha256": "0131b1b02e00468d2f1896ca765b27517178200385314af39ad90d6fb6dd271b",
+      "bytes": 33436
+    },
+    {
+      "id": "2-067",
+      "arquivo": "apoio-za/aguas/2-067.pdf",
+      "origem": "https://fernandosantiago.com.br/cipatec_micoteca_COM_AUTORES.pdf",
+      "sha256": "aebcc88fe1f24e55e3cb1831c0f7f81efaddb44f9e81f70d10eba574e950edca",
+      "bytes": 996443,
+      "paginas": 10
+    },
+    {
+      "id": "2-068",
+      "arquivo": "apoio-za/campo/074-anurofauna-relatorio-final.pdf",
+      "origem": "https://fernandosantiago.com.br/icsapos.pdf",
+      "sha256": "8cb7982568fce63068e178a1bfaa093fb0a096012f1e47f3fe396ad2b6a101d3",
+      "bytes": 230733,
+      "paginas": 7
+    },
+    {
+      "id": "2-069",
+      "arquivo": "apoio-za/campo/030-brioflora-correia.pdf",
+      "origem": "https://fernandosantiago.com.br/tcc_leticia.pdf",
+      "sha256": "5d013482c6014097ba0fd4c949af50808e51f3ea22204e74bf2b3d4e66849e41",
+      "bytes": 2274977,
+      "paginas": 47
+    },
+    {
+      "id": "2-071",
+      "arquivo": "apoio-za/aguas/2-071.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_3_anexos_15050758.pdf",
+      "sha256": "89d7051195f3e20188480cdbfb873a26b8b9186815ab4677c856db51ab426ee0",
+      "bytes": 58964140,
+      "paginas": 218
+    },
+    {
+      "id": "2-072",
+      "arquivo": "apoio-za/historico-urbano/089-minuta-revisao-2026.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/minuta_projeto_de_lei_de_revisao_a_lc_n_39_2006_2026_(1)_29093801.pdf",
+      "sha256": "7c9872e2dfe8ffd7fad18658f3b1e1eeaf95772ddce779fa04752e474178a9bd",
+      "bytes": 507563,
+      "paginas": 48
+    },
+    {
+      "id": "2-078",
+      "arquivo": "apoio-za/aguas/2-078.html.bin",
+      "origem": "https://www.scielo.br/j/ambiagua/a/7mk3RnmmmKywgPMrr99nPdz/?lang=pt",
+      "sha256": "9678ad48d414173e1206e151f4edf84dac4565d0a3d24c835ace99aaba95640d",
+      "bytes": 149931
+    },
+    {
+      "id": "2-082",
+      "arquivo": "apoio-za/aguas/2-082.html.bin",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/Vereadores/Proposituras/58?documento=252",
+      "sha256": "26f061c680a5f23a0a33c91eeb34ed02d2e828d56db3ca6aeed2f2ca939d3559",
+      "bytes": 664597
+    },
+    {
+      "id": "2-086",
+      "arquivo": "apoio-za/aguas/2-086.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/52f187cd-ea37-450e-8d48-5e4f7dcfc57f/items/619b48ac-9397-4fd0-9b5e-5be151aa04f8/renditions/69f34a79-3b83-4440-8794-7adc4e2dabea?binary=true",
+      "sha256": "985cce0b4eed480db0137d3f051b4fab961eba6a2f5750389be286185edb53d5",
+      "bytes": 546246,
+      "paginas": 66
+    },
+    {
+      "id": "2-087",
+      "arquivo": "apoio-za/aguas/2-087.pdf",
+      "origem": "https://www.camaratiete.sp.gov.br/novo_site/temp/25102026102102PL_77.2025.pdf",
+      "sha256": "41a0d456ac6c7b878c104556b06f6617fe7516b1005881c4ba0a0844da78962a",
+      "bytes": 11319832,
+      "paginas": 613
+    },
+    {
+      "id": "2-093",
+      "arquivo": "estudos-pdm-2026/consolidacao-da-proposta.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/etapa_5_consolidacao_proposta_06100128.pdf",
+      "sha256": "c628b0a9a5e12d2bffc1adfe56f7ee4e4eddf242fe96601aab0efbd10e5a74e5",
+      "bytes": 17050351,
+      "paginas": 140
+    },
+    {
+      "id": "2-101",
+      "arquivo": "apoio-za/aguas/2-101.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/consulta-e-audiencia-publica-para-revisao-do-plano-municipal-de-saneamento-basico-62",
+      "sha256": "460404ec2a57b8e7850eed920f94b441dfe2ba25fd394e299d7cf3a1921ea828",
+      "bytes": 128128
+    },
+    {
+      "id": "2-102",
+      "arquivo": "apoio-za/aguas/2-102.html.bin",
+      "origem": "https://www.cobrape.com.br/det_portfolio.php?id=614",
+      "sha256": "733f66d6baab7b1b1ac251d3619f7b6791925efc1dcb7b806f046f2e00b36b52",
+      "bytes": 33664
+    },
+    {
+      "id": "2-104",
+      "arquivo": "apoio-za/aguas/2-104.html.bin",
+      "origem": "https://www.agenciasp.sp.gov.br/meio-ambiente/sao-roque-lidera-avaliacao-ambiental-paulista-entre-municipios-de-ate-100-mil-habitantes/",
+      "sha256": "833ec4d7f88568a3a282c3b8626380b546c6228ab25a5597cb4d3a1081b386a5",
+      "bytes": 93508
+    },
+    {
+      "id": "2-105",
+      "arquivo": "apoio-za/aguas/2-105.html.bin",
+      "origem": "https://semil.sp.gov.br/2026/12/municipios-paulistas-sao-reconhecidos-por-acoes-ambientais-no-premio-municipio-verdeazul-2025-2026/",
+      "sha256": "1a8709ea31c9350f2c7aee4ce4de11e0986a5c03dd3813a7a4edb399d284468c",
+      "bytes": 87057
+    },
+    {
+      "id": "2-106",
+      "arquivo": "apoio-za/aguas/2-106.html.bin",
+      "origem": "https://semil.sp.gov.br/2026/12/ranking-ambiental-paulista-ciclo-2025-2026/",
+      "sha256": "7393d554bb6fa86856059f72226febefc91234e3f88709d581773f6da2143bb6",
+      "bytes": 161842
+    },
+    {
+      "id": "2-107",
+      "arquivo": "apoio-za/aguas/2-107.html.bin",
+      "origem": "https://cth.daee.sp.gov.br/soe/",
+      "sha256": "51dab8614fe8967026224f7517b2ce262de44a53e937ef190d29eea63c4a05f5",
+      "bytes": 57311
+    },
+    {
+      "id": "3-002",
+      "arquivo": "apoio-za/aguas/3-002.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/cartas_pl_(1)_29093803.pdf",
+      "sha256": "a49b6dfd5f0cca93a660c2d976aabee7aca591cfeefe59ccc7abc4f66a5bda7a",
+      "bytes": 8967529,
+      "paginas": 13
+    },
+    {
+      "id": "3-006",
+      "arquivo": "apoio-za/aguas/3-006.pdf",
+      "origem": "https://www.scielo.br/j/rarv/a/cMKG7rrqnPGvNwjHnTjG9tw/?lang=pt&format=pdf",
+      "sha256": "fda5c5ea109b76e91f1aff59be7ff67d75c4e19dd25ea6f67b22da5dfff902c6",
+      "bytes": 268608,
+      "paginas": 10
+    },
+    {
+      "id": "3-011",
+      "arquivo": "apoio-za/aguas/3-011.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/fundacaoflorestal/2025/09/3.4_Cartilha_APA_Itupararanga_e_PEJU_sem_ONG_SOS_Itupararanga.pdf",
+      "sha256": "9f1e188b84c2ea5880c1a259a95d4edf2e58fd1718f25e6c5cfe4f3b719fe623",
+      "bytes": 22746499,
+      "paginas": 40
+    },
+    {
+      "id": "3-013",
+      "arquivo": "apoio-za/aguas/3-013.html.bin",
+      "origem": "http://www.aultimaarcadenoe.com.br/lista-de-aves-da-mata-da-camara/",
+      "sha256": "738dcecb28c2a1adf5c9f2cacc800b025a933d4c4f222633ea799c432ed0366e",
+      "bytes": 202904
+    },
+    {
+      "id": "3-014",
+      "arquivo": "apoio-za/aguas/3-014.html.bin",
+      "origem": "https://www.aultimaarcadenoe.com.br/aves-dos-alagados-de-sao-roque/",
+      "sha256": "29705aa871cfdbe433e157687b264cc2927517bc299835121a863eef8060ecac",
+      "bytes": 189891
+    },
+    {
+      "id": "3-017",
+      "arquivo": "apoio-za/aguas/3-017.pdf",
+      "origem": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/06/a-implantacao-da-apa-de-itupararanga-e-seus-reflexos-nas-politicas-publicas-e-na-conservacao-dos-recursos-naturais.pdf",
+      "sha256": "18779520ea4083b1263aadb556b901df9599f129c62d99a69f1f449076d0bb7f",
+      "bytes": 3409419,
+      "paginas": 115
+    },
+    {
+      "id": "3-018",
+      "arquivo": "apoio-za/aguas/3-018.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/noticias/planejamento-e-meio-ambiente/sao-roque-realiza-audiencias-publicas-para-discutir-plano-de-manejo-da-mata-da-camara",
+      "sha256": "24dc3e67ae295fb4cc23010fa858372c66d739ac053f1c641b783a523044349d",
+      "bytes": 126690
+    },
+    {
+      "id": "3-020",
+      "arquivo": "apoio-za/lacunas/biodiversidade/142.html.bin",
+      "origem": "https://fernandosantiago.com.br/pubmataca.htm",
+      "sha256": "4db8fcf739e864cbb78f7d6c3faeeba37afc6cb3a07038a3d954febfd9980907",
+      "bytes": 6008
+    },
+    {
+      "id": "3-024",
+      "arquivo": "apoio-za/aguas/3-024.pdf",
+      "origem": "https://repositorio.unesp.br/bitstreams/6a885231-2ed7-4fbe-a5a8-cb08ae0ef210/download",
+      "sha256": "5700a48b8e5702e3fe96aa6950d03e953a19358c3fc74097b871ffcd3b1019b9",
+      "bytes": 896022,
+      "paginas": 58
+    },
+    {
+      "id": "3-025",
+      "arquivo": "apoio-za/aguas/3-025.html.bin",
+      "origem": "https://sositupararanga.org/nova-mineracao-ameaca-o-rio-sorocamirim/",
+      "sha256": "cf55c7be5dd080b8802acbb87585a01702441e50ddb3ad08dfdf597fe7b17ab0",
+      "bytes": 208249
+    },
+    {
+      "id": "3-026",
+      "arquivo": "apoio-za/aguas/3-026.html.bin",
+      "origem": "https://www.doe.sp.gov.br/executivo/secretaria-de-meio-ambiente-infraestrutura-e-logistica/portaria-da-diretora-da-sp-aguas-de-16-de-janeiro-de-2025-20250116113211215825104",
+      "sha256": "bf7b525a5164e262f582fa6497a4f113bc3db2b27830086f2f255a43002ac2cf",
+      "bytes": 20453
+    },
+    {
+      "id": "3-027",
+      "arquivo": "apoio-za/aguas/3-027.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/lei/1993/lei-8550-30.12.1993.html",
+      "sha256": "cb6a0da21ac35321ec54defc1466e9ef7000a46248be8326b932580f4dadf4a5",
+      "bytes": 593956
+    },
+    {
+      "id": "3-032",
+      "arquivo": "apoio-za/aguas/3-032.pdf",
+      "origem": "https://www.revistaifspsr.com/v7n23p50-67.pdf",
+      "sha256": "fbe5558691b4cef24471ca4afa0dc36ec9f0f30495e4be315866d7b8144b6bcc",
+      "bytes": 1427366,
+      "paginas": 18
+    },
+    {
+      "id": "3-036",
+      "arquivo": "apoio-za/aguas/3-036.pdf",
+      "origem": "https://www.saoroque.sp.gov.br/arquivos/todas_sugestoes_registradas_20052804.pdf",
+      "sha256": "60e0a0d8a238a2a6a5f49889fe57271ffc1abe7673c3f151cd88f3be81e41119",
+      "bytes": 38776292,
+      "paginas": 163
+    },
+    {
+      "id": "3-046",
+      "arquivo": "apoio-za/lacunas/documentos/114.html.bin",
+      "origem": "https://www.saoroque.sp.gov.br/secretarias/divisao-de-meio-ambiente",
+      "sha256": "133c8e8443611a533c28a9bfc6f20e14dca7ca7cb76620c0541b9521b11770d3",
+      "bytes": 119429
+    },
+    {
+      "id": "3-048",
+      "arquivo": "apoio-za/lacunas/territorio/57.pdf",
+      "origem": "https://www.scielo.br/j/sn/a/xpr8cQdtJhcGk5nSTXxrhQM/?format=pdf&lang=pt",
+      "sha256": "b72fe59f618fd51cbfc3da424d8634a1b196964178432e3691b192d7e50b42a2",
+      "bytes": 778107,
+      "paginas": 17
+    },
+    {
+      "id": "3-050",
+      "arquivo": "apoio-za/aguas/3-050.pdf",
+      "origem": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/02/riqueza-e-distribuicao-de-macrofitas-aquaticas-no-reservatorio-de-itupararanga-bacia-do-rio-sorocaba.pdf",
+      "sha256": "dfc1019fc8ea252bafc1e9eb6b2c447449a589bcacf0a647c55278e0b0042b0c",
+      "bytes": 2166138,
+      "paginas": 62
+    },
+    {
+      "id": "3-057",
+      "arquivo": "apoio-za/aguas/3-057.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/47172f5a-6802-420a-8ef3-69c015d54943/items/9b725b64-3153-4db9-b01c-bf243f8a7c01/renditions/55ef4e02-36ad-4e38-a0a7-ce46f4ed2c36?binary=true",
+      "sha256": "44d89da7681627c71cad6fcdc7437e5a93ee313d2214d09ab546f971229a36b8",
+      "bytes": 2391757,
+      "paginas": 61
+    },
+    {
+      "id": "3-058",
+      "arquivo": "apoio-za/aguas/3-058.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/52f187cd-ea37-450e-8d48-5e4f7dcfc57f/items/028f29f3-805d-4869-a8dd-4e8cfccdea80/renditions/649f9674-09ee-4bd3-ae29-a08774b56926?binary=true",
+      "sha256": "e647a35e43b00d78760d9949378e60133a51e016d593c69131b05ddadcfaf650",
+      "bytes": 430692,
+      "paginas": 39
+    },
+    {
+      "id": "3-059",
+      "arquivo": "apoio-za/aguas/3-059.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/5ae7e3b6-11f6-40e0-aaf4-38300aa4cf33/items/a0e1194e-9b6e-47b7-883b-59b85618b5b1/renditions/9429b620-c7ba-4cb5-aa25-8f152370c556?binary=true",
+      "sha256": "701ec4b773f49d40a2eac61108c9f5d8ef07cd94961e510e60071c7ef5ea20ef",
+      "bytes": 1576635,
+      "paginas": 40
+    },
+    {
+      "id": "3-061",
+      "arquivo": "apoio-za/aguas/3-061.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/209ffdf6-880f-49a5-81e9-6a62f251f83f/items/ddb6a767-4c46-4058-8844-97c42189c2e7/renditions/3fbfb771-a7a4-4e52-b916-63a571217e78?binary=true",
+      "sha256": "77144ce21f0f287f77ea75b6243774ba0f3c717475c0db7cb0faa7e0022fc0b9",
+      "bytes": 450198,
+      "paginas": 40
+    },
+    {
+      "id": "3-062",
+      "arquivo": "apoio-za/aguas/3-062.pdf",
+      "origem": "https://www.cetesb.sp.gov.br/dx/api/dam/v1/collections/52f187cd-ea37-450e-8d48-5e4f7dcfc57f/items/f267e23b-ee92-4c20-b722-d643e6116132/renditions/a98dad6d-fb3e-40d5-b696-14fe45e852a9?binary=true",
+      "sha256": "c3c634892e56e905a0bf30462ae94df4e77185fea1ade60b734fcec12447c385",
+      "bytes": 266537,
+      "paginas": 22
+    },
+    {
+      "id": "3-063",
+      "arquivo": "apoio-za/aguas/3-063.pdf",
+      "origem": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/02/avaliacao-da-qualidade-da-agua-do-reservatorio-de-itupararanga-bacia-do-alto-sorocaba-sp.pdf",
+      "sha256": "1d88c6f96ab883c6bfa8047ff7868068ba78a6baebe32325be04b58e55da6230",
+      "bytes": 6663596,
+      "paginas": 87
+    },
+    {
+      "id": "3-066",
+      "arquivo": "apoio-za/fisico/115b-inventario-florestal-sintese.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2020/07/inventarioflorestal2020.pdf",
+      "sha256": "1159a22f302fed1578129d2ff102d42c0c4ab31382f0551abb12fec70e817262",
+      "bytes": 36056840,
+      "paginas": 40
+    },
+    {
+      "id": "3-067",
+      "arquivo": "apoio-za/aguas/3-067.pdf",
+      "origem": "https://smastr16.blob.core.windows.net/home/2020/07/tabela-municipio-inventario-florestal-if-2020.pdf",
+      "sha256": "fdf2eee4aca1a882c95379232ea7b802cca36e350fd57bec423fe28bbea525c3",
+      "bytes": 264579,
+      "paginas": 18
+    },
+    {
+      "id": "3-069",
+      "arquivo": "apoio-za/aguas/3-069.pdf",
+      "origem": "https://www.revistaifspsr.com/v2n7_5.pdf",
+      "sha256": "8838676baf3470c2cbb7bdcdd32959b09c390b51c67493e22e7e167ebaddf9fa",
+      "bytes": 1334397,
+      "paginas": 6
+    },
+    {
+      "id": "3-072",
+      "arquivo": "apoio-za/aguas/3-072.html.bin",
+      "origem": "https://www.scielo.br/j/alb/a/bhzHFVVTbL8tVz6BWxz9QzS/abstract/?lang=pt",
+      "sha256": "becc77d198819d745d0c337510f584e5d5d2064ab8d02b537d05c00817ebc399",
+      "bytes": 128486
+    },
+    {
+      "id": "3-074",
+      "arquivo": "apoio-za/aguas/3-074.pdf",
+      "origem": "https://meioambiente.sorocaba.sp.gov.br/observatoriobiodiversidade/wp-content/uploads/sites/13/2018/02/especies-invasoras-e-com-potencial-de-invasao-na-represa-de-itupararanga.pdf",
+      "sha256": "2c29b880bf13e88eacd6cdacde845c7b934a5f2e1425b8a0a74516caad1bc7a5",
+      "bytes": 283353,
+      "paginas": 7
+    },
+    {
+      "id": "3-080",
+      "arquivo": "apoio-za/aguas/3-080.pdf",
+      "origem": "https://repositorio.unesp.br/bitstreams/e1c77848-0ec0-4c5f-a915-c4647b9590a4/download",
+      "sha256": "24e5c727307ff7ead8466a73579ad1dbc580a83e58d6f12cbfd44957ff341347",
+      "bytes": 692866,
+      "paginas": 11
+    },
+    {
+      "id": "3-081",
+      "arquivo": "apoio-za/aguas/3-081.html.bin",
+      "origem": "https://guiadeareasprotegidas.sp.gov.br/ap/area-de-protecao-ambiental-itupararanga/",
+      "sha256": "9f897a42bdb0a9181d459491d123704da1193b5a4bfa7db9f668209483a5be1d",
+      "bytes": 64879
+    },
+    {
+      "id": "3-082",
+      "arquivo": "apoio-za/aguas/3-082.pdf",
+      "origem": "https://fernandosantiago.com.br/coleopteros_plantas_revisado.pdf",
+      "sha256": "31535a82e8f0c8228d8140683a02e05c60412dc194551b8a96fc1ea58300fbcf",
+      "bytes": 208033,
+      "paginas": 5
+    },
+    {
+      "id": "3-083",
+      "arquivo": "apoio-za/aguas/3-083.html.bin",
+      "origem": "https://www.scielo.br/j/sn/a/xpr8cQdtJhcGk5nSTXxrhQM/?lang=pt",
+      "sha256": "23997c42b96a6868cc037dff21b11bcdea643d2227282d018b9afc2430f94db5",
+      "bytes": 177536
+    },
+    {
+      "id": "3-086",
+      "arquivo": "apoio-za/aguas/3-086.pdf",
+      "origem": "https://acervo.socioambiental.org/sites/default/files/documents/N0D00114.pdf",
+      "sha256": "6c88faf8be5447153739ff61b3d288bf78a2e05d9e36c84b83e133182568397d",
+      "bytes": 3221748,
+      "paginas": 58
+    },
+    {
+      "id": "3-087",
+      "arquivo": "apoio-za/aguas/3-087.html.bin",
+      "origem": "https://acervo.socioambiental.org/acervo/documentos/parecer-n-001752021cparpfe-icmbiopgfagu-sobreposicao-entre-unidade-de-conservacao",
+      "sha256": "bb0721512a96ccb68dc41f91f9843186d7b396e76adf5aac07aa63fa91883614",
+      "bytes": 415124
+    },
+    {
+      "id": "3-088",
+      "arquivo": "apoio-za/aguas/3-088.pdf",
+      "origem": "https://www.gov.br/mda/pt-br/assuntos/povos-e-comunidades-tradicionais/repositorio-de-marcos-regulatorios-de-regularizacao-fundiaria-de-povos-e-comunidades-tradicionais/federais/orgaos-publicos/agu-2021_parecer_compatibilidade-comunidades-tradicionais-e-unidade-de-conservacao-de-protecao-integral.pdf",
+      "sha256": "b2c9eb17f6e2a3c62e0edf1d0c9709cd66fb15b7ac9e6312a885dae4640b6de1",
+      "bytes": 720078,
+      "paginas": 44
+    },
+    {
+      "id": "3-090",
+      "arquivo": "apoio-za/aguas/3-090.pdf",
+      "origem": "https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/legislacao/legislacaoambientalvolume1.pdf",
+      "sha256": "efd8ea1fa437557e0735b545387ebbd347a71f7ac49f5f582594bbb31290b4f5",
+      "bytes": 1541088,
+      "paginas": 70
+    },
+    {
+      "id": "siap2",
+      "arquivo": "aguas/apa-itupararanga-semil.geojson",
+      "origem": "https://mapas.semil.sp.gov.br/server/rest/services/SIGAM/Areas_Protegidas_US_DG/MapServer/0/query?objectIds=1910132&outFields=*&outSR=4326&returnGeometry=true&f=geojson",
+      "sha256": "6b34d292e6d27eb1b0a268d7d24a15f04bdaf56dc1208dd4d66a2a8d41f7c931",
+      "bytes": 69164,
+      "emissor": "SEMIL, SIGAM, OBJECTID 1910132"
+    },
+    {
+      "id": "siap",
+      "arquivo": "aguas/apa-itupararanga-wfs.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:Areas_Protegidas_US_DG_UCs_Uso_Sustentavel&CQL_FILTER=Unidade%20ILIKE%20%27%25Itupararanga%25%27",
+      "sha256": "ce43c8ef7f62dff5304e1d0ceea656947fb1f16d8d93670698114bca703b5000",
+      "bytes": 46221,
+      "emissor": "DataGEO, conferência por nome. totalFeatures inconsistente"
+    },
+    {
+      "id": "ug",
+      "arquivo": "aguas/ugrhi.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:LimiteUGRHI&bbox=-47.30,-23.72,-46.98,-23.34,EPSG:4326",
+      "sha256": "59bd1b5c431f1ae654214981924f779cac20be739fadcdd2591acaab2db72386",
+      "bytes": 34257,
+      "emissor": "DataGEO, LimiteUGRHI"
+    },
+    {
+      "id": "sb",
+      "arquivo": "aguas/sub-bacias-2013.geojson",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:LimiteSubBacias2013&bbox=-47.30,-23.72,-46.98,-23.34,EPSG:4326",
+      "sha256": "4d66d74c90ddb6bf71b00d435ad7129334c32391577cca883e6599e0db0e51ab",
+      "bytes": 1220937,
+      "emissor": "DataGEO, LimiteSubBacias2013"
+    },
+    {
+      "id": "apmA",
+      "arquivo": "aguas/emplasa-a.png",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoimage/datageoimg/ows?service=WMS&request=GetMap&version=1.1.1&layers=datageoimg:APM_areas_1a_2a_categorias_A&bbox=-47.3000,-23.7200,-46.9800,-23.3400&srs=EPSG:4326&styles=&width=1600&height=1900&format=image/png&transparent=true",
+      "sha256": "47d0c96ae5ec37b0a523613de46de02b80cdce0d62180ab99580e0bdb6ba650e",
+      "bytes": 36137,
+      "emissor": "DataGEO, EMPLASA, parte A"
+    },
+    {
+      "id": "apmB",
+      "arquivo": "aguas/emplasa-b.png",
+      "origem": "https://datageo.ambiente.sp.gov.br/geoimage/datageoimg/ows?service=WMS&request=GetMap&version=1.1.1&layers=datageoimg:APM_areas_1a_2a_categorias_B&bbox=-47.3000,-23.7200,-46.9800,-23.3400&srs=EPSG:4326&styles=&width=1600&height=1900&format=image/png&transparent=true",
+      "sha256": "b746740f58e8672c7e5c5333f3232947a99f990de8ec8c5de281565b0fcde351",
+      "bytes": 20375,
+      "emissor": "DataGEO, EMPLASA, parte B"
+    },
+    {
+      "id": "cesp",
+      "arquivo": "aguas/constituicao-estadual.html.bin",
+      "origem": "https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html",
+      "sha256": "079627ff8f98dab651f190cd516d79c1e5ffdb0c7c16e0fa63b0a441ca941245",
+      "bytes": 597219,
+      "emissor": "ALESP, Constituição do Estado de São Paulo, art. 272"
+    },
+    {
+      "id": "chuva-2000",
+      "arquivo": "aguas/ciiagro/chuva-2000.html.bin",
+      "origem": "https://www.ciiagro.org.br/cpmensal/pmensal",
+      "sha256": "1d266a58f954068154842b4873e21007ffeb2cfca9cff6a71308ec318d568242",
+      "bytes": 38153,
+      "emissor": "CIIAGRO, consulta mensal São Roque",
+      "post": {
+        "inicio": "01/2000",
+        "fim": "12/2008",
+        "estacao1": "112",
+        "estacao2": ""
+      }
+    },
+    {
+      "id": "chuva-2009",
+      "arquivo": "aguas/ciiagro/chuva-2009.html.bin",
+      "origem": "https://www.ciiagro.org.br/cpmensal/pmensal",
+      "sha256": "9c18dafecc282eabfe088f8c609e86c7b852bcd2a01d2c47f62a413ddec44b43",
+      "bytes": 25671,
+      "emissor": "CIIAGRO, consulta mensal São Roque",
+      "post": {
+        "inicio": "01/2009",
+        "fim": "12/2017",
+        "estacao1": "112",
+        "estacao2": ""
+      }
+    },
+    {
+      "id": "chuva-2014",
+      "arquivo": "aguas/ciiagro/chuva-2014.html.bin",
+      "origem": "https://www.ciiagro.org.br/cpmensal/pmensal",
+      "sha256": "f50cd429876b9d4cb2f757a359ce5b89d51a9a9435ae4c7dc49de5e1d7a3c8c8",
+      "bytes": 7477,
+      "emissor": "CIIAGRO, consulta mensal São Roque",
+      "post": {
+        "inicio": "01/2014",
+        "fim": "12/2017",
+        "estacao1": "112",
+        "estacao2": ""
+      }
+    },
+    {
+      "id": "chuva-2018",
+      "arquivo": "aguas/ciiagro/chuva-2018.html.bin",
+      "origem": "https://www.ciiagro.org.br/cpmensal/pmensal",
+      "sha256": "d69ba9391e22b961a2b4de7b4594528b4591a04a639d759e01402d3659bbfe36",
+      "bytes": 33017,
+      "emissor": "CIIAGRO, consulta mensal São Roque",
+      "post": {
+        "inicio": "01/2018",
+        "fim": "12/2025",
+        "estacao1": "112",
+        "estacao2": ""
+      }
+    },
+    {
+      "id": "chuva-2026",
+      "arquivo": "aguas/ciiagro/chuva-2026.html.bin",
+      "origem": "https://www.ciiagro.org.br/cpmensal/pmensal",
+      "sha256": "25c891753a3fa1bf4d6f9b9960efc706245781d1f08ec0e12b54972db9a83753",
+      "bytes": 13365,
+      "emissor": "CIIAGRO, consulta mensal São Roque",
+      "post": {
+        "inicio": "01/2026",
+        "fim": "11/2026",
+        "estacao1": "112",
+        "estacao2": ""
+      }
+    },
+    {
+      "id": "diario-2004",
+      "arquivo": "aguas/ciiagro/diario-2004.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "7f300b2b0b01b4aa87ec48291b408a59773058b37bc97f39a5a44154499cc9fd",
+      "bytes": 135078,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2004",
+        "final": "31/12/2004"
+      }
+    },
+    {
+      "id": "diario-2005",
+      "arquivo": "aguas/ciiagro/diario-2005.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "6b51f53ea3c3bc9ec8ff5d8c6dc2acfb1e681ef669314aa0a3a5fecc8c03b49b",
+      "bytes": 134506,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2005",
+        "final": "31/12/2005"
+      }
+    },
+    {
+      "id": "diario-2006",
+      "arquivo": "aguas/ciiagro/diario-2006.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "17df7eff004533e38abfa3c2e4ec8c0420045b82c7e9b559b66afa70998d8be4",
+      "bytes": 130476,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2006",
+        "final": "31/12/2006"
+      }
+    },
+    {
+      "id": "diario-2007",
+      "arquivo": "aguas/ciiagro/diario-2007.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "c7bf136ac078374c7bf5f1134d6ce9d5da5c9c24167739a49ada6f2ceebbba60",
+      "bytes": 130667,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2007",
+        "final": "31/12/2007"
+      }
+    },
+    {
+      "id": "diario-2008",
+      "arquivo": "aguas/ciiagro/diario-2008.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "7b3cd215240e115745fc64d3846719185a87cb2d4df59db9a3b0543c8c02ddaa",
+      "bytes": 131078,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2008",
+        "final": "31/12/2008"
+      }
+    },
+    {
+      "id": "diario-2009",
+      "arquivo": "aguas/ciiagro/diario-2009.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "234a551ced9db4226e9db0b10c9b3c6bfc5755ac9e3bce74c2b71285d7fd6a62",
+      "bytes": 130644,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2009",
+        "final": "31/12/2009"
+      }
+    },
+    {
+      "id": "diario-2010",
+      "arquivo": "aguas/ciiagro/diario-2010.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "5dd7e4eecb8d95cb4f23ee5bf094f400f5227c8093e287c0da76d16fb085d00a",
+      "bytes": 130342,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2010",
+        "final": "31/12/2010"
+      }
+    },
+    {
+      "id": "diario-2011",
+      "arquivo": "aguas/ciiagro/diario-2011.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "9e319c1e2ea7d3f0437deb064db3acf5de6a5661dcdd9b8b2d1513e18e166137",
+      "bytes": 129793,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2011",
+        "final": "31/12/2011"
+      }
+    },
+    {
+      "id": "diario-2012",
+      "arquivo": "aguas/ciiagro/diario-2012.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "68de87e4e9b7032b1fdb054813d0f65640e4683343ded7e32cbaa6140d313901",
+      "bytes": 129584,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2012",
+        "final": "31/12/2012"
+      }
+    },
+    {
+      "id": "diario-2013",
+      "arquivo": "aguas/ciiagro/diario-2013.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "d6ab2fc4653302a21933c934296e81276aff7199018d86f15dc76dcada0121c9",
+      "bytes": 130175,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2013",
+        "final": "31/12/2013"
+      }
+    },
+    {
+      "id": "diario-2014",
+      "arquivo": "aguas/ciiagro/diario-2014.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2014",
+        "final": "31/12/2014"
+      }
+    },
+    {
+      "id": "diario-2015",
+      "arquivo": "aguas/ciiagro/diario-2015.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2015",
+        "final": "31/12/2015"
+      }
+    },
+    {
+      "id": "diario-2016",
+      "arquivo": "aguas/ciiagro/diario-2016.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2016",
+        "final": "31/12/2016"
+      }
+    },
+    {
+      "id": "diario-2017",
+      "arquivo": "aguas/ciiagro/diario-2017.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2017",
+        "final": "31/12/2017"
+      }
+    },
+    {
+      "id": "diario-2018",
+      "arquivo": "aguas/ciiagro/diario-2018.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2018",
+        "final": "31/12/2018"
+      }
+    },
+    {
+      "id": "diario-2019",
+      "arquivo": "aguas/ciiagro/diario-2019.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2019",
+        "final": "31/12/2019"
+      }
+    },
+    {
+      "id": "diario-2020",
+      "arquivo": "aguas/ciiagro/diario-2020.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2020",
+        "final": "31/12/2020"
+      }
+    },
+    {
+      "id": "diario-2021",
+      "arquivo": "aguas/ciiagro/diario-2021.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "0455a548fd803222a3f368a2b2e55058871796bec7821b0bf198306c2fb88c5c",
+      "bytes": 7480,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2021",
+        "final": "31/12/2021"
+      }
+    },
+    {
+      "id": "diario-2022",
+      "arquivo": "aguas/ciiagro/diario-2022.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "4f656f4294b65f64f3247b7b900dc66825441bbc6a098589c763c163207c9789",
+      "bytes": 36496,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2022",
+        "final": "31/12/2022"
+      }
+    },
+    {
+      "id": "diario-2023",
+      "arquivo": "aguas/ciiagro/diario-2023.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "f5cf0e6de63477bbc23349a4aa8bb9fb12d19682453c2e85f4f1ee91acb8b7a2",
+      "bytes": 137416,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2023",
+        "final": "31/12/2023"
+      }
+    },
+    {
+      "id": "diario-2024",
+      "arquivo": "aguas/ciiagro/diario-2024.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "6a09ca6394c094e00abc912bacf8648bbf2a4c6d069ed29f461ea24b93e08c20",
+      "bytes": 137994,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2024",
+        "final": "31/12/2024"
+      }
+    },
+    {
+      "id": "diario-2025",
+      "arquivo": "aguas/ciiagro/diario-2025.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "ab2e42647aea5824123bd38787e9045b44ab0d121061ea8b95f5423bd8075f3a",
+      "bytes": 136334,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2025",
+        "final": "31/12/2025"
+      }
+    },
+    {
+      "id": "diario-2026",
+      "arquivo": "aguas/ciiagro/diario-2026.html.bin",
+      "origem": "https://www.ciiagro.org.br/diario/cperiodo",
+      "sha256": "aee934c47e7f14a596c1dc39a625fa0bcd0a2d7ec67882ddc5bff6231c9315ab",
+      "bytes": 126754,
+      "emissor": "CIIAGRO, consulta diária São Roque",
+      "post": {
+        "estacao_id[]": "112",
+        "inicio": "01/01/2026",
+        "final": "30/11/2026"
+      }
+    },
+    {
+      "id": "apta44",
+      "origem": "https://agricultura.sp.gov.br/arquivos/12165",
+      "arquivo": "apoio-za/aguas/apta44.html.bin",
+      "bytes": 66204,
+      "sha256": "3c82663c2fa1dd934291f4f212bc1da35f00529f2ad18e8ef15737af3c570fa2"
+    },
+    {
+      "id": "elo51",
+      "arquivo": "apoio-za/aguas/do-785-emenda-51.pdf",
+      "origem": "https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/edicoes/306/84-120336792347a1a46f0ed0a8b2d0cae7c413.pdf",
+      "sha256": "df243e5eccfbe9cdf3184187b942017ee99b08c17168a52518479227935efd19",
+      "bytes": 255135,
+      "paginas": 26,
+      "emissor": "Diário Oficial de São Roque 785, 12/12/2025, PDF p. 19, página impressa 18. Emenda 51, de 09/12/2025."
+    },
+    {
+      "id": "pelo82",
+      "arquivo": "aguas/proposta-emenda-82-2025.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=359498",
+      "sha256": "4d7ead28792aa738366b4a0ff8e4ebfb7f88b948afea65fac26ceb9eea51a27b",
+      "bytes": 368602,
+      "paginas": 4,
+      "emissor": "Câmara, proposta 82/2025-L de 29/10/2025, pp. 1 a 3. Antecedente da Emenda 51."
+    },
+    {
+      "id": "lom279",
+      "arquivo": "apoio-za/lacunas/documentos/118a.pdf",
+      "origem": "http://efw.camarasaoroque.sp.gov.br:8081/Sino.Siave/arquivo?Id=204719",
+      "sha256": "d3ffbfc9741e3ef5270da5eb050d1c748d6a3de5ef3975c49e6edac00cf197dc",
+      "bytes": 1737018,
+      "paginas": 17,
+      "emissor": "Câmara, expediente 204719 de 2022, pp. 2 e 10. Artigo 279 antes das Emendas 48 e 51."
+    }
+  ]
+}

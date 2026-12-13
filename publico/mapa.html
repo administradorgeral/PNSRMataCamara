@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#1d2b22">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261213.6">
+  <link rel="stylesheet" href="estilo.css?v=20261213.7">
 </head>
 <body>
 <header id="barra">
@@ -63,10 +63,14 @@
   <div><i class="conexa"></i>Vegetação ligada ao parque</div>
   <div><i class="outras"></i>Demais manchas</div>
   <div><i class="rios"></i>Drenagem municipal</div>
-  <div><i class="limite500"></i>500 m e <i class="limite1000"></i>3 km do parque</div>
+  <div><i class="limite500"></i>500 m<span id="pat-limite-3km"> e <i class="limite1000"></i>3 km</span> do parque</div>
   <div id="apta-referencias" hidden>
-    <div><i class="faces"></i>Av. Três de Maio · faces do IBGE</div>
-    <div><i class="subzona"></i>Subzona de biodiversidade de 2019</div>
+    <button id="apta-vias" type="button">Ver vias entre APTA e parque</button>
+    <div><i class="faces"></i>Av. Três de Maio</div>
+    <div><i class="face-mario"></i>Estrada Mário de Andrade</div>
+    <div><i class="face-silveira"></i>Rua Silveira Vieira</div>
+    <p>O art. 279, IV, da Lei Orgânica identifica a Estação Experimental. As linhas do IBGE indicam vias. Os limites das quatro matrículas não aparecem no mapa.</p>
+    <div id="pat-subzona"><i class="subzona"></i>Subzona de biodiversidade de 2019</div>
     <p id="apta-teste"></p>
   </div>
   <div><i class="janela-pat"></i>Janela em torno do endereço</div>
@@ -152,11 +156,11 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261213.6"></script>
-<script src="app.js?v=20261213.1"></script>
-<script src="patrimonio.js?v=20261213.6"></script>
+<script src="navegacao.js?v=20261213.7"></script>
+<script src="app.js?v=20261213.7"></script>
+<script src="patrimonio.js?v=20261213.7"></script>
 <script src="matas.js?v=20261213.6"></script>
-<script src="qa.js?v=20261213.6"></script>
+<script src="qa.js?v=20261213.7"></script>
 <script src="qa-ia.js?v=20261213.6"></script>
 </body>
 </html>

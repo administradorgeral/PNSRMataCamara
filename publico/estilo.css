@@ -59,6 +59,8 @@ body { font: 15px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 #legenda-matas .rios { border-color: #167ab4; }
 #opcao-faces label { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: .3rem; }
 #trecho-faces { display: block; width: 100%; min-height: 44px; font: inherit; margin-bottom: .5rem; }
+#legenda-matas .face-mario { height: 0; width: 22px; border-top: 3px solid #7628a3; }
+#legenda-matas .face-silveira { height: 0; width: 22px; border-top: 3px dashed #95470b; }
 #legenda-matas .faces { height: 0; width: 22px; border-top: 2px solid #352539; }
 #legenda-matas .nucleo { background: #d4e2ca; border: 2px solid #254931; }
 #legenda-matas.patrimonio label { display: flex; gap: 6px; align-items: center; margin-bottom: 6px; }

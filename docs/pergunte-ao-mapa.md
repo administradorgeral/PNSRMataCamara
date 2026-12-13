@@ -92,11 +92,11 @@ correção total e ~0 peso — a IA é incremento, não fundação.
 |---|---|---|
 | "Que zoneamento/incidente legal vale neste ponto?" | vetores + caderno (38 normas) | determinística, com citação |
 | "Este ponto está na APA/RBCV? qual bioma?" | vetores + entidades + contexto (12 relações FK) | determinística |
-| "Onde nasce a água daqui? para onde vai?" | acervo [[p.37]]-[[p.38]] + contexto (Boa Vista→Aracaí→captação) | busca + dossiê |
+| "Onde nasce a água daqui? para onde vai?" | acervo [[p.37]]-[[p.38]] + contexto (Boa Vista→Aracaí, posição da captação incerta) | busca + dossiê |
 | "O que a população espera do parque?" | atas PDM + análise social curada | busca + análise |
 | "O que o plano diz sobre X?" (qualquer tema) | acervo integral 0,6 MB | busca com `[[p.N]]` |
 | "Como deveria ser o plano?" | 3 análises curadas + referenciais (Roteiro SP 2022) | busca aponta o julgamento existente |
-| "Qual o clima/visitação em série?" | **lac-11 / lac-12** | resposta honesta: lacuna registrada, sem invenção |
+| "Qual o clima/visitação em série?" | **lac-11 / lac-12** | estação CIIAGRO 112 com interrupções e ausência de série de visitação |
 | "Comparar vigente × proposto por zona" | **lac-07** (comparativo não feito) | idem |
 
 **Veredito de adequação: os dados SÃO adequados** para a maioria real das

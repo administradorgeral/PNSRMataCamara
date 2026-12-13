@@ -266,6 +266,19 @@ def main():
             if sha256_de(FONTE / rel) != item["sha256"]:
                 raise ValueError(f"Rever cópia legislativa de {rel}")
             legislativo[rel] = item
+    anteriores_camara = len(apoio)
+    quarto = RAIZ / "territorio/fontes-aguas.json"
+    aguas = json.loads(quarto.read_text("utf8"))
+    novas = {}
+    for item in aguas["arquivos"]:
+        rel = item["arquivo"]
+        if rel.startswith("apoio-za/"):
+            if apoio.setdefault(rel, item)["sha256"] != item["sha256"]:
+                raise ValueError(f"Conflito de edição em {rel}")
+        elif rel.startswith("aguas/"):
+            if sha256_de(FONTE / rel) != item["sha256"]:
+                raise ValueError(f"Rever original em {rel}")
+            novas[rel] = item
     cenas = json.loads((RAIZ / "territorio/cenas-noroeste.json").read_text("utf8"))
     recortes = {c["arquivo"]: c for c in cenas["camadas"].values()}
     versionados = None
@@ -293,6 +306,12 @@ def main():
                                      "Cópia de confronto, data impressa 2006, sem certificação da edição promulgada.")
         if rel in ORIGINAIS:
             item["proveniencia"], item["url"] = ORIGINAIS[rel]
+        if rel.startswith("aguas/"):
+            origem = novas[rel]
+            item.update(proveniencia=origem.get("emissor", "CBH-AT, Relatório de Situação 2025, ano-base 2024"),
+                        url=origem["origem"])
+            if "post" in origem:
+                item["post"] = origem["post"]
         if sub == "observacao-no":
             recorte = recortes[rel]
             if recorte["sha256"] != assinatura:
@@ -340,8 +359,15 @@ def main():
             "catalogo": terceiro.relative_to(RAIZ).as_posix(),
             "sha256": sha256_de(terceiro),
             "arquivos": len(camara["arquivos"]),
-            "novas_copias_locais": len(apoio) - anteriores_lacunas,
+            "novas_copias_locais": anteriores_camara - anteriores_lacunas,
             "nota": "Conferir com fontes_za.py --catalogo camara. As peças do processo de 2019 são distintas da lei publicada."
+        },
+        "bibliografia_aguas": {
+            "catalogo": quarto.relative_to(RAIZ).as_posix(), "sha256": sha256_de(quarto),
+            "entradas": sum(a["entradas"] for a in aguas["indices"]),
+            "arquivos_catalogados": len(aguas["arquivos"]),
+            "novas_copias_locais": len(apoio) - anteriores_camara,
+            "nota": "Três índices de pesquisa. Inclui referências repetidas, não coletadas e uma sem endereço. Ver ferramentas/fontes_za.py --catalogo aguas."
         },
         "arquivos": entradas,
     }

@@ -1,0 +1,166 @@
+<!DOCTYPE html>  
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comitê de Bacia Hidográfica do Rio Pardo - Portal Agrometeorológico e Hidrológico do Estado de São Paulo">
+    <meta name="author" content="emaxxi">
+    <!-- Le styles -->
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap-responsive.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/docs.css" rel="stylesheet">
+    <!-- JQuery -->
+    <script src="https://www.ciiagro.org.br/assets/js/jquery.js"></script>
+    <!-- Google -->
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/attc.googleCharts.js"></script>
+    <style>
+      body{padding-top: 40px;}
+    </style>
+<script type="text/javascript">
+var comboGoogleTradutor = null; //Varialvel global
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es',
+        layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+    }, 'google_translate_element');
+
+    comboGoogleTradutor = document.getElementById("google_translate_element").querySelector(".goog-te-combo");
+}
+
+function changeEvent(el) {
+    if (el.fireEvent) {
+        el.fireEvent('onchange');
+    } else {
+        var evObj = document.createEvent("HTMLEvents");
+
+        evObj.initEvent("change", false, true);
+        el.dispatchEvent(evObj);
+    }
+}
+
+function trocarIdioma(sigla) {
+    if (comboGoogleTradutor) {
+        comboGoogleTradutor.value = sigla;
+        changeEvent(comboGoogleTradutor); //Dispara a troca
+    }
+}
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+  </head>
+
+  <body>
+    <table>
+    <tr>
+    <td width="34"><a href="https://facebook.com/ciiagro" target="_blank"> <img src="/assets/ico/facebook.png" width="30" height="30"></a></td>
+    <td width="34"><a href="https://www.instagram.com/ciiagro" target="_blank"><img src="/assets/ico/instagram.png" width="30" height="30"></td>
+    <td width="34"><a href="https://www.linkedin.com/company/ciiagro" target="_blank"><img src="/assets/ico/linkedin.png" width="30" height="30"></a></td>
+    <td> </td>
+    </tr></table>
+<div id="google_translate_element" class="boxTradutor" style="margin-top: 5px;"></div>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <div class="nav-collapse collapse">
+          <ul class="nav">
+            <li class="active"><a href="https://www.ciiagro.org.br/">Início</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">Ferramentas <b class="caret"></b></a>
+              <ul class="dropdown-menu">
+                <li class="nav-header">Conceitos</li>
+                <li><a href="https://www.ciiagro.org.br/objetivo"> Objetivos</a></li>
+                <li><a href="https://www.ciiagro.org.br/definicao"> Definições</a></li>
+                
+                <li class="nav-header">Consultas</li>
+                <li><a href="https://www.ciiagro.org.br/diario/periodo"> Consulta por período</a></li>
+                <li><a href="https://www.ciiagro.org.br/diario"> Dados diários</a></li>
+                <li><a href="https://www.ciiagro.org.br/mensal"> Dados mensais</a></li>
+                <li class="nav-header">Hidrologia</li>
+                <li><a href="https://www.ciiagro.org.br/piezometria"> Piezometria</a></li>
+                <li><a href="https://www.ciiagro.org.br/piezometria/diario"> Piezometria -Diário</a></li>
+                <li><a href="https://www.ciiagro.org.br/qualidade"> Qualidade da água</a></li>
+                
+                <li class="nav-header">Ferramentas</li>
+                <li><a href="https://www.ciiagro.org.br/balancohidrico"> Balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/estimativabh"> Estimativa de balanços hídricos médios</a></li>
+                <li><a href="https://www.ciiagro.org.br/calendario"> Calendário agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/estiagem"> Estiagem</a></li>
+                <li><a href="https://www.ciiagro.org.br/indiceseca"> Índice de seca</a></li>
+                <li><a href="https://www.ciiagro.org.br/isagricola"> Índice de seca agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/climatico"> Monitoramento climático</a></li>
+                <li><a href="https://www.ciiagro.org.br/agroclimatico"> Monitoramento agrometeorológico</a></li>
+                <li><a href="https://www.ciiagro.org.br/prognostico"> Prognóstico do balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/resenha"> Resenha mensal</a></li>
+              </ul>
+            </li>
+          </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+  
+    <section>
+      <div class="container">
+        
+        <h3>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</h3>
+        
+        <div class="row"> 
+          <div class="span12">
+            
+<div class="well">
+<div class="btn-group">
+<a href="https://www.ciiagro.org.br/cpmensal" class="btn btn-primary">Nova consulta</a>
+<a href="https://www.ciiagro.org.br/" class="btn btn-primary">Início</a>
+</div>
+</div>
+
+    <h4>Atenção! A pesquisa não retornou nenhum valor. Tente novamente.</h4>
+      </div>
+  </div>
+</div>
+					</div>
+				  
+				</div>
+			</div>
+<div class="well">
+    <div class="btn-group">
+      <a href="javascript:history.back()" class="btn btn-primary">Voltar</a> <a
+href="http://ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+		</section>
+
+
+    <!-- Footer
+    ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="pull-right">
+			<img src="/assets/ico/logo.png">
+			<a href="http://www.daee.sp.gov.br/"><img src="/assets/img/daee.jpg"></a>
+			<a href="http://fehidro.sigrh.sp.gov.br/fehidro/"><img src="/assets/img/fehidro.png"></a>
+			<a href="http://www.fundag.br"><img src="/assets/img/fundag.png" width="150" height="103"></a>
+		</p>
+		
+		<p>Comitê de Bacias Hidrográficas Pardo</p>
+        <p>Portal Agrometeorológico</p>
+        <p>2026 - Todos os direitos reservados.</p>
+        <ul class="footer-links">
+			
+			<li><a href="https://www.ciiagro.org.br">CIIAGRO - Instituto Agronômico</a> - <a href="https://www.fundag.br">Fundag</a></li>
+        </ul>
+      </div>
+    </footer>
+	 <!-- Le javascript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-alert.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-dropdown.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-button.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-affix.js"></script>
+  </body>
+</html>

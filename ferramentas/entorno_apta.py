@@ -17,6 +17,17 @@ def medir(parque, ponto, estado, municipio, rios, segmento):
     subzona = pda.extrair(parque)[0]
     _, vias = faces.ler_faces(parque.buffer(2501, quad_segs=512))
     avenida = vias["AVENIDA", "TRES DE MAIO"]
+    # A Emenda 51/2025 cita as vias, sem indicar os trechos. Distinguir
+    # a face mais próxima do endereço daquela mais próxima do parque.
+    referencias = {"mario_andrade": vias["ESTRADA","MARIO DE ANDRADE"],
+                   "silveira_vieira": vias["RUA","SILVEIRA VIEIRA"]}
+    def medir_via(linha):
+        da_unidade = sh.get_point(sh.shortest_line(ponto, linha), -1)
+        do_parque = sh.get_point(sh.shortest_line(parque, linha), -1)
+        return dict(ate_endereco_m=round(ponto.distance(linha)),
+                    ate_parque_m=round(parque.distance(linha)),
+                    entre_faces_mais_proximas_m=round(da_unidade.distance(do_parque)),
+                    da_face_proxima_ao_endereco_ate_parque_m=round(da_unidade.distance(parque)))
     # Mesmo parque fixo e mesmas 32 translações do ensaio de alcance.
     dois = parque.buffer(2000, quad_segs=512)
     quinhentos = parque.buffer(500, quad_segs=512)
@@ -45,6 +56,7 @@ def medir(parque, ponto, estado, municipio, rios, segmento):
             maior_ha=round(max(valores)/10000, 2), mesma_area_ha=m.area(consenso & j),
             trajeto_fixo_m2=round((trajeto & j).area, 2), sentinel=cena)
     apta = dict(alinhamentos=len(redes), ate_face_tres_de_maio_m=round(ponto.distance(avenida)),
+                vias_art279={k:medir_via(linha) for k,linha in referencias.items()},
                 ate_subzona_m=round(ponto.distance(subzona)), janelas=janelas)
     # Supõem-se apenas distâncias planas. A base viária é de faces de quadras.
     a, b = [vias["ESTRADA", nome].buffer(25, quad_segs=32)
@@ -62,4 +74,5 @@ def medir(parque, ponto, estado, municipio, rios, segmento):
                  ate_face_m=round(min(segmento.distance(g) for k,g in vias.items() if k[0] in faces.PRINCIPAL)))
     return (dict(apta=apta, oeste_100m=oeste, trecho_salvetti_engenho=contexto(encontro),
                  carta=pda.HASHES, faces=faces.HASHES),
-            [m.feicao("tres_maio", avenida), m.feicao("subzona_apta", subzona.boundary)])
+            [m.feicao("tres_maio", avenida), m.feicao("subzona_apta", subzona.boundary)] +
+            [m.feicao(k, linha) for k,linha in referencias.items()])

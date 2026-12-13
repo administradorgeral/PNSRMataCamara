@@ -1,0 +1,4297 @@
+<!DOCTYPE html>  
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comitê de Bacia Hidográfica do Rio Pardo - Portal Agrometeorológico e Hidrológico do Estado de São Paulo">
+    <meta name="author" content="emaxxi">
+    <!-- Le styles -->
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap-responsive.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/docs.css" rel="stylesheet">
+    <!-- JQuery -->
+    <script src="https://www.ciiagro.org.br/assets/js/jquery.js"></script>
+    <!-- Google -->
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/attc.googleCharts.js"></script>
+    <style>
+      body{padding-top: 40px;}
+    </style>
+<script type="text/javascript">
+var comboGoogleTradutor = null; //Varialvel global
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es',
+        layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+    }, 'google_translate_element');
+
+    comboGoogleTradutor = document.getElementById("google_translate_element").querySelector(".goog-te-combo");
+}
+
+function changeEvent(el) {
+    if (el.fireEvent) {
+        el.fireEvent('onchange');
+    } else {
+        var evObj = document.createEvent("HTMLEvents");
+
+        evObj.initEvent("change", false, true);
+        el.dispatchEvent(evObj);
+    }
+}
+
+function trocarIdioma(sigla) {
+    if (comboGoogleTradutor) {
+        comboGoogleTradutor.value = sigla;
+        changeEvent(comboGoogleTradutor); //Dispara a troca
+    }
+}
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+  </head>
+
+  <body>
+    <table>
+    <tr>
+    <td width="34"><a href="https://facebook.com/ciiagro" target="_blank"> <img src="/assets/ico/facebook.png" width="30" height="30"></a></td>
+    <td width="34"><a href="https://www.instagram.com/ciiagro" target="_blank"><img src="/assets/ico/instagram.png" width="30" height="30"></td>
+    <td width="34"><a href="https://www.linkedin.com/company/ciiagro" target="_blank"><img src="/assets/ico/linkedin.png" width="30" height="30"></a></td>
+    <td> </td>
+    </tr></table>
+<div id="google_translate_element" class="boxTradutor" style="margin-top: 5px;"></div>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <div class="nav-collapse collapse">
+          <ul class="nav">
+            <li class="active"><a href="https://www.ciiagro.org.br/">Início</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">Ferramentas <b class="caret"></b></a>
+              <ul class="dropdown-menu">
+                <li class="nav-header">Conceitos</li>
+                <li><a href="https://www.ciiagro.org.br/objetivo"> Objetivos</a></li>
+                <li><a href="https://www.ciiagro.org.br/definicao"> Definições</a></li>
+                
+                <li class="nav-header">Consultas</li>
+                <li><a href="https://www.ciiagro.org.br/diario/periodo"> Consulta por período</a></li>
+                <li><a href="https://www.ciiagro.org.br/diario"> Dados diários</a></li>
+                <li><a href="https://www.ciiagro.org.br/mensal"> Dados mensais</a></li>
+                <li class="nav-header">Hidrologia</li>
+                <li><a href="https://www.ciiagro.org.br/piezometria"> Piezometria</a></li>
+                <li><a href="https://www.ciiagro.org.br/piezometria/diario"> Piezometria -Diário</a></li>
+                <li><a href="https://www.ciiagro.org.br/qualidade"> Qualidade da água</a></li>
+                
+                <li class="nav-header">Ferramentas</li>
+                <li><a href="https://www.ciiagro.org.br/balancohidrico"> Balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/estimativabh"> Estimativa de balanços hídricos médios</a></li>
+                <li><a href="https://www.ciiagro.org.br/calendario"> Calendário agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/estiagem"> Estiagem</a></li>
+                <li><a href="https://www.ciiagro.org.br/indiceseca"> Índice de seca</a></li>
+                <li><a href="https://www.ciiagro.org.br/isagricola"> Índice de seca agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/climatico"> Monitoramento climático</a></li>
+                <li><a href="https://www.ciiagro.org.br/agroclimatico"> Monitoramento agrometeorológico</a></li>
+                <li><a href="https://www.ciiagro.org.br/prognostico"> Prognóstico do balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/resenha"> Resenha mensal</a></li>
+              </ul>
+            </li>
+          </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+  
+    <section>
+      <div class="container">
+        
+        <h3>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</h3>
+        
+        <div class="row"> 
+          <div class="span12">
+            
+  <div class="well">
+    <div class="btn-group">
+      <a href="https://www.ciiagro.org.br/diario/periodo" class="btn btn-primary">Nova consulta</a>
+      <a href="https://www.ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+
+    
+  <script type="text/javascript">
+      // Load the Visualization API and the piechart package.
+      google.load('visualization', '1.0', {'packages':['corechart']});
+
+      // Set a callback to run when the Google Visualization API is loaded.
+      google.setOnLoadCallback(drawChart);
+
+      // Callback that creates and populates a data table,
+      // instantiates the pie chart, passes in the data and
+      // draws it.
+      function drawChart() {
+
+        // Create the data table.
+        var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Local');
+        data.addColumn('number', 'Mínima');
+        data.addColumn('number', 'Média');
+        data.addColumn('number', 'Máxima');
+    
+    var data2 = new google.visualization.DataTable();
+        data2.addColumn('string', 'Local');
+        data2.addColumn('number', 'Precipitação');
+        
+    var data3 = new google.visualization.DataTable();
+        data3.addColumn('string', 'Local');
+        data3.addColumn('number', 'Mínima');
+        data3.addColumn('number', 'Média');
+        data3.addColumn('number', 'Máxima');
+    
+    
+    data.addRows([
+    ['São Roque',16.58,23.87,31.16],    ]);
+
+    data2.addRows([
+    ['São Roque',1214.654],    ]);
+    
+    data3.addRows([
+    ['São Roque',44.66,65.58,86.51],    ]);
+    
+        // Set chart options
+        var options = {'title':'Temperatura média do perído'};
+        var options2 = {'title':'Precipitação acumulada no período'};
+        var options3 = {'title':'Umidade relativa no período'};
+
+        // Instantiate and draw our chart, passing in some options.
+        var chart = new google.visualization.LineChart(document.getElementById('chart_div'));
+        var chart2 = new google.visualization.ColumnChart(document.getElementById('chart_div2'));
+        var chart3 = new google.visualization.ColumnChart(document.getElementById('chart_div3'));
+        chart.draw(data, options);
+        chart2.draw(data2, options2);
+        chart3.draw(data3, options3);
+      }
+    </script>
+
+  <table class="table">
+    <legend>Resumo - Período da consulta: 01-01-2024 a 31-12-2024</legend>
+    <thead>
+      <tr>
+        <th rowspan="2">Local</th>
+        <th colspan="3">Temperatura média (°C)</th>
+        <th colspan="3">Umidade relativa do ar (%)</th>
+        <th rowspan="2">Precipitação<br />acumulada(mm)</th>
+      </tr>
+      <tr>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+      </tr>
+    </thead>
+    <tbody class="notranslate">
+            <tr>
+        <td>São Roque</td>
+        <td class="number">16.58</td>
+        <td class="number">23.87</td>
+        <td class="number">31.16</td>
+        
+        <td class="number">44.66</td>
+        <td class="number">65.58</td>
+        <td class="number">86.51</td>
+        
+        <td class="number">1,214.65</td>
+      </tr>
+          </tbody>
+    </tbody>
+  </table>
+  
+  <div id="chart_div"></div>
+  
+  <div id="chart_div2"></div>
+  
+  <div id="chart_div3"></div>
+  
+  <table class="table">
+    <legend>Detalhamento dos período - Período da consulta: 01-01-2024 a 31-12-2024</legend>
+    <thead>
+      <tr>
+        <th rowspan="2">Local</th>
+        <th rowspan="2">Data</th>
+        <th colspan="3">Temperatura (°C)</th>
+        <th colspan="3">Umidade do ar (%)</th>
+        <th rowspan="2">Precipitação (mm)</th>
+      </tr>
+      <tr>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+        <th id="colValue1">Mínima</th>
+        <th id="colValue2">Média</th>
+        <th id="colValue3">Máxima</th>
+      </tr>
+    </thead>
+    
+    <tbody>
+            <tr>
+        <td>São Roque</td>
+        <td>01-01-2024</td>
+        <td class="number">18.6</td>
+        <td class="number">24.4</td>
+        <td class="number">30.2</td>
+        <td class="number">48.29</td>
+        <td class="number">65.295</td>
+        <td class="number">82.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-01-2024</td>
+        <td class="number">18.23</td>
+        <td class="number">24.77</td>
+        <td class="number">31.31</td>
+        <td class="number">50.63</td>
+        <td class="number">68.965</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-01-2024</td>
+        <td class="number">19.75</td>
+        <td class="number">27.165</td>
+        <td class="number">34.58</td>
+        <td class="number">39.43</td>
+        <td class="number">63.165</td>
+        <td class="number">86.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-01-2024</td>
+        <td class="number">22.01</td>
+        <td class="number">28.91</td>
+        <td class="number">35.81</td>
+        <td class="number">41.92</td>
+        <td class="number">61.76</td>
+        <td class="number">81.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-01-2024</td>
+        <td class="number">20.41</td>
+        <td class="number">25.85</td>
+        <td class="number">31.29</td>
+        <td class="number">57.22</td>
+        <td class="number">70.86</td>
+        <td class="number">84.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-01-2024</td>
+        <td class="number">18.27</td>
+        <td class="number">26.04</td>
+        <td class="number">33.81</td>
+        <td class="number">39.95</td>
+        <td class="number">63.325</td>
+        <td class="number">86.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-01-2024</td>
+        <td class="number">18.07</td>
+        <td class="number">26.75</td>
+        <td class="number">35.43</td>
+        <td class="number">37.63</td>
+        <td class="number">62.465</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-01-2024</td>
+        <td class="number">20.1</td>
+        <td class="number">29.53</td>
+        <td class="number">38.96</td>
+        <td class="number">28.79</td>
+        <td class="number">57.545</td>
+        <td class="number">86.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-01-2024</td>
+        <td class="number">18.21</td>
+        <td class="number">28.79</td>
+        <td class="number">39.37</td>
+        <td class="number">33.32</td>
+        <td class="number">60.31</td>
+        <td class="number">87.3</td>
+        <td class="number">9.4</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-01-2024</td>
+        <td class="number">21.09</td>
+        <td class="number">29.67</td>
+        <td class="number">38.25</td>
+        <td class="number">36.4</td>
+        <td class="number">61.5</td>
+        <td class="number">86.6</td>
+        <td class="number">7.87</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-01-2024</td>
+        <td class="number">21.47</td>
+        <td class="number">29.385</td>
+        <td class="number">37.3</td>
+        <td class="number">35.43</td>
+        <td class="number">61.265</td>
+        <td class="number">87.1</td>
+        <td class="number">11.68</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-01-2024</td>
+        <td class="number">22.57</td>
+        <td class="number">28.825</td>
+        <td class="number">35.08</td>
+        <td class="number">46.93</td>
+        <td class="number">67.015</td>
+        <td class="number">87.1</td>
+        <td class="number">42.42</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-01-2024</td>
+        <td class="number">22.63</td>
+        <td class="number">27.64</td>
+        <td class="number">32.65</td>
+        <td class="number">54.3</td>
+        <td class="number">69.8</td>
+        <td class="number">85.3</td>
+        <td class="number">11.18</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-01-2024</td>
+        <td class="number">18.47</td>
+        <td class="number">22.895</td>
+        <td class="number">27.32</td>
+        <td class="number">65.91</td>
+        <td class="number">75.405</td>
+        <td class="number">84.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-01-2024</td>
+        <td class="number">20.99</td>
+        <td class="number">28.1</td>
+        <td class="number">35.21</td>
+        <td class="number">43.34</td>
+        <td class="number">65.42</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-01-2024</td>
+        <td class="number">22.48</td>
+        <td class="number">28.715</td>
+        <td class="number">34.95</td>
+        <td class="number">43.45</td>
+        <td class="number">65.225</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-01-2024</td>
+        <td class="number">22.27</td>
+        <td class="number">28.965</td>
+        <td class="number">35.66</td>
+        <td class="number">43.8</td>
+        <td class="number">65.35</td>
+        <td class="number">86.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-01-2024</td>
+        <td class="number">21.81</td>
+        <td class="number">29.205</td>
+        <td class="number">36.6</td>
+        <td class="number">43.24</td>
+        <td class="number">65.27</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-01-2024</td>
+        <td class="number">21.15</td>
+        <td class="number">29.055</td>
+        <td class="number">36.96</td>
+        <td class="number">41.85</td>
+        <td class="number">64.375</td>
+        <td class="number">86.9</td>
+        <td class="number">20.07</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-01-2024</td>
+        <td class="number">21.46</td>
+        <td class="number">27.705</td>
+        <td class="number">33.95</td>
+        <td class="number">54.8</td>
+        <td class="number">70.5</td>
+        <td class="number">86.2</td>
+        <td class="number">1.778</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-01-2024</td>
+        <td class="number">20.9</td>
+        <td class="number">25.705</td>
+        <td class="number">30.51</td>
+        <td class="number">66.41</td>
+        <td class="number">77.105</td>
+        <td class="number">87.8</td>
+        <td class="number">40.13</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-01-2024</td>
+        <td class="number">20.03</td>
+        <td class="number">25.3</td>
+        <td class="number">30.57</td>
+        <td class="number">57.79</td>
+        <td class="number">72.245</td>
+        <td class="number">86.7</td>
+        <td class="number">9.91</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-01-2024</td>
+        <td class="number">20.18</td>
+        <td class="number">24.605</td>
+        <td class="number">29.03</td>
+        <td class="number">59.73</td>
+        <td class="number">71.865</td>
+        <td class="number">84</td>
+        <td class="number">1.27</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-01-2024</td>
+        <td class="number">17.13</td>
+        <td class="number">20.02</td>
+        <td class="number">22.91</td>
+        <td class="number">77.2</td>
+        <td class="number">81.65</td>
+        <td class="number">86.1</td>
+        <td class="number">15.24</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-01-2024</td>
+        <td class="number">18.31</td>
+        <td class="number">23.45</td>
+        <td class="number">28.59</td>
+        <td class="number">57.39</td>
+        <td class="number">70.245</td>
+        <td class="number">83.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-01-2024</td>
+        <td class="number">16.65</td>
+        <td class="number">21.815</td>
+        <td class="number">26.98</td>
+        <td class="number">59.25</td>
+        <td class="number">71.525</td>
+        <td class="number">83.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-01-2024</td>
+        <td class="number">18.64</td>
+        <td class="number">23.44</td>
+        <td class="number">28.24</td>
+        <td class="number">55.91</td>
+        <td class="number">70.655</td>
+        <td class="number">85.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-01-2024</td>
+        <td class="number">17.75</td>
+        <td class="number">25.175</td>
+        <td class="number">32.6</td>
+        <td class="number">48.13</td>
+        <td class="number">67.815</td>
+        <td class="number">87.5</td>
+        <td class="number">7.62</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-01-2024</td>
+        <td class="number">17.9</td>
+        <td class="number">24.33</td>
+        <td class="number">30.76</td>
+        <td class="number">50.51</td>
+        <td class="number">69.005</td>
+        <td class="number">87.5</td>
+        <td class="number">1.778</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-01-2024</td>
+        <td class="number">17.5</td>
+        <td class="number">24.6</td>
+        <td class="number">31.7</td>
+        <td class="number">45.85</td>
+        <td class="number">66.875</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-01-2024</td>
+        <td class="number">19.69</td>
+        <td class="number">27.445</td>
+        <td class="number">35.2</td>
+        <td class="number">31.23</td>
+        <td class="number">59.115</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-02-2024</td>
+        <td class="number">17.03</td>
+        <td class="number">26.11</td>
+        <td class="number">35.19</td>
+        <td class="number">37.91</td>
+        <td class="number">62.555</td>
+        <td class="number">87.2</td>
+        <td class="number">27.18</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-02-2024</td>
+        <td class="number">18.75</td>
+        <td class="number">25.425</td>
+        <td class="number">32.1</td>
+        <td class="number">47.99</td>
+        <td class="number">67.695</td>
+        <td class="number">87.4</td>
+        <td class="number">3.556</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-02-2024</td>
+        <td class="number">18.59</td>
+        <td class="number">23.52</td>
+        <td class="number">28.45</td>
+        <td class="number">60.63</td>
+        <td class="number">74.015</td>
+        <td class="number">87.4</td>
+        <td class="number">0.762</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-02-2024</td>
+        <td class="number">18.83</td>
+        <td class="number">25.13</td>
+        <td class="number">31.43</td>
+        <td class="number">52.2</td>
+        <td class="number">69.45</td>
+        <td class="number">86.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-02-2024</td>
+        <td class="number">16.79</td>
+        <td class="number">24.595</td>
+        <td class="number">32.4</td>
+        <td class="number">48.36</td>
+        <td class="number">67.88</td>
+        <td class="number">87.4</td>
+        <td class="number">12.45</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-02-2024</td>
+        <td class="number">18.48</td>
+        <td class="number">26.945</td>
+        <td class="number">35.41</td>
+        <td class="number">34.95</td>
+        <td class="number">60.725</td>
+        <td class="number">86.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-02-2024</td>
+        <td class="number">19.22</td>
+        <td class="number">26.95</td>
+        <td class="number">34.68</td>
+        <td class="number">42.09</td>
+        <td class="number">64.645</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-02-2024</td>
+        <td class="number">19.21</td>
+        <td class="number">27.31</td>
+        <td class="number">35.41</td>
+        <td class="number">39.55</td>
+        <td class="number">63.475</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-02-2024</td>
+        <td class="number">19.44</td>
+        <td class="number">28.125</td>
+        <td class="number">36.81</td>
+        <td class="number">31.35</td>
+        <td class="number">59.275</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-02-2024</td>
+        <td class="number">21.44</td>
+        <td class="number">29.22</td>
+        <td class="number">37</td>
+        <td class="number">31.83</td>
+        <td class="number">58.965</td>
+        <td class="number">86.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-02-2024</td>
+        <td class="number">19.05</td>
+        <td class="number">26.92</td>
+        <td class="number">34.79</td>
+        <td class="number">42.19</td>
+        <td class="number">64.645</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-02-2024</td>
+        <td class="number">20.87</td>
+        <td class="number">28.825</td>
+        <td class="number">36.78</td>
+        <td class="number">35.72</td>
+        <td class="number">61.21</td>
+        <td class="number">86.7</td>
+        <td class="number">2.54</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-02-2024</td>
+        <td class="number">21.39</td>
+        <td class="number">27.985</td>
+        <td class="number">34.58</td>
+        <td class="number">45.42</td>
+        <td class="number">66.31</td>
+        <td class="number">87.2</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-02-2024</td>
+        <td class="number">22.03</td>
+        <td class="number">29.285</td>
+        <td class="number">36.54</td>
+        <td class="number">38.82</td>
+        <td class="number">62.96</td>
+        <td class="number">87.1</td>
+        <td class="number">82.8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-02-2024</td>
+        <td class="number">22.03</td>
+        <td class="number">24.81</td>
+        <td class="number">27.59</td>
+        <td class="number">73.5</td>
+        <td class="number">79.95</td>
+        <td class="number">86.4</td>
+        <td class="number">2.54</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-02-2024</td>
+        <td class="number">20.07</td>
+        <td class="number">23.155</td>
+        <td class="number">26.24</td>
+        <td class="number">68.92</td>
+        <td class="number">76.36</td>
+        <td class="number">83.8</td>
+        <td class="number">4.572</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-02-2024</td>
+        <td class="number">20.6</td>
+        <td class="number">25.98</td>
+        <td class="number">31.36</td>
+        <td class="number">53.82</td>
+        <td class="number">69.61</td>
+        <td class="number">85.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-02-2024</td>
+        <td class="number">19.22</td>
+        <td class="number">25.715</td>
+        <td class="number">32.21</td>
+        <td class="number">51.51</td>
+        <td class="number">69.205</td>
+        <td class="number">86.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-02-2024</td>
+        <td class="number">18.48</td>
+        <td class="number">24.73</td>
+        <td class="number">30.98</td>
+        <td class="number">57.32</td>
+        <td class="number">72.61</td>
+        <td class="number">87.9</td>
+        <td class="number">23.88</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-02-2024</td>
+        <td class="number">20.14</td>
+        <td class="number">27.01</td>
+        <td class="number">33.88</td>
+        <td class="number">41.36</td>
+        <td class="number">64.28</td>
+        <td class="number">87.2</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-02-2024</td>
+        <td class="number">21</td>
+        <td class="number">26.24</td>
+        <td class="number">31.48</td>
+        <td class="number">55.58</td>
+        <td class="number">70.14</td>
+        <td class="number">84.7</td>
+        <td class="number">2.032</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-02-2024</td>
+        <td class="number">20.05</td>
+        <td class="number">27.09</td>
+        <td class="number">34.13</td>
+        <td class="number">46.75</td>
+        <td class="number">66.825</td>
+        <td class="number">86.9</td>
+        <td class="number">24.38</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-02-2024</td>
+        <td class="number">21.14</td>
+        <td class="number">27.78</td>
+        <td class="number">34.42</td>
+        <td class="number">45.11</td>
+        <td class="number">66.055</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-02-2024</td>
+        <td class="number">21.8</td>
+        <td class="number">28.94</td>
+        <td class="number">36.08</td>
+        <td class="number">44.1</td>
+        <td class="number">65.55</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-02-2024</td>
+        <td class="number">21.18</td>
+        <td class="number">27.67</td>
+        <td class="number">34.16</td>
+        <td class="number">52.34</td>
+        <td class="number">69.97</td>
+        <td class="number">87.6</td>
+        <td class="number">3.048</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-02-2024</td>
+        <td class="number">22.43</td>
+        <td class="number">28.13</td>
+        <td class="number">33.83</td>
+        <td class="number">51.79</td>
+        <td class="number">68.845</td>
+        <td class="number">85.9</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-02-2024</td>
+        <td class="number">21.42</td>
+        <td class="number">27.46</td>
+        <td class="number">33.5</td>
+        <td class="number">52.42</td>
+        <td class="number">69.81</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-02-2024</td>
+        <td class="number">22.74</td>
+        <td class="number">28.86</td>
+        <td class="number">34.98</td>
+        <td class="number">50.61</td>
+        <td class="number">68.905</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-02-2024</td>
+        <td class="number">22.93</td>
+        <td class="number">29.125</td>
+        <td class="number">35.32</td>
+        <td class="number">52.06</td>
+        <td class="number">69.28</td>
+        <td class="number">86.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-03-2024</td>
+        <td class="number">21.71</td>
+        <td class="number">29.12</td>
+        <td class="number">36.53</td>
+        <td class="number">40.81</td>
+        <td class="number">63.905</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-03-2024</td>
+        <td class="number">20.5</td>
+        <td class="number">27.02</td>
+        <td class="number">33.54</td>
+        <td class="number">47.44</td>
+        <td class="number">66.62</td>
+        <td class="number">85.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-03-2024</td>
+        <td class="number">18.26</td>
+        <td class="number">25.895</td>
+        <td class="number">33.53</td>
+        <td class="number">41.3</td>
+        <td class="number">64.4</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-03-2024</td>
+        <td class="number">18.74</td>
+        <td class="number">27.275</td>
+        <td class="number">35.81</td>
+        <td class="number">35.17</td>
+        <td class="number">61.185</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-03-2024</td>
+        <td class="number">20.64</td>
+        <td class="number">28.645</td>
+        <td class="number">36.65</td>
+        <td class="number">40.73</td>
+        <td class="number">63.665</td>
+        <td class="number">86.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-03-2024</td>
+        <td class="number">22.3</td>
+        <td class="number">28.95</td>
+        <td class="number">35.6</td>
+        <td class="number">46.22</td>
+        <td class="number">66.56</td>
+        <td class="number">86.9</td>
+        <td class="number">23.11</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-03-2024</td>
+        <td class="number">22.36</td>
+        <td class="number">26.92</td>
+        <td class="number">31.48</td>
+        <td class="number">58.45</td>
+        <td class="number">71.925</td>
+        <td class="number">85.4</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-03-2024</td>
+        <td class="number">22.46</td>
+        <td class="number">28.065</td>
+        <td class="number">33.67</td>
+        <td class="number">48.73</td>
+        <td class="number">67.315</td>
+        <td class="number">85.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-03-2024</td>
+        <td class="number">22.13</td>
+        <td class="number">28.245</td>
+        <td class="number">34.36</td>
+        <td class="number">50.73</td>
+        <td class="number">68.765</td>
+        <td class="number">86.8</td>
+        <td class="number">19.56</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-03-2024</td>
+        <td class="number">23.65</td>
+        <td class="number">28.83</td>
+        <td class="number">34.01</td>
+        <td class="number">55.62</td>
+        <td class="number">70.86</td>
+        <td class="number">86.1</td>
+        <td class="number">1.524</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-03-2024</td>
+        <td class="number">20.44</td>
+        <td class="number">26.525</td>
+        <td class="number">32.61</td>
+        <td class="number">59.61</td>
+        <td class="number">72.555</td>
+        <td class="number">85.5</td>
+        <td class="number">8.13</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-03-2024</td>
+        <td class="number">17.87</td>
+        <td class="number">25.595</td>
+        <td class="number">33.32</td>
+        <td class="number">45.89</td>
+        <td class="number">65.445</td>
+        <td class="number">85</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-03-2024</td>
+        <td class="number">18.99</td>
+        <td class="number">26.745</td>
+        <td class="number">34.5</td>
+        <td class="number">48</td>
+        <td class="number">67.5</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-03-2024</td>
+        <td class="number">20.04</td>
+        <td class="number">28.045</td>
+        <td class="number">36.05</td>
+        <td class="number">45.5</td>
+        <td class="number">66.35</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-03-2024</td>
+        <td class="number">21.17</td>
+        <td class="number">28.905</td>
+        <td class="number">36.64</td>
+        <td class="number">43.42</td>
+        <td class="number">65.21</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-03-2024</td>
+        <td class="number">21.53</td>
+        <td class="number">29.495</td>
+        <td class="number">37.46</td>
+        <td class="number">37.02</td>
+        <td class="number">61.91</td>
+        <td class="number">86.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-03-2024</td>
+        <td class="number">22.15</td>
+        <td class="number">29.525</td>
+        <td class="number">36.9</td>
+        <td class="number">41.15</td>
+        <td class="number">63.975</td>
+        <td class="number">86.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-03-2024</td>
+        <td class="number">22.58</td>
+        <td class="number">29.78</td>
+        <td class="number">36.98</td>
+        <td class="number">45.49</td>
+        <td class="number">66.045</td>
+        <td class="number">86.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-03-2024</td>
+        <td class="number">22.27</td>
+        <td class="number">28.485</td>
+        <td class="number">34.7</td>
+        <td class="number">51.25</td>
+        <td class="number">69.075</td>
+        <td class="number">86.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-03-2024</td>
+        <td class="number">22.32</td>
+        <td class="number">29.04</td>
+        <td class="number">35.76</td>
+        <td class="number">46.71</td>
+        <td class="number">66.905</td>
+        <td class="number">87.1</td>
+        <td class="number">2.032</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-03-2024</td>
+        <td class="number">22.31</td>
+        <td class="number">28.8</td>
+        <td class="number">35.29</td>
+        <td class="number">47.84</td>
+        <td class="number">67.62</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-03-2024</td>
+        <td class="number">22.97</td>
+        <td class="number">29.31</td>
+        <td class="number">35.65</td>
+        <td class="number">46.88</td>
+        <td class="number">66.69</td>
+        <td class="number">86.5</td>
+        <td class="number">20.32</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-03-2024</td>
+        <td class="number">19.31</td>
+        <td class="number">21.94</td>
+        <td class="number">24.57</td>
+        <td class="number">75.3</td>
+        <td class="number">79.2</td>
+        <td class="number">83.1</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-03-2024</td>
+        <td class="number">18.88</td>
+        <td class="number">20.285</td>
+        <td class="number">21.69</td>
+        <td class="number">75.1</td>
+        <td class="number">79.95</td>
+        <td class="number">84.8</td>
+        <td class="number">12.7</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-03-2024</td>
+        <td class="number">18.83</td>
+        <td class="number">22.5</td>
+        <td class="number">26.17</td>
+        <td class="number">68.35</td>
+        <td class="number">77.725</td>
+        <td class="number">87.1</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-03-2024</td>
+        <td class="number">17.76</td>
+        <td class="number">24.9</td>
+        <td class="number">32.04</td>
+        <td class="number">49.77</td>
+        <td class="number">68.585</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-03-2024</td>
+        <td class="number">19.36</td>
+        <td class="number">23.845</td>
+        <td class="number">28.33</td>
+        <td class="number">57.99</td>
+        <td class="number">71.845</td>
+        <td class="number">85.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-03-2024</td>
+        <td class="number">20.58</td>
+        <td class="number">22.635</td>
+        <td class="number">24.69</td>
+        <td class="number">66.24</td>
+        <td class="number">75.87</td>
+        <td class="number">85.5</td>
+        <td class="number">1.778</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-03-2024</td>
+        <td class="number">19.69</td>
+        <td class="number">23.615</td>
+        <td class="number">27.54</td>
+        <td class="number">64.47</td>
+        <td class="number">75.435</td>
+        <td class="number">86.4</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-03-2024</td>
+        <td class="number">18.78</td>
+        <td class="number">24.59</td>
+        <td class="number">30.4</td>
+        <td class="number">55.2</td>
+        <td class="number">71.15</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-03-2024</td>
+        <td class="number">16.19</td>
+        <td class="number">24.57</td>
+        <td class="number">32.95</td>
+        <td class="number">41.85</td>
+        <td class="number">64.675</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-04-2024</td>
+        <td class="number">16.5</td>
+        <td class="number">25.19</td>
+        <td class="number">33.88</td>
+        <td class="number">35.8</td>
+        <td class="number">61.45</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-04-2024</td>
+        <td class="number">19.62</td>
+        <td class="number">26.895</td>
+        <td class="number">34.17</td>
+        <td class="number">26.26</td>
+        <td class="number">55.48</td>
+        <td class="number">84.7</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-04-2024</td>
+        <td class="number">18.01</td>
+        <td class="number">25.345</td>
+        <td class="number">32.68</td>
+        <td class="number">37.89</td>
+        <td class="number">62.795</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-04-2024</td>
+        <td class="number">18.63</td>
+        <td class="number">26.35</td>
+        <td class="number">34.07</td>
+        <td class="number">44.62</td>
+        <td class="number">66.06</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-04-2024</td>
+        <td class="number">17.39</td>
+        <td class="number">27</td>
+        <td class="number">36.61</td>
+        <td class="number">39.04</td>
+        <td class="number">63.37</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-04-2024</td>
+        <td class="number">18.19</td>
+        <td class="number">26.84</td>
+        <td class="number">35.49</td>
+        <td class="number">31.18</td>
+        <td class="number">59.44</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-04-2024</td>
+        <td class="number">19.56</td>
+        <td class="number">24.985</td>
+        <td class="number">30.41</td>
+        <td class="number">56.42</td>
+        <td class="number">71.21</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-04-2024</td>
+        <td class="number">19.51</td>
+        <td class="number">26.405</td>
+        <td class="number">33.3</td>
+        <td class="number">45.62</td>
+        <td class="number">66.36</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-04-2024</td>
+        <td class="number">18.59</td>
+        <td class="number">23.435</td>
+        <td class="number">28.28</td>
+        <td class="number">59.48</td>
+        <td class="number">73.29</td>
+        <td class="number">87.1</td>
+        <td class="number">4.826</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-04-2024</td>
+        <td class="number">18.69</td>
+        <td class="number">25.57</td>
+        <td class="number">32.45</td>
+        <td class="number">52.26</td>
+        <td class="number">69.88</td>
+        <td class="number">87.5</td>
+        <td class="number">14.22</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-04-2024</td>
+        <td class="number">19.32</td>
+        <td class="number">26.5</td>
+        <td class="number">33.68</td>
+        <td class="number">40.73</td>
+        <td class="number">64.415</td>
+        <td class="number">88.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-04-2024</td>
+        <td class="number">21.02</td>
+        <td class="number">26.15</td>
+        <td class="number">31.28</td>
+        <td class="number">56.94</td>
+        <td class="number">71.67</td>
+        <td class="number">86.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-04-2024</td>
+        <td class="number">20.23</td>
+        <td class="number">26.565</td>
+        <td class="number">32.9</td>
+        <td class="number">47.02</td>
+        <td class="number">66.76</td>
+        <td class="number">86.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-04-2024</td>
+        <td class="number">22.09</td>
+        <td class="number">25.505</td>
+        <td class="number">28.92</td>
+        <td class="number">59.13</td>
+        <td class="number">72.465</td>
+        <td class="number">85.8</td>
+        <td class="number">1.27</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-04-2024</td>
+        <td class="number">21.79</td>
+        <td class="number">26.56</td>
+        <td class="number">31.33</td>
+        <td class="number">52.64</td>
+        <td class="number">69.62</td>
+        <td class="number">86.6</td>
+        <td class="number">1.016</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-04-2024</td>
+        <td class="number">22.07</td>
+        <td class="number">27.77</td>
+        <td class="number">33.47</td>
+        <td class="number">47.61</td>
+        <td class="number">67.505</td>
+        <td class="number">87.4</td>
+        <td class="number">43.69</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-04-2024</td>
+        <td class="number">19.83</td>
+        <td class="number">24.825</td>
+        <td class="number">29.82</td>
+        <td class="number">65.46</td>
+        <td class="number">76.03</td>
+        <td class="number">86.6</td>
+        <td class="number">1.016</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-04-2024</td>
+        <td class="number">13.57</td>
+        <td class="number">18.6</td>
+        <td class="number">23.63</td>
+        <td class="number">66.94</td>
+        <td class="number">77.47</td>
+        <td class="number">88</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-04-2024</td>
+        <td class="number">13.78</td>
+        <td class="number">20.825</td>
+        <td class="number">27.87</td>
+        <td class="number">42.7</td>
+        <td class="number">65.25</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-04-2024</td>
+        <td class="number">14.17</td>
+        <td class="number">22.77</td>
+        <td class="number">31.37</td>
+        <td class="number">44.48</td>
+        <td class="number">66.24</td>
+        <td class="number">88</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-04-2024</td>
+        <td class="number">14.17</td>
+        <td class="number">22.895</td>
+        <td class="number">31.62</td>
+        <td class="number">38.52</td>
+        <td class="number">63.21</td>
+        <td class="number">87.9</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-04-2024</td>
+        <td class="number">14.63</td>
+        <td class="number">23.025</td>
+        <td class="number">31.42</td>
+        <td class="number">37.39</td>
+        <td class="number">62.645</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-04-2024</td>
+        <td class="number">15.49</td>
+        <td class="number">24.415</td>
+        <td class="number">33.34</td>
+        <td class="number">34.73</td>
+        <td class="number">60.915</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-04-2024</td>
+        <td class="number">16.5</td>
+        <td class="number">24.96</td>
+        <td class="number">33.42</td>
+        <td class="number">40.78</td>
+        <td class="number">63.69</td>
+        <td class="number">86.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-04-2024</td>
+        <td class="number">21.94</td>
+        <td class="number">27.455</td>
+        <td class="number">32.97</td>
+        <td class="number">48.09</td>
+        <td class="number">65.495</td>
+        <td class="number">82.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-04-2024</td>
+        <td class="number">18.83</td>
+        <td class="number">26.59</td>
+        <td class="number">34.35</td>
+        <td class="number">43.22</td>
+        <td class="number">65.16</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-04-2024</td>
+        <td class="number">18.45</td>
+        <td class="number">26.235</td>
+        <td class="number">34.02</td>
+        <td class="number">42.77</td>
+        <td class="number">65.035</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-04-2024</td>
+        <td class="number">19.03</td>
+        <td class="number">26.795</td>
+        <td class="number">34.56</td>
+        <td class="number">40.28</td>
+        <td class="number">63.89</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-04-2024</td>
+        <td class="number">17.4</td>
+        <td class="number">26.085</td>
+        <td class="number">34.77</td>
+        <td class="number">41.16</td>
+        <td class="number">64.33</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-05-2024</td>
+        <td class="number">17.47</td>
+        <td class="number">26.12</td>
+        <td class="number">34.77</td>
+        <td class="number">35.1</td>
+        <td class="number">61.2</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-05-2024</td>
+        <td class="number">16.95</td>
+        <td class="number">25.665</td>
+        <td class="number">34.38</td>
+        <td class="number">32.45</td>
+        <td class="number">59.625</td>
+        <td class="number">86.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-05-2024</td>
+        <td class="number">17.17</td>
+        <td class="number">25.835</td>
+        <td class="number">34.5</td>
+        <td class="number">33.38</td>
+        <td class="number">60.39</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-05-2024</td>
+        <td class="number">16.75</td>
+        <td class="number">25.565</td>
+        <td class="number">34.38</td>
+        <td class="number">36.78</td>
+        <td class="number">62.24</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-05-2024</td>
+        <td class="number">16.69</td>
+        <td class="number">25.96</td>
+        <td class="number">35.23</td>
+        <td class="number">31.94</td>
+        <td class="number">59.77</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-05-2024</td>
+        <td class="number">14.59</td>
+        <td class="number">25.175</td>
+        <td class="number">35.76</td>
+        <td class="number">26.04</td>
+        <td class="number">56.87</td>
+        <td class="number">87.7</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-05-2024</td>
+        <td class="number">14.86</td>
+        <td class="number">24.24</td>
+        <td class="number">33.62</td>
+        <td class="number">31.52</td>
+        <td class="number">59.56</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-05-2024</td>
+        <td class="number">15.21</td>
+        <td class="number">24.83</td>
+        <td class="number">34.45</td>
+        <td class="number">36.88</td>
+        <td class="number">62.29</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-05-2024</td>
+        <td class="number">16.1</td>
+        <td class="number">24.47</td>
+        <td class="number">32.84</td>
+        <td class="number">40.98</td>
+        <td class="number">64.34</td>
+        <td class="number">87.7</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-05-2024</td>
+        <td class="number">16.34</td>
+        <td class="number">24.97</td>
+        <td class="number">33.6</td>
+        <td class="number">35.91</td>
+        <td class="number">61.605</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-05-2024</td>
+        <td class="number">16.55</td>
+        <td class="number">24.685</td>
+        <td class="number">32.82</td>
+        <td class="number">39.34</td>
+        <td class="number">63.42</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-05-2024</td>
+        <td class="number">14.91</td>
+        <td class="number">23.76</td>
+        <td class="number">32.61</td>
+        <td class="number">35.89</td>
+        <td class="number">61.495</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-05-2024</td>
+        <td class="number">14.06</td>
+        <td class="number">23.38</td>
+        <td class="number">32.7</td>
+        <td class="number">35.16</td>
+        <td class="number">61.13</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-05-2024</td>
+        <td class="number">14.43</td>
+        <td class="number">23.74</td>
+        <td class="number">33.05</td>
+        <td class="number">30.16</td>
+        <td class="number">58.53</td>
+        <td class="number">86.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-05-2024</td>
+        <td class="number">18.59</td>
+        <td class="number">21.655</td>
+        <td class="number">24.72</td>
+        <td class="number">68.86</td>
+        <td class="number">76.43</td>
+        <td class="number">84</td>
+        <td class="number">1.27</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-05-2024</td>
+        <td class="number">16.04</td>
+        <td class="number">18.855</td>
+        <td class="number">21.67</td>
+        <td class="number">70.4</td>
+        <td class="number">78.55</td>
+        <td class="number">86.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-05-2024</td>
+        <td class="number">17.33</td>
+        <td class="number">24.91</td>
+        <td class="number">32.49</td>
+        <td class="number">40.95</td>
+        <td class="number">64.325</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-05-2024</td>
+        <td class="number">15.42</td>
+        <td class="number">24.73</td>
+        <td class="number">34.04</td>
+        <td class="number">32.03</td>
+        <td class="number">59.665</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-05-2024</td>
+        <td class="number">15.97</td>
+        <td class="number">24.485</td>
+        <td class="number">33</td>
+        <td class="number">36.08</td>
+        <td class="number">61.59</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-05-2024</td>
+        <td class="number">19.81</td>
+        <td class="number">25.045</td>
+        <td class="number">30.28</td>
+        <td class="number">52.35</td>
+        <td class="number">69.375</td>
+        <td class="number">86.4</td>
+        <td class="number">1.016</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-05-2024</td>
+        <td class="number">18.57</td>
+        <td class="number">24.875</td>
+        <td class="number">31.18</td>
+        <td class="number">49.2</td>
+        <td class="number">67.85</td>
+        <td class="number">86.5</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-05-2024</td>
+        <td class="number">16.34</td>
+        <td class="number">22.855</td>
+        <td class="number">29.37</td>
+        <td class="number">55.46</td>
+        <td class="number">71.73</td>
+        <td class="number">88</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-05-2024</td>
+        <td class="number">14.73</td>
+        <td class="number">23.685</td>
+        <td class="number">32.64</td>
+        <td class="number">41.74</td>
+        <td class="number">64.77</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-05-2024</td>
+        <td class="number">14.55</td>
+        <td class="number">23.015</td>
+        <td class="number">31.48</td>
+        <td class="number">34.03</td>
+        <td class="number">60.865</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-05-2024</td>
+        <td class="number">14.85</td>
+        <td class="number">21.77</td>
+        <td class="number">28.69</td>
+        <td class="number">49.34</td>
+        <td class="number">68.72</td>
+        <td class="number">88.1</td>
+        <td class="number">2.794</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-05-2024</td>
+        <td class="number">15.81</td>
+        <td class="number">19.61</td>
+        <td class="number">23.41</td>
+        <td class="number">64.33</td>
+        <td class="number">75.665</td>
+        <td class="number">87</td>
+        <td class="number">2.286</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-05-2024</td>
+        <td class="number">16.04</td>
+        <td class="number">18.17</td>
+        <td class="number">20.3</td>
+        <td class="number">72.2</td>
+        <td class="number">79.65</td>
+        <td class="number">87.1</td>
+        <td class="number">20.32</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-05-2024</td>
+        <td class="number">17.59</td>
+        <td class="number">20.305</td>
+        <td class="number">23.02</td>
+        <td class="number">74.7</td>
+        <td class="number">80.95</td>
+        <td class="number">87.2</td>
+        <td class="number">4.572</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-05-2024</td>
+        <td class="number">8</td>
+        <td class="number">14.955</td>
+        <td class="number">21.91</td>
+        <td class="number">67.97</td>
+        <td class="number">77.935</td>
+        <td class="number">87.9</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-05-2024</td>
+        <td class="number">8.44</td>
+        <td class="number">16.55</td>
+        <td class="number">24.66</td>
+        <td class="number">43.42</td>
+        <td class="number">65.96</td>
+        <td class="number">88.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-05-2024</td>
+        <td class="number">9.52</td>
+        <td class="number">16.43</td>
+        <td class="number">23.34</td>
+        <td class="number">45.8</td>
+        <td class="number">67</td>
+        <td class="number">88.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-06-2024</td>
+        <td class="number">13.08</td>
+        <td class="number">18.9</td>
+        <td class="number">24.72</td>
+        <td class="number">46.96</td>
+        <td class="number">66.48</td>
+        <td class="number">86</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-06-2024</td>
+        <td class="number">9.45</td>
+        <td class="number">19.015</td>
+        <td class="number">28.58</td>
+        <td class="number">32.29</td>
+        <td class="number">60.145</td>
+        <td class="number">88</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-06-2024</td>
+        <td class="number">9.82</td>
+        <td class="number">19.575</td>
+        <td class="number">29.33</td>
+        <td class="number">34.59</td>
+        <td class="number">61.095</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-06-2024</td>
+        <td class="number">13.63</td>
+        <td class="number">20.995</td>
+        <td class="number">28.36</td>
+        <td class="number">47.69</td>
+        <td class="number">67.945</td>
+        <td class="number">88.2</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-06-2024</td>
+        <td class="number">15.93</td>
+        <td class="number">20.31</td>
+        <td class="number">24.69</td>
+        <td class="number">58.83</td>
+        <td class="number">71.765</td>
+        <td class="number">84.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-06-2024</td>
+        <td class="number">10.65</td>
+        <td class="number">19.865</td>
+        <td class="number">29.08</td>
+        <td class="number">46.26</td>
+        <td class="number">66.93</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-06-2024</td>
+        <td class="number">10.83</td>
+        <td class="number">20.71</td>
+        <td class="number">30.59</td>
+        <td class="number">30.65</td>
+        <td class="number">59.075</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-06-2024</td>
+        <td class="number">11.89</td>
+        <td class="number">21.36</td>
+        <td class="number">30.83</td>
+        <td class="number">32.51</td>
+        <td class="number">60.055</td>
+        <td class="number">87.6</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-06-2024</td>
+        <td class="number">12.39</td>
+        <td class="number">21.745</td>
+        <td class="number">31.1</td>
+        <td class="number">37.34</td>
+        <td class="number">62.47</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-06-2024</td>
+        <td class="number">12.56</td>
+        <td class="number">21.405</td>
+        <td class="number">30.25</td>
+        <td class="number">39.99</td>
+        <td class="number">63.845</td>
+        <td class="number">87.7</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-06-2024</td>
+        <td class="number">10.85</td>
+        <td class="number">20.96</td>
+        <td class="number">31.07</td>
+        <td class="number">38.81</td>
+        <td class="number">63.405</td>
+        <td class="number">88</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-06-2024</td>
+        <td class="number">11.37</td>
+        <td class="number">21.38</td>
+        <td class="number">31.39</td>
+        <td class="number">35.32</td>
+        <td class="number">61.71</td>
+        <td class="number">88.1</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-06-2024</td>
+        <td class="number">10.99</td>
+        <td class="number">20.955</td>
+        <td class="number">30.92</td>
+        <td class="number">31.5</td>
+        <td class="number">59.5</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-06-2024</td>
+        <td class="number">10.46</td>
+        <td class="number">20.205</td>
+        <td class="number">29.95</td>
+        <td class="number">30.52</td>
+        <td class="number">58.91</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-06-2024</td>
+        <td class="number">12.6</td>
+        <td class="number">21.855</td>
+        <td class="number">31.11</td>
+        <td class="number">33.6</td>
+        <td class="number">59.7</td>
+        <td class="number">85.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-06-2024</td>
+        <td class="number">12.72</td>
+        <td class="number">22.14</td>
+        <td class="number">31.56</td>
+        <td class="number">34.81</td>
+        <td class="number">61.155</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-06-2024</td>
+        <td class="number">12.06</td>
+        <td class="number">21.5</td>
+        <td class="number">30.94</td>
+        <td class="number">36.34</td>
+        <td class="number">61.92</td>
+        <td class="number">87.5</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-06-2024</td>
+        <td class="number">10.63</td>
+        <td class="number">20.38</td>
+        <td class="number">30.13</td>
+        <td class="number">36.98</td>
+        <td class="number">62.19</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-06-2024</td>
+        <td class="number">9.45</td>
+        <td class="number">19.51</td>
+        <td class="number">29.57</td>
+        <td class="number">31.66</td>
+        <td class="number">59.53</td>
+        <td class="number">87.4</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-06-2024</td>
+        <td class="number">9.68</td>
+        <td class="number">19.885</td>
+        <td class="number">30.09</td>
+        <td class="number">30.43</td>
+        <td class="number">58.965</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-06-2024</td>
+        <td class="number">10.08</td>
+        <td class="number">20.815</td>
+        <td class="number">31.55</td>
+        <td class="number">25.39</td>
+        <td class="number">56.495</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-06-2024</td>
+        <td class="number">11.21</td>
+        <td class="number">20.71</td>
+        <td class="number">30.21</td>
+        <td class="number">31.2</td>
+        <td class="number">59.25</td>
+        <td class="number">87.3</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-06-2024</td>
+        <td class="number">11.46</td>
+        <td class="number">20.96</td>
+        <td class="number">30.46</td>
+        <td class="number">31.76</td>
+        <td class="number">59.58</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-06-2024</td>
+        <td class="number">12.86</td>
+        <td class="number">21.96</td>
+        <td class="number">31.06</td>
+        <td class="number">35.6</td>
+        <td class="number">61.4</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-06-2024</td>
+        <td class="number">13.12</td>
+        <td class="number">22.35</td>
+        <td class="number">31.58</td>
+        <td class="number">34.51</td>
+        <td class="number">60.805</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-06-2024</td>
+        <td class="number">14.46</td>
+        <td class="number">19.04</td>
+        <td class="number">23.62</td>
+        <td class="number">64.14</td>
+        <td class="number">75.67</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-06-2024</td>
+        <td class="number">14.64</td>
+        <td class="number">22.815</td>
+        <td class="number">30.99</td>
+        <td class="number">39.5</td>
+        <td class="number">63.25</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-06-2024</td>
+        <td class="number">13.55</td>
+        <td class="number">21.04</td>
+        <td class="number">28.53</td>
+        <td class="number">50.33</td>
+        <td class="number">69.065</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-06-2024</td>
+        <td class="number">12.82</td>
+        <td class="number">20.53</td>
+        <td class="number">28.24</td>
+        <td class="number">44.15</td>
+        <td class="number">65.825</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-06-2024</td>
+        <td class="number">12.71</td>
+        <td class="number">21.17</td>
+        <td class="number">29.63</td>
+        <td class="number">44.19</td>
+        <td class="number">65.545</td>
+        <td class="number">86.9</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-07-2024</td>
+        <td class="number">10.26</td>
+        <td class="number">14.585</td>
+        <td class="number">18.91</td>
+        <td class="number">67.73</td>
+        <td class="number">76.865</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-07-2024</td>
+        <td class="number">8.44</td>
+        <td class="number">15.66</td>
+        <td class="number">22.88</td>
+        <td class="number">50.1</td>
+        <td class="number">68.7</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-07-2024</td>
+        <td class="number">9.72</td>
+        <td class="number">19.265</td>
+        <td class="number">28.81</td>
+        <td class="number">36.64</td>
+        <td class="number">62.07</td>
+        <td class="number">87.5</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-07-2024</td>
+        <td class="number">10.06</td>
+        <td class="number">20.04</td>
+        <td class="number">30.02</td>
+        <td class="number">30.6</td>
+        <td class="number">59.1</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-07-2024</td>
+        <td class="number">10.76</td>
+        <td class="number">19.91</td>
+        <td class="number">29.06</td>
+        <td class="number">35.31</td>
+        <td class="number">61.305</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-07-2024</td>
+        <td class="number">10.89</td>
+        <td class="number">20.945</td>
+        <td class="number">31</td>
+        <td class="number">26.74</td>
+        <td class="number">56.92</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-07-2024</td>
+        <td class="number">12.25</td>
+        <td class="number">18.94</td>
+        <td class="number">25.63</td>
+        <td class="number">54.05</td>
+        <td class="number">71.225</td>
+        <td class="number">88.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-07-2024</td>
+        <td class="number">12.32</td>
+        <td class="number">21.04</td>
+        <td class="number">29.76</td>
+        <td class="number">36.94</td>
+        <td class="number">62.42</td>
+        <td class="number">87.9</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-07-2024</td>
+        <td class="number">14.33</td>
+        <td class="number">18.075</td>
+        <td class="number">21.82</td>
+        <td class="number">65.36</td>
+        <td class="number">75.63</td>
+        <td class="number">85.9</td>
+        <td class="number">20.83</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-07-2024</td>
+        <td class="number">14.37</td>
+        <td class="number">15.595</td>
+        <td class="number">16.82</td>
+        <td class="number">82.9</td>
+        <td class="number">85.4</td>
+        <td class="number">87.9</td>
+        <td class="number">35.56</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-07-2024</td>
+        <td class="number">15.06</td>
+        <td class="number">19.815</td>
+        <td class="number">24.57</td>
+        <td class="number">66.13</td>
+        <td class="number">76.815</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-07-2024</td>
+        <td class="number">16.07</td>
+        <td class="number">22.595</td>
+        <td class="number">29.12</td>
+        <td class="number">56.35</td>
+        <td class="number">71.775</td>
+        <td class="number">87.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-07-2024</td>
+        <td class="number">15.26</td>
+        <td class="number">20.67</td>
+        <td class="number">26.08</td>
+        <td class="number">59.14</td>
+        <td class="number">71.12</td>
+        <td class="number">83.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-07-2024</td>
+        <td class="number">13.16</td>
+        <td class="number">17.13</td>
+        <td class="number">21.1</td>
+        <td class="number">67.36</td>
+        <td class="number">77.63</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-07-2024</td>
+        <td class="number">13.3</td>
+        <td class="number">20.91</td>
+        <td class="number">28.52</td>
+        <td class="number">43.33</td>
+        <td class="number">65.515</td>
+        <td class="number">87.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-07-2024</td>
+        <td class="number">14.21</td>
+        <td class="number">20.335</td>
+        <td class="number">26.46</td>
+        <td class="number">54.02</td>
+        <td class="number">70.21</td>
+        <td class="number">86.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-07-2024</td>
+        <td class="number">12.4</td>
+        <td class="number">20.765</td>
+        <td class="number">29.13</td>
+        <td class="number">42.17</td>
+        <td class="number">64.785</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-07-2024</td>
+        <td class="number">11.19</td>
+        <td class="number">20.135</td>
+        <td class="number">29.08</td>
+        <td class="number">39.98</td>
+        <td class="number">64.14</td>
+        <td class="number">88.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-07-2024</td>
+        <td class="number">9.13</td>
+        <td class="number">19.64</td>
+        <td class="number">30.15</td>
+        <td class="number">33.87</td>
+        <td class="number">60.985</td>
+        <td class="number">88.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-07-2024</td>
+        <td class="number">7.24</td>
+        <td class="number">17.985</td>
+        <td class="number">28.73</td>
+        <td class="number">33.76</td>
+        <td class="number">61.13</td>
+        <td class="number">88.5</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-07-2024</td>
+        <td class="number">7.44</td>
+        <td class="number">17.985</td>
+        <td class="number">28.53</td>
+        <td class="number">19.05</td>
+        <td class="number">53.425</td>
+        <td class="number">87.8</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-07-2024</td>
+        <td class="number">9.63</td>
+        <td class="number">19.735</td>
+        <td class="number">29.84</td>
+        <td class="number">35.32</td>
+        <td class="number">61.71</td>
+        <td class="number">88.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-07-2024</td>
+        <td class="number">6.895</td>
+        <td class="number">18.4125</td>
+        <td class="number">29.93</td>
+        <td class="number">31.39</td>
+        <td class="number">59.545</td>
+        <td class="number">87.7</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-07-2024</td>
+        <td class="number">7.09</td>
+        <td class="number">18.08</td>
+        <td class="number">29.07</td>
+        <td class="number">18.49</td>
+        <td class="number">53.045</td>
+        <td class="number">87.6</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-07-2024</td>
+        <td class="number">9.31</td>
+        <td class="number">19.89</td>
+        <td class="number">30.47</td>
+        <td class="number">28.52</td>
+        <td class="number">58.16</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-07-2024</td>
+        <td class="number">9.36</td>
+        <td class="number">19.19</td>
+        <td class="number">29.02</td>
+        <td class="number">29.85</td>
+        <td class="number">58.875</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-07-2024</td>
+        <td class="number">9.54</td>
+        <td class="number">19.945</td>
+        <td class="number">30.35</td>
+        <td class="number">29.72</td>
+        <td class="number">58.66</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-07-2024</td>
+        <td class="number">11.45</td>
+        <td class="number">20.45</td>
+        <td class="number">29.45</td>
+        <td class="number">33.91</td>
+        <td class="number">60.905</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-07-2024</td>
+        <td class="number">11.79</td>
+        <td class="number">21.54</td>
+        <td class="number">31.29</td>
+        <td class="number">30.77</td>
+        <td class="number">59.285</td>
+        <td class="number">87.8</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-07-2024</td>
+        <td class="number">14.29</td>
+        <td class="number">22.275</td>
+        <td class="number">30.26</td>
+        <td class="number">40.59</td>
+        <td class="number">63.395</td>
+        <td class="number">86.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-07-2024</td>
+        <td class="number">14.85</td>
+        <td class="number">17.18</td>
+        <td class="number">19.51</td>
+        <td class="number">73.5</td>
+        <td class="number">78.55</td>
+        <td class="number">83.6</td>
+        <td class="number">3.302</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-08-2024</td>
+        <td class="number">13.3</td>
+        <td class="number">20.8</td>
+        <td class="number">28.3</td>
+        <td class="number">48.4</td>
+        <td class="number">68.45</td>
+        <td class="number">88.5</td>
+        <td class="number">0.3</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-08-2024</td>
+        <td class="number">12</td>
+        <td class="number">21</td>
+        <td class="number">30</td>
+        <td class="number">28.7</td>
+        <td class="number">58.55</td>
+        <td class="number">88.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-08-2024</td>
+        <td class="number">12.2</td>
+        <td class="number">21.85</td>
+        <td class="number">31.5</td>
+        <td class="number">27.7</td>
+        <td class="number">58.05</td>
+        <td class="number">88.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-08-2024</td>
+        <td class="number">12.6</td>
+        <td class="number">22</td>
+        <td class="number">31.4</td>
+        <td class="number">29.6</td>
+        <td class="number">58.55</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-08-2024</td>
+        <td class="number">13</td>
+        <td class="number">22.1</td>
+        <td class="number">31.2</td>
+        <td class="number">31</td>
+        <td class="number">59.5</td>
+        <td class="number">88</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-08-2024</td>
+        <td class="number">12.8</td>
+        <td class="number">22.4</td>
+        <td class="number">32</td>
+        <td class="number">32.8</td>
+        <td class="number">60.4</td>
+        <td class="number">88</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-08-2024</td>
+        <td class="number">13</td>
+        <td class="number">22.7</td>
+        <td class="number">32.4</td>
+        <td class="number">28.1</td>
+        <td class="number">58.1</td>
+        <td class="number">88.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-08-2024</td>
+        <td class="number">13.1</td>
+        <td class="number">22.4</td>
+        <td class="number">31.7</td>
+        <td class="number">28.4</td>
+        <td class="number">58.15</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-08-2024</td>
+        <td class="number">13.7</td>
+        <td class="number">22.8</td>
+        <td class="number">31.9</td>
+        <td class="number">30.8</td>
+        <td class="number">58.7</td>
+        <td class="number">86.6</td>
+        <td class="number">0.5</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-08-2024</td>
+        <td class="number">11.2</td>
+        <td class="number">15.3</td>
+        <td class="number">19.4</td>
+        <td class="number">77.1</td>
+        <td class="number">82</td>
+        <td class="number">86.9</td>
+        <td class="number">39.1</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-08-2024</td>
+        <td class="number">3.5</td>
+        <td class="number">12</td>
+        <td class="number">20.5</td>
+        <td class="number">45.2</td>
+        <td class="number">66.85</td>
+        <td class="number">88.5</td>
+        <td class="number">1.3</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-08-2024</td>
+        <td class="number">3.7</td>
+        <td class="number">13.1</td>
+        <td class="number">22.5</td>
+        <td class="number">34.3</td>
+        <td class="number">64.6</td>
+        <td class="number">94.9</td>
+        <td class="number">0.3</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-08-2024</td>
+        <td class="number">4.9</td>
+        <td class="number">14</td>
+        <td class="number">23.1</td>
+        <td class="number">26.6</td>
+        <td class="number">57.45</td>
+        <td class="number">88.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-08-2024</td>
+        <td class="number">6.3</td>
+        <td class="number">13.2</td>
+        <td class="number">20.1</td>
+        <td class="number">45.5</td>
+        <td class="number">66.65</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-08-2024</td>
+        <td class="number">6.8</td>
+        <td class="number">17.75</td>
+        <td class="number">28.7</td>
+        <td class="number">26.2</td>
+        <td class="number">57.35</td>
+        <td class="number">88.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-08-2024</td>
+        <td class="number">8.9</td>
+        <td class="number">20.4</td>
+        <td class="number">31.9</td>
+        <td class="number">29.9</td>
+        <td class="number">59.2</td>
+        <td class="number">88.5</td>
+        <td class="number">0.3</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-08-2024</td>
+        <td class="number">11.3</td>
+        <td class="number">22.75</td>
+        <td class="number">34.2</td>
+        <td class="number">25.9</td>
+        <td class="number">57.15</td>
+        <td class="number">88.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-08-2024</td>
+        <td class="number">11</td>
+        <td class="number">23.25</td>
+        <td class="number">35.5</td>
+        <td class="number">21.9</td>
+        <td class="number">55.2</td>
+        <td class="number">88.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-08-2024</td>
+        <td class="number">11</td>
+        <td class="number">23.15</td>
+        <td class="number">35.3</td>
+        <td class="number">22.1</td>
+        <td class="number">54.75</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-08-2024</td>
+        <td class="number">11.3</td>
+        <td class="number">22.85</td>
+        <td class="number">34.4</td>
+        <td class="number">22.8</td>
+        <td class="number">54.65</td>
+        <td class="number">86.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-08-2024</td>
+        <td class="number">11.8</td>
+        <td class="number">23.4</td>
+        <td class="number">35</td>
+        <td class="number">24.9</td>
+        <td class="number">55.5</td>
+        <td class="number">86.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-08-2024</td>
+        <td class="number">12.8</td>
+        <td class="number">23.35</td>
+        <td class="number">33.9</td>
+        <td class="number">28.7</td>
+        <td class="number">58.05</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-08-2024</td>
+        <td class="number">12.4</td>
+        <td class="number">23.05</td>
+        <td class="number">33.7</td>
+        <td class="number">22.3</td>
+        <td class="number">54.8</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-08-2024</td>
+        <td class="number">13.1</td>
+        <td class="number">23.95</td>
+        <td class="number">34.8</td>
+        <td class="number">20</td>
+        <td class="number">52.7</td>
+        <td class="number">85.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-08-2024</td>
+        <td class="number">12.6</td>
+        <td class="number">17.95</td>
+        <td class="number">23.3</td>
+        <td class="number">61.5</td>
+        <td class="number">80.75</td>
+        <td class="number">100</td>
+        <td class="number">10.8</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-08-2024</td>
+        <td class="number">7.6</td>
+        <td class="number">11.8</td>
+        <td class="number">16</td>
+        <td class="number">61</td>
+        <td class="number">72.2</td>
+        <td class="number">83.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-08-2024</td>
+        <td class="number">1.7</td>
+        <td class="number">11.8</td>
+        <td class="number">21.9</td>
+        <td class="number">34.4</td>
+        <td class="number">59.4</td>
+        <td class="number">84.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-08-2024</td>
+        <td class="number">2.855</td>
+        <td class="number">14.2675</td>
+        <td class="number">25.68</td>
+        <td class="number">20.09</td>
+        <td class="number">53.245</td>
+        <td class="number">86.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-08-2024</td>
+        <td class="number">9.19</td>
+        <td class="number">18.76</td>
+        <td class="number">28.33</td>
+        <td class="number">38.06</td>
+        <td class="number">62.93</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-08-2024</td>
+        <td class="number">12.69</td>
+        <td class="number">23.16</td>
+        <td class="number">33.63</td>
+        <td class="number">29.57</td>
+        <td class="number">58.535</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-08-2024</td>
+        <td class="number">10.39</td>
+        <td class="number">22.465</td>
+        <td class="number">34.54</td>
+        <td class="number">17.27</td>
+        <td class="number">52.385</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-09-2024</td>
+        <td class="number">10.37</td>
+        <td class="number">22.285</td>
+        <td class="number">34.2</td>
+        <td class="number">19.77</td>
+        <td class="number">52.285</td>
+        <td class="number">84.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-09-2024</td>
+        <td class="number">11.18</td>
+        <td class="number">22.63</td>
+        <td class="number">34.08</td>
+        <td class="number">20.73</td>
+        <td class="number">52.515</td>
+        <td class="number">84.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-09-2024</td>
+        <td class="number">13.83</td>
+        <td class="number">23.455</td>
+        <td class="number">33.08</td>
+        <td class="number">29.73</td>
+        <td class="number">58.615</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-09-2024</td>
+        <td class="number">13.45</td>
+        <td class="number">24.22</td>
+        <td class="number">34.99</td>
+        <td class="number">24.42</td>
+        <td class="number">55.76</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-09-2024</td>
+        <td class="number">15.04</td>
+        <td class="number">25.94</td>
+        <td class="number">36.84</td>
+        <td class="number">13.24</td>
+        <td class="number">47.57</td>
+        <td class="number">81.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-09-2024</td>
+        <td class="number">15.64</td>
+        <td class="number">23.28</td>
+        <td class="number">30.92</td>
+        <td class="number">39.9</td>
+        <td class="number">60.5</td>
+        <td class="number">81.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-09-2024</td>
+        <td class="number">14.64</td>
+        <td class="number">19.825</td>
+        <td class="number">25.01</td>
+        <td class="number">58.83</td>
+        <td class="number">73.315</td>
+        <td class="number">87.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-09-2024</td>
+        <td class="number">15.66</td>
+        <td class="number">25.475</td>
+        <td class="number">35.29</td>
+        <td class="number">31.31</td>
+        <td class="number">59.405</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-09-2024</td>
+        <td class="number">15.72</td>
+        <td class="number">26.745</td>
+        <td class="number">37.77</td>
+        <td class="number">19.77</td>
+        <td class="number">53.585</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-09-2024</td>
+        <td class="number">12.93</td>
+        <td class="number">25.315</td>
+        <td class="number">37.7</td>
+        <td class="number">17.67</td>
+        <td class="number">51.735</td>
+        <td class="number">85.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-09-2024</td>
+        <td class="number">13.42</td>
+        <td class="number">24.7</td>
+        <td class="number">35.98</td>
+        <td class="number">23.96</td>
+        <td class="number">54.43</td>
+        <td class="number">84.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-09-2024</td>
+        <td class="number">12.98</td>
+        <td class="number">24.65</td>
+        <td class="number">36.32</td>
+        <td class="number">19.31</td>
+        <td class="number">51.655</td>
+        <td class="number">84</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-09-2024</td>
+        <td class="number">13.25</td>
+        <td class="number">24.93</td>
+        <td class="number">36.61</td>
+        <td class="number">17.44</td>
+        <td class="number">49.57</td>
+        <td class="number">81.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-09-2024</td>
+        <td class="number">14.27</td>
+        <td class="number">25.04</td>
+        <td class="number">35.81</td>
+        <td class="number">21.14</td>
+        <td class="number">51.47</td>
+        <td class="number">81.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-09-2024</td>
+        <td class="number">15.62</td>
+        <td class="number">24.685</td>
+        <td class="number">33.75</td>
+        <td class="number">31.42</td>
+        <td class="number">56.06</td>
+        <td class="number">80.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-09-2024</td>
+        <td class="number">17.43</td>
+        <td class="number">21.485</td>
+        <td class="number">25.54</td>
+        <td class="number">59.6</td>
+        <td class="number">72.9</td>
+        <td class="number">86.2</td>
+        <td class="number">9.65</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-09-2024</td>
+        <td class="number">16.22</td>
+        <td class="number">17.74</td>
+        <td class="number">19.26</td>
+        <td class="number">78.5</td>
+        <td class="number">82.15</td>
+        <td class="number">85.8</td>
+        <td class="number">5.334</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-09-2024</td>
+        <td class="number">16.25</td>
+        <td class="number">19.3</td>
+        <td class="number">22.35</td>
+        <td class="number">58.41</td>
+        <td class="number">71.205</td>
+        <td class="number">84</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-09-2024</td>
+        <td class="number">15.22</td>
+        <td class="number">19.365</td>
+        <td class="number">23.51</td>
+        <td class="number">61.77</td>
+        <td class="number">74.635</td>
+        <td class="number">87.5</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-09-2024</td>
+        <td class="number">16.46</td>
+        <td class="number">23.82</td>
+        <td class="number">31.18</td>
+        <td class="number">44.09</td>
+        <td class="number">65.795</td>
+        <td class="number">87.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-09-2024</td>
+        <td class="number">17.19</td>
+        <td class="number">26.665</td>
+        <td class="number">36.14</td>
+        <td class="number">31.12</td>
+        <td class="number">59.16</td>
+        <td class="number">87.2</td>
+        <td class="number">18.03</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-09-2024</td>
+        <td class="number">16.56</td>
+        <td class="number">23.855</td>
+        <td class="number">31.15</td>
+        <td class="number">44.63</td>
+        <td class="number">66.115</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-09-2024</td>
+        <td class="number">14.97</td>
+        <td class="number">25.175</td>
+        <td class="number">35.38</td>
+        <td class="number">33.02</td>
+        <td class="number">60.01</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-09-2024</td>
+        <td class="number">15.68</td>
+        <td class="number">26.305</td>
+        <td class="number">36.93</td>
+        <td class="number">21.48</td>
+        <td class="number">53.89</td>
+        <td class="number">86.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-09-2024</td>
+        <td class="number">17.27</td>
+        <td class="number">27.545</td>
+        <td class="number">37.82</td>
+        <td class="number">21.18</td>
+        <td class="number">53.34</td>
+        <td class="number">85.5</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-09-2024</td>
+        <td class="number">17.31</td>
+        <td class="number">27.76</td>
+        <td class="number">38.21</td>
+        <td class="number">20.89</td>
+        <td class="number">52.395</td>
+        <td class="number">83.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-09-2024</td>
+        <td class="number">19.18</td>
+        <td class="number">28.94</td>
+        <td class="number">38.7</td>
+        <td class="number">20.75</td>
+        <td class="number">52.775</td>
+        <td class="number">84.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-09-2024</td>
+        <td class="number">15.38</td>
+        <td class="number">22.81</td>
+        <td class="number">30.24</td>
+        <td class="number">52.86</td>
+        <td class="number">67.98</td>
+        <td class="number">83.1</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-09-2024</td>
+        <td class="number">16.63</td>
+        <td class="number">21.75</td>
+        <td class="number">26.87</td>
+        <td class="number">48.13</td>
+        <td class="number">64.765</td>
+        <td class="number">81.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-09-2024</td>
+        <td class="number">16.91</td>
+        <td class="number">26.02</td>
+        <td class="number">35.13</td>
+        <td class="number">33.58</td>
+        <td class="number">60.29</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-10-2024</td>
+        <td class="number">16.86</td>
+        <td class="number">26.6</td>
+        <td class="number">36.34</td>
+        <td class="number">28.91</td>
+        <td class="number">57.505</td>
+        <td class="number">86.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-10-2024</td>
+        <td class="number">16.75</td>
+        <td class="number">27.075</td>
+        <td class="number">37.4</td>
+        <td class="number">23.88</td>
+        <td class="number">53.29</td>
+        <td class="number">82.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-10-2024</td>
+        <td class="number">19.72</td>
+        <td class="number">29.11</td>
+        <td class="number">38.5</td>
+        <td class="number">22.3</td>
+        <td class="number">52.8</td>
+        <td class="number">83.3</td>
+        <td class="number">5.334</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-10-2024</td>
+        <td class="number">17.6</td>
+        <td class="number">21.915</td>
+        <td class="number">26.23</td>
+        <td class="number">61.19</td>
+        <td class="number">71.945</td>
+        <td class="number">82.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-10-2024</td>
+        <td class="number">15.8</td>
+        <td class="number">19.145</td>
+        <td class="number">22.49</td>
+        <td class="number">64.72</td>
+        <td class="number">74.21</td>
+        <td class="number">83.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-10-2024</td>
+        <td class="number">14.61</td>
+        <td class="number">21.45</td>
+        <td class="number">28.29</td>
+        <td class="number">49.65</td>
+        <td class="number">67.825</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-10-2024</td>
+        <td class="number">15.06</td>
+        <td class="number">24.675</td>
+        <td class="number">34.29</td>
+        <td class="number">28.33</td>
+        <td class="number">55.615</td>
+        <td class="number">82.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-10-2024</td>
+        <td class="number">16.72</td>
+        <td class="number">24.89</td>
+        <td class="number">33.06</td>
+        <td class="number">24.23</td>
+        <td class="number">54.515</td>
+        <td class="number">84.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-10-2024</td>
+        <td class="number">16.1</td>
+        <td class="number">26.005</td>
+        <td class="number">35.91</td>
+        <td class="number">30.34</td>
+        <td class="number">57.97</td>
+        <td class="number">85.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-10-2024</td>
+        <td class="number">19.27</td>
+        <td class="number">23.44</td>
+        <td class="number">27.61</td>
+        <td class="number">51.09</td>
+        <td class="number">66.995</td>
+        <td class="number">82.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-10-2024</td>
+        <td class="number">20.79</td>
+        <td class="number">25.755</td>
+        <td class="number">30.72</td>
+        <td class="number">46.92</td>
+        <td class="number">66.61</td>
+        <td class="number">86.3</td>
+        <td class="number">6.096</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-10-2024</td>
+        <td class="number">20.04</td>
+        <td class="number">25.59</td>
+        <td class="number">31.14</td>
+        <td class="number">58.65</td>
+        <td class="number">73.125</td>
+        <td class="number">87.6</td>
+        <td class="number">16</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-10-2024</td>
+        <td class="number">17.21</td>
+        <td class="number">24.26</td>
+        <td class="number">31.31</td>
+        <td class="number">42.68</td>
+        <td class="number">62.54</td>
+        <td class="number">82.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-10-2024</td>
+        <td class="number">18.78</td>
+        <td class="number">24.345</td>
+        <td class="number">29.91</td>
+        <td class="number">48.29</td>
+        <td class="number">64.545</td>
+        <td class="number">80.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-10-2024</td>
+        <td class="number">16.18</td>
+        <td class="number">22.685</td>
+        <td class="number">29.19</td>
+        <td class="number">51.82</td>
+        <td class="number">68.91</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-10-2024</td>
+        <td class="number">15.71</td>
+        <td class="number">24.665</td>
+        <td class="number">33.62</td>
+        <td class="number">35.13</td>
+        <td class="number">60.865</td>
+        <td class="number">86.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-10-2024</td>
+        <td class="number">17.33</td>
+        <td class="number">25.425</td>
+        <td class="number">33.52</td>
+        <td class="number">43.17</td>
+        <td class="number">64.035</td>
+        <td class="number">84.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-10-2024</td>
+        <td class="number">15.37</td>
+        <td class="number">25.385</td>
+        <td class="number">35.4</td>
+        <td class="number">29.37</td>
+        <td class="number">57.785</td>
+        <td class="number">86.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-10-2024</td>
+        <td class="number">19.23</td>
+        <td class="number">26.405</td>
+        <td class="number">33.58</td>
+        <td class="number">32.44</td>
+        <td class="number">57.17</td>
+        <td class="number">81.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-10-2024</td>
+        <td class="number">16.16</td>
+        <td class="number">18.525</td>
+        <td class="number">20.89</td>
+        <td class="number">74.1</td>
+        <td class="number">79.5</td>
+        <td class="number">84.9</td>
+        <td class="number">12.45</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-10-2024</td>
+        <td class="number">17.82</td>
+        <td class="number">19.765</td>
+        <td class="number">21.71</td>
+        <td class="number">75.6</td>
+        <td class="number">80.2</td>
+        <td class="number">84.8</td>
+        <td class="number">0.508</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-10-2024</td>
+        <td class="number">19.89</td>
+        <td class="number">24.395</td>
+        <td class="number">28.9</td>
+        <td class="number">56.23</td>
+        <td class="number">71.515</td>
+        <td class="number">86.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-10-2024</td>
+        <td class="number">23.03</td>
+        <td class="number">29.05</td>
+        <td class="number">35.07</td>
+        <td class="number">42.54</td>
+        <td class="number">64.52</td>
+        <td class="number">86.5</td>
+        <td class="number">5.334</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-10-2024</td>
+        <td class="number">20.91</td>
+        <td class="number">26.61</td>
+        <td class="number">32.31</td>
+        <td class="number">55.42</td>
+        <td class="number">71.36</td>
+        <td class="number">87.3</td>
+        <td class="number">34.54</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-10-2024</td>
+        <td class="number">21.71</td>
+        <td class="number">27.215</td>
+        <td class="number">32.72</td>
+        <td class="number">57.16</td>
+        <td class="number">71.88</td>
+        <td class="number">86.6</td>
+        <td class="number">33.53</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-10-2024</td>
+        <td class="number">21.95</td>
+        <td class="number">24.995</td>
+        <td class="number">28.04</td>
+        <td class="number">68.28</td>
+        <td class="number">77.14</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-10-2024</td>
+        <td class="number">18.57</td>
+        <td class="number">26.015</td>
+        <td class="number">33.46</td>
+        <td class="number">44.35</td>
+        <td class="number">63.375</td>
+        <td class="number">82.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-10-2024</td>
+        <td class="number">18.05</td>
+        <td class="number">19.715</td>
+        <td class="number">21.38</td>
+        <td class="number">72.6</td>
+        <td class="number">78.7</td>
+        <td class="number">84.8</td>
+        <td class="number">9.65</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-10-2024</td>
+        <td class="number">19.54</td>
+        <td class="number">22.765</td>
+        <td class="number">25.99</td>
+        <td class="number">68.98</td>
+        <td class="number">76.54</td>
+        <td class="number">84.1</td>
+        <td class="number">2.54</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-10-2024</td>
+        <td class="number">17.25</td>
+        <td class="number">22.195</td>
+        <td class="number">27.14</td>
+        <td class="number">64.85</td>
+        <td class="number">75.925</td>
+        <td class="number">87</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-10-2024</td>
+        <td class="number">16.53</td>
+        <td class="number">23.255</td>
+        <td class="number">29.98</td>
+        <td class="number">45.25</td>
+        <td class="number">65.275</td>
+        <td class="number">85.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-11-2024</td>
+        <td class="number">16.16</td>
+        <td class="number">23.27</td>
+        <td class="number">30.38</td>
+        <td class="number">45.53</td>
+        <td class="number">66.415</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-11-2024</td>
+        <td class="number">19.2</td>
+        <td class="number">26.64</td>
+        <td class="number">34.08</td>
+        <td class="number">37.62</td>
+        <td class="number">61.31</td>
+        <td class="number">85</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-11-2024</td>
+        <td class="number">20.48</td>
+        <td class="number">26.29</td>
+        <td class="number">32.1</td>
+        <td class="number">47.78</td>
+        <td class="number">67.19</td>
+        <td class="number">86.6</td>
+        <td class="number">22.61</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-11-2024</td>
+        <td class="number">20.46</td>
+        <td class="number">22.84</td>
+        <td class="number">25.22</td>
+        <td class="number">71.7</td>
+        <td class="number">79.2</td>
+        <td class="number">86.7</td>
+        <td class="number">29.46</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-11-2024</td>
+        <td class="number">19.29</td>
+        <td class="number">22.655</td>
+        <td class="number">26.02</td>
+        <td class="number">73.9</td>
+        <td class="number">80.85</td>
+        <td class="number">87.8</td>
+        <td class="number">6.858</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-11-2024</td>
+        <td class="number">22.08</td>
+        <td class="number">27.225</td>
+        <td class="number">32.37</td>
+        <td class="number">52.68</td>
+        <td class="number">69.69</td>
+        <td class="number">86.7</td>
+        <td class="number">19.3</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-11-2024</td>
+        <td class="number">21.08</td>
+        <td class="number">25.295</td>
+        <td class="number">29.51</td>
+        <td class="number">62.2</td>
+        <td class="number">74.85</td>
+        <td class="number">87.5</td>
+        <td class="number">30.23</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-11-2024</td>
+        <td class="number">21</td>
+        <td class="number">23.57</td>
+        <td class="number">26.14</td>
+        <td class="number">75</td>
+        <td class="number">81.15</td>
+        <td class="number">87.3</td>
+        <td class="number">35.81</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-11-2024</td>
+        <td class="number">18.69</td>
+        <td class="number">23.435</td>
+        <td class="number">28.18</td>
+        <td class="number">71</td>
+        <td class="number">78.85</td>
+        <td class="number">86.7</td>
+        <td class="number">23.88</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-11-2024</td>
+        <td class="number">15.16</td>
+        <td class="number">20.65</td>
+        <td class="number">26.14</td>
+        <td class="number">63.69</td>
+        <td class="number">74.745</td>
+        <td class="number">85.8</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-11-2024</td>
+        <td class="number">12.68</td>
+        <td class="number">21.05</td>
+        <td class="number">29.42</td>
+        <td class="number">45.4</td>
+        <td class="number">66.5</td>
+        <td class="number">87.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-11-2024</td>
+        <td class="number">14.73</td>
+        <td class="number">23.85</td>
+        <td class="number">32.97</td>
+        <td class="number">27.06</td>
+        <td class="number">57.08</td>
+        <td class="number">87.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-11-2024</td>
+        <td class="number">18.23</td>
+        <td class="number">27.035</td>
+        <td class="number">35.84</td>
+        <td class="number">33.29</td>
+        <td class="number">58.945</td>
+        <td class="number">84.6</td>
+        <td class="number">4.572</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-11-2024</td>
+        <td class="number">16.02</td>
+        <td class="number">19.82</td>
+        <td class="number">23.62</td>
+        <td class="number">66.37</td>
+        <td class="number">74.785</td>
+        <td class="number">83.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-11-2024</td>
+        <td class="number">18.41</td>
+        <td class="number">22.085</td>
+        <td class="number">25.76</td>
+        <td class="number">61.96</td>
+        <td class="number">72.58</td>
+        <td class="number">83.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-11-2024</td>
+        <td class="number">20.55</td>
+        <td class="number">25.61</td>
+        <td class="number">30.67</td>
+        <td class="number">53.55</td>
+        <td class="number">69.825</td>
+        <td class="number">86.1</td>
+        <td class="number">1.524</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-11-2024</td>
+        <td class="number">18.09</td>
+        <td class="number">24.715</td>
+        <td class="number">31.34</td>
+        <td class="number">52.59</td>
+        <td class="number">69.995</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-11-2024</td>
+        <td class="number">16.5</td>
+        <td class="number">25.01</td>
+        <td class="number">33.52</td>
+        <td class="number">39.24</td>
+        <td class="number">63.27</td>
+        <td class="number">87.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-11-2024</td>
+        <td class="number">14.96</td>
+        <td class="number">24.945</td>
+        <td class="number">34.93</td>
+        <td class="number">31.97</td>
+        <td class="number">59.335</td>
+        <td class="number">86.7</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-11-2024</td>
+        <td class="number">16.88</td>
+        <td class="number">25.755</td>
+        <td class="number">34.63</td>
+        <td class="number">33.25</td>
+        <td class="number">59.725</td>
+        <td class="number">86.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-11-2024</td>
+        <td class="number">21.42</td>
+        <td class="number">28.18</td>
+        <td class="number">34.94</td>
+        <td class="number">44.46</td>
+        <td class="number">62.63</td>
+        <td class="number">80.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-11-2024</td>
+        <td class="number">20.38</td>
+        <td class="number">24.705</td>
+        <td class="number">29.03</td>
+        <td class="number">59.32</td>
+        <td class="number">71.31</td>
+        <td class="number">83.3</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-11-2024</td>
+        <td class="number">18.41</td>
+        <td class="number">22.075</td>
+        <td class="number">25.74</td>
+        <td class="number">62.38</td>
+        <td class="number">73.99</td>
+        <td class="number">85.6</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-11-2024</td>
+        <td class="number">14.79</td>
+        <td class="number">21.62</td>
+        <td class="number">28.45</td>
+        <td class="number">53.5</td>
+        <td class="number">70.05</td>
+        <td class="number">86.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-11-2024</td>
+        <td class="number">14.5</td>
+        <td class="number">21.245</td>
+        <td class="number">27.99</td>
+        <td class="number">45.97</td>
+        <td class="number">66.385</td>
+        <td class="number">86.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-11-2024</td>
+        <td class="number">16.98</td>
+        <td class="number">25.34</td>
+        <td class="number">33.7</td>
+        <td class="number">33.94</td>
+        <td class="number">60.42</td>
+        <td class="number">86.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-11-2024</td>
+        <td class="number">17.93</td>
+        <td class="number">26.685</td>
+        <td class="number">35.44</td>
+        <td class="number">33.88</td>
+        <td class="number">60.14</td>
+        <td class="number">86.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-11-2024</td>
+        <td class="number">18.79</td>
+        <td class="number">27.73</td>
+        <td class="number">36.67</td>
+        <td class="number">30.59</td>
+        <td class="number">58.295</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-11-2024</td>
+        <td class="number">21.64</td>
+        <td class="number">29.625</td>
+        <td class="number">37.61</td>
+        <td class="number">38.19</td>
+        <td class="number">62.045</td>
+        <td class="number">85.9</td>
+        <td class="number">1.778</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-11-2024</td>
+        <td class="number">21.06</td>
+        <td class="number">25.865</td>
+        <td class="number">30.67</td>
+        <td class="number">61.06</td>
+        <td class="number">73.83</td>
+        <td class="number">86.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>01-12-2024</td>
+        <td class="number">20.98</td>
+        <td class="number">27.61</td>
+        <td class="number">34.24</td>
+        <td class="number">44.84</td>
+        <td class="number">64.52</td>
+        <td class="number">84.2</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>02-12-2024</td>
+        <td class="number">21.02</td>
+        <td class="number">28.695</td>
+        <td class="number">36.37</td>
+        <td class="number">39.67</td>
+        <td class="number">63.035</td>
+        <td class="number">86.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>03-12-2024</td>
+        <td class="number">22.42</td>
+        <td class="number">27.45</td>
+        <td class="number">32.48</td>
+        <td class="number">58.65</td>
+        <td class="number">71.775</td>
+        <td class="number">84.9</td>
+        <td class="number">8.13</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>04-12-2024</td>
+        <td class="number">19.78</td>
+        <td class="number">24.43</td>
+        <td class="number">29.08</td>
+        <td class="number">71.7</td>
+        <td class="number">79.1</td>
+        <td class="number">86.5</td>
+        <td class="number">29.72</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>05-12-2024</td>
+        <td class="number">19.32</td>
+        <td class="number">22.88</td>
+        <td class="number">26.44</td>
+        <td class="number">60.42</td>
+        <td class="number">71.51</td>
+        <td class="number">82.6</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>06-12-2024</td>
+        <td class="number">20.91</td>
+        <td class="number">27.305</td>
+        <td class="number">33.7</td>
+        <td class="number">53</td>
+        <td class="number">69.9</td>
+        <td class="number">86.8</td>
+        <td class="number">13.72</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>07-12-2024</td>
+        <td class="number">21.78</td>
+        <td class="number">27.895</td>
+        <td class="number">34.01</td>
+        <td class="number">50.65</td>
+        <td class="number">68.725</td>
+        <td class="number">86.8</td>
+        <td class="number">5.588</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>08-12-2024</td>
+        <td class="number">20.87</td>
+        <td class="number">27.755</td>
+        <td class="number">34.64</td>
+        <td class="number">39.82</td>
+        <td class="number">62.86</td>
+        <td class="number">85.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>09-12-2024</td>
+        <td class="number">20.68</td>
+        <td class="number">23.89</td>
+        <td class="number">27.1</td>
+        <td class="number">72.3</td>
+        <td class="number">79.4</td>
+        <td class="number">86.5</td>
+        <td class="number">6.096</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>10-12-2024</td>
+        <td class="number">21.41</td>
+        <td class="number">25.015</td>
+        <td class="number">28.62</td>
+        <td class="number">65.38</td>
+        <td class="number">75.89</td>
+        <td class="number">86.4</td>
+        <td class="number">21.59</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>11-12-2024</td>
+        <td class="number">18.67</td>
+        <td class="number">23.9</td>
+        <td class="number">29.13</td>
+        <td class="number">67.77</td>
+        <td class="number">76.485</td>
+        <td class="number">85.2</td>
+        <td class="number">7.87</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>12-12-2024</td>
+        <td class="number">16.6</td>
+        <td class="number">22.72</td>
+        <td class="number">28.84</td>
+        <td class="number">53.19</td>
+        <td class="number">69.495</td>
+        <td class="number">85.8</td>
+        <td class="number">1.016</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>13-12-2024</td>
+        <td class="number">17.17</td>
+        <td class="number">24.36</td>
+        <td class="number">31.55</td>
+        <td class="number">42.68</td>
+        <td class="number">64.49</td>
+        <td class="number">86.3</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>14-12-2024</td>
+        <td class="number">20.34</td>
+        <td class="number">26.46</td>
+        <td class="number">32.58</td>
+        <td class="number">42.88</td>
+        <td class="number">64.34</td>
+        <td class="number">85.8</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>15-12-2024</td>
+        <td class="number">21.72</td>
+        <td class="number">24.99</td>
+        <td class="number">28.26</td>
+        <td class="number">61.55</td>
+        <td class="number">73.575</td>
+        <td class="number">85.6</td>
+        <td class="number">7.87</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>16-12-2024</td>
+        <td class="number">18.88</td>
+        <td class="number">25.52</td>
+        <td class="number">32.16</td>
+        <td class="number">50.81</td>
+        <td class="number">67.955</td>
+        <td class="number">85.1</td>
+        <td class="number">3.81</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>17-12-2024</td>
+        <td class="number">15.28</td>
+        <td class="number">23.53</td>
+        <td class="number">31.78</td>
+        <td class="number">29.76</td>
+        <td class="number">58.83</td>
+        <td class="number">87.9</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>18-12-2024</td>
+        <td class="number">15.64</td>
+        <td class="number">24.42</td>
+        <td class="number">33.2</td>
+        <td class="number">24.76</td>
+        <td class="number">56.08</td>
+        <td class="number">87.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>19-12-2024</td>
+        <td class="number">17.79</td>
+        <td class="number">25.32</td>
+        <td class="number">32.85</td>
+        <td class="number">38.39</td>
+        <td class="number">62.245</td>
+        <td class="number">86.1</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>20-12-2024</td>
+        <td class="number">20.88</td>
+        <td class="number">28.005</td>
+        <td class="number">35.13</td>
+        <td class="number">35.41</td>
+        <td class="number">60.705</td>
+        <td class="number">86</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>21-12-2024</td>
+        <td class="number">21.16</td>
+        <td class="number">27.59</td>
+        <td class="number">34.02</td>
+        <td class="number">44.4</td>
+        <td class="number">65.4</td>
+        <td class="number">86.4</td>
+        <td class="number">19.05</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>22-12-2024</td>
+        <td class="number">20.87</td>
+        <td class="number">25.71</td>
+        <td class="number">30.55</td>
+        <td class="number">61.88</td>
+        <td class="number">74.04</td>
+        <td class="number">86.2</td>
+        <td class="number">2.794</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>23-12-2024</td>
+        <td class="number">21.94</td>
+        <td class="number">26.93</td>
+        <td class="number">31.92</td>
+        <td class="number">54.6</td>
+        <td class="number">69.75</td>
+        <td class="number">84.9</td>
+        <td class="number">0.254</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>24-12-2024</td>
+        <td class="number">19.46</td>
+        <td class="number">24.835</td>
+        <td class="number">30.21</td>
+        <td class="number">60.06</td>
+        <td class="number">71.73</td>
+        <td class="number">83.4</td>
+        <td class="number">1.27</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>25-12-2024</td>
+        <td class="number">19.27</td>
+        <td class="number">25.155</td>
+        <td class="number">31.04</td>
+        <td class="number">54.91</td>
+        <td class="number">70.655</td>
+        <td class="number">86.4</td>
+        <td class="number">0</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>26-12-2024</td>
+        <td class="number">21.64</td>
+        <td class="number">28.135</td>
+        <td class="number">34.63</td>
+        <td class="number">46.17</td>
+        <td class="number">66.135</td>
+        <td class="number">86.1</td>
+        <td class="number">14.73</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>27-12-2024</td>
+        <td class="number">21.57</td>
+        <td class="number">24.845</td>
+        <td class="number">28.12</td>
+        <td class="number">74.8</td>
+        <td class="number">80.3</td>
+        <td class="number">85.8</td>
+        <td class="number">39.88</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>28-12-2024</td>
+        <td class="number">21.24</td>
+        <td class="number">26.76</td>
+        <td class="number">32.28</td>
+        <td class="number">53.07</td>
+        <td class="number">69.885</td>
+        <td class="number">86.7</td>
+        <td class="number">5.08</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>29-12-2024</td>
+        <td class="number">19.92</td>
+        <td class="number">27.255</td>
+        <td class="number">34.59</td>
+        <td class="number">45.01</td>
+        <td class="number">66.005</td>
+        <td class="number">87</td>
+        <td class="number">0.508</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>30-12-2024</td>
+        <td class="number">19.36</td>
+        <td class="number">26.655</td>
+        <td class="number">33.95</td>
+        <td class="number">43.95</td>
+        <td class="number">64.925</td>
+        <td class="number">85.9</td>
+        <td class="number">11.18</td>
+      </tr>
+            <tr>
+        <td>São Roque</td>
+        <td>31-12-2024</td>
+        <td class="number">18.69</td>
+        <td class="number">25.015</td>
+        <td class="number">31.34</td>
+        <td class="number">48.97</td>
+        <td class="number">67.785</td>
+        <td class="number">86.6</td>
+        <td class="number">0.254</td>
+      </tr>
+          </tbody>
+    </tbody>
+  </table>
+  					</div>
+				  
+				</div>
+			</div>
+<div class="well">
+    <div class="btn-group">
+      <a href="javascript:history.back()" class="btn btn-primary">Voltar</a> <a
+href="http://ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+		</section>
+
+
+    <!-- Footer
+    ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="pull-right">
+			<img src="/assets/ico/logo.png">
+			<a href="http://www.daee.sp.gov.br/"><img src="/assets/img/daee.jpg"></a>
+			<a href="http://fehidro.sigrh.sp.gov.br/fehidro/"><img src="/assets/img/fehidro.png"></a>
+			<a href="http://www.fundag.br"><img src="/assets/img/fundag.png" width="150" height="103"></a>
+		</p>
+		
+		<p>Comitê de Bacias Hidrográficas Pardo</p>
+        <p>Portal Agrometeorológico</p>
+        <p>2026 - Todos os direitos reservados.</p>
+        <ul class="footer-links">
+			
+			<li><a href="https://www.ciiagro.org.br">CIIAGRO - Instituto Agronômico</a> - <a href="https://www.fundag.br">Fundag</a></li>
+        </ul>
+      </div>
+    </footer>
+	 <!-- Le javascript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-alert.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-dropdown.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-button.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-affix.js"></script>
+  </body>
+</html>

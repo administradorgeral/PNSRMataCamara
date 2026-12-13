@@ -354,6 +354,20 @@
     "apta": {
       "alinhamentos": 33,
       "ate_face_tres_de_maio_m": 5,
+      "vias_art279": {
+        "mario_andrade": {
+          "ate_endereco_m": 323,
+          "ate_parque_m": 7,
+          "entre_faces_mais_proximas_m": 1401,
+          "da_face_proxima_ao_endereco_ate_parque_m": 883
+        },
+        "silveira_vieira": {
+          "ate_endereco_m": 277,
+          "ate_parque_m": 840,
+          "entre_faces_mais_proximas_m": 131,
+          "da_face_proxima_ao_endereco_ate_parque_m": 962
+        }
+      },
       "ate_subzona_m": 230,
       "janelas": {
         "100": {

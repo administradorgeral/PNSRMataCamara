@@ -1,0 +1,422 @@
+<!DOCTYPE html>  
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comitê de Bacia Hidográfica do Rio Pardo - Portal Agrometeorológico e Hidrológico do Estado de São Paulo">
+    <meta name="author" content="emaxxi">
+    <!-- Le styles -->
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap-responsive.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/docs.css" rel="stylesheet">
+    <!-- JQuery -->
+    <script src="https://www.ciiagro.org.br/assets/js/jquery.js"></script>
+    <!-- Google -->
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/attc.googleCharts.js"></script>
+    <style>
+      body{padding-top: 40px;}
+    </style>
+<script type="text/javascript">
+var comboGoogleTradutor = null; //Varialvel global
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es',
+        layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+    }, 'google_translate_element');
+
+    comboGoogleTradutor = document.getElementById("google_translate_element").querySelector(".goog-te-combo");
+}
+
+function changeEvent(el) {
+    if (el.fireEvent) {
+        el.fireEvent('onchange');
+    } else {
+        var evObj = document.createEvent("HTMLEvents");
+
+        evObj.initEvent("change", false, true);
+        el.dispatchEvent(evObj);
+    }
+}
+
+function trocarIdioma(sigla) {
+    if (comboGoogleTradutor) {
+        comboGoogleTradutor.value = sigla;
+        changeEvent(comboGoogleTradutor); //Dispara a troca
+    }
+}
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+  </head>
+
+  <body>
+    <table>
+    <tr>
+    <td width="34"><a href="https://facebook.com/ciiagro" target="_blank"> <img src="/assets/ico/facebook.png" width="30" height="30"></a></td>
+    <td width="34"><a href="https://www.instagram.com/ciiagro" target="_blank"><img src="/assets/ico/instagram.png" width="30" height="30"></td>
+    <td width="34"><a href="https://www.linkedin.com/company/ciiagro" target="_blank"><img src="/assets/ico/linkedin.png" width="30" height="30"></a></td>
+    <td> </td>
+    </tr></table>
+<div id="google_translate_element" class="boxTradutor" style="margin-top: 5px;"></div>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <div class="nav-collapse collapse">
+          <ul class="nav">
+            <li class="active"><a href="https://www.ciiagro.org.br/">Início</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">Ferramentas <b class="caret"></b></a>
+              <ul class="dropdown-menu">
+                <li class="nav-header">Conceitos</li>
+                <li><a href="https://www.ciiagro.org.br/objetivo"> Objetivos</a></li>
+                <li><a href="https://www.ciiagro.org.br/definicao"> Definições</a></li>
+                
+                <li class="nav-header">Consultas</li>
+                <li><a href="https://www.ciiagro.org.br/diario/periodo"> Consulta por período</a></li>
+                <li><a href="https://www.ciiagro.org.br/diario"> Dados diários</a></li>
+                <li><a href="https://www.ciiagro.org.br/mensal"> Dados mensais</a></li>
+                <li class="nav-header">Hidrologia</li>
+                <li><a href="https://www.ciiagro.org.br/piezometria"> Piezometria</a></li>
+                <li><a href="https://www.ciiagro.org.br/piezometria/diario"> Piezometria -Diário</a></li>
+                <li><a href="https://www.ciiagro.org.br/qualidade"> Qualidade da água</a></li>
+                
+                <li class="nav-header">Ferramentas</li>
+                <li><a href="https://www.ciiagro.org.br/balancohidrico"> Balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/estimativabh"> Estimativa de balanços hídricos médios</a></li>
+                <li><a href="https://www.ciiagro.org.br/calendario"> Calendário agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/estiagem"> Estiagem</a></li>
+                <li><a href="https://www.ciiagro.org.br/indiceseca"> Índice de seca</a></li>
+                <li><a href="https://www.ciiagro.org.br/isagricola"> Índice de seca agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/climatico"> Monitoramento climático</a></li>
+                <li><a href="https://www.ciiagro.org.br/agroclimatico"> Monitoramento agrometeorológico</a></li>
+                <li><a href="https://www.ciiagro.org.br/prognostico"> Prognóstico do balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/resenha"> Resenha mensal</a></li>
+              </ul>
+            </li>
+          </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+  
+    <section>
+      <div class="container">
+        
+        <h3>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</h3>
+        
+        <div class="row"> 
+          <div class="span12">
+            
+<div class="well">
+<div class="btn-group">
+<a href="https://www.ciiagro.org.br/cpmensal" class="btn btn-primary">Nova consulta</a>
+<a href="https://www.ciiagro.org.br/" class="btn btn-primary">Início</a>
+</div>
+</div>
+
+<h4>Período:01/2009 a 12/2017</h4>
+  
+<script type="text/javascript">
+  // Load the Visualization API and the piechart package.
+  google.load('visualization', '1.0', {'packages':['corechart']});
+
+  // Set a callback to run when the Google Visualization API is loaded.
+  google.setOnLoadCallback(drawChart);
+
+  // Callback that creates and populates a data table,
+  // instantiates the pie chart, passes in the data and
+  // draws it.
+  function drawChart() {
+    // Create the data table.
+    var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Data');
+  data.addColumn('number', 'Mínima São Roque');
+        data.addColumn('number', 'Máxima São Roque');
+        data.addColumn('number', 'Mínima ');
+        data.addColumn('number', 'Máxima ');
+    
+    var data2 = new google.visualization.DataTable();
+        data2.addColumn('string', 'Data');
+        data2.addColumn('number', 'São Roque Precipitação');
+        data2.addColumn('number', ' Precipitação');
+    
+    var data3 = new google.visualization.DataTable();
+        data3.addColumn('string', 'Data');
+        data3.addColumn('number', 'Mínima São Roque');
+        data3.addColumn('number', 'Máxima São Roque');
+        data3.addColumn('number', 'Mínima ');
+        data3.addColumn('number', 'Máxima ');
+        
+  data.addRows([
+  ['1/2009',16.14,28.31,0,0],['2/2009',16.99,28.72,0,0],['3/2009',16.45,29.02,0,0],['4/2009',13.19,26.50,0,0],['5/2009',11.78,25.46,0,0],['6/2009',7.15,21.91,0,0],['7/2009',10.31,23.11,0,0],['8/2009',10.94,24.45,0,0],['9/2009',13.73,25.61,0,0],['10/2009',14.46,26.32,0,0],['11/2009',15.69,30.45,0,0],['12/2009',16.83,29.29,0,0],['1/2010',17.99,29.27,0,0],['2/2010',17.16,31.04,0,0],['3/2010',16.37,28.76,0,0],['4/2010',15.34,26.29,0,0],['5/2010',11.94,24.40,0,0],['6/2010',8.69,23.26,0,0],['7/2010',10.67,24.38,0,0],['8/2010',9.15,25.39,0,0],['9/2010',12.17,28.38,0,0],['10/2010',13.15,27.39,0,0],['11/2010',13.31,28.63,0,0],['12/2010',16.01,30.61,0,0],['1/2011',17.14,29.74,0,0],['2/2011',16.47,32.43,0,0],['3/2011',17.02,27.92,0,0],['4/2011',15.00,28.31,0,0],['5/2011',10.38,23.94,0,0],['6/2011',6.86,23.21,0,0],['7/2011',9.36,24.42,0,0],['8/2011',9.63,26.85,0,0],['9/2011',9.71,30.38,0,0],['10/2011',12.16,26.95,0,0],['11/2011',11.18,28.56,0,0],['12/2011',13.32,30.55,0,0],['1/2012',15.11,28.21,0,0],['2/2012',16.07,30.78,0,0],['3/2012',15.34,29.36,0,0],['4/2012',15.12,27.05,0,0],['5/2012',12.03,23.56,0,0],['6/2012',11.87,22.68,0,0],['7/2012',10.35,23.55,0,0],['8/2012',11.03,24.52,0,0],['9/2012',13.70,26.91,0,0],['10/2012',15.03,29.58,0,0],['11/2012',14.57,26.93,0,0],['12/2012',16.48,31.16,0,0],['1/2013',16.33,27.43,0,0],['2/2013',15.95,30.14,0,0],['3/2013',15.76,28.29,0,0],['4/2013',15.51,25.20,0,0],['5/2013',12.19,23.77,0,0],['6/2013',12.93,22.22,0,0],['7/2013',9.53,21.67,0,0],['8/2013',10.22,24.13,0,0],['9/2013',13.34,26.23,0,0],['10/2013',13.71,24.16,0,0],['11/2013',16.19,26.51,0,0],['12/2013',18.03,30.29,0,0],  ]);
+
+     data2.addRows([
+     ['1/2009',153.00,0],['2/2009',256.70,0],['3/2009',121.40,0],['4/2009',35.00,0],['5/2009',55.00,0],['6/2009',21.00,0],['7/2009',235.00,0],['8/2009',51.00,0],['9/2009',199.00,0],['10/2009',124.00,0],['11/2009',144.00,0],['12/2009',373.80,0],['1/2010',374.20,0],['2/2010',150.00,0],['3/2010',201.20,0],['4/2010',91.00,0],['5/2010',47.00,0],['6/2010',27.00,0],['7/2010',61.60,0],['8/2010',0.00,0],['9/2010',52.20,0],['10/2010',111.20,0],['11/2010',111.20,0],['12/2010',271.00,0],['1/2011',379.80,0],['2/2011',55.80,0],['3/2011',63.00,0],['4/2011',63.00,0],['5/2011',4.00,0],['6/2011',58.00,0],['7/2011',6.00,0],['8/2011',81.00,0],['9/2011',0.00,0],['10/2011',187.00,0],['11/2011',179.00,0],['12/2011',75.00,0],['1/2012',325.00,0],['2/2012',194.00,0],['3/2012',68.00,0],['4/2012',148.00,0],['5/2012',17.00,0],['6/2012',292.00,0],['7/2012',132.80,0],['8/2012',0.00,0],['9/2012',25.00,0],['10/2012',111.00,0],['11/2012',149.00,0],['12/2012',190.00,0],['1/2013',241.00,0],['2/2013',186.00,0],['3/2013',172.00,0],['4/2013',103.00,0],['5/2013',24.00,0],['6/2013',254.00,0],['7/2013',69.00,0],['8/2013',9.00,0],['9/2013',25.30,0],['10/2013',48.00,0],['11/2013',111.60,0],['12/2013',95.90,0],     ]);
+    
+     data3.addRows([
+     ['1/2009',0.00,0.00,0,0],['2/2009',0.00,0.00,0,0],['3/2009',0.00,0.00,0,0],['4/2009',0.00,0.00,0,0],['5/2009',0.00,0.00,0,0],['6/2009',0.00,0.00,0,0],['7/2009',0.00,0.00,0,0],['8/2009',0.00,0.00,0,0],['9/2009',0.00,0.00,0,0],['10/2009',0.00,0.00,0,0],['11/2009',0.00,0.00,0,0],['12/2009',0.00,0.00,0,0],['1/2010',0.00,0.00,0,0],['2/2010',0.00,0.00,0,0],['3/2010',0.00,0.00,0,0],['4/2010',0.00,0.00,0,0],['5/2010',0.00,0.00,0,0],['6/2010',0.00,0.00,0,0],['7/2010',0.00,0.00,0,0],['8/2010',0.00,0.00,0,0],['9/2010',0.00,0.00,0,0],['10/2010',0.00,0.00,0,0],['11/2010',0.00,0.00,0,0],['12/2010',0.00,0.00,0,0],['1/2011',0.00,0.00,0,0],['2/2011',0.00,0.00,0,0],['3/2011',0.00,0.00,0,0],['4/2011',0.00,0.00,0,0],['5/2011',0.00,0.00,0,0],['6/2011',0.00,0.00,0,0],['7/2011',0.00,0.00,0,0],['8/2011',0.00,0.00,0,0],['9/2011',0.00,0.00,0,0],['10/2011',0.00,0.00,0,0],['11/2011',0.00,0.00,0,0],['12/2011',0.00,0.00,0,0],['1/2012',0.00,0.00,0,0],['2/2012',0.00,0.00,0,0],['3/2012',0.00,0.00,0,0],['4/2012',0.00,0.00,0,0],['5/2012',0.00,0.00,0,0],['6/2012',0.00,0.00,0,0],['7/2012',0.00,0.00,0,0],['8/2012',0.00,0.00,0,0],['9/2012',0.00,0.00,0,0],['10/2012',0.00,0.00,0,0],['11/2012',0.00,0.00,0,0],['12/2012',0.00,0.00,0,0],['1/2013',0.00,0.00,0,0],['2/2013',0.00,0.00,0,0],['3/2013',0.00,0.00,0,0],['4/2013',0.00,0.00,0,0],['5/2013',0.00,0.00,0,0],['6/2013',0.00,0.00,0,0],['7/2013',0.00,0.00,0,0],['8/2013',0.00,0.00,0,0],['9/2013',0.00,0.00,0,0],['10/2013',0.00,0.00,0,0],['11/2013',0.00,0.00,0,0],['12/2013',0.00,0.00,0,0],     ]);
+    
+       // Set chart options
+    var options = {'title':'Temperatura'};
+    var options2 = {'title':'Precipitação',colors:['green', 'orange']};
+    var options3 = {'title':'Umidade do ar'};
+
+    // Instantiate and draw our chart, passing in some options.
+    var chart = new google.visualization.LineChart(document.getElementById('chart_div'));
+    var chart2 = new google.visualization.ColumnChart(document.getElementById('chart_div2'));
+    var chart3 = new google.visualization.LineChart(document.getElementById('chart_div3'));
+        chart.draw(data, options);
+        chart2.draw(data2, options2);
+        chart3.draw(data3, options3);
+  }
+</script>
+
+<table class="table">
+  <tbody>
+  <tr><td>
+<table class="table">
+<thead>
+<tr>
+<th colspan="5" class="notranslate"><center>São Roque</center></th>
+<tr>
+<th rowspan="2"><center>Mês/Ano</center></th>
+<th colspan="2"><center>Temperatura(°C)</center></th>
+<th colspan="2"><center>Umidade do ar(%)</center></th>
+<th rowspan="2"><center>Precipitação(mm)</center></th>
+</tr><tr><th>Mínima Média</th><th>Máxima Média</th><th>Mínima Média</th><th>Máxima Média</th></tr></thead><tbody>
+<tr>
+<td class="number">1/2009</td>
+<td class="number">16.14</td><td class="number">28.31</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">153.00</td></tr>
+<tr>
+<td class="number">2/2009</td>
+<td class="number">16.99</td><td class="number">28.72</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">256.70</td></tr>
+<tr>
+<td class="number">3/2009</td>
+<td class="number">16.45</td><td class="number">29.02</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">121.40</td></tr>
+<tr>
+<td class="number">4/2009</td>
+<td class="number">13.19</td><td class="number">26.50</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">35.00</td></tr>
+<tr>
+<td class="number">5/2009</td>
+<td class="number">11.78</td><td class="number">25.46</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">55.00</td></tr>
+<tr>
+<td class="number">6/2009</td>
+<td class="number">7.15</td><td class="number">21.91</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">21.00</td></tr>
+<tr>
+<td class="number">7/2009</td>
+<td class="number">10.31</td><td class="number">23.11</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">235.00</td></tr>
+<tr>
+<td class="number">8/2009</td>
+<td class="number">10.94</td><td class="number">24.45</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">51.00</td></tr>
+<tr>
+<td class="number">9/2009</td>
+<td class="number">13.73</td><td class="number">25.61</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">199.00</td></tr>
+<tr>
+<td class="number">10/2009</td>
+<td class="number">14.46</td><td class="number">26.32</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">124.00</td></tr>
+<tr>
+<td class="number">11/2009</td>
+<td class="number">15.69</td><td class="number">30.45</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">144.00</td></tr>
+<tr>
+<td class="number">12/2009</td>
+<td class="number">16.83</td><td class="number">29.29</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">373.80</td></tr>
+<tr>
+<td class="number">1/2010</td>
+<td class="number">17.99</td><td class="number">29.27</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">374.20</td></tr>
+<tr>
+<td class="number">2/2010</td>
+<td class="number">17.16</td><td class="number">31.04</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">150.00</td></tr>
+<tr>
+<td class="number">3/2010</td>
+<td class="number">16.37</td><td class="number">28.76</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">201.20</td></tr>
+<tr>
+<td class="number">4/2010</td>
+<td class="number">15.34</td><td class="number">26.29</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">91.00</td></tr>
+<tr>
+<td class="number">5/2010</td>
+<td class="number">11.94</td><td class="number">24.40</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">47.00</td></tr>
+<tr>
+<td class="number">6/2010</td>
+<td class="number">8.69</td><td class="number">23.26</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">27.00</td></tr>
+<tr>
+<td class="number">7/2010</td>
+<td class="number">10.67</td><td class="number">24.38</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">61.60</td></tr>
+<tr>
+<td class="number">8/2010</td>
+<td class="number">9.15</td><td class="number">25.39</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">0.00</td></tr>
+<tr>
+<td class="number">9/2010</td>
+<td class="number">12.17</td><td class="number">28.38</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">52.20</td></tr>
+<tr>
+<td class="number">10/2010</td>
+<td class="number">13.15</td><td class="number">27.39</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">111.20</td></tr>
+<tr>
+<td class="number">11/2010</td>
+<td class="number">13.31</td><td class="number">28.63</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">111.20</td></tr>
+<tr>
+<td class="number">12/2010</td>
+<td class="number">16.01</td><td class="number">30.61</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">271.00</td></tr>
+<tr>
+<td class="number">1/2011</td>
+<td class="number">17.14</td><td class="number">29.74</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">379.80</td></tr>
+<tr>
+<td class="number">2/2011</td>
+<td class="number">16.47</td><td class="number">32.43</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">55.80</td></tr>
+<tr>
+<td class="number">3/2011</td>
+<td class="number">17.02</td><td class="number">27.92</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">63.00</td></tr>
+<tr>
+<td class="number">4/2011</td>
+<td class="number">15.00</td><td class="number">28.31</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">63.00</td></tr>
+<tr>
+<td class="number">5/2011</td>
+<td class="number">10.38</td><td class="number">23.94</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">4.00</td></tr>
+<tr>
+<td class="number">6/2011</td>
+<td class="number">6.86</td><td class="number">23.21</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">58.00</td></tr>
+<tr>
+<td class="number">7/2011</td>
+<td class="number">9.36</td><td class="number">24.42</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">6.00</td></tr>
+<tr>
+<td class="number">8/2011</td>
+<td class="number">9.63</td><td class="number">26.85</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">81.00</td></tr>
+<tr>
+<td class="number">9/2011</td>
+<td class="number">9.71</td><td class="number">30.38</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">0.00</td></tr>
+<tr>
+<td class="number">10/2011</td>
+<td class="number">12.16</td><td class="number">26.95</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">187.00</td></tr>
+<tr>
+<td class="number">11/2011</td>
+<td class="number">11.18</td><td class="number">28.56</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">179.00</td></tr>
+<tr>
+<td class="number">12/2011</td>
+<td class="number">13.32</td><td class="number">30.55</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">75.00</td></tr>
+<tr>
+<td class="number">1/2012</td>
+<td class="number">15.11</td><td class="number">28.21</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">325.00</td></tr>
+<tr>
+<td class="number">2/2012</td>
+<td class="number">16.07</td><td class="number">30.78</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">194.00</td></tr>
+<tr>
+<td class="number">3/2012</td>
+<td class="number">15.34</td><td class="number">29.36</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">68.00</td></tr>
+<tr>
+<td class="number">4/2012</td>
+<td class="number">15.12</td><td class="number">27.05</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">148.00</td></tr>
+<tr>
+<td class="number">5/2012</td>
+<td class="number">12.03</td><td class="number">23.56</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">17.00</td></tr>
+<tr>
+<td class="number">6/2012</td>
+<td class="number">11.87</td><td class="number">22.68</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">292.00</td></tr>
+<tr>
+<td class="number">7/2012</td>
+<td class="number">10.35</td><td class="number">23.55</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">132.80</td></tr>
+<tr>
+<td class="number">8/2012</td>
+<td class="number">11.03</td><td class="number">24.52</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">0.00</td></tr>
+<tr>
+<td class="number">9/2012</td>
+<td class="number">13.70</td><td class="number">26.91</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">25.00</td></tr>
+<tr>
+<td class="number">10/2012</td>
+<td class="number">15.03</td><td class="number">29.58</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">111.00</td></tr>
+<tr>
+<td class="number">11/2012</td>
+<td class="number">14.57</td><td class="number">26.93</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">149.00</td></tr>
+<tr>
+<td class="number">12/2012</td>
+<td class="number">16.48</td><td class="number">31.16</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">190.00</td></tr>
+<tr>
+<td class="number">1/2013</td>
+<td class="number">16.33</td><td class="number">27.43</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">241.00</td></tr>
+<tr>
+<td class="number">2/2013</td>
+<td class="number">15.95</td><td class="number">30.14</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">186.00</td></tr>
+<tr>
+<td class="number">3/2013</td>
+<td class="number">15.76</td><td class="number">28.29</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">172.00</td></tr>
+<tr>
+<td class="number">4/2013</td>
+<td class="number">15.51</td><td class="number">25.20</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">103.00</td></tr>
+<tr>
+<td class="number">5/2013</td>
+<td class="number">12.19</td><td class="number">23.77</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">24.00</td></tr>
+<tr>
+<td class="number">6/2013</td>
+<td class="number">12.93</td><td class="number">22.22</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">254.00</td></tr>
+<tr>
+<td class="number">7/2013</td>
+<td class="number">9.53</td><td class="number">21.67</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">69.00</td></tr>
+<tr>
+<td class="number">8/2013</td>
+<td class="number">10.22</td><td class="number">24.13</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">9.00</td></tr>
+<tr>
+<td class="number">9/2013</td>
+<td class="number">13.34</td><td class="number">26.23</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">25.30</td></tr>
+<tr>
+<td class="number">10/2013</td>
+<td class="number">13.71</td><td class="number">24.16</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">48.00</td></tr>
+<tr>
+<td class="number">11/2013</td>
+<td class="number">16.19</td><td class="number">26.51</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">111.60</td></tr>
+<tr>
+<td class="number">12/2013</td>
+<td class="number">18.03</td><td class="number">30.29</td><td class="number">0.00</td><td class="number">0.00</td><td class="number">95.90</td></tr>
+</tbody></table>
+</td></tbody></table>
+</td></tr><td>Obs: Linhas "zeradas" indicam que houve falha na coleta do mês correspondente</td>
+</tr></tbody></table>
+<div id="chart_div"></div>
+  <div id="chart_div2"></div>
+  <div id="chart_div3"></div>
+      </div>
+  </div>
+</div>
+					</div>
+				  
+				</div>
+			</div>
+<div class="well">
+    <div class="btn-group">
+      <a href="javascript:history.back()" class="btn btn-primary">Voltar</a> <a
+href="http://ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+		</section>
+
+
+    <!-- Footer
+    ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="pull-right">
+			<img src="/assets/ico/logo.png">
+			<a href="http://www.daee.sp.gov.br/"><img src="/assets/img/daee.jpg"></a>
+			<a href="http://fehidro.sigrh.sp.gov.br/fehidro/"><img src="/assets/img/fehidro.png"></a>
+			<a href="http://www.fundag.br"><img src="/assets/img/fundag.png" width="150" height="103"></a>
+		</p>
+		
+		<p>Comitê de Bacias Hidrográficas Pardo</p>
+        <p>Portal Agrometeorológico</p>
+        <p>2026 - Todos os direitos reservados.</p>
+        <ul class="footer-links">
+			
+			<li><a href="https://www.ciiagro.org.br">CIIAGRO - Instituto Agronômico</a> - <a href="https://www.fundag.br">Fundag</a></li>
+        </ul>
+      </div>
+    </footer>
+	 <!-- Le javascript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-alert.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-dropdown.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-button.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-affix.js"></script>
+  </body>
+</html>

@@ -1,0 +1,530 @@
+<!DOCTYPE html>  
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Comitê de Bacia Hidográfica do Rio Pardo - Portal Agrometeorológico e Hidrológico do Estado de São Paulo">
+    <meta name="author" content="emaxxi">
+    <!-- Le styles -->
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/bootstrap-responsive.css" rel="stylesheet">
+    <link href="https://www.ciiagro.org.br/assets/css/docs.css" rel="stylesheet">
+    <!-- JQuery -->
+    <script src="https://www.ciiagro.org.br/assets/js/jquery.js"></script>
+    <!-- Google -->
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/attc.googleCharts.js"></script>
+    <style>
+      body{padding-top: 40px;}
+    </style>
+<script type="text/javascript">
+var comboGoogleTradutor = null; //Varialvel global
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: 'pt',
+        includedLanguages: 'en,es',
+        layout: google.translate.TranslateElement.InlineLayout.VERTICAL
+    }, 'google_translate_element');
+
+    comboGoogleTradutor = document.getElementById("google_translate_element").querySelector(".goog-te-combo");
+}
+
+function changeEvent(el) {
+    if (el.fireEvent) {
+        el.fireEvent('onchange');
+    } else {
+        var evObj = document.createEvent("HTMLEvents");
+
+        evObj.initEvent("change", false, true);
+        el.dispatchEvent(evObj);
+    }
+}
+
+function trocarIdioma(sigla) {
+    if (comboGoogleTradutor) {
+        comboGoogleTradutor.value = sigla;
+        changeEvent(comboGoogleTradutor); //Dispara a troca
+    }
+}
+</script>
+<script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+  </head>
+
+  <body>
+    <table>
+    <tr>
+    <td width="34"><a href="https://facebook.com/ciiagro" target="_blank"> <img src="/assets/ico/facebook.png" width="30" height="30"></a></td>
+    <td width="34"><a href="https://www.instagram.com/ciiagro" target="_blank"><img src="/assets/ico/instagram.png" width="30" height="30"></td>
+    <td width="34"><a href="https://www.linkedin.com/company/ciiagro" target="_blank"><img src="/assets/ico/linkedin.png" width="30" height="30"></a></td>
+    <td> </td>
+    </tr></table>
+<div id="google_translate_element" class="boxTradutor" style="margin-top: 5px;"></div>
+    <div class="navbar navbar-inverse navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <div class="nav-collapse collapse">
+          <ul class="nav">
+            <li class="active"><a href="https://www.ciiagro.org.br/">Início</a></li>
+            <li class="dropdown">
+              <a href="#" class="dropdown-toggle" data-toggle="dropdown">Ferramentas <b class="caret"></b></a>
+              <ul class="dropdown-menu">
+                <li class="nav-header">Conceitos</li>
+                <li><a href="https://www.ciiagro.org.br/objetivo"> Objetivos</a></li>
+                <li><a href="https://www.ciiagro.org.br/definicao"> Definições</a></li>
+                
+                <li class="nav-header">Consultas</li>
+                <li><a href="https://www.ciiagro.org.br/diario/periodo"> Consulta por período</a></li>
+                <li><a href="https://www.ciiagro.org.br/diario"> Dados diários</a></li>
+                <li><a href="https://www.ciiagro.org.br/mensal"> Dados mensais</a></li>
+                <li class="nav-header">Hidrologia</li>
+                <li><a href="https://www.ciiagro.org.br/piezometria"> Piezometria</a></li>
+                <li><a href="https://www.ciiagro.org.br/piezometria/diario"> Piezometria -Diário</a></li>
+                <li><a href="https://www.ciiagro.org.br/qualidade"> Qualidade da água</a></li>
+                
+                <li class="nav-header">Ferramentas</li>
+                <li><a href="https://www.ciiagro.org.br/balancohidrico"> Balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/estimativabh"> Estimativa de balanços hídricos médios</a></li>
+                <li><a href="https://www.ciiagro.org.br/calendario"> Calendário agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/estiagem"> Estiagem</a></li>
+                <li><a href="https://www.ciiagro.org.br/indiceseca"> Índice de seca</a></li>
+                <li><a href="https://www.ciiagro.org.br/isagricola"> Índice de seca agrícola</a></li>
+                <li><a href="https://www.ciiagro.org.br/climatico"> Monitoramento climático</a></li>
+                <li><a href="https://www.ciiagro.org.br/agroclimatico"> Monitoramento agrometeorológico</a></li>
+                <li><a href="https://www.ciiagro.org.br/prognostico"> Prognóstico do balanço hídrico</a></li>
+                <li><a href="https://www.ciiagro.org.br/resenha"> Resenha mensal</a></li>
+              </ul>
+            </li>
+          </ul>
+          </div><!--/.nav-collapse -->
+        </div>
+      </div>
+    </div>
+  
+    <section>
+      <div class="container">
+        
+        <h3>Portal Agrometeorológico e Hidrológico do Estado de São Paulo</h3>
+        
+        <div class="row"> 
+          <div class="span12">
+            
+<div class="well">
+<div class="btn-group">
+<a href="https://www.ciiagro.org.br/cpmensal" class="btn btn-primary">Nova consulta</a>
+<a href="https://www.ciiagro.org.br/" class="btn btn-primary">Início</a>
+</div>
+</div>
+
+<h4>Período:01/2018 a 12/2025</h4>
+  
+<script type="text/javascript">
+  // Load the Visualization API and the piechart package.
+  google.load('visualization', '1.0', {'packages':['corechart']});
+
+  // Set a callback to run when the Google Visualization API is loaded.
+  google.setOnLoadCallback(drawChart);
+
+  // Callback that creates and populates a data table,
+  // instantiates the pie chart, passes in the data and
+  // draws it.
+  function drawChart() {
+    // Create the data table.
+    var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Data');
+  data.addColumn('number', 'Mínima São Roque');
+        data.addColumn('number', 'Máxima São Roque');
+        data.addColumn('number', 'Mínima ');
+        data.addColumn('number', 'Máxima ');
+    
+    var data2 = new google.visualization.DataTable();
+        data2.addColumn('string', 'Data');
+        data2.addColumn('number', 'São Roque Precipitação');
+        data2.addColumn('number', ' Precipitação');
+    
+    var data3 = new google.visualization.DataTable();
+        data3.addColumn('string', 'Data');
+        data3.addColumn('number', 'Mínima São Roque');
+        data3.addColumn('number', 'Máxima São Roque');
+        data3.addColumn('number', 'Mínima ');
+        data3.addColumn('number', 'Máxima ');
+        
+  data.addRows([
+  ['1/2018',0,0,0,0],['2/2018',0,0,0,0],['3/2018',0,0,0,0],['4/2018',0,0,0,0],['5/2018',0,0,0,0],['6/2018',0,0,0,0],['7/2018',0,0,0,0],['8/2018',0,0,0,0],['9/2018',0,0,0,0],['10/2018',0,0,0,0],['11/2018',0,0,0,0],['12/2018',0,0,0,0],['1/2019',0,0,0,0],['2/2019',0,0,0,0],['3/2019',0,0,0,0],['4/2019',0,0,0,0],['5/2019',0,0,0,0],['6/2019',0,0,0,0],['7/2019',0,0,0,0],['8/2019',0,0,0,0],['9/2019',0,0,0,0],['10/2019',0,0,0,0],['11/2019',0,0,0,0],['12/2019',0,0,0,0],['1/2020',0,0,0,0],['2/2020',0,0,0,0],['3/2020',0,0,0,0],['4/2020',0,0,0,0],['5/2020',0,0,0,0],['6/2020',0,0,0,0],['7/2020',0,0,0,0],['8/2020',0,0,0,0],['9/2020',0,0,0,0],['10/2020',0,0,0,0],['11/2020',0,0,0,0],['12/2020',0,0,0,0],['1/2021',0,0,0,0],['2/2021',0,0,0,0],['3/2021',0,0,0,0],['4/2021',0,0,0,0],['5/2021',0,0,0,0],['6/2021',0,0,0,0],['7/2021',0,0,0,0],['8/2021',0,0,0,0],['9/2021',0,0,0,0],['10/2021',0,0,0,0],['11/2021',0,0,0,0],['12/2021',0,0,0,0],['1/2022',0,0,0,0],['2/2022',0,0,0,0],['3/2022',0,0,0,0],['4/2022',0,0,0,0],['5/2022',0,0,0,0],['6/2022',0,0,0,0],['7/2022',0,0,0,0],['8/2022',0,0,0,0],['9/2022',0,0,0,0],['10/2022',14.72,28.51,0,0],['11/2022',12.91,27.14,0,0],['12/2022',16.47,28.72,0,0],['1/2023',17.57,29.14,0,0],['2/2023',19.63,30.68,0,0],['3/2023',18.84,31.91,0,0],['4/2023',16.05,28.21,0,0],['5/2023',13.06,27.65,0,0],['6/2023',10.75,26.03,0,0],['7/2023',11.33,25.48,0,0],['8/2023',13.05,28.62,0,0],['9/2023',15.51,32.22,0,0],['10/2023',18.69,29.81,0,0],['11/2023',17.95,31.17,0,0],['12/2023',18.53,34.10,0,0],['1/2024',19.83,32.96,0,0],['2/2024',20.22,33.51,0,0],['3/2024',20.54,32.88,0,0],['4/2024',18.24,32.28,0,0],['5/2024',15.47,30.35,0,0],['6/2024',11.93,29.67,0,0],['7/2024',11.36,27.27,0,0],['8/2024',10.09,29.25,0,0],['9/2024',15.22,32.89,0,0],['10/2024',18.08,30.52,0,0],['11/2024',18.22,30.77,0,0],['12/2024',19.91,31.77,0,0],['1/2025',20.08,33.14,0,0],['2/2025',20.74,35.12,0,0],['3/2025',19.71,33.97,0,0],['4/2025',18.01,30.36,0,0],['5/2025',13.00,28.09,0,0],['6/2025',11.57,25.50,0,0],['7/2025',9.65,24.97,0,0],['8/2025',11.05,27.53,0,0],['9/2025',14.61,29.51,0,0],['10/2025',16.13,28.15,0,0],['11/2025',16.50,28.86,0,0],['12/2025',19.34,32.47,0,0],  ]);
+
+     data2.addRows([
+     ['1/2018',0,0],['2/2018',0,0],['3/2018',0,0],['4/2018',0,0],['5/2018',0,0],['6/2018',0,0],['7/2018',0,0],['8/2018',0,0],['9/2018',0,0],['10/2018',0,0],['11/2018',0,0],['12/2018',0,0],['1/2019',0,0],['2/2019',0,0],['3/2019',0,0],['4/2019',0,0],['5/2019',0,0],['6/2019',0,0],['7/2019',0,0],['8/2019',0,0],['9/2019',0,0],['10/2019',0,0],['11/2019',0,0],['12/2019',0,0],['1/2020',0,0],['2/2020',0,0],['3/2020',0,0],['4/2020',0,0],['5/2020',0,0],['6/2020',0,0],['7/2020',0,0],['8/2020',0,0],['9/2020',0,0],['10/2020',0,0],['11/2020',0,0],['12/2020',0,0],['1/2021',0,0],['2/2021',0,0],['3/2021',0,0],['4/2021',0,0],['5/2021',0,0],['6/2021',0,0],['7/2021',0,0],['8/2021',0,0],['9/2021',0,0],['10/2021',0,0],['11/2021',0,0],['12/2021',0,0],['1/2022',0,0],['2/2022',0,0],['3/2022',0,0],['4/2022',0,0],['5/2022',0,0],['6/2022',0,0],['7/2022',0,0],['8/2022',0,0],['9/2022',0,0],['10/2022',58.42,0],['11/2022',107.45,0],['12/2022',217.50,0],['1/2023',219.96,0],['2/2023',317.53,0],['3/2023',118.63,0],['4/2023',131.83,0],['5/2023',11.96,0],['6/2023',53.59,0],['7/2023',8.78,0],['8/2023',37.33,0],['9/2023',59.94,0],['10/2023',322.89,0],['11/2023',152.91,0],['12/2023',45.46,0],['1/2024',180.35,0],['2/2024',190.50,0],['3/2024',90.42,0],['4/2024',66.80,0],['5/2024',33.27,0],['6/2024',2.29,0],['7/2024',61.47,0],['8/2024',52.60,0],['9/2024',33.78,0],['10/2024',125.98,0],['11/2024',176.78,0],['12/2024',200.41,0],['1/2025',176.28,0],['2/2025',136.65,0],['3/2025',81.60,0],['4/2025',70.87,0],['5/2025',12.44,0],['6/2025',94.49,0],['7/2025',18.28,0],['8/2025',5.33,0],['9/2025',50.55,0],['10/2025',98.00,0],['11/2025',87.12,0],['12/2025',203.46,0],     ]);
+    
+     data3.addRows([
+     ['1/2018',0,0,0,0],['2/2018',0,0,0,0],['3/2018',0,0,0,0],['4/2018',0,0,0,0],['5/2018',0,0,0,0],['6/2018',0,0,0,0],['7/2018',0,0,0,0],['8/2018',0,0,0,0],['9/2018',0,0,0,0],['10/2018',0,0,0,0],['11/2018',0,0,0,0],['12/2018',0,0,0,0],['1/2019',0,0,0,0],['2/2019',0,0,0,0],['3/2019',0,0,0,0],['4/2019',0,0,0,0],['5/2019',0,0,0,0],['6/2019',0,0,0,0],['7/2019',0,0,0,0],['8/2019',0,0,0,0],['9/2019',0,0,0,0],['10/2019',0,0,0,0],['11/2019',0,0,0,0],['12/2019',0,0,0,0],['1/2020',0,0,0,0],['2/2020',0,0,0,0],['3/2020',0,0,0,0],['4/2020',0,0,0,0],['5/2020',0,0,0,0],['6/2020',0,0,0,0],['7/2020',0,0,0,0],['8/2020',0,0,0,0],['9/2020',0,0,0,0],['10/2020',0,0,0,0],['11/2020',0,0,0,0],['12/2020',0,0,0,0],['1/2021',0,0,0,0],['2/2021',0,0,0,0],['3/2021',0,0,0,0],['4/2021',0,0,0,0],['5/2021',0,0,0,0],['6/2021',0,0,0,0],['7/2021',0,0,0,0],['8/2021',0,0,0,0],['9/2021',0,0,0,0],['10/2021',0,0,0,0],['11/2021',0,0,0,0],['12/2021',0,0,0,0],['1/2022',0,0,0,0],['2/2022',0,0,0,0],['3/2022',0,0,0,0],['4/2022',0,0,0,0],['5/2022',0,0,0,0],['6/2022',0,0,0,0],['7/2022',0,0,0,0],['8/2022',0,0,0,0],['9/2022',0,0,0,0],['10/2022',51.22,97.38,0,0],['11/2022',48.59,96.57,0,0],['12/2022',58.12,95.44,0,0],['1/2023',59.04,96.16,0,0],['2/2023',57.06,91.06,0,0],['3/2023',49.82,89.46,0,0],['4/2023',52.24,89.13,0,0],['5/2023',46.92,89.44,0,0],['6/2023',48.03,89.89,0,0],['7/2023',45.12,90.11,0,0],['8/2023',42.45,88.05,0,0],['9/2023',40.50,87.61,0,0],['10/2023',58.01,87.93,0,0],['11/2023',50.11,91.27,0,0],['12/2023',42.64,88.78,0,0],['1/2024',48.26,86.12,0,0],['2/2024',47.80,86.77,0,0],['3/2024',50.91,86.44,0,0],['4/2024',45.49,87.00,0,0],['5/2024',44.53,87.31,0,0],['6/2024',38.26,87.32,0,0],['7/2024',43.66,87.26,0,0],['8/2024',32.93,88.03,0,0],['9/2024',33.96,85.10,0,0],['10/2024',48.34,84.84,0,0],['11/2024',50.30,86.06,0,0],['12/2024',51.34,85.92,0,0],['1/2025',47.74,85.79,0,0],['2/2025',43.16,86.20,0,0],['3/2025',42.13,85.40,0,0],['4/2025',52.36,85.68,0,0],['5/2025',47.14,90.39,0,0],['6/2025',49.87,88.77,0,0],['7/2025',44.64,87.94,0,0],['8/2025',39.95,87.95,0,0],['9/2025',39.96,85.83,0,0],['10/2025',45.68,85.68,0,0],['11/2025',49.72,86.80,0,0],['12/2025',45.54,87.34,0,0],     ]);
+    
+       // Set chart options
+    var options = {'title':'Temperatura'};
+    var options2 = {'title':'Precipitação',colors:['green', 'orange']};
+    var options3 = {'title':'Umidade do ar'};
+
+    // Instantiate and draw our chart, passing in some options.
+    var chart = new google.visualization.LineChart(document.getElementById('chart_div'));
+    var chart2 = new google.visualization.ColumnChart(document.getElementById('chart_div2'));
+    var chart3 = new google.visualization.LineChart(document.getElementById('chart_div3'));
+        chart.draw(data, options);
+        chart2.draw(data2, options2);
+        chart3.draw(data3, options3);
+  }
+</script>
+
+<table class="table">
+  <tbody>
+  <tr><td>
+<table class="table">
+<thead>
+<tr>
+<th colspan="5" class="notranslate"><center>São Roque</center></th>
+<tr>
+<th rowspan="2"><center>Mês/Ano</center></th>
+<th colspan="2"><center>Temperatura(°C)</center></th>
+<th colspan="2"><center>Umidade do ar(%)</center></th>
+<th rowspan="2"><center>Precipitação(mm)</center></th>
+</tr><tr><th>Mínima Média</th><th>Máxima Média</th><th>Mínima Média</th><th>Máxima Média</th></tr></thead><tbody>
+<tr>
+<td class="number">1/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">2/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">3/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">4/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">5/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">6/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">7/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">8/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">9/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">10/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">11/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">12/2018</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">1/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">2/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">3/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">4/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">5/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">6/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">7/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">8/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">9/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">10/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">11/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">12/2019</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">1/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">2/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">3/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">4/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">5/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">6/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">7/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">8/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">9/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">10/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">11/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">12/2020</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">1/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">2/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">3/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">4/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">5/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">6/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">7/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">8/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">9/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">10/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">11/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">12/2021</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">1/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">2/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">3/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">4/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">5/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">6/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">7/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">8/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">9/2022</td>
+<td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td><td class="number">0</td></tr>
+<tr>
+<td class="number">10/2022</td>
+<td class="number">14.72</td><td class="number">28.51</td><td class="number">51.22</td><td class="number">97.38</td><td class="number">58.42</td></tr>
+<tr>
+<td class="number">11/2022</td>
+<td class="number">12.91</td><td class="number">27.14</td><td class="number">48.59</td><td class="number">96.57</td><td class="number">107.45</td></tr>
+<tr>
+<td class="number">12/2022</td>
+<td class="number">16.47</td><td class="number">28.72</td><td class="number">58.12</td><td class="number">95.44</td><td class="number">217.50</td></tr>
+<tr>
+<td class="number">1/2023</td>
+<td class="number">17.57</td><td class="number">29.14</td><td class="number">59.04</td><td class="number">96.16</td><td class="number">219.96</td></tr>
+<tr>
+<td class="number">2/2023</td>
+<td class="number">19.63</td><td class="number">30.68</td><td class="number">57.06</td><td class="number">91.06</td><td class="number">317.53</td></tr>
+<tr>
+<td class="number">3/2023</td>
+<td class="number">18.84</td><td class="number">31.91</td><td class="number">49.82</td><td class="number">89.46</td><td class="number">118.63</td></tr>
+<tr>
+<td class="number">4/2023</td>
+<td class="number">16.05</td><td class="number">28.21</td><td class="number">52.24</td><td class="number">89.13</td><td class="number">131.83</td></tr>
+<tr>
+<td class="number">5/2023</td>
+<td class="number">13.06</td><td class="number">27.65</td><td class="number">46.92</td><td class="number">89.44</td><td class="number">11.96</td></tr>
+<tr>
+<td class="number">6/2023</td>
+<td class="number">10.75</td><td class="number">26.03</td><td class="number">48.03</td><td class="number">89.89</td><td class="number">53.59</td></tr>
+<tr>
+<td class="number">7/2023</td>
+<td class="number">11.33</td><td class="number">25.48</td><td class="number">45.12</td><td class="number">90.11</td><td class="number">8.78</td></tr>
+<tr>
+<td class="number">8/2023</td>
+<td class="number">13.05</td><td class="number">28.62</td><td class="number">42.45</td><td class="number">88.05</td><td class="number">37.33</td></tr>
+<tr>
+<td class="number">9/2023</td>
+<td class="number">15.51</td><td class="number">32.22</td><td class="number">40.50</td><td class="number">87.61</td><td class="number">59.94</td></tr>
+<tr>
+<td class="number">10/2023</td>
+<td class="number">18.69</td><td class="number">29.81</td><td class="number">58.01</td><td class="number">87.93</td><td class="number">322.89</td></tr>
+<tr>
+<td class="number">11/2023</td>
+<td class="number">17.95</td><td class="number">31.17</td><td class="number">50.11</td><td class="number">91.27</td><td class="number">152.91</td></tr>
+<tr>
+<td class="number">12/2023</td>
+<td class="number">18.53</td><td class="number">34.10</td><td class="number">42.64</td><td class="number">88.78</td><td class="number">45.46</td></tr>
+<tr>
+<td class="number">1/2024</td>
+<td class="number">19.83</td><td class="number">32.96</td><td class="number">48.26</td><td class="number">86.12</td><td class="number">180.35</td></tr>
+<tr>
+<td class="number">2/2024</td>
+<td class="number">20.22</td><td class="number">33.51</td><td class="number">47.80</td><td class="number">86.77</td><td class="number">190.50</td></tr>
+<tr>
+<td class="number">3/2024</td>
+<td class="number">20.54</td><td class="number">32.88</td><td class="number">50.91</td><td class="number">86.44</td><td class="number">90.42</td></tr>
+<tr>
+<td class="number">4/2024</td>
+<td class="number">18.24</td><td class="number">32.28</td><td class="number">45.49</td><td class="number">87.00</td><td class="number">66.80</td></tr>
+<tr>
+<td class="number">5/2024</td>
+<td class="number">15.47</td><td class="number">30.35</td><td class="number">44.53</td><td class="number">87.31</td><td class="number">33.27</td></tr>
+<tr>
+<td class="number">6/2024</td>
+<td class="number">11.93</td><td class="number">29.67</td><td class="number">38.26</td><td class="number">87.32</td><td class="number">2.29</td></tr>
+<tr>
+<td class="number">7/2024</td>
+<td class="number">11.36</td><td class="number">27.27</td><td class="number">43.66</td><td class="number">87.26</td><td class="number">61.47</td></tr>
+<tr>
+<td class="number">8/2024</td>
+<td class="number">10.09</td><td class="number">29.25</td><td class="number">32.93</td><td class="number">88.03</td><td class="number">52.60</td></tr>
+<tr>
+<td class="number">9/2024</td>
+<td class="number">15.22</td><td class="number">32.89</td><td class="number">33.96</td><td class="number">85.10</td><td class="number">33.78</td></tr>
+<tr>
+<td class="number">10/2024</td>
+<td class="number">18.08</td><td class="number">30.52</td><td class="number">48.34</td><td class="number">84.84</td><td class="number">125.98</td></tr>
+<tr>
+<td class="number">11/2024</td>
+<td class="number">18.22</td><td class="number">30.77</td><td class="number">50.30</td><td class="number">86.06</td><td class="number">176.78</td></tr>
+<tr>
+<td class="number">12/2024</td>
+<td class="number">19.91</td><td class="number">31.77</td><td class="number">51.34</td><td class="number">85.92</td><td class="number">200.41</td></tr>
+<tr>
+<td class="number">1/2025</td>
+<td class="number">20.08</td><td class="number">33.14</td><td class="number">47.74</td><td class="number">85.79</td><td class="number">176.28</td></tr>
+<tr>
+<td class="number">2/2025</td>
+<td class="number">20.74</td><td class="number">35.12</td><td class="number">43.16</td><td class="number">86.20</td><td class="number">136.65</td></tr>
+<tr>
+<td class="number">3/2025</td>
+<td class="number">19.71</td><td class="number">33.97</td><td class="number">42.13</td><td class="number">85.40</td><td class="number">81.60</td></tr>
+<tr>
+<td class="number">4/2025</td>
+<td class="number">18.01</td><td class="number">30.36</td><td class="number">52.36</td><td class="number">85.68</td><td class="number">70.87</td></tr>
+<tr>
+<td class="number">5/2025</td>
+<td class="number">13.00</td><td class="number">28.09</td><td class="number">47.14</td><td class="number">90.39</td><td class="number">12.44</td></tr>
+<tr>
+<td class="number">6/2025</td>
+<td class="number">11.57</td><td class="number">25.50</td><td class="number">49.87</td><td class="number">88.77</td><td class="number">94.49</td></tr>
+<tr>
+<td class="number">7/2025</td>
+<td class="number">9.65</td><td class="number">24.97</td><td class="number">44.64</td><td class="number">87.94</td><td class="number">18.28</td></tr>
+<tr>
+<td class="number">8/2025</td>
+<td class="number">11.05</td><td class="number">27.53</td><td class="number">39.95</td><td class="number">87.95</td><td class="number">5.33</td></tr>
+<tr>
+<td class="number">9/2025</td>
+<td class="number">14.61</td><td class="number">29.51</td><td class="number">39.96</td><td class="number">85.83</td><td class="number">50.55</td></tr>
+<tr>
+<td class="number">10/2025</td>
+<td class="number">16.13</td><td class="number">28.15</td><td class="number">45.68</td><td class="number">85.68</td><td class="number">98.00</td></tr>
+<tr>
+<td class="number">11/2025</td>
+<td class="number">16.50</td><td class="number">28.86</td><td class="number">49.72</td><td class="number">86.80</td><td class="number">87.12</td></tr>
+<tr>
+<td class="number">12/2025</td>
+<td class="number">19.34</td><td class="number">32.47</td><td class="number">45.54</td><td class="number">87.34</td><td class="number">203.46</td></tr>
+</tbody></table>
+</td></tbody></table>
+</td></tr><td>Obs: Linhas "zeradas" indicam que houve falha na coleta do mês correspondente</td>
+</tr></tbody></table>
+<div id="chart_div"></div>
+  <div id="chart_div2"></div>
+  <div id="chart_div3"></div>
+      </div>
+  </div>
+</div>
+					</div>
+				  
+				</div>
+			</div>
+<div class="well">
+    <div class="btn-group">
+      <a href="javascript:history.back()" class="btn btn-primary">Voltar</a> <a
+href="http://ciiagro.org.br/" class="btn btn-primary">Início</a>
+    </div>
+  </div>
+		</section>
+
+
+    <!-- Footer
+    ================================================== -->
+    <footer class="footer">
+      <div class="container">
+        <p class="pull-right">
+			<img src="/assets/ico/logo.png">
+			<a href="http://www.daee.sp.gov.br/"><img src="/assets/img/daee.jpg"></a>
+			<a href="http://fehidro.sigrh.sp.gov.br/fehidro/"><img src="/assets/img/fehidro.png"></a>
+			<a href="http://www.fundag.br"><img src="/assets/img/fundag.png" width="150" height="103"></a>
+		</p>
+		
+		<p>Comitê de Bacias Hidrográficas Pardo</p>
+        <p>Portal Agrometeorológico</p>
+        <p>2026 - Todos os direitos reservados.</p>
+        <ul class="footer-links">
+			
+			<li><a href="https://www.ciiagro.org.br">CIIAGRO - Instituto Agronômico</a> - <a href="https://www.fundag.br">Fundag</a></li>
+        </ul>
+      </div>
+    </footer>
+	 <!-- Le javascript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-alert.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-dropdown.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-button.js"></script>
+    <script src="https://www.ciiagro.org.br/assets/js/bootstrap-affix.js"></script>
+  </body>
+</html>

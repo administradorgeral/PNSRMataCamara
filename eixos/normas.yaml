@@ -665,6 +665,39 @@ normas:
       própria. A delimitação da ZA do parque exige fundamento no SNUC e ato competente.
     fonte_externa: fontes_externas/legislacao/resolucao-conama-428-redacao-508-2025.pdf
 
+  - id: lei-organica-sao-roque-1801-1990
+    tipo: lei
+    esfera: municipal
+    numero: "1.801"
+    data: "1990-04-05"
+    assunto: Lei Orgânica do Município de São Roque. Art. 279, caput, incisos I, II, IV e VI e parágrafo único. A Emenda 51/2025 identifica a Estação Experimental do Cambará.
+    citacoes: []
+    eixos: [juridico-territorial, ambiental, gestao]
+    base: Uso sujeito a autorização prévia e preservação dos atributos essenciais. Inclui o manancial Boa Vista e áreas adjacentes até as estradas públicas, Brasital e contíguas descritas, Estação Experimental e patrimônio paisagístico. O texto não estipula o raio da ZA. Conferir territorio/fontes-aguas.json, ref. 2-054, expediente 204719 p. 10 e DO 785 p. 19.
+    fonte_externa: https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990/21-11-2024/m3?Export=Pdf#page=36
+
+  - id: constituicao-estadual-sp-1989
+    tipo: constituicao
+    esfera: estadual
+    numero: "CE-SP/1989"
+    data: "1989-10-05"
+    assunto: Garantias sobre alienação ou transferência de patrimônio de institutos e centros de pesquisa da administração pública (art. 272 e parágrafo único).
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: Proteção condicionada à vinculação patrimonial da área de pesquisa. Sem delimitação automática da zona de amortecimento.
+    fonte_externa: https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html
+
+  - id: lei-estadual-16568-2017-alto-cotia
+    tipo: lei
+    esfera: estadual
+    numero: "16.568"
+    data: "2017-11-10"
+    assunto: A APRM do Alto Cotia compreende parte do Município de Cotia (art. 1º, § 2º).
+    citacoes: []
+    eixos: [juridico-territorial, gestao]
+    base: A divisão hidrográfica do Alto Tietê não define os municípios abrangidos por esta APRM.
+    fonte_externa: https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16568-10.11.2017.html
+
   - id: lei-estadual-9866-1997-apm-mananciais
     tipo: lei
     esfera: estadual

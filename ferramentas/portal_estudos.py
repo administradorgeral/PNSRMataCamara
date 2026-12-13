@@ -290,6 +290,7 @@ def publicar():
     if Path(destaque).name in pedidos:
         ler = (f'<a href="{destino}#conclusao-do-estudo">Conclusão do estudo →</a> '
                f'<a href="{destino}#apta-regional-de-sao-roque">APTA Regional de São Roque →</a> '
+               f'<a href="{destino}#agua-e-clima">Água e clima →</a> '
                f'<a href="{destino}#ate-onde-a-mata-continua">Comparar os quatro setores →</a> '
                f'<a href="{destino}#patrimonio-e-mata">Brasital e Sítio Santo Antônio →</a> '
                f'<a href="{destino}#vias-turismo-e-protecao-da-paisagem">Vias, turismo e paisagem →</a> '

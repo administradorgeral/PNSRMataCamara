@@ -33,7 +33,8 @@ function focarEntorno() {
 }
 function sinalizarParque() {
   const visiveis = camadas.filter(c => c.visivel && ehPda(c));
-  if (visiveis.length && el("legenda-matas").hidden) localizador.addTo(mapa);
+  const apa = camadas.some(c => c.visivel && c.cfg.id === "apa-itupararanga");
+  if ((apa || visiveis.length) && el("legenda-matas").hidden) localizador.addTo(mapa);
   else localizador.remove();
   if (!modoComparar && visiveis.length) el("dica-geo").textContent = visiveis.map(c => c.cfg.nome).join(" · ") + " · PDA 2019";
 }
@@ -371,6 +372,10 @@ const mapaPronto = fetch("dados/camadas.json").then((r) => r.json()).then((dados
   enquadrarTudo();
   if (pedida) {
     if (ehPda(pedida)) focarEntorno();
+    else if (pedida.cfg.id === "apa-itupararanga") {
+      mapa.fitBounds(L.latLngBounds(boundsDe(pedida.cfg)).extend(pontoParque), { padding: [18, 18] });
+      sinalizarParque();
+    }
     else if (pedida.cfg.tipo !== "vetor") mapa.fitBounds(boundsDe(pedida.cfg), { padding: [12, 12] });
     el("dica-geo").textContent = pedida.cfg.nome;
     if (ehPda(pedida)) {

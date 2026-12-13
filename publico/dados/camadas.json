@@ -913,28 +913,24 @@
   {
    "id": "apa-itupararanga",
    "nome": "APA Itupararanga (estadual)",
-   "titulo": "Lei Estadual 11.579/2003 — mananciais, sul do município (o PNMSR fica FORA da APA)",
+   "titulo": "APA Itupararanga e entorno regional. O parque fica fora da APA. Lei Estadual 11.579/2003",
    "tipo": "vetor",
    "arquivo": "dados/vetores/apa-itupararanga.geojson",
-   "feicoes": 2,
+   "feicoes": 1,
    "legenda_cores": [
     {
-     "cor": "#E60000",
-     "texto": "Limite Norte da APA Itupararanga (Divisor Hidrográfico)"
-    },
-    {
-     "cor": "#0070FF",
-     "texto": "Área de Proteção Ambiental da Represa de Itupararanga (APA Itupararanga)"
+     "cor": "#237c86",
+     "texto": "Área de Proteção Ambiental Itupararanga"
     }
    ],
    "metadados": {
-    "procedência": "Integração do hub pd2 sobre a Lei Estadual 11.579/2003 (texto arquivado em fontes_externas/legislacao/); teste espacial 09/12/2026: 0/6.542 pontos do parque dentro da APA — ver eixos/contexto-territorial.yaml"
+    "procedência": "SEMIL, SIGAM/SIAP, feição 1910132. Distância mínima do parque de aproximadamente 4,78 km. A APA tem regime distinto de APM e APRM."
    },
    "bbox": {
-    "oeste": -47.20885,
-    "sul": -23.65388,
-    "leste": -47.02441,
-    "norte": -23.56188
+    "oeste": -47.41375,
+    "sul": -23.846438,
+    "leste": -46.985746,
+    "norte": -23.552779
    }
   },
   {

@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 from urllib.parse import urlsplit
+from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 from tempfile import TemporaryDirectory
 
@@ -31,7 +32,8 @@ def obter(p, item, http_catalogado=False):
     p.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=p.parent) as temp:
         tmp = Path(temp) / p.name
-        pedido = Request(item["origem"], headers={"User-Agent": "Mozilla/5.0 (compatible; AcervoPNMSR/1.0)"})
+        pedido = Request(item["origem"], data=urlencode(item["post"]).encode() if "post" in item else None,
+                         headers={"User-Agent": "Mozilla/5.0 (compatible; AcervoPNMSR/1.0)"})
         with urlopen(pedido, timeout=60) as resp:
             if resp.status != 200 or (urlsplit(resp.url).scheme != "https" and resp.url != item["origem"]):
                 raise ValueError(f"Resposta ou redirecionamento inesperado (HTTP {resp.status})")
@@ -43,7 +45,7 @@ def obter(p, item, http_catalogado=False):
 
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("--catalogo", choices=("za", "lacunas", "camara"), default="za")
+    cli.add_argument("--catalogo", choices=("za", "lacunas", "camara", "aguas"), default="za")
     cli.add_argument("--obter", action="store_true", help="Baixar apenas os ausentes com URL catalogada e SHA conferido")
     cli.add_argument("--http-catalogado", action="store_true",
                      help="Aceitar também endereços de origem HTTP com assinatura já registrada")
@@ -54,8 +56,17 @@ def main():
     total = {"za": 122, "lacunas": 147}.get(args.catalogo)
     if total and [r["n"] for r in dados["referencias"]] != list(range(1, total + 1)):
         raise ValueError("Bibliografia incompleta")
-    if (len({a["id"] for a in dados["arquivos"]}) != len(dados["arquivos"])
-            or any(a["ref"] < 1 or (total and a["ref"] > total) for a in dados["arquivos"])):
+    ids = {a["id"] for a in dados["arquivos"]}
+    if args.catalogo == "aguas":
+        if args.ref:
+            cli.error("Para o catálogo aguas, consulte o índice composto no JSON ou use --buscar.")
+        previstos = {f"{d['id']}-{n:03}" for d in dados["indices"] for n in range(1,d["entradas"]+1)}
+        refs = [n for r in dados["referencias"] for n in r["indice"]]
+        if (len(refs) != len(previstos) or set(refs) != previstos
+                or any(r["id"] not in ids for r in dados["referencias"] if r["situacao"] in ("coletada","anterior"))):
+            raise ValueError("Conferir referências cruzadas dos três índices")
+    if (len(ids) != len(dados["arquivos"])
+            or (args.catalogo != "aguas" and any(a["ref"] < 1 or (total and a["ref"] > total) for a in dados["arquivos"]))):
         raise ValueError("Verificar identificadores das fontes")
     soma = paginas = 0
     erros = []

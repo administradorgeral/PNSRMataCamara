@@ -3,7 +3,7 @@ eixo: juridico-territorial
 eixos_complementares: [ambiental, fisico, gestao, social]
 escopo: Como propor uma zona de amortecimento maior, onde investigar a ampliação e como verificar o fundamento de cada limite?
 documentos: [relatorio-tecnico, anexo-i, anexo-iii, anexo-vi, anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021]
-normas: [stf-adpf-747-749-2021, lei-estadual-9866-1997-apm-mananciais, lei-estadual-11579-2003-apa-itupararanga, lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
+normas: [lei-organica-sao-roque-1801-1990, constituicao-estadual-sp-1989, lei-estadual-16568-2017-alto-cotia, stf-adpf-747-749-2021, lei-estadual-9866-1997-apm-mananciais, lei-estadual-11579-2003-apa-itupararanga, lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
 elaborado_em: 2026-12-12
 revisado_em: 2026-12-13
 elaborado_por: Codex
@@ -47,7 +47,9 @@ referencias_externas:
 
 **O que a lei permite.** O [SNUC, arts. 2º, XVIII, 25 e 27](https://www.planalto.gov.br/ccivil_03/leis/l9985.htm) exige zona de amortecimento para o parque, permite definir limites posteriormente e atribui ao órgão administrador as normas de uso. Há base para justificar uma faixa maior onde a atividade no entorno possa afetar a unidade. A lei não garante uma metragem. A decisão exige identificar a autoridade, o ato, a cartografia e as regras aplicáveis. Os projetos rejeitados em 2026 ficaram fora dos cálculos.
 
-[Ver a APTA e os testes](#apta-regional-de-sao-roque) · [Conferir as 15 questões](#balanco-do-estudo) · [Ver os quatro setores](#ate-onde-a-mata-continua)
+**Há proteção municipal específica.** O [art. 279 da Lei Orgânica de São Roque](https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990/21-11-2024/m3?Export=Pdf#page=36) exige autorização prévia dos órgãos competentes e preservação dos atributos essenciais para os usos que abrange. O inciso I alcança o manancial Boa Vista, a Mata da Câmara e as áreas adjacentes até as estradas públicas. O inciso IV identifica a Estação Experimental do Cambará. Essa proteção justifica examinar as ligações dos dois lados das vias. A referência às estradas não fixa o limite da zona de amortecimento.
+
+[Ver a APTA e os testes](#apta-regional-de-sao-roque) · [Água e clima](#agua-e-clima) · [Conferir as 15 questões](#balanco-do-estudo) · [Ver os quatro setores](#ate-onde-a-mata-continua)
 
 ## Até onde a mata continua
 
@@ -110,9 +112,21 @@ Na reconstrução do mapa ambiental de 2019, 79,34 ha entram exclusivamente na c
 
 **O entorno da unidade de pesquisa merece proteção pela ligação a noroeste.** A [APTA Regional](https://aptaregional.agricultura.sp.gov.br/sao-roque/) informa Avenida Três de Maio, 900. No [cadastro de endereços do IBGE de 2022](https://ftp.ibge.gov.br/Cadastro_Nacional_de_Enderecos_para_Fins_Estatisticos/Censo_Demografico_2022/Arquivos_CNEFE/CSV/Municipio/35_SP/3550605_SAO_ROQUE.zip), o registro 95491362 identifica ali o Centro Agroecológico de Viticultura e Enologia (CAVE). O [boletim da APTA de 2025, p. 9 do PDF, p. 3 impressa](../../../fontes_externas/referenciais/apta-sao-roque-vinhedos-2025.pdf#page=9) situa o vinhedo de ensino e pesquisa na unidade.
 
+**A Estação Experimental tem proteção expressa.** A [Emenda 51, de 09/12/2025, no Diário Oficial 785, p. 19 do PDF](https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/edicoes/306/84-120336792347a1a46f0ed0a8b2d0cae7c413.pdf#page=19) alterou o art. 279, IV. Identifica a Estação Experimental do Cambará no endereço da APTA, com cerca de 440 mil m² e matrículas 4.293, 5.180, 8.422 e 23.778. Situa a área entre o córrego do Rosário e a Rua Capitão Silveira Vieira / Estrada Mário de Andrade. A [justificativa legislativa, pp. 2–3](../../../fontes_externas/aguas/proposta-emenda-82-2025.pdf#page=2) destaca o valor ambiental, científico e educacional. A emenda entrou em vigor com a publicação em 12/12/2025, antes da revisão urbanística rejeitada.
+
+**O que se sabe sobre a área verde?** A [Secretaria de Agricultura de São Paulo](https://agricultura.sp.gov.br/arquivos/12165) informa que a unidade tem **44 hectares**, abriga uma grande área verde urbana e desenvolve pesquisas de cultivo orgânico. Uma [contribuição à revisão municipal, p. 34](https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf#page=34) atribui 81,8% de cobertura florestal à unidade. Faltam o perímetro e a memória de cálculo para confirmar esse percentual.
+
+O [PDA de 2019, tabela 8.3.1-2, pp. 121–122](../../../fontes_externas/pda-2019/pda-2019-texto-integral.pdf#page=121) informa 242,04 ha de vegetação em diferentes estágios nos 264,13 ha da **subzona Mata da Câmara**. Os 91,63% referem-se à subzona inteira. Os [arts. 11 e 12 da LC 103/2020](../../../fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf#page=10) identificam a subzona. O [art. 13, I](../../../fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf#page=13) dá base para conservar vegetação, recuperar áreas de preservação permanente e apoiar pesquisa e monitoramento. Esses artigos não delimitam a propriedade da APTA.
+
+**Qual proteção cabe à unidade de pesquisa?** Se o imóvel integrar o patrimônio de instituto ou centro de pesquisa abrangido pelo [art. 272 da Constituição paulista](https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html), sua alienação ou transferência exige ouvir a comunidade científica e obter aprovação prévia do Legislativo. A exceção do parágrafo único trata de equipamentos e insumos. Essa garantia patrimonial tem finalidade distinta da zona de amortecimento. Para ampliar a zona a noroeste, o fundamento ambiental é o risco de interromper ligações de vegetação com o parque.
+
+O [registro da revisão municipal, p. 177](https://www.saoroque.sp.gov.br/arquivos/etapa_5_anexos_07030452.pdf#page=177) menciona propostas para a unidade de pesquisa na AEIA 4 e os Alagados do Carmo na AEIA 12. O acolhimento na elaboração dos projetos rejeitados em 2026 não alterou o zoneamento vigente. As propostas ficaram fora das medições.
+
 [Abrir a APTA no mapa](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?matas=1&patrimonio=apta&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Conferir os cálculos](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json)
 
 O ponto está a aproximadamente **5 m da face da avenida** no mapa do IBGE e **1.185 m da divisa do parque** no cadastro federal. É a posição do endereço. Uma área de pesquisa pode se estender muito além da entrada. Sem o perímetro da unidade, a hipótese de que as duas áreas se defrontem do outro lado da rua continua sem confirmação. Os círculos abaixo incluem terrenos vizinhos e ficam inteiramente fora da faixa de 500 m do parque.
+
+**A APTA fica em frente ao parque?** No mapa, abra a legenda e escolha **Ver vias entre APTA e parque**. A face da Estrada Mário de Andrade chega a cerca de 7 m da divisa do parque. Já o ponto da mesma estrada mais próximo do endereço da APTA fica a cerca de 883 m do parque. Os dois pontos estão a 1,40 km um do outro em linha reta. O nome da estrada, sozinho, não comprova confrontação. As linhas do IBGE representam lados de quadras em 2022. Não são limites das quatro matrículas, e a distância de 7 m é pequena diante da incerteza cartográfica.
 
 | Raio ao redor do endereço | Mata ligada nos dois mapas sobrepostos | Variação em 33 desenhos | Mesma área ligada nos 33 |
 |---|---:|---:|---:|
@@ -126,7 +140,46 @@ O ponto está a aproximadamente **5 m da face da avenida** no mapa do IBGE e **1
 
 **Onde entra a água.** Ao ampliar a janela para 500 m, 138 m de drenagens cruzam a vegetação ligada, e 7,88 dos 10,12 ha coincidem com a subzona de biodiversidade da carta de 2019. O endereço está cerca de 230 m fora dela. A [menção à Secretaria de Agricultura em 2018](#o-que-fica-de-fora-a-noroeste) não delimita a área experimental nem demonstra redução de enchentes. Para esse trecho, recomendamos conservar a vegetação próxima às drenagens e manter a pesquisa e o ensino compatíveis com essa proteção.
 
+## Água e clima
+
+**Onde a ampliação pode ajudar a proteger a água?** O levantamento no parque encontrou 16 nascentes e 6,98 km de drenagem. Dos 209,95 ha da microbacia do Boa Vista, 102,05 ha ficam no parque. Os outros **107,90 ha ficam fora do parque**. A diferença entre essas áreas não revela quantos hectares ficam além dos 500 m, nem quais contribuem com água para dentro da unidade. O Boa Vista deságua no sistema Aracaí–Guaçu. O relatório registra uso histórico para abastecimento. A posição relativa à captação atual no Aracaí permanece incerta. — evidência: relatorio-tecnico [[p.37]], [[p.38]].
+
+Para justificar a ampliação por esse critério, é preciso mostrar em cada vertente como uma intervenção externa pode levar enxurrada ou sedimento às nascentes e aos cursos do parque. A medida proposta é manter o solo coberto, evitar cortes que concentrem o escoamento e recuperar vegetação junto às drenagens conectadas. Um trecho a jusante pode precisar de proteção própria sem justificar a mesma regra na zona de amortecimento.
+
+[Abrir a drenagem do parque](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?camada=anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Carta hidrográfica do município](../../../fontes_externas/pda-2019/camara-4-2-5-1-hidrografico.pdf#page=1)
+
+### Onde ficam a APA e os Alagados do Carmo?
+
+![O parque fica ao norte da APA Itupararanga, a cerca de 4,78 km. Ao sul, os trechos da Estrada do Carmo. A leste, dois traçados para o Alto Tietê.](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/aguas.svg)
+
+[Ampliar a figura](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/aguas.svg) · [Abrir a APA no mapa](https://administradorgeral.github.io/PNSRMataCamara/mapa.html?camada=apa-itupararanga&estudo=zona-de-amortecimento-e-revisao-rejeitada) · [Conferir medições e série de chuva](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/aguas.json)
+
+**O parque está a cerca de 4,78 km da APA Itupararanga.** A distância mais curta entre as duas divisas foi recalculada com o cadastro do parque no CNUC e o [polígono estadual da SEMIL](https://mapas.semil.sp.gov.br/server/rest/services/SIGAM/Areas_Protegidas_US_DG/MapServer/0/query?objectIds=1910132&outFields=*&outSR=4326&returnGeometry=true&f=geojson). O polígono anterior dá 4,79 km pelo mesmo método. A estimativa antiga de 2,9 km foi corrigida. Mesmo o cenário de 3 km fica fora da APA.
+
+**Os alagados têm valor para a conservação regional.** A [lista de aves de julho de 2022](https://www.aultimaarcadenoe.com.br/aves-dos-alagados-de-sao-roque/) registra 103 espécies em duas visitas e inclui aves ouvidas na mata próxima. O [diagnóstico ambiental municipal, p. 33](../../../fontes_externas/pda-2019/pda-2019-texto-integral.pdf#page=33) identifica o córrego do Carmo. O traçado da Estrada do Carmo no IBGE cruza cinco vezes as linhas de drenagem municipais. Os cinco pontos ficam na APA, entre 10,0 e 10,3 km do parque em linha reta. Eles não identificam a ponte da lista nem delimitam os alagados. As fontes não demonstram fluxo de água ou deslocamento de fauna entre os alagados e o parque. Recomendamos tratar a proteção da várzea como questão própria.
+
+### A proteção de mananciais se aplica aqui?
+
+O [Comitê do Alto Tietê, p. 10](../../../fontes_externas/aguas/cbh-at-2025.pdf#page=10) registra parte de São Roque em sua área. As duas divisões hidrográficas estaduais situam todo o parque na unidade Sorocaba e Médio Tietê (UGRHI 10). Para o Alto Tietê (UGRHI 06), uma atribui 195,65 ha do município e a outra, 3.439,48 ha. A diferença entre bases impede adotar uma delas como medida de área protegida.
+
+A [Lei estadual 16.568/2017, art. 1º, § 2º](https://www.al.sp.gov.br/repositorio/legislacao/lei/2017/lei-16568-10.11.2017.html) inclui na área de proteção e recuperação de mananciais do Alto Cotia apenas parte de **Cotia**. Pertencer à bacia do Alto Tietê não inclui São Roque nessa área. As duas imagens consultadas da Emplasa não exibem proteção sobre o município. A ausência de cor na tela não prova que a incidência de outros regimes seja zero. Veja as [áreas de mananciais do Alto Tietê](https://comiteat.sp.gov.br/areas-de-mananciais/) e os critérios no [balanço](#balanco-do-estudo).
+
+### O que a chuva observada permite concluir?
+
+A estação 112 de São Roque tem 5.141 observações diárias disponíveis na consulta de 2004 a novembro de 2026. Apenas 157 meses têm todos os dias. Na consulta mensal de janeiro de 2000 a novembro de 2026, faltam as 48 linhas de 2014 a 2017. De janeiro de 2018 a setembro de 2022, os cinco campos aparecem zerados nos 57 meses, sem registros diários correspondentes. Descartamos esses zeros como evidência de estiagem.
+
+| Período | Maior chuva diária observada | Dias sem registro |
+|---|---|---|
+| 2023 | 89,20 mm em 08/10 | 2 |
+| 2024 | 82,80 mm em 14/02 | 1 |
+| 2025 | 107,70 mm em 10/12 | 4 |
+| Jan–nov de 2026 | 64,01 mm em 25/10 | 2 |
+
+A chuva forte dá motivo para considerar erosão e escoamento no entorno. O registro municipal não mede diretamente a chuva no parque nem demonstra tendência, frequência de cheias ou largura ótima de proteção. Consulte o CIIAGRO por [dia](https://www.ciiagro.org.br/diario/periodo) e por [mês](https://www.ciiagro.org.br/cpmensal).
+
 ## Patrimônio e mata
+
+O [art. 279, II e VI, e parágrafo único da Lei Orgânica](https://www.legislacaodigital.com.br/SaoRoque-SP/LeisOrdinarias/1801-1990/21-11-2024/m3?Export=Pdf#page=36) contempla a Brasital e as áreas contíguas indicadas entre a Rua São Paulo, a Rua José Daniel Arnóbio e a Avenida Aracaí. Também contempla bens de valor turístico e paisagístico. A definição destes últimos e a disciplina de ocupação previstas no parágrafo dependem de lei. O inciso IV integra a lista protegida no caput, embora não apareça na relação de incisos sobre ocupação do parágrafo único. A proteção ambiental municipal é independente do resultado do processo de tombamento.
 
 **A Brasital e a Mata da Câmara já aparecem juntas no Plano Diretor de 2006.** O [art. 135 da LC 39/2006, pp. 31–32](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=31) prevê um sistema de parques para moradores e turistas. Na Brasital, as diretrizes incluem aproveitar caminhos existentes e privilegiar a flora da região. Na Mata da Câmara, as intervenções devem seguir o plano de manejo. Já o [art. 120, I, p. 26](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=26) destaca o Sítio Santo Antônio e a capela no roteiro turístico do nordeste do município.
 
@@ -156,7 +209,7 @@ As linhas de drenagem somam cerca de 602 m na janela da Brasital e 1.011 m na do
 ### O que está protegido
 
 - **Sítio de Santo Antônio.** A lista do IPHAN registra a **casa e a capela** no processo 214 de 1939, com inscrição no Livro do Tombo das Belas Artes em 22/01/1941. O registro consultado não fornece uma poligonal para toda a vegetação vizinha.
-- **Brasital.** O CONDEPHAAT aprovou a [minuta relativa às casas da vila operária em 2018](../../../fontes_externas/patrimonio/doe-sp-2018-12-20-p52.pdf#page=1) e [manteve a decisão de tombamento da fábrica e das unidades residenciais em 2020](../../../fontes_externas/patrimonio/doe-sp-2020-03-04-p32.pdf#page=1), no processo estadual 59254/2009. Uma [publicação estadual de 2023](../../../fontes_externas/patrimonio/doe-sp-2023-10-25-p37.pdf#page=1) ainda descreve a fábrica como bem em estudo. A consulta não confirmou a resolução final, seu perímetro ou um tombamento federal pelo IPHAN.
+- **Brasital.** O CONDEPHAAT aprovou a [minuta relativa às casas da vila operária em 2018](../../../fontes_externas/patrimonio/doe-sp-2018-12-20-p52.pdf#page=1) e [manteve a decisão de tombamento da fábrica e das unidades residenciais em 2020](../../../fontes_externas/patrimonio/doe-sp-2020-03-04-p32.pdf#page=1), no processo estadual 59254/2009. Uma [publicação estadual de 2023](../../../fontes_externas/patrimonio/doe-sp-2023-10-25-p37.pdf#page=1) ainda descreve a fábrica como bem em estudo. Na [planilha do CONDEPHAAT, aba PDA-BASE 48_DPPC-CONDEPHAAT, linha 1505](https://storageproac.blob.core.windows.net/uploads/2026/09/Deliberac%CC%A7o%CC%83es%20Condephaat%20PDA-BASE%2048_1790703793950.xlsx), a ata 2129 de 11/03/2024 registra que a contestação não foi acolhida. A consulta não confirmou a resolução final, seu perímetro ou um tombamento federal pelo IPHAN.
 - **Sítio Querubim.** A mesma lista federal registra o **forro da capela**, processo 346 de 1941, no Livro do Tombo Histórico em 15/02/1950. É um bem distinto do Sítio Santo Antônio. O objeto da inscrição e a falta de localização documental segura impedem desenhar uma área para ele.
 
 [Cadastro do IPHAN](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados) · [Lista federal de maio de 2026, linhas 349 e 497](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file) · [Resultados das três bases e dos três raios](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json)
@@ -341,7 +394,7 @@ Para cada faixa, recortamos a vegetação coincidente até a distância externa 
 
 ## Balanço do estudo
 
-A análise cartográfica e documental foi encerrada em 13/12/2026. Das 15 questões, **9 foram respondidas, 2 tiveram resposta parcial, 3 ficaram sem dados suficientes e 1 foi excluída**. Os limites continuam visíveis nas consultas do mapa.
+A análise cartográfica e documental foi encerrada em 13/12/2026. Das 15 questões, **9 foram respondidas, 4 tiveram resposta parcial, 1 ficou sem dados suficientes e 1 foi excluída**. Os limites continuam visíveis nas consultas do mapa.
 
 <!-- balanco-lacunas -->
 
@@ -355,7 +408,7 @@ A análise cartográfica e documental foi encerrada em 13/12/2026. Das 15 quest�
 
 **Decisões judiciais.** Os acórdãos de mérito das [ADPF 747, p. 46](../../../fontes_externas/legislacao/stf-adpf-747-merito-2021.pdf#page=46) e [ADPF 749, pp. 50–51](../../../fontes_externas/legislacao/stf-adpf-749-merito-2021.pdf#page=50) restabeleceram as Resoluções CONAMA 284/2001, 302/2002 e 303/2002 ao invalidar a 500/2020. Na segunda ação, o STF rejeitou o pedido contra a 499/2020. Nenhum desses julgamentos estabelece a distância da zona do parque. [Síntese oficial do STF](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=478437&tip=UN).
 
-**Clima e visitação.** As informações climáticas e as pesquisas de percepção e trilhas dão contexto ao manejo. Não há nesses registros séries locais que permitam estimar a evolução recente dos extremos ou a pressão de visitas por setor. — evidência: relatorio-tecnico [[p.29]], [[p.33]], [[p.134]], [[p.137]], [[p.178]], [[p.185]], [[p.196]], [[p.203]].
+**Clima e visitação.** A [série da estação municipal](#agua-e-clima) complementa o relatório, mas tem interrupções. As pesquisas de percepção e trilhas não medem a evolução do fluxo de visitantes por setor. — evidência: relatorio-tecnico [[p.29]], [[p.33]], [[p.134]], [[p.137]], [[p.178]], [[p.185]], [[p.196]], [[p.203]].
 
 ## Documentos para conferir o estudo
 
@@ -426,6 +479,14 @@ A análise cartográfica e documental foi encerrada em 13/12/2026. Das 15 quest�
 - O art. 135 da LC 39/2006 inclui a Brasital e a Mata da Câmara em um sistema de parques. A AEIA 10 da Brasital é distinta da AEIA 4. A proteção ambiental e o processo estadual da fábrica não autorizam presumir tombamento federal ou continuidade de vegetação. O IPHAN registra a casa e a capela do Sítio de Santo Antônio. — evidência: lc-39-2006-plano-diretor-vigente.pdf, pp.14–16 e pp.31–32, doe-sp-2020-03-04-p32.pdf, p.1, doe-sp-2023-10-25-p37.pdf, p.1 e [IPHAN, linha 349](https://www.gov.br/iphan/pt-br/patrimonio-cultural/patrimonio-material/bens-tombados/2026_05_iphan_t.xlsx/@@download/file) (fontes externas)
 
 - A APTA Regional abriga o CAVE, centro de pesquisa agroecológica. Até 250 m do endereço, 1,44 ha coincidem nas duas bases e estão ligados ao parque no desenho original. O trajeto varia nos 33 alinhamentos. A janela não delimita a propriedade nem comprova o estado de conservação. [Cálculo da APTA](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json). — evidência: apta-sao-roque-vinhedos-2025.pdf, p.9 e CNEFE 95491362 (simulação do projeto com fontes externas)
+
+- Dos 209,95 ha da microbacia Boa Vista, 107,90 ha ficam fora do parque. A área externa à unidade não é uma medida da área externa aos 500 m. A posição da captação atual do Aracaí em relação ao parque segue indeterminada. — evidência: relatorio-tecnico [[p.37]], [[p.38]] (primária e interpretação)
+
+- A APA Itupararanga fica a cerca de 4,78 km do parque. Os cinco cruzamentos entre a Estrada do Carmo e as drenagens mapeadas ficam na APA, a cerca de 10 km do parque. Eles não comprovam ligação ecológica com o Boa Vista. — evidência: SEMIL, SIAP 1910132, CNUC 5060.35.3845, vias IBGE 2022 e [cálculos sobre as linhas municipais](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/aguas.json) (simulação do projeto com fontes externas)
+
+- A Lei Orgânica protege as adjacências da Mata da Câmara até as estradas públicas. A Emenda 51 identifica a Estação Experimental no endereço da APTA. A Estrada Mário de Andrade aparece junto ao parque e é referência da estação. Os pontos mais próximos de cada referência estão a 1,40 km entre si. — evidência: [expediente 204719, p. 10](https://saoroque.siscam.com.br/arquivo?Id=204719#page=10), [Diário Oficial 785, p. 19](https://ecrie.com.br/Sistema/Conteudos/DiarioOficial/edicoes/306/84-120336792347a1a46f0ed0a8b2d0cae7c413.pdf#page=19) e [faces do IBGE](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/patrimonio.json) (interpretação e simulação do projeto com fontes externas)
+
+- A unidade de pesquisa tem 44 ha. A aplicação do art. 272 da Constituição paulista depende da vinculação patrimonial. Essa garantia não define a zona de amortecimento nem a cobertura florestal do imóvel. — evidência: [Secretaria de Agricultura](https://agricultura.sp.gov.br/arquivos/12165) e [Constituição estadual](https://www.al.sp.gov.br/repositorio/legislacao/constituicao/1989/constituicao-0-05.10.1989.html) (interpretação com fontes externas)
 
 ## Relações entre eixos
 

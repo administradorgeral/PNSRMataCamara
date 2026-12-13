@@ -11,11 +11,11 @@ relacoes:
 
   # --- contenção e pertencimento territorial ---
 
-  - id: ctx-pnmsr-contido-microbacia-boa-vista
+  - id: ctx-pnmsr-sobreposto-microbacia-boa-vista
     sujeito: pnmsr-mata-da-camara
-    predicado: contido-em
+    predicado: sobreposto-a
     objeto: microbacia-corrego-boa-vista
-    base: o parque é o corpo central da microbacia do Córrego Boa Vista — 102,05 ha dos 209,95 ha da microbacia (48,6%), com 16 nascentes mapeadas a campo e 6,98 km de drenagem; o relevo e a drenagem do parque organizam-se por essa microbacia, não por recorte administrativo
+    base: parque e microbacia do Boa Vista compartilham 102,05 ha. Dos 209,95 ha da microbacia, 107,90 ha ficam fora do parque. O levantamento no parque identificou 16 nascentes e 6,98 km de drenagem.
     evidencia: relatorio-tecnico [[p.37]]
     confianca: alta
 
@@ -39,8 +39,8 @@ relacoes:
     sujeito: pnmsr-mata-da-camara
     predicado: fora-de
     objeto: apa-itupararanga
-    base: o PNMSR não está contido na APA Itupararanga; teste espacial sobre 6.542 amostras (~5 m) da poligonal contra o limite da APA deu 0 interseções, com o parque ~2,9 km ao norte do limite — a proteção deve ler-se pelo bioma e pelo SNUC municipal, não pela APA
-    evidencia: eixos/contexto-territorial.yaml (teste espacial, validador 07); fontes_externas/legislacao/lei-estadual-11579-2003-criacao-apa-itupararanga.pdf, p.1
+    base: o PNMSR fica fora da APA Itupararanga. A menor distância entre as divisas do CNUC e do SIAP é cerca de 4,78 km. A simulação até 3 km não alcança a APA. Proteção do entorno e regime de mananciais têm fundamentos próprios.
+    evidencia: publico/dados/entorno/aguas.json, SEMIL 1910132 e CNUC 5060.35.3845. Lei Estadual 11.579/2003, art. 1º.
     confianca: alta
 
   - id: ctx-microbacia-boa-vista-contida-bacia-aracai
@@ -51,13 +51,13 @@ relacoes:
     evidencia: relatorio-tecnico [[p.37]]
     confianca: alta
 
-  - id: ctx-pnmsr-montante-captacao-aracai
+  - id: ctx-pnmsr-contido-ugrhi-10
     sujeito: pnmsr-mata-da-camara
-    predicado: montante-de
-    objeto: sistema-produtor-aracai
-    base: as águas do parque correm pelo Boa Vista até o Aracaí, um dos quatro pontos de captação (~80% do abastecimento público municipal, com Sorocamirim, Canguera e Junqueira) — o parque conserva nascentes e qualidade de água a montante do sistema produtor; a posição exata da captação no Aracaí não está arquivada
-    evidencia: relatorio-tecnico [[p.37]]; fontes_externas/estudos-pdm-2026/ata-audiencia-quilombo.pdf, p.3 (fonte externa)
-    confianca: media
+    predicado: contido-em
+    objeto: ugrhi-10
+    base: as duas bases de bacias colocam o parque na UGRHI 10. Elas divergem no limite com a UGRHI 06 em São Roque. A posição do parque em relação à captação atual no Aracaí é indeterminada.
+    evidencia: publico/dados/entorno/aguas.json, LimiteUGRHI e LimiteSubBacias2013, CNUC 5060.35.3845
+    confianca: alta
 
   # --- papel no território municipal ---
 
@@ -65,7 +65,7 @@ relacoes:
     sujeito: pnmsr-mata-da-camara
     predicado: significa-para
     objeto: sao-roque-municipio
-    base: para o município, o parque é a maior área verde conservada da região central, conserva as nascentes e a qualidade da água do Boa Vista — que já abasteceu a cidade no passado e segue a montante da captação do Aracaí — e dá suporte ao turismo da Estância (trilhas, educação ambiental); é também o elemento existente mais maduro da estrutura verde demandada nas audiências do PDM
+    base: para o município, o parque é a maior área verde conservada da região central, conserva as nascentes e a qualidade da água do Boa Vista — que já abasteceu a cidade no passado — e dá suporte ao turismo da Estância (trilhas, educação ambiental); é também o elemento existente mais maduro da estrutura verde demandada nas audiências do PDM
     evidencia: relatorio-tecnico [[p.11]] (maior área verde conservada), [[p.37]] (abastecimento passado), [[p.38]] (qualidade da água), [[p.38]] (uso público); fontes_externas/estudos-pdm-2026/ata-audiencia-centro.pdf, p.4 (fonte externa)
     confianca: alta
 
