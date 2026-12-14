@@ -215,9 +215,19 @@ Os três novos documentos Word entram exclusivamente como índice de descoberta 
 
 ## D28 [2026-12-14] Publicação de derivados cartográficos de leitura
 
-Derivados norte-up das Cartas I, III, IV e VIII podem ser publicados junto à análise, desde que identificados como derivados regeneráveis, vinculados ao original por procedência e hash/manifesto, com geometria e legenda preservadas, advertência de que não substituem a fonte e sem emprego para incidência por imóvel. A orientação serve à compreensão cidadã e à comparação entre pranchas, não altera o mapa normativo nem fecha a confirmação da edição promulgada. Para a Carta VIII, a imagem pública deve ser o derivado da prancha integral `cartaVIII.pdf` (acervo PMD 2006), nunca renomeada como a cópia “Emenda 09”; as cópias municipais e lakehouse permanecem acessíveis como fontes distintas. Os originais externos são imutáveis; imagem pública derivada pode ser regenerada a partir do PDF de origem.
+Derivados norte-up das Cartas I, III, IV e VIII podem ser publicados junto à análise e documentação cidadã, desde que identificados como derivados regeneráveis, vinculados ao original por procedência e hash/manifesto, com geometria e legenda preservadas, advertência de que não substituem a fonte e sem emprego para incidência por imóvel. Uma ferramenta de renderização valida o manifesto, hash original, metadado de origem e orientação antes de gerar os PNGs. A orientação serve à compreensão e à comparação entre pranchas, não altera o mapa normativo nem fecha a confirmação da edição promulgada. Para a Carta VIII, a imagem pública deve ser o derivado da prancha integral `cartaVIII.pdf` (acervo PMD 2006), nunca renomeada como a cópia “Emenda 09”; as cópias municipais e lakehouse permanecem acessíveis como fontes distintas. Os originais externos são imutáveis; imagem pública derivada pode ser regenerada a partir do PDF de origem.
 
 
 ## D29 [2026-12-14] Ícone explícito para o portal em subcaminho
 
 Declarar favicon vetorial local e relativo à raiz do portal nos documentos gerados. Isso evita o pedido implícito do navegador a `/favicon.ico` na raiz do domínio — fora do prefixo do GitHub Pages deste projeto — e elimina o 404 confirmado sem criar dependência externa. O SVG é identidade visual simples do parque, servido localmente; documentar em `docs/portal-gis.md`.
+
+
+## D30 [2026-12-14] Valor probatório da rotulagem municipal de cartas
+
+A presença de uma prancha na página municipal “Consulta Pública — Revisão do Plano Diretor” ou no grupo “Mapas Vigentes” confirma publicação/custódia municipal, não por si só promulgação ou incorporação como anexo legal. Mesmo SHA-256 entre o PDF hoje servido e uma cópia arquivada só prova identidade dos bytes. Manter a carta como cópia de conferência e distinguir da prancha integral usada no derivado até localizar o ato promulgado/anexo autenticado ou confirmação formal da Câmara/Prefeitura. Não inferir que a inconsistência de edição altera a lei, sem evidência.
+
+
+## D31 [2026-12-14] Derivados públicos de Cartas I, III, IV e VIII
+
+Consolidar as renderizações norte-up em `publico/dados/cartas/`, regeneráveis de PDFs de leitura locais em `documentos_processados/mapas/`, com exceção do caminho histórico da Carta VIII preservado por compatibilidade com o estudo. O gerador `ferramentas/derivados_cartas.py` confere horizontalidade, metadados de derivação/origem, presença da fonte no manifesto e SHA-256 da cópia original antes de exportar PNGs. `docs/fontes-externas.md` incorpora as imagens, link para os originais e ressalva D30; a análise pública só afirma leitura contextual. D31 não autentica a edição promulgada nem muda D30.

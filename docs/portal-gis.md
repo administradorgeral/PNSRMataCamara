@@ -17,7 +17,7 @@ O CIM usa capítulos com vistas configuradas em `scripts/gerar_mapas_3d_e_storym
 
 A geometria municipal usa grupos GeoJSON, o fundo OSM usa mosaicos e as cartas usam imagens. A transparência, a ordem e a comparação respeitam os tipos do Leaflet. Os controles de navegação identificam a fonte ou o estudo de destino. [Leaflet 1.9.4](https://leafletjs.com/reference-1.9.4.html) · [W3C, propósito dos links](https://www.w3.org/WAI/WCAG22/Understanding/link-purpose-in-context.html)
 
-Com o Python do projeto, `ferramentas/09_qa.py` regenera o pacote de busca e o portal de estudos. `ferramentas/portal_estudos.py` também pode ser executado sozinho depois da geração do catálogo de camadas. Os testes `ferramentas/teste_estudos.py` e `ferramentas/teste_leitor.py` aceitam `--largura`, `--canal` e `--base-url` para conferir ambiente local ou publicado.
+Com o Python do projeto, `ferramentas/09_qa.py` regenera o pacote de busca e o portal de estudos. `ferramentas/portal_estudos.py` também pode ser executado sozinho depois da geração do catálogo de camadas. Os PNGs norte-up das Cartas I, III, IV e VIII são publicados por `ferramentas/derivados_cartas.py` a partir dos PDFs de leitura em `documentos_processados/mapas/`; o gerador exige a origem do manifesto, confere SHA-256 do PDF original, verifica metadado de derivação e orientação horizontal, e não modifica a fonte. Os testes `ferramentas/teste_estudos.py` e `ferramentas/teste_leitor.py` aceitam `--largura`, `--canal` e `--base-url` para conferir ambiente local ou publicado.
 
 ## Posição das cartas no mapa
 

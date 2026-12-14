@@ -31,7 +31,7 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 |---|---|---|
 | `documentos_iniciais/` | PDFs de origem (28 arquivos) | **Imutável** — nunca editar/apagar |
 | `documentos_processados/` | Saída gerada: `markdown/`, `tabelas/`, `mapas/`, `placas/`, `catalogo.json`, `triagem.json` | Só regenerar via ferramentas; conteúdo verbatim |
-| `ferramentas/` | `01_triagem.py` a `04_eixos.py` (acervo/eixos), `05_gis.py` (portal), `06_ponto.py` (dossiê por ponto), `07_fontes_externas.py` (manifesto + KMZ→GeoJSON), `08_citacoes.py` (checa citações das análises), `09_qa.py` (gera o pack D16 do portal), `10_indexar_externas.py` (Markdown/OCR por página das normas externas), `escudos_territoriais.py` (teste espacial exploratório, não normativo) | Editável; rodar com o `.venv` do projeto |
+| `ferramentas/` | `01_triagem.py` a `04_eixos.py` (acervo/eixos), `05_gis.py` (portal), `06_ponto.py` (dossiê por ponto), `07_fontes_externas.py` (manifesto + KMZ→GeoJSON), `08_citacoes.py` (checa citações das análises), `09_qa.py` (gera o pack D16 do portal), `10_indexar_externas.py` (Markdown/OCR por página das normas externas), `derivados_cartas.py` (renderiza os mapas norte-up publicados a partir dos PDFs derivados e confere origem/hash/metadata), `escudos_territoriais.py` (teste espacial exploratório, não normativo) | Editável; rodar com o `.venv` do projeto |
 | `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` + `normas.yaml` + `instrumentos.yaml` (mecanismos de proteção com FKs e dispositivo/página da fonte) + `entidades.yaml` + `contexto-territorial.yaml` + `lacunas.yaml`, `indice.json` (gerado), `analises/` | Fontes curadas; norma externa declara fonte; instrumentos têm FKs e dispositivo; contexto usa predicados fechados/FKs; lacunas com ciclo aberta→fechada; `indice.json` só via `04_eixos.py` |
 | `publico/` | Portal de estudos e mapa. Entrada e `estudos/*.html` gerados pelo editorial estático. `mapa.html`, `app.js`, `qa.js`, `qa-ia.js`, `fontes/ver.html`, `navegacao.js` e estilos são manuais. | `05_gis.py` gera a cartografia; `09_qa.py` publica o pacote D16 e chama `portal_estudos.py`. Editar as análises em `eixos/analises/`, a apresentação em `eixos/portal.yaml` e os modelos em `ferramentas/modelos-portal/`. Versionar CSS/JS com `?v=`; carregar `qa-ia.js` depois de `qa.js`. Ver D20 e `docs/portal-gis.md`. |
 | `.github/workflows/` | Deploy automático de `publico/` ao GitHub Pages | Não editar sem necessidade |
@@ -67,6 +67,9 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 
 # portal GIS: regenera publico/ (webp, georef GeoPDF, legendas, fontes)
 ./.venv/Scripts/python.exe ferramentas/05_gis.py
+
+# renderiza as Cartas I, III, IV e VIII norte-up (após gerar PDFs derivados locais)
+./.venv/Scripts/python.exe ferramentas/derivados_cartas.py
 
 # indexação textual/OCR das normas externas para pesquisa por artigo/página (saída regenerável)
 ./.venv/Scripts/python.exe ferramentas/10_indexar_externas.py

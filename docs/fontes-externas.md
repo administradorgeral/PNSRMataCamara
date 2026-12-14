@@ -329,11 +329,17 @@ Usar `fontes_za.py --catalogo d25` para validar assinaturas e páginas, e `entor
 
 ## Cartas vigentes do PMD 2006 em 2026-12-14
 
-O titular do projeto trouxe a pasta original `cartas_vigente_2006/` (13 arquivos,
+O titular do projeto trouxe uma série arquivística de 13 itens (`cartas_vigente_2006/`,
 hashes no [manifesto](../fontes_externas/MANIFESTO.json)): 11 pranchas PDF e 2
-KMZ. São as cartas do processo de revisão do Plano Diretor de 1998 — datadas de
-2006, desenhadas pela consultoria Ambiente Urbano para a Prefeitura da Estância
-Turística de São Roque — cujo resultado normativo são as LCs 39/40/41 de 2006.
+KMZ, datados de 2006 e atribuídos à consultoria Ambiente Urbano para a Prefeitura.
+As folhas se apresentam como produto do processo de revisão do Plano Diretor de
+1998, que resultou nas LCs 39/40/41. **A presença nessa série, a data no carimbo
+e a publicação posterior sob “MAPAS VIGENTES” não autenticam por si só que cada
+prancha seja o anexo cartográfico promulgado de uma dessas leis**; a edição e as
+emendas aprovadas precisam de cotejo com exemplar oficial autenticado ou resposta
+formal da Câmara/Prefeitura. Até lá, as folhas são cópias oficiais/de conferência
+de valor contextual, não certidão de limites cadastrais. Os derivados norte-up
+apresentados abaixo facilitam a leitura, mas não alteram essa qualificação.
 A Carta XI se intitula "Revisão do Plano Diretor de São Roque de 1998" (escala
 1:10.000, base IGC 1979 + vistoria de campo 1998). O texto das pranchas tem
 codificação de fonte CAD parcialmente ilegível na camada de texto; a leitura
@@ -352,6 +358,8 @@ fiel exige a PNG/PDF, não o texto extraído.
 | IX | Sistema viário — vias arteriais (existente, duplicada, proposta) |
 | X | Sistema viário — Mailasqui |
 | XI | Sistema viário — Canguera (2006; revisão do Plano Diretor de 1998) |
+
+**Ressalva de edição jurídica.** A Prefeitura atualmente reúne a série sob “MAPAS VIGENTES” e identifica VIII como “Emenda 09”, IX como “Emenda 12” e VI como “Emenda 30”, além de publicar separadamente as LCs 39/2006 e 40/2006 como vigentes. Essa página estabelece publicação e identificação municipal atual, mas não declara que cada PDF da coleção seja o anexo cartográfico autenticado/promulgado da lei de 2006. Os hashes confirmam identidade entre a cópia baixada e a arquivada, não o vínculo normativo. Até cotejo dos anexos autenticados ou resposta formal da Câmara/Prefeitura, tratamos as pranchas como **cópias oficiais de conferência do conjunto municipal “Mapas Vigentes”**, não como substituto do texto legal ou da edição promulgada. Fontes: [página municipal de consulta](https://www.saoroque.sp.gov.br/servicos/consulta-publica-revisao-plano-diretor) e [Carta VIII, Emenda 09, servida pela Prefeitura](https://www.saoroque.sp.gov.br/arquivos/carta_viii_%28p_aei%29_emenda_09_21102031.pdf).
 
 Conferências feitas: `cartaVIII.pdf` é byte-idêntica à cópia já arquivada em
 `patrimonio/carta-viii-2006-lakehouse.pdf` (SHA-256); a edição de Emenda 09
@@ -382,6 +390,10 @@ pranchas 8 e 9 do Anexo III e o `zoneamentos-pl-2026-rejeitado.geojson`
 rejeitado.
 
 ### Carta I orientada ao norte (derivado de leitura) em 2026-12-14
+
+![Carta I norte-up — macrozoneamento ambiental de São Roque, cópia cartográfica de conferência de 2006. A renderização não substitui a fonte.](../publico/dados/cartas/carta-I-macrozoneamento-ambiental-norte-up.png)
+
+[Prancha integral original, PDF](../fontes_externas/cartas_vigente_2006/carta%20I.pdf#page=1).
 
 A folha da Carta I (`fontes_externas/cartas_vigente_2006/carta I.pdf, p.1`;
 2384×1684 pt, `/Rotate 0`) tem o **bloco do mapa desenhado girado 90° horário
@@ -428,7 +440,11 @@ cartão de leitura é o registro.
 
 ### Carta III orientada ao norte (derivado de leitura) em 2026-12-14
 
-Mesmo tratamento aplicado à Carta III — "MACROZONAS DE USO E OCUPAÇÃO —
+![Carta III norte-up — macrozonas de uso e ocupação, cópia cartográfica de conferência de 2006. A renderização não substitui a fonte.](../publico/dados/cartas/carta-III-macrozonas-uso-ocupacao-norte-up.png)
+
+[Prancha integral original, PDF](../fontes_externas/cartas_vigente_2006/Carta%20III%20%28P_Macrozonas%29.dwg%20alterado-Layout1.pdf#page=1).
+
+A orientação norte-up facilita a leitura, mas não resolve as dúvidas de versão promulgada descritas acima. Mesmo tratamento aplicado à Carta III — "MACROZONAS DE USO E OCUPAÇÃO —
 PERÍMETROS URBANOS E RURAL" (`fontes_externas/cartas_vigente_2006/Carta III
 (P_Macrozonas).dwg alterado-Layout1.pdf`, p.1; 2976×1786 pt, `/Rotate 0`;
 carimbo: projeto Plano Diretor 2005/Revisão de 1998, data 2006, escala
@@ -484,6 +500,10 @@ acima (120,05 ha contidos na feição ZUE-DT) e não certifica divisas
 cadastrais.
 
 ### Carta VIII orientada ao norte (derivado de leitura) em 2026-12-14
+
+![Carta VIII norte-up — áreas de especial interesse, derivado visual da prancha integral do acervo municipal. Não corresponde à cópia Emenda 09.](../publico/dados/cartas/carta-VIII-aeias-interesse-ambiental-norte-up.png)
+
+[Prancha integral original, PDF](../fontes_externas/cartas_vigente_2006/cartaVIII.pdf#page=1) · [Carta VIII Emenda 09 servida pela Prefeitura](https://www.saoroque.sp.gov.br/arquivos/carta_viii_%28p_aei%29_emenda_09_21102031.pdf).
 
 Mesmo tratamento aplicado à Carta VIII — "ÁREAS DE ESPECIAL INTERESSE"
 (`fontes_externas/cartas_vigente_2006/cartaVIII.pdf`, p.1; 2383,9×1683,8 pt,
@@ -564,9 +584,19 @@ e a prancha preserva esse desenho. A análise pública passou a usar
 prancha integral `cartaVIII.pdf` (e não da cópia “Emenda 09”). O derivado está
 identificado na leitura, preserva o original como fonte e não deve ser usado para
 delimitação cadastral; as duas cópias de confronto continuam ligadas em separado.
+
+A cópia publicada da Carta VIII foi gerada pela mesma rotina rastreável, em
+`publico/dados/cartas/carta-VIII-aeias-interesse-ambiental-norte-up.png`, que também
+publica as Cartas I, III e IV. A imagem do estudo e o artefato comum permanecem
+byte-idênticos; os dois caminhos são mantidos por compatibilidade.
+
 ### Carta IV orientada ao norte (derivado de leitura) em 2026-12-14
 
-Mesmo tratamento aplicado à Carta IV — "CARTA IV / PERÍMETRO SÃO ROQUE -
+![Carta IV norte-up — zonas urbanas do Perímetro São Roque, cópia cartográfica de conferência de 2006. A prancha não cobre a gleba inteira e não certifica divisas.](../publico/dados/cartas/carta-IV-zonas-urbanas-perimetro-sede-norte-up.png)
+
+[Prancha integral original, PDF](../fontes_externas/cartas_vigente_2006/Carta%20IV%20%28P_Macrozonas%20Sede%29%20mod-Layout1.pdf#page=1).
+
+A carta da Prefeitura listada sob “MAPAS VIGENTES” é indicada como versão modificada; o derivado de leitura abaixo vem da prancha original `Carta IV ... mod-Layout1.pdf`, por isso as imagens são cópias de conferência distintas. A orientação norte-up melhora a leitura, mas não resolve a dúvida de promulgação descrita na ressalva geral. Mesmo tratamento aplicado à Carta IV — "CARTA IV / PERÍMETRO SÃO ROQUE -
 ZONAS URBANAS / MACROZONAS DE CONSOLIDAÇÃO URBANA"
 (`fontes_externas/cartas_vigente_2006/Carta IV (P_Macrozonas Sede)
 mod-Layout1.pdf`, p.1; 2594,0×1984,0 pt, `/Rotate 0`; carimbo idêntico ao da

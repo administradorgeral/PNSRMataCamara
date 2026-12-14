@@ -25,6 +25,12 @@ def verificar(browser, base, largura, captura):
     if captura:
         page.screenshot(path=captura)
     expect(page.locator(".destaque h2")).to_contain_text("Como ampliar a zona de amortecimento")
+    page.goto(urljoin(base, "estudos/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026.html"))
+    expect(page.locator("h1")).to_contain_text("Quais regras de uso do solo")
+    expect(page.locator(".texto")).to_contain_text("A série publicada pela Prefeitura sob “MAPAS VIGENTES” confirma publicação e identificação")
+    expect(page.locator('a[href*="carta_viii_%28p_aei%29_emenda_09_21102031.pdf"]')).to_have_count(3)
+    assert page.evaluate("document.documentElement.scrollWidth === innerWidth")
+    page.goto(base)
     page.get_by_role("link", name="Conclusão do estudo").click()
     expect(page.locator("#conclusao-do-estudo")).to_be_in_viewport()
     linhas = page.locator("#balanco-lacunas tbody tr")
