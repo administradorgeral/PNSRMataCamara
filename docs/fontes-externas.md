@@ -425,3 +425,60 @@ gleba; o contraste com o ZUE — Desenvolvimento Turístico da LC 40 (que não
 designa a gleba como preservação) permanece o registrado na seção acima. A
 leitura de classe é visual (camada de texto CAD parcialmente ilegível) e o
 cartão de leitura é o registro.
+
+### Carta III orientada ao norte (derivado de leitura) em 2026-12-14
+
+Mesmo tratamento aplicado à Carta III — "MACROZONAS DE USO E OCUPAÇÃO —
+PERÍMETROS URBANOS E RURAL" (`fontes_externas/cartas_vigente_2006/Carta III
+(P_Macrozonas).dwg alterado-Layout1.pdf`, p.1; 2976×1786 pt, `/Rotate 0`;
+carimbo: projeto Plano Diretor 2005/Revisão de 1998, data 2006, escala
+1:50.000, desenhista Wolfenberg, base IBGE 1973 + vistoria de campo 1998 +
+fotos aéreas 1994/2001/2005). A folha também tem o **bloco do mapa girado 90°
+horário**, com legenda e carimbo horizontais na coluna direita. Prova:
+
+1. Grade UTM impressa: eastings `E = 274.000…298.000` (13 rótulos, coluna em
+   x≈2092) crescem para baixo da folha e northings `N = 7.384.000…7.410.000`
+   (14 rótulos, desenhados girados junto com o mapa) crescem para a direita.
+   Linhas vermelhas a cada 114 pt = 2.000 m → 17,545 m/pt nos dois eixos
+   (≈ 1:49.700 impresso, 1:50.000 nominal). Os rótulos E, horizontais na folha,
+   ficam verticais no derivado (leitura de baixo para cima no topo) e os
+   rótulos N ficam horizontais à direita — mesmo aspecto aceito na Carta I.
+2. Rótulos de divisa nos quadrantes reais após giro 90° anti-horário: Itu a NO,
+   Araçariguama a N/NE, Mairinque a O, Itapevi a L, Vargem Grande Paulista a SE
+   (único na camada de texto: "VARGEM" em E≈292.200/N≈7.389.200) e Ibiúna a S —
+   o mesmo conjunto e disposição validados na Carta I.
+3. Contorno municipal oficial (EPSG:31983, `territorio-municipal.geojson`,
+   bounds E 274.627–296.740 / N 7.382.542–7.409.302) sobreposto ao derivado
+   coincide com o desenho da prancha em todo o perímetro; o polígono federal do
+   parque (CNUC 5060.35.3845) cai exatamente na gleba desenhada.
+
+Derivado de leitura, regenerável, **não substitui o original** (fontes
+intocadas): `documentos_processados/mapas/carta-III-macrozonas-uso-ocupacao-norte-up.pdf`
+(2562×2200 pt) — bloco do mapa (corte em x=2200, que inclui a linha de moldura
+compartilhada com a caixa de legenda em x=2196,6) girado 90° anti-horário +
+carimbo/legenda horizontais alinhados ao topo + borda esquerda da caixa de
+legenda redesenhada (a linha compartilhada virou o topo da moldura do mapa) +
+seta "N.M." recolocada girada no mesmo lugar: na folha ela é uma rosa de eixo
+horizontal (apex em x 2612,8; pontas decorativas y 1268,6–1324,4; rótulo "N.M."
+como geometria CAD em x 2614–2620) apontando para o norte da grade impressa, e
+no derivado aponta para cima. Geração por pymupdf `show_pdf_page` (vetor e
+texto preservados: 269 palavras do original, sem perdas), metadata declara a
+derivação. Conferências: `carta-III-macrozonas-uso-ocupacao-norte-up-conferencia-territorio.png`
+e `carta-III-macrozonas-uso-ocupacao-norte-up-leitura-parque.png`.
+
+Leitura territorial (uso e ocupação, distinta do macrozoneamento ambiental da
+Carta I): a gleba da Mata da Câmara está **integralmente na Zona de
+Urbanização Específica — Desenvolvimento Turístico** (amostragem de cor em 9
+pontos da gleba contra as amostras da legenda: 9/9; confirmada visualmente), na
+faixa de ZUE-DT que acompanha o eixo SP-270/ferrovia a nordeste da mancha
+vermelha da Macrozona de Consolidação Urbana (Perímetro São Roque). Pela nota
+da própria prancha ("Fazem parte do Perímetro Urbano a Macrozona de
+Urbanização Específica e a Macrozona de Consolidação Urbana"), a gleba é
+perímetro urbano por ZUE, fora dos quatro perímetros de consolidação (São
+Roque, Mailasqui, São João Novo, Canguera). As duas pranchas de 2006, lidas
+juntas, dão o quadro completo: **uso turístico-urbano designado (Carta III,
+ZUE-DT) + severa restrição ambiental à ocupação (Carta I)** — nenhuma das duas
+designa a área como preservação, que decorre do ato de criação (Lei 2.499/1999)
+e dos regimes SNUC/bioma. O achado é coerente com o confronto vetorial da seção
+acima (120,05 ha contidos na feição ZUE-DT) e não certifica divisas
+cadastrais.
