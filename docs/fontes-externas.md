@@ -482,3 +482,83 @@ designa a área como preservação, que decorre do ato de criação (Lei 2.499/1
 e dos regimes SNUC/bioma. O achado é coerente com o confronto vetorial da seção
 acima (120,05 ha contidos na feição ZUE-DT) e não certifica divisas
 cadastrais.
+
+### Carta VIII orientada ao norte (derivado de leitura) em 2026-12-14
+
+Mesmo tratamento aplicado à Carta VIII — "ÁREAS DE ESPECIAL INTERESSE"
+(`fontes_externas/cartas_vigente_2006/cartaVIII.pdf`, p.1; 2383,9×1683,8 pt,
+`/Rotate 0`; carimbo: projeto Plano Diretor 2005/Revisão de 1998, data 2006,
+escala 1:50.000, desenhista Wolfenberg, base "BGE 1973" e "VISTORIA DE CAMO
+1996" (sic — provavelmente IBGE/campo, como impresso) + fotos aéreas
+1994/2001/2005). A folha tem o mesmo **bloco do mapa girado 90° horário** das
+Cartas I e III, com legenda e carimbo horizontais na coluna direita — e o texto
+CAD está legível (712 palavras). Prova:
+
+1. Grade UTM impressa: eastings `E = 274.000…298.000` (13 rótulos, coluna em
+   x≈1791) crescem para baixo da folha e northings `N = 7.384.000…7.412.000`
+   (15 rótulos, linha em y≈1594) crescem para a direita. Linhas vermelhas a
+   cada 113,4 pt = 2.000 m → 17,64 m/pt nos dois eixos (isotrópica; ≈
+   1:49.700 impresso, 1:50.000 nominal). Os rótulos E ficam verticais no topo
+   do derivado e os N horizontais à direita — mesmo aspecto aceito nas Cartas
+   I e III.
+2. Rótulos de divisa nos quadrantes reais após giro 90° anti-horário: Itu a NO,
+   Araçariguama a NE, Itapevi a L, Vargem Grande Paulista a SE, Mairinque a
+   O/SO e Ibiúna a S — o mesmo conjunto e disposição validados nas Cartas I e
+   III.
+3. Contorno municipal oficial (EPSG:31983, `territorio-municipal.geojson`,
+   bounds E 274.627–296.740 / N 7.382.542–7.409.302) sobreposto ao derivado
+   coincide com o desenho da prancha em todo o perímetro; o polígono federal do
+   parque (CNUC 5060.35.3845) cai exatamente na gleba desenhada.
+
+Derivado de leitura, regenerável, **não substitui o original** (fontes
+intocadas):
+`documentos_processados/mapas/carta-VIII-aeias-interesse-ambiental-norte-up.pdf`
+(2163,7×1904 pt) — bloco do mapa (corte em x=1904, que inclui a linha de
+moldura compartilhada com a caixa de legenda em x=1900,2) girado 90°
+anti-horário + carimbo/legenda horizontais alinhados ao topo + borda esquerda
+da caixa de legenda redesenhada + seta "N.M." recolocada girada no mesmo lugar:
+na folha é uma rosa de eixo horizontal (apex em x 2316,4; pontas decorativas y
+1216,6–1272,4) com rótulo "N.M." **como texto** — no derivado, a cópia original
+branqueada permanece extraível sob o retângulo (713 palavras no derivado contra
+712 no original; nenhuma outra diferença). Geração por pymupdf `show_pdf_page`
+(vetor e texto preservados), metadata declara a derivação. Conferências:
+`carta-VIII-aeias-interesse-ambiental-norte-up-conferencia-territorio.png` e
+`carta-VIII-aeias-interesse-ambiental-norte-up-leitura-parque.png`.
+
+Leitura territorial (AEIAs, AEIUs e AEISs — a camada ambiental da LC 39/2006): a
+legenda traz 11 AEIAs, 5 AEIUs e 3 AEISs com três swatches de classe
+(verde-menta 125/255/190 = AEIA; laranja 255/190/0 = AEIU;
+laranja-avermelhado 255/62/0 = AEIS). A gleba da Mata da Câmara está **pintada
+na classe AEIA e rotulada "AEIA 4 – Mata da Câmara" na própria prancha**
+(rótulo centrado em E≈283.900/N≈7.396.300, dentro do polígono CNUC; cor da
+gleba = swatch AEIA sobre branco, α≈0,23, com hachura). O polígono AEIA 4
+desenhado **excede o contorno do parque** a oeste/sudoeste/sul: a designação de
+2006 envolve glebas vizinhas na mesma classe de interesse ambiental. No entorno
+imediato: AEIA 5 – Morro do Cruzeiro a SO, AEIA 6 – Morro do Monjolinho a NO,
+AEIA 2 – Morro do Saboó ao N, AEIA 3 – Fazenda São Joaquim a NE e AEIA 7 –
+Bairro do Carmo a SE; a matriz urbana a SO concentra as AEIUs (Centro de São
+Roque, Parque dos Ipês 1 e 2, Horta Municipal) e AEIS. A nota da legenda da
+AEIA 9 ("Várzeas dos rios e córregos", faixas de 30 m ao longo de cada margem)
+reproduz o [art. 78 da
+LC 39/2006](../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=16).
+
+Convergência com o regime vigente: a LC 39/2006 identifica a AEIA 4 – Mata da
+Câmara ([art. 69,
+IV](../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=14))
+e o [art.
+73](../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=15)
+permite que a AEIA 4 receba as áreas verdes de parcelamentos na ZUI e nas ZUE
+de Interesse Turístico e de Desenvolvimento Econômico; o art. 91 da
+[LC 40/2006](../fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf#page=26)
+destina ao menos 10% de áreas verdes públicas fora da gleba, na AIEA da Mata da
+Câmara ou nas AEIAs do Morro do Cruzeiro e do Monjolinho — exatamente as três
+manchas verde-menta que a prancha desenha ao redor da matriz urbana. O mapa
+confirma por cartografia o que o confronto normativo já registrava (ver
+[análise do zoneamento do
+entorno](../eixos/analises/juridico-territorial/zoneamento-do-entorno-apos-rejeicao-dos-pls-2026.md)):
+a designação AEIA não protege por si — a defesa do território decorre do ato de
+criação (Lei 2.499/1999), dos regimes SNUC/bioma e da destinação efetiva
+prevista nos dispositivos citados —, mas o PDM 2006 designou a gleba como AEIA 4
+e a prancha preserva esse desenho. A imagem da Carta VIII embutida na análise
+(`carta-viii-emenda-09.png`, norte à direita) pode ser substituída pelo derivado
+norte-up em decisão própria do portal.
