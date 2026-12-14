@@ -95,7 +95,16 @@ def verificar(browser, base, largura, captura):
     page.goto(base)
     page.get_by_role("link", name="Brasital e Sítio Santo Antônio").click()
     expect(page.locator("#patrimonio-e-mata")).to_be_in_viewport()
-    assert page.locator('img[src$="carta-viii-pmd2006-norte-up.png"]').evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
+    img_carta = page.locator('img[src$="carta-viii-pmd2006-norte-up.png"]')
+    assert img_carta.evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
+    link_integral = img_carta.locator("xpath=ancestor::a[1]").get_attribute("href")
+    assert link_integral.endswith("carta-VIII-aeias-interesse-ambiental-norte-up.png")
+    assert link_integral.startswith("https://administradorgeral.github.io/PNSRMataCamara/")
+    if base.startswith("https://"):
+        assert page.request.get(link_integral).status == 200
+    from PIL import Image
+    assert Image.open(PUBLICO / "dados/cartas/carta-VIII-aeias-interesse-ambiental-norte-up.png").size == (3246, 2856)
+    assert page.get_by_text("Toque ou clique na prancha", exact=False).count() == 1
     assert page.get_by_text("O derivado não substitui a fonte", exact=False).count() == 1
     page.get_by_role("link", name="Abrir a Brasital no mapa").click()
     legenda = page.locator("#legenda-matas summary")

@@ -31,6 +31,9 @@ CARTAS = {
         "titulo": "Carta VIII — Áreas de Especial Interesse",
         "origem": "fontes_externas/cartas_vigente_2006/cartaVIII.pdf",
         "saida": "../entorno/carta-viii-pmd2006-norte-up.png",
+        "escala": 0.72,
+        "saida_integral": "carta-VIII-aeias-interesse-ambiental-norte-up.png",
+        "escala_integral": 1.5,
     },
 }
 
@@ -66,12 +69,18 @@ def renderizar():
         nomes_origem = {item["origem"], origem_rel}
         if not any(nome in origem for nome in nomes_origem) or "derivado" not in origem.casefold():
             raise ValueError(f"Metadados sem procedência/derivação em {pdf}; fonte {origem_rel}, sha {sha}")
-        scale = min(0.72, 1800 / page.rect.width)
+        scale = item.get("escala", min(0.72, 1800 / page.rect.width))
         pix = page.get_pixmap(matrix=fitz.Matrix(scale, scale), alpha=False, annots=True)
         destino = (SAIDA / item["saida"]).resolve() if item.get("saida") else SAIDA / f"{base}.png"
         destino.parent.mkdir(parents=True, exist_ok=True)
         pix.save(destino, output="png")
         print(f"{item['titulo']}: {pix.width}×{pix.height}, {destino.stat().st_size:,} bytes")
+        if item.get("saida_integral"):
+            escala_integral = item["escala_integral"]
+            integral = page.get_pixmap(matrix=fitz.Matrix(escala_integral, escala_integral), alpha=False, annots=True)
+            destino_integral = SAIDA / item["saida_integral"]
+            integral.save(destino_integral, output="png")
+            print(f"  integral: {integral.width}×{integral.height}, {destino_integral.stat().st_size:,} bytes")
 
 
 if __name__ == "__main__":
