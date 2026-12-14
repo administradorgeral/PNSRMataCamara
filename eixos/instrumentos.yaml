@@ -177,6 +177,35 @@ instrumentos:
       sobre APP, fundos de vale, faixas de escoamento, logradouros ou áreas públicas, entre
       outras hipóteses.
 
+  - id: inst-lc40-zue-it-areas-verdes-mata-camara
+    norma_id: lei-complementar-40-2006
+    artigos: Arts. 88–91, caput e parágrafo único
+    fonte_externa: fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf
+    tipo_mecanismo: compensacao-area-verde
+    aplicabilidade_imediata: vigente-sem-nova-lei
+    eixos: [juridico-territorial, ambiental, gestao]
+    entidades_alcancadas: [pnmsr-mata-da-camara, macrozona-urbanizacao-especifica]
+    termos: [ZUE Interesse Turístico, áreas verdes, AIEA da Mata da Câmara, Perímetro do Vinho, reservas permanentes]
+    evidencias:
+      - pagina_pdf: 26
+        trecho: "Art. 88. Na ZUE - Interesse Turístico"
+      - pagina_pdf: 26
+        trecho: "obrigatoriedade de manutenção de reservas paisagísticas/ambientais permanentes"
+      - pagina_pdf: 26
+        trecho: "I - perímetro 1 - Perímetro do Vinho"
+      - pagina_pdf: 26
+        trecho: "não deverá ser feita na gleba a ser loteada"
+      - pagina_pdf: 26
+        trecho: "AIEA da Mata da Câmara"
+    efeito_pratico: >-
+      Nos três perímetros da ZUE-Interesse Turístico (Vinho, Planalto Verde/Darcy Penteado e
+      Saboó), a ocupação é de baixa densidade com reservas paisagísticas/ambientais permanentes
+      não construídas (art. 88) e a área de sistema viário que não se usar soma-se à verde
+      (art. 90). O art. 91 obriga a destinação de ao menos 10% de áreas verdes públicas fora da
+      gleba, na AIEA da Mata da Câmara ou nas AEIAs do Morro do Cruzeiro e do Monjolinho. É o
+      dispositivo vigente que pode consolidar terras contíguas ao parque na porção sudeste; a
+      destinação efetiva exige ato administrativo e não decorre da sobreposição cartográfica.
+
   - id: inst-lc103-app-municipal-art36
     norma_id: lei-complementar-103-2020-pda
     artigos: Art. 36, I e II
