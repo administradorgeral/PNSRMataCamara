@@ -31,8 +31,8 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 |---|---|---|
 | `documentos_iniciais/` | PDFs de origem (28 arquivos) | **Imutável** — nunca editar/apagar |
 | `documentos_processados/` | Saída gerada: `markdown/`, `tabelas/`, `mapas/`, `placas/`, `catalogo.json`, `triagem.json` | Só regenerar via ferramentas; conteúdo verbatim |
-| `ferramentas/` | `01_triagem.py` a `04_eixos.py` (acervo/eixos), `05_gis.py` (portal), `06_ponto.py` (dossiê por ponto), `07_fontes_externas.py` (manifesto + KMZ→GeoJSON), `08_citacoes.py` (checa citações das análises), `09_qa.py` (gera `publico/dados/qa/pack.json` do "Pergunte ao mapa") | Editável; rodar com o `.venv` do projeto |
-| `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` + `normas.yaml` + `entidades.yaml` (tabela canônica de entidades territoriais) + `contexto-territorial.yaml` (relações com FKs para entidades) + `lacunas.yaml` (fontes), `indice.json` (gerado), `analises/` (julgamentos) | Fontes editáveis com justificativa; norma sem citação no acervo exige `fonte_externa`; contexto com predicados fechados e sujeito/objeto validados contra `entidades.yaml`; lacunas com ciclo aberta→fechada; `indice.json` só via `04_eixos.py` |
+| `ferramentas/` | `01_triagem.py` a `04_eixos.py` (acervo/eixos), `05_gis.py` (portal), `06_ponto.py` (dossiê por ponto), `07_fontes_externas.py` (manifesto + KMZ→GeoJSON), `08_citacoes.py` (checa citações das análises), `09_qa.py` (gera o pack D16 do portal), `10_indexar_externas.py` (Markdown/OCR por página das normas externas), `escudos_territoriais.py` (teste espacial exploratório, não normativo) | Editável; rodar com o `.venv` do projeto |
+| `eixos/` | Eixos de conhecimento: `eixos.yaml` + `vinculos.yaml` + `normas.yaml` + `instrumentos.yaml` (mecanismos de proteção com FKs e dispositivo/página da fonte) + `entidades.yaml` + `contexto-territorial.yaml` + `lacunas.yaml`, `indice.json` (gerado), `analises/` | Fontes curadas; norma externa declara fonte; instrumentos têm FKs e dispositivo; contexto usa predicados fechados/FKs; lacunas com ciclo aberta→fechada; `indice.json` só via `04_eixos.py` |
 | `publico/` | Portal de estudos e mapa. Entrada e `estudos/*.html` gerados pelo editorial estático. `mapa.html`, `app.js`, `qa.js`, `qa-ia.js`, `fontes/ver.html`, `navegacao.js` e estilos são manuais. | `05_gis.py` gera a cartografia; `09_qa.py` publica o pacote D16 e chama `portal_estudos.py`. Editar as análises em `eixos/analises/`, a apresentação em `eixos/portal.yaml` e os modelos em `ferramentas/modelos-portal/`. Versionar CSS/JS com `?v=`; carregar `qa-ia.js` depois de `qa.js`. Ver D20 e `docs/portal-gis.md`. |
 | `.github/workflows/` | Deploy automático de `publico/` ao GitHub Pages | Não editar sem necessidade |
 | `docs/` | Estudos e especificações (`formato-de-conversao.md`, `memoria-de-projeto.md`, `eixos-de-conhecimento.md`, `conhecimento-multidimensional.md`, `gama-conhecimento.md`, `pergunte-ao-mapa.md`, `fontes-externas.md`) | Manter atualizado ao mudar regras; D15 define a arquitetura do "Pergunte ao mapa" (determinístico + BM25 primeiro, LLM só opt-in via pack derivado `09_qa.py`) |
@@ -68,7 +68,13 @@ histórico mora no `registro.md`); datas em ISO-8601; textos em pt-BR.
 # portal GIS: regenera publico/ (webp, georef GeoPDF, legendas, fontes)
 ./.venv/Scripts/python.exe ferramentas/05_gis.py
 
-# pack do "Pergunte ao mapa" — rodar após 02/03/04 quando o acervo ou os eixos mudarem
+# indexação textual/OCR das normas externas para pesquisa por artigo/página (saída regenerável)
+./.venv/Scripts/python.exe ferramentas/10_indexar_externas.py
+
+# teste exploratório de escudos e percolação territorial
+./.venv/Scripts/python.exe ferramentas/escudos_territoriais.py --testar
+
+# pack do "Pergunte ao mapa" — rodar após 02/03/04/10 quando o acervo, eixos ou fontes externas mudarem
 ./.venv/Scripts/python.exe ferramentas/09_qa.py
 ```
 

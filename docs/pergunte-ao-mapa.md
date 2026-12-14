@@ -6,6 +6,24 @@ nosso repositório/GitHub Pages — modelo, dados e tecnologia harmoniosamente
 alinhados para que as pessoas tenham informações corretas para tomar decisões
 informadas?"
 
+## Descoberta por dispositivo e página física (D26, 2026-12-13)
+
+A matriz `eixos/instrumentos.yaml` distingue 21 mecanismos. A primeira evidência em cada ficha é o trecho principal. As demais podem apontar a outra página e até a outra lei, como a LC 40 para a transferência do potencial construtivo. A busca associa um trecho ao instrumento somente se localizar a expressão indicada na página física do PDF correto. O SNUC tem fonte HTML sem página. O expediente 204719 e a Emenda 51 são referências externas, sem transcrição dos arquivos de apoio no pacote.
+
+### Como reproduzir
+
+Na raiz, execute no Python do ambiente virtual, nesta ordem, `ferramentas/10_indexar_externas.py`, `04_eixos.py`, `08_citacoes.py` e `09_qa.py` (todos em `ferramentas/`). O primeiro admite `--apenas lc-39-2006 lc-103-2020`, `--force` e `--validar`. O OCR usa WinRT pt-BR no Windows a 150 dpi. Lotes de até dez páginas ficam em cache por edição e versão. A extração verifica a camada original antes de ordenar o texto nativo, para não confundir a autenticação lateral com o corpo da lei. A ficha em imagem no roteiro estadual usa OCR misto. Três páginas em branco foram conferidas visualmente. A conferência de integridade não garante transcrição perfeita de OCR.
+
+O catálogo local tem 19 PDFs e 654 páginas. O pack traz texto de 16 diplomas, 313 páginas físicas, incluída a folha em branco da LC 39. Os três estudos ficam no catálogo externo por metadados. O limite de 3 MB permanece. `externas.py` valida a edição por SHA-256, prefixo do manifesto, cabeçalho, contagem do PDF e ordem exata dos marcadores. Confere o hash do Markdown e as expressões de cada ficha. O conteúdo integral externo exige PDF na seleção jurídica, rastreado e idêntico ao objeto Git. Uma falha na leitura do Git interrompe a geração. Os PDFs desses resultados são copiados para `publico/fontes/referencias/` pelo gerador e abrem em `#page=N`.
+
+### Consulta e limites
+
+O motor cria o índice local uma vez. A busca jurídica usa frequência inversa de termos, expressões da matriz, número da lei, artigo e identificadores como AEIA 9. A página corta qualquer excerto. Dentro dela o início de artigo, seção, capítulo, título ou anexo separa passagens. Quebras de linha são normalizadas apenas para pesquisa e exibição. Quando o artigo passa à folha seguinte, a continuação identificada pela matriz aparece separada, com sua própria página. A consulta geral aos documentos mantém o BM25. As propostas rejeitadas permanecem no histórico. O ponto tocado continua restrito às camadas D16 autorizadas.
+
+O adaptador da IA usa até dois excertos externos já presentes em `QA.ultimoPacote`. Não completa texto com outras páginas, fichas interpretativas ou áreas de simulação. Os blocos exigem `{identificador} [[p.N]]`. O validador confere o par documento e página enviado. Sem identificador, a saída recebe aviso e fica sem link. A validação atesta o destino da citação, sem julgar a interpretação.
+
+`ferramentas/teste_busca.py --largura 320` testa primeiro resultado, citações, destinos, texto contíguo e interface real por clique, toque e Enter. Admite `--canal msedge`. Não chama o Gemini. A conferência abrange as duas páginas da LC 103, discrimina as regras de APP e Reserva Legal e rejeita um artigo inexistente. O estudo de [drenagem a sudeste](alcance-matas.md) permanece fora da classificação automática por ponto.
+
 ## O que a auditoria dos dados mostrou (09/12/2026)
 
 | Item | Medida | Consequência |

@@ -5,6 +5,7 @@
     "eixos/vinculos.yaml",
     "eixos/normas.yaml",
     "eixos/entidades.yaml",
+    "eixos/instrumentos.yaml",
     "eixos/contexto-territorial.yaml",
     "eixos/lacunas.yaml",
     "documentos_processados/catalogo.json"
@@ -154,6 +155,27 @@
         "lei-federal-13709-2018-lgpd",
         "lei-federal-13105-2015-cpc"
       ],
+      "instrumentos": [
+        "inst-cetesb-017-2026-zoneamento",
+        "inst-codigo-florestal-app-30m",
+        "inst-codigo-florestal-reserva-legal-corredores",
+        "inst-lc103-app-municipal-art36",
+        "inst-lc103-compensacao-rppn-fama",
+        "inst-lc103-eia-municipal-art17",
+        "inst-lc103-fauna-ameacada-art34",
+        "inst-lc103-zppb-mata-camara",
+        "inst-lc39-aeia4-receptora-areas-verdes",
+        "inst-lc39-aeia9-varzeas-30m",
+        "inst-lc39-direito-preempcao-aeis",
+        "inst-lc39-eia-50ha-mue",
+        "inst-lc39-eiv-parecer-ambiental",
+        "inst-lc39-tdc-preservacao",
+        "inst-lc40-proibicao-regularizacao-app",
+        "inst-lc40-zupa-zp-restricao",
+        "inst-lom-art279-emenda51",
+        "inst-mata-atlantica-art11-14",
+        "inst-snuc-za-arts25-27-28"
+      ],
       "lacunas_abertas": []
     },
     "fisico": {
@@ -189,7 +211,19 @@
           "nota": "uso e ocupação do solo"
         }
       ],
-      "normas": [],
+      "normas": [
+        "lei-complementar-39-2006",
+        "lei-complementar-103-2020-pda",
+        "lei-federal-12651-2012-codigo-florestal",
+        "resolucao-conama-303-2002",
+        "lei-estadual-9866-1997-apm-mananciais"
+      ],
+      "instrumentos": [
+        "inst-codigo-florestal-app-30m",
+        "inst-codigo-florestal-reserva-legal-corredores",
+        "inst-lc39-aeia9-varzeas-30m",
+        "inst-lc40-proibicao-regularizacao-app"
+      ],
       "lacunas_abertas": []
     },
     "ambiental": {
@@ -235,6 +269,20 @@
         "lei-federal-15190-2025-lgla",
         "lei-estadual-17348-2021-icms-ambiental",
         "lei-estadual-17892-2024-icms-ambiental"
+      ],
+      "instrumentos": [
+        "inst-codigo-florestal-app-30m",
+        "inst-codigo-florestal-reserva-legal-corredores",
+        "inst-lc103-app-municipal-art36",
+        "inst-lc103-compensacao-rppn-fama",
+        "inst-lc103-fauna-ameacada-art34",
+        "inst-lc103-imunidade-corte-art35",
+        "inst-lc103-psa-desmatamento-evitado",
+        "inst-lc103-zppb-mata-camara",
+        "inst-lc39-aeia9-varzeas-30m",
+        "inst-lc39-eia-50ha-mue",
+        "inst-lc40-zupa-zp-restricao",
+        "inst-mata-atlantica-art11-14"
       ],
       "lacunas_abertas": []
     },
@@ -286,6 +334,9 @@
         "lei-estadual-12780-2007",
         "roteiro-metodologico-sp-2022",
         "roteiro-metodologico-icmbio-2018"
+      ],
+      "instrumentos": [
+        "inst-lc39-eiv-parecer-ambiental"
       ],
       "lacunas_abertas": []
     },
@@ -355,6 +406,21 @@
         "lei-estadual-17348-2021-icms-ambiental",
         "lei-estadual-17892-2024-icms-ambiental",
         "lei-federal-13709-2018-lgpd"
+      ],
+      "instrumentos": [
+        "inst-cetesb-017-2026-zoneamento",
+        "inst-lc103-app-municipal-art36",
+        "inst-lc103-compensacao-rppn-fama",
+        "inst-lc103-eia-municipal-art17",
+        "inst-lc103-imunidade-corte-art35",
+        "inst-lc103-psa-desmatamento-evitado",
+        "inst-lc103-zppb-mata-camara",
+        "inst-lc39-aeia4-receptora-areas-verdes",
+        "inst-lc39-direito-preempcao-aeis",
+        "inst-lc39-eiv-parecer-ambiental",
+        "inst-lc39-tdc-preservacao",
+        "inst-lom-art279-emenda51",
+        "inst-snuc-za-arts25-27-28"
       ],
       "lacunas_abertas": []
     }
@@ -549,7 +615,8 @@
       "citacoes": [],
       "eixos": [
         "juridico-territorial",
-        "gestao"
+        "gestao",
+        "fisico"
       ]
     },
     {
@@ -573,7 +640,8 @@
       "citacoes": [],
       "eixos": [
         "juridico-territorial",
-        "gestao"
+        "gestao",
+        "fisico"
       ]
     },
     {
@@ -743,7 +811,8 @@
       "citacoes": [],
       "eixos": [
         "juridico-territorial",
-        "gestao"
+        "gestao",
+        "fisico"
       ]
     },
     {
@@ -780,7 +849,8 @@
       "citacoes": [],
       "eixos": [
         "ambiental",
-        "juridico-territorial"
+        "juridico-territorial",
+        "fisico"
       ]
     },
     {
@@ -1157,7 +1227,8 @@
       "citacoes": [],
       "eixos": [
         "ambiental",
-        "juridico-territorial"
+        "juridico-territorial",
+        "fisico"
       ]
     },
     {
@@ -1241,6 +1312,793 @@
       "eixos": [
         "juridico-territorial"
       ]
+    }
+  ],
+  "instrumentos": [
+    {
+      "id": "inst-cetesb-017-2026-zoneamento",
+      "norma_id": "resolucao-cetesb-017-2026-p",
+      "artigos": "Arts. 9º, 10 e 11",
+      "fonte_externa": "fontes_externas/d25/resolucao-cetesb-017-2026-p.pdf",
+      "tipo_mecanismo": "licenciamento-previo",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "sao-roque-municipio",
+        "pnmsr-mata-da-camara"
+      ],
+      "termos": [
+        "CETESB",
+        "certidão municipal",
+        "licenciamento estadual",
+        "condicionante"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 3,
+          "trecho": "Artigo 9º"
+        },
+        {
+          "pagina_pdf": 3,
+          "trecho": "Artigo 10"
+        },
+        {
+          "pagina_pdf": 3,
+          "trecho": "Artigo 11"
+        }
+      ],
+      "efeito_pratico": "A CETESB dispensa a apresentação da certidão municipal no licenciamento e exige condicionante de atendimento à legislação municipal. Para os casos sujeitos ao art. 46 do SNUC, a licença ambiental não dispensa aprovação prévia."
+    },
+    {
+      "id": "inst-codigo-florestal-app-30m",
+      "norma_id": "lei-federal-12651-2012-codigo-florestal",
+      "artigos": "Art. 4º, I, a–b, IV e § 10. Arts. 7º e 8º",
+      "fonte_externa": "fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "fisico",
+        "ambiental",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "microbacia-corrego-boa-vista",
+        "bacia-corrego-aracai",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "APP",
+        "preservação permanente",
+        "mata ripária",
+        "nascentes",
+        "largura do córrego"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 5,
+          "trecho": "Art. 4º Considera-se Área de Preservação Permanente"
+        },
+        {
+          "pagina_pdf": 5,
+          "trecho": "menos de 10 (dez) metros"
+        },
+        {
+          "pagina_pdf": 5,
+          "trecho": "nascentes e dos olhos"
+        },
+        {
+          "pagina_pdf": 6,
+          "continuacao_artigo": 4,
+          "trecho": "Em áreas urbanas consolidadas"
+        },
+        {
+          "pagina_pdf": 7,
+          "trecho": "Art. 7º A vegetação"
+        },
+        {
+          "pagina_pdf": 7,
+          "trecho": "Art. 8º A intervenção"
+        }
+      ],
+      "efeito_pratico": "Na regra geral da APP de curso natural perene ou intermitente, excluídos os efêmeros, contam-se 30 m da borda da calha do leito regular se a largura for inferior a 10 m. A partir de 10 m muda a faixa. Conferir nascentes, regras urbanas, conservação e intervenção. O eixo da drenagem não identifica a margem."
+    },
+    {
+      "id": "inst-codigo-florestal-reserva-legal-corredores",
+      "norma_id": "lei-federal-12651-2012-codigo-florestal",
+      "artigos": "Art. 14, I–V e § 1º",
+      "fonte_externa": "fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf",
+      "tipo_mecanismo": "zona-restritiva",
+      "aplicabilidade_imediata": "depende-ato-executivo",
+      "eixos": [
+        "fisico",
+        "ambiental",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "microbacia-corrego-boa-vista",
+        "bacia-corrego-aracai",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "reserva legal",
+        "corredor ecológico",
+        "conectividade florestal"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 10,
+          "trecho": "Art. 14. A localização da área de Reserva Legal"
+        },
+        {
+          "pagina_pdf": 10,
+          "trecho": "a formação de corredores ecológicos"
+        }
+      ],
+      "efeito_pratico": "Ao localizar a Reserva Legal em imóvel rural é preciso considerar corredores com outra reserva, APP, unidade de conservação ou outra área protegida, além da bacia, zoneamento, biodiversidade e fragilidade. A localização depende de aprovação após inscrição no CAR. Um caminho no mapa é hipótese de estudo."
+    },
+    {
+      "id": "inst-lc103-app-municipal-art36",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Art. 36, I e II",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "depende-ato-executivo",
+      "eixos": [
+        "juridico-territorial",
+        "ambiental",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "morro-do-saboo",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "APP municipal",
+        "declarar APP",
+        "valor ambiental excepcional",
+        "vegetação arbórea"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 23,
+          "trecho": "Art. 36 Poderão ser declaradas"
+        },
+        {
+          "pagina_pdf": 24,
+          "continuacao_artigo": 36,
+          "trecho": "constitua elemento de proteção ao solo"
+        },
+        {
+          "pagina_pdf": 24,
+          "continuacao_artigo": 36,
+          "trecho": "Qualquer local que tenha excepcional valor"
+        }
+      ],
+      "efeito_pratico": "O poder público pode declarar APP adicional para vegetação arbórea com as funções previstas ou local de valor excepcional. É preciso demonstrar os requisitos e localizar o ato. A proximidade entre fragmentos serve para selecionar áreas de estudo."
+    },
+    {
+      "id": "inst-lc103-compensacao-rppn-fama",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Arts. 48 e 86",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "compensacao-area-verde",
+      "aplicabilidade_imediata": "depende-regulamentacao",
+      "eixos": [
+        "gestao",
+        "juridico-territorial",
+        "ambiental"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "compensação ambiental",
+        "RPPN",
+        "FAMA",
+        "doação de terreno"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 40,
+          "trecho": "Art. 86"
+        },
+        {
+          "pagina_pdf": 40,
+          "trecho": "Criação de Reserva Particular"
+        },
+        {
+          "pagina_pdf": 28,
+          "trecho": "Art. 48"
+        },
+        {
+          "pagina_pdf": 29,
+          "continuacao_artigo": 48,
+          "trecho": "Fundo de Apoio ao Meio Ambiente"
+        }
+      ],
+      "efeito_pratico": "A compensação pode incluir doação de terreno indicado, recuperação ou pagamento ao FAMA. O art. 86 também prevê RPPN. O cálculo dos valores depende de regulamento específico."
+    },
+    {
+      "id": "inst-lc103-eia-municipal-art17",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Arts. 17, II–III, 18 e 21, I–VI",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "licenciamento-previo",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "gestao",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "sao-roque-municipio",
+        "pnmsr-mata-da-camara"
+      ],
+      "termos": [
+        "EIA municipal",
+        "licenciamento ambiental municipal",
+        "LAMP",
+        "LAMI",
+        "LAMO"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 17,
+          "trecho": "Art. 17 A execução de planos"
+        },
+        {
+          "pagina_pdf": 17,
+          "trecho": "Art. 18 As licenças ambientais"
+        },
+        {
+          "pagina_pdf": 17,
+          "trecho": "Autorização para Intervenção em Vegetação"
+        },
+        {
+          "pagina_pdf": 18,
+          "continuacao_artigo": 21,
+          "trecho": "condicionada à compensação ambiental"
+        }
+      ],
+      "efeito_pratico": "O departamento municipal pode exigir EIA se os impactos justificarem. Vale a competência de cada ente. O art. 18 ressalva licenças federais e estaduais. O art. 21 prevê licenças municipais e compensação pela intervenção em vegetação no âmbito de competência do município."
+    },
+    {
+      "id": "inst-lc103-fauna-ameacada-art34",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Art. 34",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "ambiental",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "reprodução de fauna ameaçada",
+        "vida silvestre"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 23,
+          "trecho": "Art. 34 As áreas que apresentarem"
+        }
+      ],
+      "efeito_pratico": "O artigo restringe a urbanização e o uso danoso em áreas relevantes para a reprodução de animais silvestres ameaçados e menciona a flora rara, endêmica e ameaçada. A continuidade da cobertura, sozinha, não demonstra reprodução."
+    },
+    {
+      "id": "inst-lc103-imunidade-corte-art35",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Art. 35, I–IV e parágrafo único, e art. 37, I–III",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "depende-ato-executivo",
+      "eixos": [
+        "ambiental",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "sao-roque-municipio",
+        "pnmsr-mata-da-camara"
+      ],
+      "termos": [
+        "imunidade ao corte",
+        "imunes ao corte",
+        "recomposição de matas ciliares"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 23,
+          "trecho": "Art. 35. Consideram-se bens"
+        },
+        {
+          "pagina_pdf": 23,
+          "trecho": "declarados imunes ao corte"
+        },
+        {
+          "pagina_pdf": 24,
+          "trecho": "Art. 37 Compete à Secretaria"
+        }
+      ],
+      "efeito_pratico": "A vegetação descrita no art. 35 é de interesse comum. A imunidade ao corte depende de ato motivado do poder público. O art. 37 prevê recomposição, prioridade para matas ciliares e manifestação sobre empreendimentos e supressão."
+    },
+    {
+      "id": "inst-lc103-psa-desmatamento-evitado",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Arts. 49 e 87, II e V",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "incentivo-economico",
+      "aplicabilidade_imediata": "depende-regulamentacao",
+      "eixos": [
+        "gestao",
+        "ambiental"
+      ],
+      "entidades_alcancadas": [
+        "sao-roque-municipio",
+        "pnmsr-mata-da-camara",
+        "morro-do-saboo"
+      ],
+      "termos": [
+        "PSA",
+        "pagamento por serviços ambientais",
+        "desmatamento evitado"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 29,
+          "trecho": "Art. 49"
+        },
+        {
+          "pagina_pdf": 29,
+          "trecho": "desmatamento evitado"
+        },
+        {
+          "pagina_pdf": 41,
+          "trecho": "Art. 87"
+        },
+        {
+          "pagina_pdf": 41,
+          "trecho": "pagamento por serviços ambientais"
+        }
+      ],
+      "efeito_pratico": "O Município pode criar incentivos à manutenção de florestas e ao desmatamento evitado e instituir pagamento por serviços ambientais nas condições da lei. A previsão não comprova programa em operação ou crédito devido."
+    },
+    {
+      "id": "inst-lc103-zppb-mata-camara",
+      "norma_id": "lei-complementar-103-2020-pda",
+      "artigos": "Arts. 12, I e 13, I",
+      "fonte_externa": "fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf",
+      "tipo_mecanismo": "zona-restritiva",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "gestao",
+        "ambiental",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "morro-do-saboo"
+      ],
+      "termos": [
+        "ZPPB",
+        "subzona Mata da Câmara",
+        "Morro do Saboó"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 10,
+          "trecho": "Art. 12 As Zonas Ambientais"
+        },
+        {
+          "pagina_pdf": 10,
+          "trecho": "Mata da Câmara"
+        },
+        {
+          "pagina_pdf": 13,
+          "trecho": "Art. 13 Os objetivos"
+        },
+        {
+          "pagina_pdf": 13,
+          "trecho": "Programa Integral de Restauração"
+        }
+      ],
+      "efeito_pratico": "Mata da Câmara e Morro do Saboó estão entre as subzonas da ZPPB. Seus objetivos incluem proteção da vegetação, restauração de APPs, monitoramento da fauna e homologação de unidades de conservação. O mapa reconstruído não certifica perímetro ou criação de unidade."
+    },
+    {
+      "id": "inst-lc39-aeia4-receptora-areas-verdes",
+      "norma_id": "lei-complementar-39-2006",
+      "artigos": "Art. 73 e parágrafo único. Ver também LC 40/2006, art. 136",
+      "fonte_externa": "fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf",
+      "tipo_mecanismo": "compensacao-area-verde",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "gestao",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "macrozona-urbanizacao-especifica"
+      ],
+      "termos": [
+        "AEIA 4",
+        "áreas verdes",
+        "parcelamento",
+        "Mata da Câmara"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 15,
+          "trecho": "Art. 73. A AEIA 4"
+        },
+        {
+          "pagina_pdf": 15,
+          "trecho": "receptora de áreas verdes"
+        },
+        {
+          "pagina_pdf": 37,
+          "trecho": "Art. 136. Na ZUI",
+          "fonte_externa": "fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf"
+        }
+      ],
+      "efeito_pratico": "A AEIA 4 da Mata da Câmara pode receber áreas verdes de parcelamentos na ZUI e nas ZUE de Interesse Turístico e de Desenvolvimento Econômico para consolidar um parque público. A LC 40 prevê destinos alternativos na ZUI. A escolha e a efetiva destinação ao parque precisam de comprovação."
+    },
+    {
+      "id": "inst-lc39-aeia9-varzeas-30m",
+      "norma_id": "lei-complementar-39-2006",
+      "artigos": "Art. 78, caput e §§ 1º–2º",
+      "fonte_externa": "fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "fisico",
+        "ambiental"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio",
+        "microbacia-corrego-boa-vista",
+        "bacia-corrego-aracai"
+      ],
+      "termos": [
+        "AEIA 9",
+        "várzeas",
+        "mata ciliar",
+        "corredores ecológicos"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 16,
+          "trecho": "Art. 78. A AEIA 9"
+        },
+        {
+          "pagina_pdf": 16,
+          "trecho": "sugere-se incentivo para localização"
+        }
+      ],
+      "efeito_pratico": "A AEIA 9 abrange 30 m em cada margem nas três macrozonas. Nas porções que são APP pelo Código Florestal, o § 1º exige preservar relevo e vegetação ciliar. O § 2º sugere incentivar Reservas Legais contíguas às APPs na Macrozona Rural para formar corredores ecológicos."
+    },
+    {
+      "id": "inst-lc39-direito-preempcao-aeis",
+      "norma_id": "lei-complementar-39-2006",
+      "artigos": "Arts. 12, 31 e 32",
+      "fonte_externa": "fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf",
+      "tipo_mecanismo": "aquisicao-fundiaria",
+      "aplicabilidade_imediata": "depende-lei-especifica-perimetro",
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio",
+        "morro-do-saboo"
+      ],
+      "termos": [
+        "direito de preempção",
+        "preempção",
+        "preferência de compra",
+        "imóveis à venda"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 7,
+          "trecho": "Art. 31. O Município"
+        },
+        {
+          "pagina_pdf": 7,
+          "trecho": "Art. 32. O Direito de Preempção"
+        },
+        {
+          "pagina_pdf": 4,
+          "trecho": "Art. 12. Nas Áreas de Especial Interesse"
+        }
+      ],
+      "efeito_pratico": "O Município pode ter preferência na alienação onerosa de imóvel urbano entre particulares por até cinco anos, renovável na forma da lei. A criação de unidades de conservação e a proteção da paisagem são finalidades possíveis. É preciso verificar a lei de delimitação, a finalidade e o prazo em vigor."
+    },
+    {
+      "id": "inst-lc39-eia-50ha-mue",
+      "norma_id": "lei-complementar-39-2006",
+      "artigos": "Art. 13",
+      "fonte_externa": "fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf",
+      "tipo_mecanismo": "licenciamento-previo",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "ambiental"
+      ],
+      "entidades_alcancadas": [
+        "macrozona-urbanizacao-especifica",
+        "pnmsr-mata-da-camara"
+      ],
+      "termos": [
+        "EIA",
+        "parcelamento superior a 50 hectares"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 4,
+          "trecho": "Art. 13. Além dos casos previstos"
+        }
+      ],
+      "efeito_pratico": "Exige Estudo Prévio de Impacto Ambiental (EIA) em qualquer tipo de parcelamento com área superior a 50 hectares na Macrozona de Urbanização Específica."
+    },
+    {
+      "id": "inst-lc39-eiv-parecer-ambiental",
+      "norma_id": "lei-complementar-39-2006",
+      "artigos": "Arts. 14–18",
+      "fonte_externa": "fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf",
+      "tipo_mecanismo": "licenciamento-previo",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "gestao",
+        "social"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "EIV",
+        "impacto de vizinhança",
+        "parecer do órgão ambiental",
+        "paisagem urbana"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 5,
+          "trecho": "Art. 15. O Estudo de Impacto sobre a Vizinhança"
+        },
+        {
+          "pagina_pdf": 5,
+          "trecho": "Art. 14. Deverão ser objeto"
+        },
+        {
+          "pagina_pdf": 5,
+          "trecho": "parecer do órgão ambiental"
+        },
+        {
+          "pagina_pdf": 5,
+          "trecho": "Art. 17. Os documentos integrantes"
+        },
+        {
+          "pagina_pdf": 5,
+          "trecho": "Art. 18. Poderão ser dispensados"
+        }
+      ],
+      "efeito_pratico": "Quando exigido pelo art. 14, o EIV inclui paisagem e patrimônio natural e cultural. A análise prevê parecer do órgão ambiental e os documentos são públicos. O art. 18 admite dispensa do EIV em hipóteses de EIA, na forma da lei."
+    },
+    {
+      "id": "inst-lc39-tdc-preservacao",
+      "norma_id": "lei-complementar-39-2006",
+      "artigos": "Arts. 33–35. Ver também LC 40/2006, art. 145",
+      "fonte_externa": "fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf",
+      "tipo_mecanismo": "incentivo-economico",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "TDC",
+        "transferência do direito de construir",
+        "potencial construtivo"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 8,
+          "trecho": "Art. 35. Em qualquer terreno edificável"
+        },
+        {
+          "pagina_pdf": 7,
+          "trecho": "Art. 33. O Município autorizará"
+        },
+        {
+          "pagina_pdf": 7,
+          "trecho": "Art. 34. O potencial construtivo"
+        },
+        {
+          "pagina_pdf": 38,
+          "trecho": "Art. 145. Na ZUPA",
+          "fonte_externa": "fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf"
+        }
+      ],
+      "efeito_pratico": "A transferência do direito de construir pode favorecer a preservação ambiental ou paisagística. O art. 35 trata de compensar a porção alienada no terreno remanescente. Os arts. 33–34 tratam de transferência e doação. Para a ZUPA, a LC 40 prevê destino na ZUR-ad até 1,8 no lote receptor."
+    },
+    {
+      "id": "inst-lc40-proibicao-regularizacao-app",
+      "norma_id": "lei-complementar-40-2006",
+      "artigos": "Art. 164, I–II",
+      "fonte_externa": "fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "fisico"
+      ],
+      "entidades_alcancadas": [
+        "sao-roque-municipio",
+        "microbacia-corrego-boa-vista"
+      ],
+      "termos": [
+        "regularização de edificações",
+        "fundos de vale",
+        "escoamento"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 42,
+          "trecho": "Art. 164. Não serão regularizadas"
+        }
+      ],
+      "efeito_pratico": "Nesse regime municipal de regularização de edificações, o artigo veda regularizar avanços sobre APP, fundos de vale, faixas de escoamento, logradouros ou áreas públicas, entre outras hipóteses."
+    },
+    {
+      "id": "inst-lc40-zupa-zp-restricao",
+      "norma_id": "lei-complementar-40-2006",
+      "artigos": "Arts. 139 e 141–144",
+      "fonte_externa": "fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf",
+      "tipo_mecanismo": "zona-restritiva",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "ambiental"
+      ],
+      "entidades_alcancadas": [
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "ZUPA",
+        "zona de preservação ambiental",
+        "desmembramentos",
+        "edificações permanentes"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 38,
+          "trecho": "Art. 143. No interior da ZUPA"
+        },
+        {
+          "pagina_pdf": 37,
+          "trecho": "Art. 139. A ZUPA"
+        },
+        {
+          "pagina_pdf": 38,
+          "trecho": "Art. 141. Na ZUPA"
+        },
+        {
+          "pagina_pdf": 38,
+          "trecho": "Art. 142. Nos desmembramentos"
+        },
+        {
+          "pagina_pdf": 38,
+          "trecho": "Art. 144. Na ZUPA"
+        }
+      ],
+      "efeito_pratico": "Na ZUPA são vedados loteamentos e edificações permanentes nas faixas de 30 m de cada margem. Há condições para desmembramento, exceção na destinação de áreas públicas e usos admitidos. A sigla ZP do mapa requer confronto com a delimitação legal."
+    },
+    {
+      "id": "inst-lom-art279-emenda51",
+      "norma_id": "lei-organica-sao-roque-1801-1990",
+      "artigos": "Art. 279, I, II, IV e VI e parágrafo único. Inciso IV na Emenda 51/2025",
+      "fonte_externa": "fontes_externas/apoio-za/aguas/do-785-emenda-51.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara",
+        "sao-roque-municipio"
+      ],
+      "termos": [
+        "APTA",
+        "Brasital",
+        "Boa Vista",
+        "Estação Experimental",
+        "Emenda 51"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 19,
+          "trecho": "a Estação Experimental, situada no Bairro do Cambará"
+        },
+        {
+          "pagina_pdf": 10,
+          "trecho": "Art. 279. São considerados de relevante interesse",
+          "fonte_externa": "fontes_externas/apoio-za/lacunas/documentos/118a.pdf"
+        }
+      ],
+      "efeito_pratico": "O art. 279 condiciona o uso à autorização e à preservação dos atributos essenciais. Abrange Boa Vista, Mata da Câmara e adjacências até estradas públicas, Brasital e contíguas descritas e a Estação Experimental do Cambará (APTA). A Emenda 51 atualiza o inciso IV. Faltam polígonos das matrículas."
+    },
+    {
+      "id": "inst-mata-atlantica-art11-14",
+      "norma_id": "lei-federal-11428-2006-mata-atlantica",
+      "artigos": "Art. 11, I, b–d",
+      "fonte_externa": "fontes_externas/legislacao/lei-federal-11428-2006-mata-atlantica.pdf",
+      "tipo_mecanismo": "protecao-direta",
+      "aplicabilidade_imediata": "vigente-sem-nova-lei",
+      "eixos": [
+        "ambiental",
+        "juridico-territorial"
+      ],
+      "entidades_alcancadas": [
+        "bioma-mata-atlantica",
+        "pnmsr-mata-da-camara"
+      ],
+      "termos": [
+        "corredores entre remanescentes",
+        "supressão de vegetação",
+        "Mata Atlântica"
+      ],
+      "evidencias": [
+        {
+          "pagina_pdf": 4,
+          "trecho": "Art. 11. O corte e a supressão"
+        },
+        {
+          "pagina_pdf": 4,
+          "trecho": "formar corredores entre remanescentes"
+        }
+      ],
+      "efeito_pratico": "O art. 11 veda corte e supressão de vegetação primária ou em estágio médio ou avançado nas hipóteses previstas, como proteger mananciais, controlar erosão ou proteger o entorno de UC. Para corredores, conferir se os remanescentes conectados são de vegetação primária ou secundária em estágio avançado. O mapa não atesta o estágio."
+    },
+    {
+      "id": "inst-snuc-za-arts25-27-28",
+      "norma_id": "lei-federal-9985-2000",
+      "artigos": "Arts. 25, 27, 28 e 46",
+      "fonte_externa": "https://www.planalto.gov.br/ccivil_03/leis/l9985.htm",
+      "tipo_mecanismo": "zona-restritiva",
+      "aplicabilidade_imediata": "depende-ato-executivo",
+      "eixos": [
+        "juridico-territorial",
+        "gestao"
+      ],
+      "entidades_alcancadas": [
+        "pnmsr-mata-da-camara"
+      ],
+      "termos": [
+        "SNUC",
+        "zona de amortecimento",
+        "redes de abastecimento"
+      ],
+      "evidencias": [],
+      "efeito_pratico": "O SNUC exige zona de amortecimento para o parque. Limites e normas podem ser definidos na criação ou depois. O plano deve abranger a zona e os corredores. O art. 28 trata de usos incompatíveis na unidade. O art. 46 exige aprovação para as redes abrangidas."
     }
   ],
   "documentos": {

@@ -99,8 +99,8 @@ normas:
       institui o Plano Diretor do Município. A LC 82/2015 dispõe sobre regularização
       em AEIS. A Lei 4.988/2019 e o Decreto 9.059/2019 tratam de crédito suplementar.
     citacoes: []
-    eixos: [juridico-territorial, gestao]
-    base: plano diretor vigente do município; qualifica o território no entorno do parque, cria a AEIA 2 (Morro do Saboó, arts. 69, II, 71 e 100, III) e a AEIA 4 (Mata da Câmara) e baseia o PDA 2019
+    eixos: [juridico-territorial, gestao, fisico]
+    base: plano diretor vigente do município; qualifica o território no entorno do parque, cria a AEIA 2 (Morro do Saboó, arts. 69, II, 71 e 100, III), a AEIA 4 (Mata da Câmara) e a AEIA 9 (faixas de 30 m nos cursos d'água, art. 78) e baseia o PDA 2019
     fonte_externa: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf
     observacoes: >-
       NÃO citado no acervo do PNMSR — entra pela corrente externa (D11);
@@ -216,7 +216,10 @@ normas:
     base: parte da cadeia de alterações vigentes do permissivo do solo (o texto-base de 2006 não é a última palavra zona a zona)
     fonte_externa: fontes_externas/legislacao/lc-65-2008-modifica-zoneamento-lc-40-vigente.pdf
     observacoes: >-
-      verificar incidência no ZUE do entorno do PNMSR (comparativo em lac-07)
+      conferida via OCR pt-BR (documentos_processados/externas/lc-65-2008.md):
+      regulamenta o Plano de Urbanização Específica da ZUE — Ocupação Estratégica
+      e Desenvolvimento Econômico (Castello Branco, alterando a LC 48/2008); não
+      altera os parâmetros da ZUE — Interesse Turístico no entorno imediato do PNMSR
 
   - id: lei-complementar-66-2012-zucaer
     tipo: lei
@@ -315,7 +318,7 @@ normas:
       Institui o Plano Diretor Ambiental. O art. 12, I, inclui Mata da Câmara
       entre as quatro subzonas da Zona Prioritária de Proteção à Biodiversidade.
     citacoes: []
-    eixos: [juridico-territorial, gestao]
+    eixos: [juridico-territorial, gestao, fisico]
     base: identificação da norma que o acervo cita apenas como "Plano Diretor Ambiental, 2019" (relatorio-tecnico [[p.12]])
     fonte_externa: fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf
     observacoes: >-
@@ -613,7 +616,7 @@ normas:
       Código Florestal — APP, Reserva Legal e regime de proteção da vegetação
       nativa (texto compilado do Planalto até 2024)
     citacoes: []
-    eixos: [ambiental, juridico-territorial]
+    eixos: [ambiental, juridico-territorial, fisico]
     base: >-
       regime geral da vegetação nativa sob o qual o parque é lido; com a ADPF
       747/749 (STF, 2021) as Resoluções CONAMA 284/2001, 302/2002 e 303/2002
@@ -644,7 +647,7 @@ normas:
       parâmetros, definições e limites das Áreas de Preservação Permanente
       (APP) de reservatórios artificiais e regime de uso do entorno
     citacoes: []
-    eixos: [ambiental, juridico-territorial]
+    eixos: [ambiental, juridico-territorial, fisico]
     base: >-
       define as APP que o acervo usa (córregos, nascentes, reservatórios);
       restaurada pela ADPF 747/749 (STF, 2021) — vigente; o acervo não a cita
@@ -708,7 +711,7 @@ normas:
       diretrizes e normas para proteção e recuperação das bacias hidrográficas
       dos mananciais de interesse regional (regime geral das APM)
     citacoes: []
-    eixos: [juridico-territorial, gestao]
+    eixos: [juridico-territorial, gestao, fisico]
     base: >-
       regime jurídico das APM apontado como lacuna na verificação da APA
       (lac-08); a abrangência efetiva do território de São Roque pelo regime

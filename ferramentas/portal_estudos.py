@@ -192,7 +192,7 @@ def biblioteca_za():
             'Nem todos estudam a área externa ao parque.</p><ul>' + "".join(itens) + '</ul></details>')
 
 
-def publicar():
+def publicar(fontes_qa=()):
     catalogo = carregar_json("documentos_processados/catalogo.json")["documentos"]
     camadas = carregar_json("publico/dados/camadas.json")
     mapas = {c["id"]: c for c in camadas["camadas"] + camadas["vetores"]}
@@ -204,7 +204,7 @@ def publicar():
     analises = {p.relative_to(raiz_md).with_suffix("").as_posix(): p for p in raiz_md.glob("*/*.md")}
     if set(analises) != set(editoria):
         raise ValueError(f"Estudos sem correspondência editorial: {set(analises) ^ set(editoria)}")
-    publicados = set()
+    publicados = set(fontes_qa)
     nomes = {c["id"]: c["nome"] for c in camadas["camadas"]}
     nomes.update({"relatorio-tecnico": "Relatório técnico", "anexo-i": "Anexo I",
                   "anexo-iii": "Anexo III", "anexo-6-4-1-percepcao-da-sociedade-quanto-ao-pnmsr": "Questionário de percepção"})
@@ -292,6 +292,7 @@ def publicar():
                f'<a href="{destino}#apta-regional-de-sao-roque">APTA Regional de São Roque →</a> '
                f'<a href="{destino}#agua-e-clima">Água e clima →</a> '
                f'<a href="{destino}#ate-onde-a-mata-continua">Comparar os quatro setores →</a> '
+               f'<a href="{destino}#drenagem-e-mata-a-sudeste">Drenagem e mata a sudeste →</a>'
                f'<a href="{destino}#patrimonio-e-mata">Brasital e Sítio Santo Antônio →</a> '
                f'<a href="{destino}#vias-turismo-e-protecao-da-paisagem">Vias, turismo e paisagem →</a> '
                f'<a href="{destino}#regime-de-licenciamento-20252026">Licenciamento 2025–2026 →</a> '

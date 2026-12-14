@@ -1,0 +1,838 @@
+{
+  "metodo": "EPSG:31983. Busca a 3 km do CNUC. Setores pelo centroide. Faixas laterais em metros a partir das linhas de drenagem, sem lagos e açudes poligonais.",
+  "limite": "Hipótese de continuidade integral nas faixas. Mede apenas vegetação mapeada. Não delimita APP, AEIA, ZA, imóvel, passagens de fauna nem área restaurável.",
+  "zoneamento_diferenca_15m": {
+    "bases": {
+      "zoneamento-pmd2006-vigente": {
+        "sha256": "803f6bbcfa9bbb180b98bf20678f84d98353f75aaa618c7837c58c9db8c10143",
+        "reparos_na_copia": [],
+        "sem_classe_m2": 0.0,
+        "sobreposicao_m2": 0.0,
+        "uma_classe_ha": {
+          "Consolidação urbana": 0.15,
+          "ZUE-Desenvolvimento Turistico": 37.39,
+          "Densidade Media": 0.0,
+          "Densidade Baixa": 0.0
+        }
+      },
+      "zoneamento-pmd2006-do-kmz": {
+        "sha256": "3bdf4c109c5967b0c2dd2ba64e060cdacb0ccf421f1e59a3bd3f71c274d53dac",
+        "reparos_na_copia": [
+          {
+            "classe": "Central",
+            "motivo": "Self-intersection[281901.015167155 7395250.1319415]",
+            "diferenca_m2": 0.0
+          }
+        ],
+        "sem_classe_m2": 0.0,
+        "sobreposicao_m2": 0.0,
+        "uma_classe_ha": {
+          "Consolidação urbana": 0.15,
+          "ZUE-Desenvolvimento Turistico": 37.39,
+          "Densidade Media": 0.0,
+          "Densidade Baixa": 0.0
+        }
+      },
+      "zoneamento-ambiental-pda2019": {
+        "sha256": "9de636f044f288f4caf319bbe2d340322de4777cda258348cc8f8f46c2742c82",
+        "reparos_na_copia": [],
+        "sem_classe_m2": 30.11,
+        "sobreposicao_m2": 2.8,
+        "uma_classe_ha": {
+          "ZPBIO": 0.0,
+          "ZPED_ESCO": 37.52,
+          "ZPURB": 0.02
+        }
+      }
+    },
+    "classes_iguais_2006_ha": {
+      "Consolidação urbana": 0.15,
+      "ZUE-Desenvolvimento Turistico": 37.39,
+      "Densidade Media": 0.0,
+      "Densidade Baixa": 0.0
+    },
+    "divergentes_2006_ha": 0.0,
+    "sem_classe_unica_2006_ha": 0.0,
+    "total_em_acordo_2006_ha": 37.54,
+    "turismo_nas_duas_ha": 37.39
+  },
+  "sensibilidade_15m": {
+    "inicial": {
+      "diferenca_ha": 37.54,
+      "diferenca_se_ha": 37.54,
+      "toca_borda_externa": false
+    },
+    "somente_inventario_na_faixa": {
+      "diferenca_ha": 0.0,
+      "diferenca_se_ha": 0.0,
+      "toca_borda_externa": false
+    },
+    "somente_municipal_na_faixa": {
+      "diferenca_ha": 37.54,
+      "diferenca_se_ha": 37.54,
+      "toca_borda_externa": false
+    },
+    "inventario": [
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          0
+        ],
+        "diferenca_ha": 37.76,
+        "diferenca_se_ha": 37.76,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          0
+        ],
+        "diferenca_ha": 37.08,
+        "diferenca_se_ha": 37.07,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          0,
+          1
+        ],
+        "diferenca_ha": 37.8,
+        "diferenca_se_ha": 37.79,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          0,
+          -1
+        ],
+        "diferenca_ha": 37.01,
+        "diferenca_se_ha": 37.01,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          1
+        ],
+        "diferenca_ha": 37.96,
+        "diferenca_se_ha": 37.96,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          1
+        ],
+        "diferenca_ha": 37.42,
+        "diferenca_se_ha": 37.41,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          -1
+        ],
+        "diferenca_ha": 37.34,
+        "diferenca_se_ha": 37.34,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          -1
+        ],
+        "diferenca_ha": 36.92,
+        "diferenca_se_ha": 36.92,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          0
+        ],
+        "diferenca_ha": 38.21,
+        "diferenca_se_ha": 37.7,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          0
+        ],
+        "diferenca_ha": 36.4,
+        "diferenca_se_ha": 36.39,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          0,
+          1
+        ],
+        "diferenca_ha": 37.63,
+        "diferenca_se_ha": 37.62,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          0,
+          -1
+        ],
+        "diferenca_ha": 36.29,
+        "diferenca_se_ha": 36.29,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          1
+        ],
+        "diferenca_ha": 38.06,
+        "diferenca_se_ha": 38.06,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          1
+        ],
+        "diferenca_ha": 36.94,
+        "diferenca_se_ha": 36.92,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          -1
+        ],
+        "diferenca_ha": 37.39,
+        "diferenca_se_ha": 36.92,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          -1
+        ],
+        "diferenca_ha": 36.16,
+        "diferenca_se_ha": 36.16,
+        "toca_borda_externa": false
+      }
+    ],
+    "municipal": [
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          0
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          0
+        ],
+        "diferenca_ha": 37.72,
+        "diferenca_se_ha": 37.72,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          0,
+          1
+        ],
+        "diferenca_ha": 36.92,
+        "diferenca_se_ha": 36.92,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          0,
+          -1
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          1
+        ],
+        "diferenca_ha": 36.89,
+        "diferenca_se_ha": 36.89,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          1
+        ],
+        "diferenca_ha": 37.25,
+        "diferenca_se_ha": 37.25,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          -1
+        ],
+        "diferenca_ha": 0.01,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          -1
+        ],
+        "diferenca_ha": 37.99,
+        "diferenca_se_ha": 37.99,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          0
+        ],
+        "diferenca_ha": 0.01,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          0
+        ],
+        "diferenca_ha": 37.62,
+        "diferenca_se_ha": 37.62,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          0,
+          1
+        ],
+        "diferenca_ha": 36.12,
+        "diferenca_se_ha": 36.12,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          0,
+          -1
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          1
+        ],
+        "diferenca_ha": 19.9,
+        "diferenca_se_ha": 19.9,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          1
+        ],
+        "diferenca_ha": 36.74,
+        "diferenca_se_ha": 36.74,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          -1
+        ],
+        "diferenca_ha": 0.02,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          -1
+        ],
+        "diferenca_ha": 38.12,
+        "diferenca_se_ha": 38.12,
+        "toca_borda_externa": false
+      }
+    ],
+    "drenagem": [
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          0
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          0
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          0,
+          1
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          0,
+          -1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          1
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          1,
+          -1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 5,
+        "direcao": [
+          -1,
+          -1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          0
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          0
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          0,
+          1
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          0,
+          -1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          1
+        ],
+        "diferenca_ha": 0.0,
+        "diferenca_se_ha": 0.0,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          1,
+          -1
+        ],
+        "diferenca_ha": 37.54,
+        "diferenca_se_ha": 37.54,
+        "toca_borda_externa": false
+      },
+      {
+        "distancia_m": 10,
+        "direcao": [
+          -1,
+          -1
+        ],
+        "diferenca_ha": 20.61,
+        "diferenca_se_ha": 20.61,
+        "toca_borda_externa": false
+      }
+    ]
+  },
+  "fontes_sha256": {
+    "inventario-sp/inventario-florestal-2020-entorno.geojson": "9b4b1ea12409ca194a205a6933b9db04bb8b2c1f92dbe41d636d3f7ed83fb81a",
+    "geodados/geojson/vegetacao-arborea-municipal.geojson": "4f162fce34b9f96d84874113694b8ff0a4d248f92370bfa4abeb948362d6e23c",
+    "geodados/geojson/hidrografia-municipal.geojson": "8c377307fb761320df02a868cc09fc7d4b13a39cda90d34022f6cc55f2fab8ad",
+    "geodados/geojson/territorio-municipal.geojson": "674cabb96786402179f2cf59307144eb40b2defc5ce8e800197a2b157eca5193"
+  },
+  "cenarios_m": {
+    "0": {
+      "faixa_externa_ha": 0.0,
+      "bases": {
+        "inventario_D": {
+          "vegetacao_na_faixa_externa_ha": 0.0,
+          "alcancada_por_raio_externo_ha": {
+            "500": 216.55,
+            "1000": 376.94,
+            "1500": 473.5,
+            "3000": 698.71
+          },
+          "alcancada_500_3000_ha": 482.17,
+          "setores_500_3000_ha": {
+            "NO": 46.46,
+            "NE": 316.03,
+            "SO": 74.93,
+            "SE": 44.74
+          },
+          "alcanca_borda": true
+        },
+        "municipal": {
+          "vegetacao_na_faixa_externa_ha": 0.0,
+          "alcancada_por_raio_externo_ha": {
+            "500": 245.63,
+            "1000": 500.96,
+            "1500": 698.05,
+            "3000": 1420.82
+          },
+          "alcancada_500_3000_ha": 1175.19,
+          "setores_500_3000_ha": {
+            "NO": 386.4,
+            "NE": 338.81,
+            "SO": 107.35,
+            "SE": 342.63
+          },
+          "alcanca_borda": true
+        },
+        "comum": {
+          "vegetacao_na_faixa_externa_ha": 0.0,
+          "alcancada_por_raio_externo_ha": {
+            "500": 190.51,
+            "1000": 295.13,
+            "1500": 324.69,
+            "3000": 324.69
+          },
+          "alcancada_500_3000_ha": 134.18,
+          "setores_500_3000_ha": {
+            "NO": 43.03,
+            "NE": 0.45,
+            "SO": 59.51,
+            "SE": 31.19
+          },
+          "alcanca_borda": false
+        }
+      },
+      "controle_mata_em_ao_menos_uma_base": {
+        "faixa_sem_mata_em_ambas_externa_ha": 0.0,
+        "comum_alcancada_500_3000_ha": 134.18,
+        "setores_500_3000_ha": {
+          "NO": 43.03,
+          "NE": 0.45,
+          "SO": 59.51,
+          "SE": 31.19
+        },
+        "alcanca_borda": false
+      }
+    },
+    "15": {
+      "faixa_externa_ha": 363.68,
+      "bases": {
+        "inventario_D": {
+          "vegetacao_na_faixa_externa_ha": 175.0,
+          "alcancada_por_raio_externo_ha": {
+            "500": 222.6,
+            "1000": 469.42,
+            "1500": 685.86,
+            "3000": 1619.26
+          },
+          "alcancada_500_3000_ha": 1396.67,
+          "setores_500_3000_ha": {
+            "NO": 382.25,
+            "NE": 422.08,
+            "SO": 238.03,
+            "SE": 354.31
+          },
+          "alcanca_borda": true
+        },
+        "municipal": {
+          "vegetacao_na_faixa_externa_ha": 198.09,
+          "alcancada_por_raio_externo_ha": {
+            "500": 249.11,
+            "1000": 512.07,
+            "1500": 741.63,
+            "3000": 1832.68
+          },
+          "alcancada_500_3000_ha": 1583.58,
+          "setores_500_3000_ha": {
+            "NO": 431.56,
+            "NE": 466.19,
+            "SO": 258.82,
+            "SE": 427.0
+          },
+          "alcanca_borda": true
+        },
+        "comum": {
+          "vegetacao_na_faixa_externa_ha": 144.32,
+          "alcancada_por_raio_externo_ha": {
+            "500": 202.7,
+            "1000": 412.2,
+            "1500": 587.07,
+            "3000": 1308.19
+          },
+          "alcancada_500_3000_ha": 1105.49,
+          "setores_500_3000_ha": {
+            "NO": 337.46,
+            "NE": 290.6,
+            "SO": 176.13,
+            "SE": 301.31
+          },
+          "alcanca_borda": true
+        }
+      },
+      "controle_mata_em_ao_menos_uma_base": {
+        "faixa_sem_mata_em_ambas_externa_ha": 134.9,
+        "comum_alcancada_500_3000_ha": 171.72,
+        "setores_500_3000_ha": {
+          "NO": 43.03,
+          "NE": 0.45,
+          "SO": 59.51,
+          "SE": 68.74
+        },
+        "alcanca_borda": false
+      }
+    },
+    "30": {
+      "faixa_externa_ha": 691.14,
+      "bases": {
+        "inventario_D": {
+          "vegetacao_na_faixa_externa_ha": 336.23,
+          "alcancada_por_raio_externo_ha": {
+            "500": 224.47,
+            "1000": 471.29,
+            "1500": 687.73,
+            "3000": 1653.3
+          },
+          "alcancada_500_3000_ha": 1428.84,
+          "setores_500_3000_ha": {
+            "NO": 392.03,
+            "NE": 425.08,
+            "SO": 257.42,
+            "SE": 354.31
+          },
+          "alcanca_borda": true
+        },
+        "municipal": {
+          "vegetacao_na_faixa_externa_ha": 376.17,
+          "alcancada_por_raio_externo_ha": {
+            "500": 249.11,
+            "1000": 512.6,
+            "1500": 747.75,
+            "3000": 1902.14
+          },
+          "alcancada_500_3000_ha": 1653.04,
+          "setores_500_3000_ha": {
+            "NO": 444.34,
+            "NE": 510.58,
+            "SO": 260.0,
+            "SE": 438.12
+          },
+          "alcanca_borda": true
+        },
+        "comum": {
+          "vegetacao_na_faixa_externa_ha": 279.64,
+          "alcancada_por_raio_externo_ha": {
+            "500": 204.47,
+            "1000": 413.96,
+            "1500": 588.83,
+            "3000": 1365.69
+          },
+          "alcancada_500_3000_ha": 1161.22,
+          "setores_500_3000_ha": {
+            "NO": 352.94,
+            "NE": 329.75,
+            "SO": 176.26,
+            "SE": 302.28
+          },
+          "alcanca_borda": true
+        }
+      },
+      "controle_mata_em_ao_menos_uma_base": {
+        "faixa_sem_mata_em_ambas_externa_ha": 258.38,
+        "comum_alcancada_500_3000_ha": 171.72,
+        "setores_500_3000_ha": {
+          "NO": 43.03,
+          "NE": 0.45,
+          "SO": 59.51,
+          "SE": 68.74
+        },
+        "alcanca_borda": false
+      }
+    },
+    "50": {
+      "faixa_externa_ha": 1109.99,
+      "bases": {
+        "inventario_D": {
+          "vegetacao_na_faixa_externa_ha": 533.45,
+          "alcancada_por_raio_externo_ha": {
+            "500": 224.47,
+            "1000": 471.29,
+            "1500": 689.37,
+            "3000": 1730.25
+          },
+          "alcancada_500_3000_ha": 1505.79,
+          "setores_500_3000_ha": {
+            "NO": 398.27,
+            "NE": 492.05,
+            "SO": 258.19,
+            "SE": 357.27
+          },
+          "alcanca_borda": true
+        },
+        "municipal": {
+          "vegetacao_na_faixa_externa_ha": 589.17,
+          "alcancada_por_raio_externo_ha": {
+            "500": 249.77,
+            "1000": 513.31,
+            "1500": 752.8,
+            "3000": 1910.21
+          },
+          "alcancada_500_3000_ha": 1660.44,
+          "setores_500_3000_ha": {
+            "NO": 446.24,
+            "NE": 514.7,
+            "SO": 261.2,
+            "SE": 438.31
+          },
+          "alcanca_borda": true
+        },
+        "comum": {
+          "vegetacao_na_faixa_externa_ha": 445.95,
+          "alcancada_por_raio_externo_ha": {
+            "500": 204.47,
+            "1000": 414.53,
+            "1500": 590.97,
+            "3000": 1451.17
+          },
+          "alcancada_500_3000_ha": 1246.71,
+          "setores_500_3000_ha": {
+            "NO": 358.75,
+            "NE": 394.42,
+            "SO": 181.94,
+            "SE": 311.6
+          },
+          "alcanca_borda": true
+        }
+      },
+      "controle_mata_em_ao_menos_uma_base": {
+        "faixa_sem_mata_em_ambas_externa_ha": 433.33,
+        "comum_alcancada_500_3000_ha": 172.29,
+        "setores_500_3000_ha": {
+          "NO": 43.03,
+          "NE": 0.45,
+          "SO": 60.07,
+          "SE": 68.74
+        },
+        "alcanca_borda": false
+      }
+    }
+  }
+}

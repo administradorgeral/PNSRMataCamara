@@ -210,7 +210,8 @@ details, details summary { cursor: pointer; }
 #qa-btn { flex: none; }
 #qa-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 4px; }
 #qa-chips .qa-chip { font-size: 12.5px; padding: 9px 12px; }
-#qa-resultados { margin: 8px 0 12px; }
+#qa-resultados { margin: 8px 0 12px; overflow-wrap: anywhere; }
+.qa-externas li + li, .qa-instrumentos li + li { border-top: 1px solid var(--linha); padding-top: 8px; }
 .qa-item { background: #fff; border: 1px solid var(--linha); border-radius: 10px; padding: 9px 11px; margin-bottom: 8px; font-size: 13px; }
 .qa-item mark { background: #ffe9a8; padding: 0 1px; }
 .qa-cit { display: block; margin-top: 5px; }

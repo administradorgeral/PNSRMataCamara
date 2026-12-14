@@ -27,6 +27,7 @@ import sys
 from datetime import date
 from pathlib import Path
 
+from externas import validar_catalogo, validar_instrumentos
 import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -34,6 +35,7 @@ EIXOS_YAML = RAIZ / "eixos" / "eixos.yaml"
 VINCULOS_YAML = RAIZ / "eixos" / "vinculos.yaml"
 NORMAS_YAML = RAIZ / "eixos" / "normas.yaml"
 ENTIDADES_YAML = RAIZ / "eixos" / "entidades.yaml"
+INSTRUMENTOS_YAML = RAIZ / "eixos" / "instrumentos.yaml"
 CONTEXTO_YAML = RAIZ / "eixos" / "contexto-territorial.yaml"
 LACUNAS_YAML = RAIZ / "eixos" / "lacunas.yaml"
 CATALOGO = RAIZ / "documentos_processados" / "catalogo.json"
@@ -41,6 +43,8 @@ TIPOS_NORMA = {"constituicao", "lei", "decreto", "portaria", "resolucao", "plano
 ESFERAS = {"federal", "estadual", "municipal"}
 PREDICADOS_CONTEXTO = {"contido-em", "fora-de", "adjacente-a", "sobreposto-a", "montante-de", "jusante-de", "integra-sistema", "exerce-papel-de", "significa-para"}
 TIPOS_ENTIDADE = {"unidade-conservacao", "area-protegida-estadual", "area-especial-ambiental", "bacia-hidrografica", "curso-dagua", "sistema-hidrico", "territorio-municipal", "bioma", "reserva-biosfera", "macrozona", "sistema-verde-proposto"}
+TIPOS_MECANISMO = {"protecao-direta", "zona-restritiva", "compensacao-area-verde", "licenciamento-previo", "incentivo-economico", "aquisicao-fundiaria"}
+APLICABILIDADES = {"vigente-sem-nova-lei", "depende-ato-executivo", "depende-decreto-especifico", "depende-lei-especifica-perimetro", "depende-regulamentacao"}
 PREFIJO_PAPEL = "papel:"
 CONFIANCAS = {"alta", "media", "baixa"}
 STATUS_LACUNA = {"aberta", "fechada"}
@@ -267,6 +271,49 @@ def main():
                 if e not in set_eixos:
                     erros.append(f"lacuna {lid}: eixo não definido: {e}")
 
+    # instrumentos.yaml — matriz canônica de instrumentos de proteção (FKs para normas e entidades)
+    instrumentos = []
+    ids_normas_set = {n.get("id", "") for n in normas}
+    if INSTRUMENTOS_YAML.exists():
+        inst_yaml = yaml.safe_load(INSTRUMENTOS_YAML.read_text(encoding="utf-8")) or {}
+        instrumentos = inst_yaml.get("instrumentos", []) or []
+        ids_inst = [it.get("id", "") for it in instrumentos]
+        if len(ids_inst) != len(set(ids_inst)):
+            erros.append("ids duplicados em instrumentos.yaml")
+        for it in instrumentos:
+            iid = str(it.get("id", "")).strip() or "(sem id)"
+            if not str(it.get("id", "")).strip():
+                erros.append("instrumento sem id")
+                continue
+            if it.get("norma_id") not in ids_normas_set:
+                erros.append(f"instrumento {iid}: norma_id inexistente em normas.yaml: {it.get('norma_id')}")
+            if it.get("tipo_mecanismo") not in TIPOS_MECANISMO:
+                erros.append(f"instrumento {iid}: tipo_mecanismo inválido: {it.get('tipo_mecanismo')}")
+            if it.get("aplicabilidade_imediata") not in APLICABILIDADES:
+                erros.append(f"instrumento {iid}: aplicabilidade_imediata inválida: {it.get('aplicabilidade_imediata')}")
+            if not str(it.get("artigos", "")).strip() or not str(it.get("efeito_pratico", "")).strip():
+                erros.append(f"instrumento {iid}: artigos e efeito_pratico são obrigatórios")
+            if not str(it.get("fonte_externa", "")).strip():
+                erros.append(f"instrumento {iid}: fonte_externa é obrigatória para auditar o dispositivo")
+            if not it.get("termos") or not all(isinstance(t, str) and t.strip() for t in it["termos"]):
+                erros.append(f"instrumento {iid}: termos de busca obrigatórios")
+            if not (it.get("eixos") or []):
+                erros.append(f"instrumento {iid}: sem eixos")
+            for e in it.get("eixos") or []:
+                if e not in set_eixos:
+                    erros.append(f"instrumento {iid}: eixo não definido: {e}")
+            for ent_id in it.get("entidades_alcancadas") or []:
+                if ent_id not in ids_entidades:
+                    erros.append(f"instrumento {iid}: entidade inexistente em entidades.yaml: {ent_id}")
+
+    if not instrumentos:
+        erros.append("Matriz de instrumentos ausente ou vazia")
+    if not erros:
+        try:
+            _, textos = validar_catalogo()
+            validar_instrumentos(instrumentos, normas, textos)
+        except (OSError, KeyError, ValueError) as exc:
+            erros.append(f"Evidência de instrumento inválida ({exc}). Conferir índice externo com 10_indexar_externas.py")
     n_analises = validar_analises(erros)
 
     pendentes = sorted(s for s in catalogo if s not in por_doc)
@@ -290,6 +337,7 @@ def main():
             "eixos/vinculos.yaml",
             "eixos/normas.yaml",
             "eixos/entidades.yaml",
+            "eixos/instrumentos.yaml",
             "eixos/contexto-territorial.yaml",
             "eixos/lacunas.yaml",
             "documentos_processados/catalogo.json",
@@ -304,6 +352,7 @@ def main():
                 "documentos": sorted(por_eixo[e["id"]]["documentos"]),
                 "secoes": por_eixo[e["id"]]["secoes"],
                 "normas": norm_por_eixo[e["id"]],
+                "instrumentos": sorted(it["id"] for it in instrumentos if e["id"] in it["eixos"]),
                 "lacunas_abertas": sorted(
                     l["id"] for l in lacunas_abertas if e["id"] in eixos_da(l)
                 ),
@@ -323,6 +372,7 @@ def main():
             }
             for n in sorted(normas, key=lambda x: x.get("id", ""))
         ],
+        "instrumentos": sorted(instrumentos, key=lambda x: x["id"]),
         "documentos": por_doc,
         "contexto": [
             {
@@ -357,7 +407,7 @@ def main():
         n_norm = len(norm_por_eixo[e])
         n_lac = sum(1 for l in lacunas_abertas if e in eixos_da(l))
         print(f"  {e:<22} docs={n_docs:>2} secoes={n_sec:>2} normas={n_norm:>2} lacunas_abertas={n_lac}")
-    print(f"contexto territorial: {len(contexto)} relações (FKs em {len(entidades)} entidades) | lacunas: {len(lacunas_abertas)} abertas, {len(lacunas) - len(lacunas_abertas)} fechadas")
+    print(f"contexto territorial: {len(contexto)} relações (FKs em {len(entidades)} entidades) | instrumentos: {len(instrumentos)} | lacunas: {len(lacunas_abertas)} abertas, {len(lacunas) - len(lacunas_abertas)} fechadas")
     if pendentes:
         print("pendentes (sem vínculo):")
         for p in pendentes:

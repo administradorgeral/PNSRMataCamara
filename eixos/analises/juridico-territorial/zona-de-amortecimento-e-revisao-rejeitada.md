@@ -3,7 +3,7 @@ eixo: juridico-territorial
 eixos_complementares: [ambiental, fisico, gestao, social]
 escopo: Como propor uma zona de amortecimento maior, onde investigar a ampliação e como verificar o fundamento de cada limite?
 documentos: [relatorio-tecnico, anexo-i, anexo-iii, anexo-vi, anexo-5-4-3-1-classificacao-de-uso-e-ocupacao-do-solo-no-entorno-ate-500-metros-do-pnmsr-referente-ao-ano-de-2021]
-normas: [lei-federal-15190-2025-lgla, resolucao-cetesb-017-2026-p, stf-ap-618-conama-428, lei-estadual-17348-2021-icms-ambiental, lei-estadual-17892-2024-icms-ambiental, lei-federal-9610-1998-lda, lei-federal-13709-2018-lgpd, lei-federal-13105-2015-cpc, lei-organica-sao-roque-1801-1990, constituicao-estadual-sp-1989, lei-estadual-16568-2017-alto-cotia, stf-adpf-747-749-2021, lei-estadual-9866-1997-apm-mananciais, lei-estadual-11579-2003-apa-itupararanga, lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
+normas: [lei-federal-12651-2012-codigo-florestal, lei-federal-15190-2025-lgla, resolucao-cetesb-017-2026-p, stf-ap-618-conama-428, lei-estadual-17348-2021-icms-ambiental, lei-estadual-17892-2024-icms-ambiental, lei-federal-9610-1998-lda, lei-federal-13709-2018-lgpd, lei-federal-13105-2015-cpc, lei-organica-sao-roque-1801-1990, constituicao-estadual-sp-1989, lei-estadual-16568-2017-alto-cotia, stf-adpf-747-749-2021, lei-estadual-9866-1997-apm-mananciais, lei-estadual-11579-2003-apa-itupararanga, lei-complementar-9-1998-conpreha, lei-estadual-18379-2025-estancias, constituicao-federal-1988, decreto-federal-4340-2002, lei-municipal-1300-1982, lei-municipal-2499-1999, lei-municipal-5053-2019, decreto-municipal-10804-2026, lei-federal-12527-2011, lei-federal-11428-2006-mata-atlantica, lei-federal-9985-2000, lei-complementar-39-2006, lei-complementar-40-2006, lei-complementar-103-2020-pda, proposta-plc-03-2026-pdm, proposta-plc-04-2026-luos, ganem-2015-zonas-de-amortecimento, in-icmbio-01-2007-revogada, roteiro-metodologico-sp-2022, roteiro-metodologico-icmbio-2018, resolucao-conama-428-2010]
 elaborado_em: 2026-12-12
 revisado_em: 2026-12-13
 elaborado_por: Codex
@@ -102,6 +102,31 @@ Os 500 m são a referência da proposta. A oficina discutiu extensões por trech
 **Cada linha inclui a anterior.** O recorte de 1,5 km foi o primeiro testado a conter toda a ligação encontrada até 3 km. Ampliar o recorte de 1,5 para 3 km acrescentou 3.036,78 ha de território sem acrescentar mata ligada por este critério. Só entre 2 e 3 km há 741,91 ha de vegetação coincidente. Fragmentos separados podem ser relevantes para a fauna e a água.
 
 **Um caminho pode sair da faixa e voltar.** Se o mapa termina a 1 km, encontramos 101,31 ha ligados entre 500 m e 1 km. Quando deixamos o caminho passar de 1 km, ganhamos 3,31 ha dentro desse mesmo intervalo, todos a sudoeste. A conta completa é **104,62 ha até 1 km mais 29,56 ha além de 1 km**. As tabelas por faixa mais abaixo usam o corte de cada faixa e não devem ser somadas para estimar a rede inteira.
+
+### Drenagem e mata a sudeste
+
+**A sudeste, 37,54 ha de mata aparecem nos dois mapas, mas o caminho até o parque depende de qual desenho seguimos perto da água.** Essa área merece atenção na análise de parcelamentos. A passagem de fauna e a continuidade atual permanecem indeterminadas.
+
+![Mapa do parque com a mata comum ligada em verde e a parcela adicional a sudeste em laranja. O traço rosa indica onde o ensaio admite ligação ao longo das drenagens.](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/continuidade-drenagens.svg)
+
+Medimos só a vegetação que o Inventário Florestal paulista e a carta municipal representam juntos, entre 500 m e 3 km do parque. Primeiro exigimos que o caminho inteiro aparecesse nas duas bases. Depois, perto das linhas de drenagem, aceitamos que uma só delas indicasse mata. A largura é medida a partir da **linha do mapa**. Os mapas não localizam a borda da calha do leito regular.
+
+| Distância de cada lado da linha | Mata comum alcançada | Parcela a sudeste |
+|---|---:|---:|
+| Sem exceção | 134,18 ha | 31,19 ha |
+| 15 m | 171,72 ha | 68,74 ha |
+| 30 m | 171,72 ha | 68,74 ha |
+| 50 m | 172,29 ha | 68,74 ha |
+
+Cada linha é uma hipótese independente. O cálculo da diferença usa as áreas antes do arredondamento. Se só a carta municipal puder completar o caminho nos 15 m, os 37,54 ha entram no resultado. Se só o inventário puder, a diferença cai a zero. Também deslocamos um desenho de cada vez em 5 e 10 m, em oito direções. O acréscimo a sudeste desapareceu em seis deslocamentos da drenagem e seis da vegetação municipal. Persistiu nos 16 do inventário. Os 48 ensaios medem sensibilidade à posição, sem estimar probabilidade.
+
+**Por que olhar os parcelamentos?** Nas duas representações do zoneamento de 2006, 37,39 dos 37,54 ha coincidem com a classe de desenvolvimento turístico. Na reconstrução do PDA, 37,52 ha coincidem exclusivamente com a classe de controle de escoamento. Nenhuma dessas classes prova que há empreendimento, obra permitida ou dano. O relatório descreve três fragmentos a sudeste em relatorio-tecnico [[p.155]]. O recorte calculado não identifica individualmente esses fragmentos.
+
+**Como usar as regras municipais.** A AEIA 4 da Mata da Câmara pode receber áreas verdes de parcelamentos nas zonas indicadas pelo art. 73. É preciso conferir a correspondência entre a classe cartográfica e a zona prevista na lei. A denominação no vetor difere da expressão “Interesse Turístico” do dispositivo. Para os empreendimentos sujeitos a EIV, conferir o efeito na paisagem e no patrimônio natural, o parecer ambiental e a publicidade dos documentos. O art. 18 prevê possibilidade de dispensa. Ver [LC 39, art. 73](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=15) e [arts. 14 a 18](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=5).
+
+**Como tratar a margem e os corredores.** A AEIA 9 municipal e a APP federal têm critérios próprios. A sugestão municipal de aproximar Reservas Legais de APPs refere-se à Macrozona Rural. Em imóvel rural, a localização da Reserva Legal deve considerar a formação de corredores. A vedação de supressão na Mata Atlântica depende das condições do art. 11, inclusive do estágio dos remanescentes na hipótese de corredor. O ensaio não demonstra esses requisitos nem autoriza demarcar uma faixa legal. Ver [LC 39, art. 78](../../../fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf#page=16), [Código Florestal, art. 4º](../../../fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf#page=5), [§ 10](../../../fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf#page=6), [art. 14](../../../fontes_externas/legislacao/lei-federal-12651-2012-codigo-florestal.pdf#page=10) e [Lei da Mata Atlântica, art. 11](../../../fontes_externas/legislacao/lei-federal-11428-2006-mata-atlantica.pdf#page=4).
+
+[Conferir os cenários e deslocamentos](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/continuidade-drenagens.json) · [Reproduzir o cálculo](../../../ferramentas/escudos_territoriais.py)
 
 ### O que muda para o território
 
@@ -547,6 +572,8 @@ A análise cartográfica e documental foi encerrada em 13/12/2026. Das 15 quest�
 - O Morro do Saboó situa-se a 7,33 km do parque, sem conexão florestal contínua nas duas bases históricas, na UGRHI 10 e sob AEIA 2 (LC 39/2006) e Subzona ZPPB (LC 103/2020; PDA 2019), sem UC no SNUC e com impasse de desapropriação registrado em 2026; a conservação de suas matas dialoga com o incentivo fiscal do ICMS Ambiental paulista. — evidência: [dados espaciais do Saboó](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/d25.json), lc-39-2006-plano-diretor-vigente.pdf, pp.14–15, consolidacao-da-proposta.pdf, p.49 e ifsp-flora-sao-roque-2021.pdf, pp.1, 6 (fontes externas e cálculo espacial)
 
 - O portal não armazena nem republica imagens do Google Street View diante das vedações contratuais de scraping, cache e treino de IA (§ 3.2.3); seu uso probatório no Brasil exige distinguir prova civil, cadeia de custódia penal, vistoria administrativa e anonimização pela LGPD (art. 12). Como o Panoramax não possui imagens em São Roque em 13/12/2026, o monitoramento contínuo exige coleta própria aberta sob o art. 48 da Lei nº 9.610/1998. — evidência: [sondagem Panoramax](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/d25.json), [Lei nº 9.610/1998](https://www.planalto.gov.br/ccivil_03/leis/l9610.htm) e [LGPD](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) (fontes primárias e consulta técnica)
+
+- A sudeste, 37,54 ha de mata comum dependem de uma conexão simulada junto à drenagem. Nos dois mapas de 2006, 37,39 ha coincidem com a classe de desenvolvimento turístico. A diferença desaparece em 12 dos 48 deslocamentos. O resultado indica onde comparar regras de parcelamento e proteção ambiental. O ensaio não delimita APP nem comprova passagem de fauna. — evidência: [Mapa e cálculo](#drenagem-e-mata-a-sudeste), [resultados por cenário](https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/continuidade-drenagens.json) (simulação do projeto com fontes externas)
 
 ## Relações entre eixos
 

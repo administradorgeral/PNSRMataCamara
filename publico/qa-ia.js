@@ -55,25 +55,34 @@ QAIA.blocosDe = function (pac, mapaPaginas = {}) {
   const blocos = [];
   const add = (rotulo, texto, evidencias = []) => {
     if (!texto || blocos.length >= QAIA.MAX_BLOCOS) return;
-    blocos.push(`[${rotulo}] ${String(texto).trim()}`);
-    for (const e of evidencias) {
-      for (const pagina of e.paginas || []) mapaPaginas[pagina] ??= e.slug;
+    const citacoes = [];
+    for (const { slug, paginas } of evidencias) {
+      for (const pagina of paginas || []) {
+        const chave = slug + "@" + pagina;
+        mapaPaginas[chave] = slug;
+        citacoes.push(`{${slug}} [[p.${pagina}]]`);
+      }
     }
+    blocos.push(`[${rotulo}] ${citacoes.join(" ")} ${String(texto).trim()}`);
   };
+  // Somente os excertos já selecionados pelo D16. Nunca ler outra página aqui.
+  (pac.fontesExternas || []).slice(0, 2).forEach(r => {
+    const metodo = r.metodo === "ocr_winrt_ptbr" ? "OCR a conferir" : "texto extraído";
+    add(`Fonte externa · ${r.titulo} · ${metodo}`, r.texto, [{ slug: r.id, paginas: [r.pagina] }]);
+  });
   // A página da oficina não sustenta os hectares de uma simulação externa.
   (pac.achados || []).filter(a => !a.simulacao).slice(0, 3).forEach((a) => {
-    const cit = (a.evidencias || []).map((e) => (e.paginas || []).map((p) => `[[p.${p}]]`).join(" ")).filter(Boolean).join(" ");
-    add(`Julgamento curado do plano ${cit}`, a.texto, a.evidencias);
+    add("Julgamento curado do plano", a.texto, a.evidencias);
   });
   const documento = (rotulo, n) => {
     const c = n.citacoes?.[0];
-    add(`${rotulo} · ${n.numero || n.id}${c ? ` [[p.${c.p}]]` : ""}`, n.assunto, c ? [{ slug: c.slug, paginas: [c.p] }] : []);
+    add(`${rotulo} · ${n.numero || n.id}`, n.assunto, c ? [{ slug: c.slug, paginas: [c.p] }] : []);
   };
   (pac.historico || []).slice(0, 2).forEach((n) => documento("Histórico, sem efeito normativo", n));
   (pac.referenciais || []).slice(0, 1).forEach((n) => documento("Estudo técnico", n));
   (pac.trechos || []).slice(0, 3).forEach(({ item }) => {
     if (item.s.startsWith("analise:")) return; // análises já entram como julgamento curado
-    add(`${qaTitulo(item.s)} [[p.${item.p}]]`, item.t.slice(0, QAIA.MAX_TRECHO), [{ slug: item.s, paginas: [item.p] }]);
+    add(qaTitulo(item.s), item.t.slice(0, QAIA.MAX_TRECHO), [{ slug: item.s, paginas: [item.p] }]);
   });
   (pac.normas || []).slice(0, 3).forEach((n) => documento("Norma", n));
   (pac.contexto || []).slice(0, 2).forEach((r) => {
@@ -92,15 +101,15 @@ QAIA.montarPrompt = function (consulta) {
   const blocos = QAIA.blocosDe(pac, mapaPaginas);
   if (!blocos.length) return null;
   const corpo = blocos.join("\n");
-  const permitidas = new Set(Object.keys(mapaPaginas).map(Number));
+  const permitidas = new Set(Object.keys(mapaPaginas));
   return {
     sistema: [
       "Você é o assistente do Plano de Manejo do Parque Natural Municipal de São Roque \"Mata da Câmara\".",
       "Responda SOMENTE com o conteúdo dos BLOCOS DE EVIDÊNCIA fornecidos.",
       "Regras obrigatórias:",
-      "1. Toda afirmação deve trazer a citação da fonte exatamente como aparece nos blocos, por exemplo [[p.196]].",
+      "1. Toda afirmação deve trazer a citação da fonte exatamente como aparece nos blocos, no formato {identificador} [[p.N]]. Copie identificador e página juntos.",
       "2. Se os blocos não responderem à pergunta, comece a resposta com LACUNA: e explique em uma frase o que falta.",
-      "3. Não use conhecimento externo. Não invente dados, números ou páginas.",
+      "3. Não use conhecimento externo. Não invente dados, números ou páginas. Trechos legais e mapas não certificam vigência, limites nem incidência por imóvel.",
       "4. Português, no máximo 120 palavras, sem mostrar raciocínio.",
     ].join("\n"),
     usuario: `PERGUNTA: ${consulta}\n\nBLOCOS DE EVIDÊNCIA (única fonte permitida):\n${corpo}`,
@@ -111,17 +120,21 @@ QAIA.montarPrompt = function (consulta) {
 
 /* ---------- validação determinística da saída (a máquina confere, D8) ---------- */
 
+// O mesmo número de página pode pertencer a vários documentos.
+QAIA.citacao = /(?:\{([^{}\s]+)\}\s*)?\[\[p\.(\d+)\]\]/g;
+
 QAIA.validar = function (texto, permitidas) {
   const avisos = [];
-  const citadas = [...String(texto).matchAll(/\[\[p\.(\d+)\]\]/g)].map((m) => Number(m[1]));
+  const citadas = [...String(texto).matchAll(QAIA.citacao)];
   if (!citadas.length && !/^lacuna/i.test(String(texto).trim())) {
     avisos.push("resposta sem citação verificável — confira no acervo antes de usar");
   }
-  const fora = [...new Set(citadas)].filter((p) => !permitidas.has(p));
-  if (fora.length) {
-    avisos.push(`citação fora do pacote (não verificada): ${fora.map((p) => `[[p.${p}]]`).join(", ")}`);
+  for (const [citacao, slug, p] of citadas) {
+    if (!slug && permitidas.has(Number(p))) continue;
+    if (!slug) avisos.push("citação sem identificador de documento: " + citacao);
+    else if (!permitidas.has(slug + "@" + p)) avisos.push("citação fora do pacote (não verificada): " + citacao);
   }
-  return avisos;
+  return [...new Set(avisos)];
 };
 
 QAIA.limpar = function (t) {
@@ -134,12 +147,12 @@ QAIA.limpar = function (t) {
 };
 
 QAIA.renderTexto = function (texto, prompt) {
-  let t = esc(texto);
-  t = t.replace(/\[\[p\.(\d+)\]\]/g, (m, p) => {
-    const slug = prompt.mapaPaginas[p];
-    return slug ? `<a class="qa-md" href="fontes/ver.html?doc=${slug}&p=${p}">[[p.${p}]]</a>` : m;
+  return esc(texto).replace(QAIA.citacao, (m, slug, p) => {
+    if (!slug || !prompt.permitidas.has(slug + "@" + p)) return m;
+    const rotulo = slug + " [[p." + p + "]]";
+    if (QA.pack.mapa_fontes_externas?.[slug]) return qaLinkPaginaExterna(slug, p, rotulo);
+    return '<a class="qa-md" href="fontes/ver.html?doc=' + encodeURIComponent(slug) + '&amp;p=' + p + '">' + esc(rotulo) + '</a>';
   });
-  return t;
 };
 
 /* ---------- chamada à API (generateContent, sem streaming — robustez) ---------- */
@@ -214,6 +227,7 @@ QAIA.perguntar = async function () {
     QAIA.progresso("Faça uma pergunta ao acervo primeiro — a IA só trabalha sobre o pacote já montado.");
     return;
   }
+  const pacote = QA.ultimoPacote;
   const prompt = QAIA.montarPrompt(consulta);
   if (!prompt) {
     QAIA.progresso("O pacote desta pergunta não tem evidências para alimentar a IA — a resposta honesta é a lacuna.");
@@ -225,6 +239,7 @@ QAIA.perguntar = async function () {
   const saida = el("qa-ia-resposta");
   try {
     const texto = QAIA.limpar(await QAIA.chamarGemini(prompt, chave));
+    if (pacote !== QA.ultimoPacote) return;
     if (!texto) throw new Error("resposta vazia do modelo");
     saida.hidden = false;
     saida.innerHTML = `<p class="qa-ia-aviso">Resposta gerada por IA (Gemini) a partir do pacote de evidências; a fonte citada prevalece. Sua pergunta e trechos do acervo foram enviados à API do Google. Validação: citações fora do pacote são marcadas.</p><div class="qa-ia-texto"></div><div class="qa-ia-avisos"></div>`;
@@ -233,6 +248,7 @@ QAIA.perguntar = async function () {
     saida.querySelector(".qa-ia-avisos").innerHTML = avisos.map((a) => `<p class="qa-ia-aviso">Atenção: ${esc(a)}.</p>`).join("");
     QAIA.progresso("");
   } catch (e) {
+    if (pacote !== QA.ultimoPacote) return;
     const tipo = e.tipo || "";
     const prefixo = tipo === "chave" ? "Chave recusada" : tipo === "conta" ? "Pendência na conta da API (a chave está gravada; verifique cobrança/verificação no AI Studio)" : tipo === "cota" ? "Cota gratuita da API atingida — aguarde um instante" : "Falha na IA";
     QAIA.progresso(`${prefixo}: ${e.message || e} — a busca com citação continua disponível acima.`);

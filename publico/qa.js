@@ -9,11 +9,12 @@
 const QA_REPO = "https://github.com/administradorgeral/PNSRMataCamara/blob/main/";
 const QA = { pack: null, carregando: null, indice: null, vetores: null, marcador: null, ponto: null };
 
-const QA_STOP = new Set(("a o e de da do das dos em no na nos nas um uma uns umas por para com que se ao aos à às ou mas como mais ser é são sua seu suas seus esta este isso tudo toda todos onde entre sobre pela pelo das isto aquilo dos das pela pelas pelo pelos qual quais quando onde sendo dado dados frente após até desde muito muitos").split(/\s+/));
+const QA_STOP = new Set(("a o e de da do das dos em no na nos nas um uma uns umas por para com que se ao aos à às ou mas como mais ser e sao sua seu suas seus esta este isso tudo toda todos onde entre sobre pela pelo das isto aquilo dos das pela pelas pelo pelos qual quais quando onde sendo dado dados frente apos ate desde muito muitos").split(/\s+/));
 
 function qaTokenizar(s) {
-  // A unidade integra a medida. Separados, tanto "3" quanto "km" seriam descartados.
-  return s.toLowerCase().normalize("NFC")
+  // Acentos ignorados para recuperar o mesmo termo em OCR, grafia corrigida ou busca sem diacríticos.
+  return qaNormalizar(s)
+    .replace(/\baeia\s*[-–]?\s*(\d+)\b/g, "aeia$1")
     .replace(/(?<![\p{L}\p{N}])za(?![\p{L}\p{N}])/gu, "zona de amortecimento")
     .replace(/\b(tr[eê]s|quinhentos|\d+(?:[.,]\d+)?)\s*(km|quil[oô]metros?|metros?|m)\b/gu,
       (_, valor, unidade) => {
@@ -28,10 +29,12 @@ function qaTokenizar(s) {
 function qaCarregar() {
   if (QA.pack) return Promise.resolve();
   if (!QA.carregando) {
-    QA.carregando = fetch("dados/qa/pack.json", { cache: "no-cache" })
+    const carregamento = fetch("dados/qa/pack.json", { cache: "no-cache" })
       .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
       .then((pack) => {
         const t0 = performance.now();
+        pack.mapa_fontes_externas = pack.mapa_fontes_externas || {};
+        QA.indiceExterno = qaIndiceExterno(pack);
         const postings = new Map(); // termo -> [[i, tf], ...]
         const tamanhos = [];
         pack.chunks.forEach((c, i) => {
@@ -51,13 +54,14 @@ function qaCarregar() {
       })
       .then((ms) => {
         const nLimites = QA.pack.lacunas.filter(qaTemLimite).length;
-        qaStatus(`Acervo carregado: ${QA.pack.chunks.length} trechos · ${QA.pack.documentos ? Object.keys(QA.pack.documentos).length : 28} documentos · ${nLimites} questões com limitações (índice em ${Math.round(ms)} ms)`);
+        const nExternos = Object.values(QA.pack.mapa_fontes_externas).filter(d => Object.keys(d.paginas).length).length;
+        qaStatus(`Acervo carregado: ${QA.pack.chunks.length} trechos · ${QA.pack.documentos ? Object.keys(QA.pack.documentos).length : 28} documentos · ${nExternos} fontes externas por página · ${nLimites} questões com limitações (índice em ${Math.round(ms)} ms)`);
       })
       .catch((e) => {
-        QA.carregando = null;
         qaStatus("Falha ao carregar o acervo. Toque em Buscar para tentar novamente.");
         console.error(e);
       });
+    QA.carregando = carregamento.finally(() => { QA.carregando = null; });
   }
   return QA.carregando;
 }
@@ -112,8 +116,130 @@ function qaScoreTexto(texto, toks) {
   return n;
 }
 
+/* D26. A unidade de recuperação é uma passagem contígua da página física.
+   Os termos da matriz orientam a busca. Só o trecho literal vincula um artigo. */
+function qaNormalizar(s) {
+  return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+}
+
+function qaTermosLei(texto) {
+  return qaTokenizar(texto).filter(t => !/^(?:art|artigo|arts|lei|codigo|municipio|florestal|funcao|complementar|\d+)$/.test(t))
+    .map(t => t.replace(/^corredores$/, "corredor").replace(/^ecologicos$/, "ecologico"));
+}
+
+function qaPassagensExternas(texto) {
+  // Inclui "Art.\n78", mas não referências no meio da frase. Não juntar seções.
+  return texto.split(/(?=^[ \t]*(?:Art(?:igo\s*|\.\s*|\s+)\s*\d+|(?:Seção|Capítulo|Título|Anexo)\s+[IVX\d]+\b))/gimu)
+    .map(s => s.replace(/\s+/gu, " ").trim()).filter(Boolean);
+}
+
+function qaIndiceExterno(pack) {
+  const blocos = [], df = new Map();
+  for (const [id, fonte] of Object.entries(pack.mapa_fontes_externas)) {
+    const refs = (pack.instrumentos || []).flatMap(it => it.evidencias
+      .filter(e => e.documento === id && e.trecho).map(e => ({ ...e, instrumento: it.id, principal: e === it.evidencias[0] })));
+    for (const [p, corpo] of Object.entries(fonte.paginas)) {
+      const pagina = Number(p);
+      for (const texto of qaPassagensExternas(corpo)) {
+        const termos = new Set(qaTermosLei(texto));
+        let artigo = texto.match(/^Art(?:igo\s*|\.\s*|\s+)\s*(\d+)\b/iu)?.[1];
+        const evidencias = refs.filter(e => e.pagina_pdf === pagina && texto.includes(e.trecho));
+        const continuacao = evidencias.find(e => e.continuacao_artigo);
+        if (!artigo && continuacao) artigo = String(continuacao.continuacao_artigo);
+        for (const t of termos) df.set(t, (df.get(t) || 0) + 1);
+        blocos.push({ id, pagina, artigo, texto, termos, evidencias });
+      }
+    }
+  }
+  return { blocos, df };
+}
+
+function qaExcertoExterno(texto, termos, ancora, limite = 780) {
+  if (texto.length <= limite) return texto;
+  const palavras = [...texto.matchAll(/\S+/gu)];
+  const posicoes = palavras.filter(m => qaTermosLei(m[0]).some(t => termos.has(t))).map(m => m.index);
+  const foco = ancora ? texto.indexOf(ancora) : posicoes[0] ?? 0;
+  // Melhor janela contígua que inclui o foco, com corte apenas entre palavras.
+  let inicio = 0, max = -1;
+  for (const { index: i } of palavras) {
+    if (i > foco) break;
+    if (i + limite < foco + (ancora?.length || 1)) continue;
+    const s = posicoes.filter(p => p >= i && p < i + limite).length + (i + limite > foco + 180 ? 1 : 0);
+    if (s > max) { inicio = i; max = s; }
+  }
+  const fim = texto.length <= inicio + limite ? texto.length : texto.lastIndexOf(" ", inicio + limite);
+  return (inicio ? "… " : "") + texto.slice(inicio, fim) + (fim < texto.length ? " …" : "");
+}
+
+function qaPesquisaJuridica(consulta) {
+  const { blocos, df } = QA.indiceExterno;
+  const q = qaNormalizar(consulta);
+  const numeros = [...q.matchAll(/\b(lc|lei complementar|lei(?: federal| estadual)?|conama|cetesb)\s*(?:n[ºo°.]?\s*)?(\d+(?:\.\d{3})?)(?:\/(\d{4}))?\b/g)];
+  if (/\b(rejeitad\w*|anulad\w*|plc|projeto de lei)\b/.test(q) && !numeros.length) {
+    return { instrumentos: [], fontesExternas: [] };
+  }
+  const restritas = new Set(numeros.map(([, tipo, n, ano]) => {
+    const prefixo = tipo.startsWith("lei") && tipo !== "lei complementar" ? "lei" : tipo === "lei complementar" ? "lc" : tipo;
+    return prefixo + "-" + n.replace(".", "").padStart(prefixo === "cetesb" ? 3 : 1, "0") + "-" + (ano || "");
+  }));
+  if (q.includes("codigo florestal")) restritas.add("lei-12651-");
+  if (q.includes("mata atlantica")) restritas.add("lei-11428-");
+  const snuc = /\bsnuc\b/.test(q) || [...restritas].some(t => t.startsWith("lei-9985-"));
+  if (snuc) restritas.add("lei-9985-");
+  const aceita = id => !restritas.size || [...restritas].some(prefixo => id.startsWith(prefixo));
+  const artigo = q.match(/\bart(?:igo|\.)?\s*(\d+)\b/)?.[1];
+  const termos = new Set(qaTermosLei(consulta));
+  const frase = " " + qaTermosLei(consulta).join(" ") + " ";
+  const aeias = [...termos].filter(t => /^aeia\d+$/.test(t));
+  const afinidades = new Map();
+  const pesos = [...termos].map(t => [t, Math.log(1 + blocos.length / (1 + (df.get(t) || 0)))]);
+  const pontuar = palavras => pesos.reduce((s, [t, peso]) => s + (palavras.has(t) ? peso : 0), 0);
+  const candidatos = [];
+  for (const it of QA.pack.instrumentos || []) {
+    const alias = it.termos.map(qaTermosLei).filter(ts => ts.length && frase.includes(" " + ts.join(" ") + " "));
+    const palavras = new Set(qaTermosLei([...it.termos, it.efeito_pratico].join(" ")));
+    if (aeias.length && !aeias.some(t => palavras.has(t))) continue;
+    const s = pontuar(palavras);
+    const forca = alias.length ? Math.max(...alias.map(ts => ts.length)) : 0;
+    if (snuc && it.norma_id === "lei-federal-9985-2000") {
+      if (!artigo || it.artigos.match(/\d+/g).includes(artigo)) afinidades.set(it.id, s + 30);
+    } else if (forca || (s >= 7 && [...termos].filter(t => palavras.has(t)).length >= 2)) {
+      afinidades.set(it.id, s + 12 * forca);
+    }
+  }
+  const artigosEncontrados = new Set();
+  for (const b of blocos) {
+    if (!aceita(b.id) || (artigo && b.artigo !== artigo)) continue;
+    if (aeias.length && !aeias.some(t => b.termos.has(t))) continue;
+    const lexical = pontuar(b.termos);
+    const refs = b.evidencias.filter(e => afinidades.has(e.instrumento) || artigo);
+    const apoio = refs.map(e => (afinidades.get(e.instrumento) || 0) + (e.principal ? 9 : 0));
+    const identifica = aeias.some(t => qaTokenizar(b.texto.slice(0, 35)).includes(t));
+    const score = (identifica ? 3 : 0) + lexical + Math.max(0, ...apoio) + (b.artigo ? 1 : 0);
+    const coincidencias = pesos.filter(([t]) => b.termos.has(t)).length;
+    if (artigo && !restritas.size && termos.size && !lexical && !refs.some(e => afinidades.has(e.instrumento))) continue;
+    if (!artigo && !refs.length && (lexical < 3 || coincidencias < Math.min(2, termos.size))) continue;
+    if (artigo) refs.forEach(e => artigosEncontrados.add(e.instrumento));
+    candidatos.push({ b, score, refs });
+  }
+  const instrumentos = (QA.pack.instrumentos || [])
+    .filter(it => snuc && it.norma_id === "lei-federal-9985-2000" ? afinidades.has(it.id)
+      : (artigo ? artigosEncontrados.has(it.id) : afinidades.has(it.id))
+      && (!restritas.size || it.evidencias.some(e => aceita(e.documento))))
+    .sort((a, b) => (afinidades.get(b.id) || 0) - (afinidades.get(a.id) || 0)).slice(0, 3);
+  const fontesExternas = candidatos.sort((a, b) => b.score - a.score).slice(0, 6).map(({ b, score, refs }) => {
+    const fonte = QA.pack.mapa_fontes_externas[b.id];
+    const alvos = refs.map(e => e.trecho);
+    const melhor = alvos.sort((a, c) => pontuar(new Set(qaTermosLei(c))) - pontuar(new Set(qaTermosLei(a))))[0];
+    const texto = qaExcertoExterno(b.texto, termos, melhor);
+    return { id: b.id, titulo: fonte.titulo, pagina: b.pagina, artigo: b.artigo, texto, score, metodo: fonte.metodo,
+      instrumento: refs.find(e => texto.includes(e.trecho))?.instrumento };
+  });
+  return { instrumentos, fontesExternas };
+}
+
 function qaInterpretar(consulta) {
-  const q = consulta.toLowerCase();
+  const q = qaNormalizar(consulta);
   const toks = new Set(qaTokenizar(consulta));
   const tem = (...palavras) => palavras.some((w) => q.includes(w));
   const forcar = [];
@@ -185,6 +311,7 @@ function qaPacote(consulta) {
   const normas = documentos.filter((x) => !x.complementar).slice(0, 5).map((x) => x.n);
   const historico = documentos.filter((x) => x.uso === "historico").slice(0, 3).map((x) => x.n);
   const referenciais = documentos.filter((x) => x.uso === "referencial").slice(0, 2).map((x) => x.n);
+  const { instrumentos, fontesExternas } = qaPesquisaJuridica(consulta);
 
   const nomeEnt = Object.fromEntries((QA.pack.entidades || []).map((e) => [e.id, (e.nome || e.id)]));
   const contexto = (QA.pack.contexto || [])
@@ -196,7 +323,7 @@ function qaPacote(consulta) {
     .filter((x) => x.s > 0 || (p.lacuna && !p.eixos.length))
     .sort((a, b) => b.s - a.s).slice(0, 4).map((x) => x.l);
 
-  return { p, trechos, achados: achados.slice(0, 4), relacoes: relacoes.slice(0, 3), normas, historico, referenciais, contexto, lacunas };
+  return { p, trechos, achados: achados.slice(0, 4), relacoes: relacoes.slice(0, 3), normas, historico, referenciais, instrumentos, fontesExternas, contexto, lacunas };
 }
 
 function qaCitacoesDoc(evs, max = 3) {
@@ -222,6 +349,54 @@ function qaCabecalhoLente(pac) {
   return `<p class="qa-lente">Lente de julgamento: <strong>${esc(lente)}</strong>${lugar} — síntese montada do acervo; confira as evidências.</p>`;
 }
 
+function qaLinkPaginaExterna(id, p, rotulo = `[[p.${p}]]`) {
+  const fonte = QA.pack.mapa_fontes_externas[id];
+  if (!fonte?.paginas[p]) return esc(rotulo);
+  const url = "fontes/referencias/" + fonte.arquivo;
+  return `<a class="qa-md" href="${esc(url)}#page=${p}" target="_blank" rel="noopener" title="${esc(fonte.titulo)}">${esc(rotulo)}</a>`;
+}
+
+function qaEvidenciasInstrumento(it) {
+  if (!it.evidencias.length) return qaLinkFonteExterna(it.fonte_externa) + " · texto sem paginação";
+  const lidas = new Set();
+  const links = [];
+  for (const { documento, pagina_pdf: p, origem } of it.evidencias) {
+    const chave = documento + "/" + p;
+    if (lidas.has(chave)) continue;
+    lidas.add(chave);
+    if (origem) {
+      const nome = documento === "elo51" ? "DO 785" : "Expediente 204719";
+      links.push(`<a href="${esc(origem)}#page=${p}" target="_blank" rel="noopener">${nome} [[p.${p}]]</a> (referência externa)`);
+    } else {
+      const nome = QA.pack.documentos_externos[documento]?.titulo.split(" — ")[0] || documento;
+      links.push(qaLinkPaginaExterna(documento, p, `${nome} [[p.${p}]]`));
+    }
+  }
+  return links.join(" · ");
+}
+
+function qaSecaoJuridica(pac) {
+  let html = "";
+  if (pac.instrumentos.length) {
+    html += `<div class="qa-resposta qa-instrumentos"><strong>Instrumentos de proteção territorial</strong><ul>`
+      + pac.instrumentos.map(it => {
+        const condicao = it.aplicabilidade_imediata === "vigente-sem-nova-lei"
+          ? "Conferir os requisitos do caso" : it.aplicabilidade_imediata === "depende-lei-especifica-perimetro" ? "Depende de lei que delimite o perímetro"
+          : it.aplicabilidade_imediata.replace(/-/g, " ").replace("depende ", "Depende de ");
+        return `<li><strong>${esc(it.termos[0])}</strong> · ${esc(it.artigos)}<br>${esc(it.efeito_pratico)} <small>${esc(condicao)}.</small><br>${qaEvidenciasInstrumento(it)}</li>`;
+      }).join("") + "</ul></div>";
+  }
+  if (pac.fontesExternas.length) {
+    html += `<div class="qa-resposta qa-externas"><strong>Dispositivos nas fontes jurídicas externas</strong>
+      <p>Trechos para conferir no PDF. A busca não certifica vigência nem incidência no ponto do mapa.</p><ul>`
+      + pac.fontesExternas.map(r => `<li><strong>${esc(r.titulo)} ${qaLinkPaginaExterna(r.id, r.pagina)}</strong>`
+        + (r.artigo && !/^Art/i.test(r.texto) ? " · Art. " + esc(r.artigo) + " (trecho)" : "")
+        + (r.metodo === "ocr_winrt_ptbr" ? " · OCR" : "") + `<br><span>${esc(r.texto)}</span></li>`).join("")
+      + "</ul></div>";
+  }
+  return html;
+}
+
 function qaSecaoResposta(pac) {
   let html = "";
   if (pac.p.permissao && QA.ponto) {
@@ -232,10 +407,11 @@ function qaSecaoResposta(pac) {
       + (pda ? ` · classe na reconstrução do PDA 2019 <strong>${esc(qaPropRotulo(pda, "zoneamento-ambiental-pda-2019") || "—")}</strong> · leitura aproximada, sem efeito cadastral` : "")
       + `.</div>`;
   }
+  html += qaSecaoJuridica(pac);
   if (pac.achados.length) {
     html += `<div class="qa-resposta"><strong>O que o julgamento curado diz</strong><ul>`
       + pac.achados.map((a) => a.simulacao
-        ? `<li>${esc(a.texto)} <a class="qa-md" href="${urlEstudo(a.analise)}#matas-alem-dos-500-metros">Mapa e cálculo do projeto</a> · Proposta da oficina em ${qaCitacoesDoc(a.evidencias)}</li>`
+        ? `<li>${esc(a.texto)} <a class="qa-md" href="${urlEstudo(a.analise)}#${a.secao || "matas-alem-dos-500-metros"}">Mapa e cálculo do projeto</a>${a.evidencias.length ? " · Proposta da oficina em " + qaCitacoesDoc(a.evidencias) : ""}</li>`
         : `<li>${esc(a.texto)} ${qaCitacoesDoc(a.evidencias)}${a.qualidade ? ` <small>(${esc(a.qualidade)})</small>` : ""} <a class="qa-md" href="${urlEstudo(a.analise)}#achados">análise ${esc(qaNomeEixo(a.eixo))}</a></li>`).join("")
       + `</ul></div>`;
   }
@@ -244,9 +420,12 @@ function qaSecaoResposta(pac) {
     html += `<div class="qa-resposta"><strong>${titulo}</strong><ul>`
       + lista.map((n) => {
         const cit = (n.citacoes || [])[0];
+        const relFonte = String(n.fonte_externa || "").replace(/^fontes_externas\//, "").replace(/\\/g, "/");
+        const externo = Object.values(QA.pack.documentos_externos || {}).find(d => d.arquivo === relFonte.split(" ")[0]);
+        const faixa = externo ? " · " + externo.paginas + " p." : "";
         return `<li>${esc(n.numero && n.numero !== "" ? n.numero : n.id)} — ${esc(n.assunto)}`
           + (cit ? ` <a class="qa-md" href="fontes/ver.html?doc=${cit.slug}&p=${cit.p}">[[p.${cit.p}]]</a>` : "")
-          + (n.fonte_externa ? " " + qaLinkFonteExterna(n.fonte_externa) : "") + `</li>`;
+          + faixa + (n.fonte_externa ? " " + qaLinkFonteExterna(n.fonte_externa) : "") + `</li>`;
       }).join("")
       + `</ul></div>`;
   }
@@ -306,7 +485,7 @@ async function qaRenderResultados(consulta) {
   QA.ultimaConsulta = consulta; // consumido pela IA local (qa-ia.js)
   QA.ultimoPacote = pac;
   if (typeof QAIA !== "undefined" && QAIA.reset) QAIA.reset(); // resposta anterior não vale para a nova pergunta
-  const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.historico.length || pac.referenciais.length || pac.contexto.length;
+  const temAlgo = pac.trechos.length || pac.achados.length || pac.relacoes.length || pac.lacunas.length || pac.normas.length || pac.historico.length || pac.referenciais.length || pac.instrumentos.length || pac.fontesExternas.length || pac.contexto.length;
   if (!temAlgo) {
     alvo.innerHTML = `<p class="qa-vazio">Nada encontrado no acervo para “${esc(consulta)}”. Isso pode ser uma lacuna registrada — veja as lacunas no dossiê ou em <a href="${QA_REPO}eixos/lacunas.yaml" target="_blank" rel="noopener">eixos/lacunas.yaml</a>.</p>`;
     return;

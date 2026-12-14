@@ -3,9 +3,9 @@
 mapa" (D15) — e atualiza as cópias dos markdowns em publico/fontes/markdown/.
 
 Fontes: documentos_processados/markdown/*.md + catalogo.json + eixos/*.yaml +
-eixos/analises/**/*.md
-Saída: pack.json = {gerado_em, documentos, chunks, analises, normas, contexto,
-entidades, lacunas}
+eixos/analises/**/*.md + documentos_processados/externas/catalogo_externo.json
+Saída: pack.json = {gerado_em, documentos, chunks, analises, normas, instrumentos,
+contexto, entidades, lacunas}
 Checagens:
   - todo chunk cita slug existente no catálogo com página dentro do nº de páginas
   - mínimo de chunks (acervo integral presente)
@@ -25,6 +25,7 @@ from tempfile import TemporaryDirectory
 
 import yaml
 from portal_estudos import publicar
+from externas import preparar_pack
 
 RAIZ = Path(__file__).resolve().parent.parent
 MD = RAIZ / "documentos_processados" / "markdown"
@@ -143,6 +144,9 @@ def parse_achado(linha, slugs_validos):
     achado = {"texto": texto, "evidencias": parse_evidencias(ev, slugs_validos), "qualidade": qualidade}
     if qualidade == "simulação do projeto com fontes externas":
         achado["simulacao"] = True
+        destino = re.search(r"\]\(#([a-z0-9-]+)\)", ev)
+        if destino:
+            achado["secao"] = destino[1]
     return achado
 
 
@@ -226,6 +230,7 @@ def main():
         erros.append(f"poucos chunks: {len(chunks)} (mínimo {MIN_CHUNKS}) — conversão mudou?")
 
     normas = secao("normas", EIXOS / "normas.yaml", "normas")
+    instrumentos = secao("instrumentos", EIXOS / "instrumentos.yaml", "instrumentos")
     contexto = secao("contexto", EIXOS / "contexto-territorial.yaml", "relacoes")
     entidades = secao("entidades", EIXOS / "entidades.yaml", "entidades")
     lacunas = secao("lacunas", EIXOS / "lacunas.yaml", "lacunas")
@@ -265,11 +270,20 @@ def main():
         slug: {"titulo": dados.get("titulo") or dados.get("nome") or slug, "paginas": dados.get("paginas", 0)}
         for slug, dados in sorted(catalogo.items())
     }
+    documentos_externos, fontes_externas, instrumentos_publicos = preparar_pack(instrumentos, normas)
+    ids_normas = {n.get("id") for n in normas}
+    ids_inst = [it.get("id") for it in instrumentos]
+    if len(ids_inst) != len(set(ids_inst)):
+        erros.append("instrumentos.yaml: ids duplicados")
+    for it in instrumentos:
+        if it.get("norma_id") not in ids_normas:
+            erros.append(f"instrumento {it.get('id')}: norma inexistente {it.get('norma_id')}")
 
     pack = {
         "gerado_em": date.today().isoformat(),
         "nota": "derivado por ferramentas/09_qa.py — nunca edite à mão (D15/D16)",
         "documentos": documentos,
+        "documentos_externos": documentos_externos,
         "chunks": chunks,
         "analises": chunks_das_analises(),
         "analises_estruturadas": analises,
@@ -282,6 +296,8 @@ def main():
             {k: n.get(k) for k in ("id", "tipo", "uso", "esfera", "numero", "data", "assunto", "base", "eixos", "citacoes", "fonte_externa")}
             for n in normas
         ],
+        "instrumentos": instrumentos_publicos,
+        "mapa_fontes_externas": fontes_externas,
         "contexto": [
             {k: r.get(k) for k in ("id", "sujeito", "predicado", "objeto", "confianca", "base", "evidencia")}
             for r in contexto
@@ -329,9 +345,9 @@ def main():
     n_achados = sum(len(a["achados"]) for a in analises)
     n_relacoes = sum(len(a["relacoes"]) for a in analises)
     print(f"pack: {SAIDA.relative_to(RAIZ)} ({tamanho/1e6:.2f} MB)")
-    print(f"chunks do acervo: {len(chunks)} | análises: {len(analises)} ({n_achados} achados, {n_relacoes} relações) | normas: {len(normas)} | contexto: {len(contexto)} | entidades: {len(entidades)} | lacunas: {abertas} abertas/{len(lacunas) - abertas} fechadas")
+    print(f"chunks do acervo: {len(chunks)} | análises: {len(analises)} ({n_achados} achados, {n_relacoes} relações) | normas: {len(normas)} | instrumentos: {len(instrumentos)} | contexto: {len(contexto)} | entidades: {len(entidades)} | lacunas: {abertas} abertas/{len(lacunas) - abertas} fechadas")
     print(f"markdowns copiados para publico/fontes/markdown/: {copiados}")
-    publicar()
+    publicar(d["arquivo"] for d in fontes_externas.values())
 
 
 if __name__ == "__main__":
