@@ -241,6 +241,10 @@ def publicar(fontes_qa=()):
             artigo = artigo.replace("<!-- balanco-lacunas -->",
                 '<table id="balanco-lacunas"><thead><tr><th>Questão</th><th>Resultado</th></tr></thead><tbody>'
                 + "".join(linhas) + '</tbody></table>')
+        if "<!-- esquema-paisagem -->" in artigo:
+            artigo = artigo.replace("<!-- esquema-paisagem -->", modelo("conceitos-paisagem.html"))
+        if "<!-- grafico-setores -->" in artigo:
+            artigo = artigo.replace("<!-- grafico-setores -->", modelo("conceitos-dados.html"))
         if "<!-- passagens-no -->" in artigo:
             artigo = artigo.replace("<!-- passagens-no -->", comparador_noroeste())
         if "<!-- biblioteca-za -->" in artigo:
@@ -296,7 +300,7 @@ def publicar(fontes_qa=()):
                f'<a href="{destino}#patrimonio-e-mata">Brasital e Sítio Santo Antônio →</a> '
                f'<a href="{destino}#vias-turismo-e-protecao-da-paisagem">Vias, turismo e paisagem →</a> '
                f'<a href="{destino}#regime-de-licenciamento-20252026">Licenciamento 2025–2026 →</a> '
-               f'<a href="{destino}#morro-do-saboo">Morro do Saboó →</a> '
+               f'<a href="{destino}#morro-do-saboo">Morro do Saboó e rede de serras →</a> '
                f'<a href="{destino}#imagens-ao-nivel-do-solo">Imagens ao nível do solo →</a> '
                f'<a href="{destino}#matas-alem-dos-500-metros">Ver o mapa e as medidas →</a> '
                f'<a href="{destino}#onde-conferir-as-passagens">Comparar imagens de 2026 →</a> '

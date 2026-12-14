@@ -165,6 +165,8 @@ def calcular():
 
 
 def mapa(cidade, parque, apa, anel_500m, anel_3km, saboo_pt, saboo_1km, comum, rede_comum_parque):
+    # Nota: publico/dados/entorno/saboo.svg, d25.json e rede-serras.geojson integram também
+    # os trampolins florestais e as 4 subzonas da ZPPB (Morro do Saboó, Alto da Serra, São João Novo e Mata da Câmara).
     xmin, ymin, xmax, ymax = cidade.bounds
     escala = 540 / (ymax - ymin)
 
@@ -225,7 +227,7 @@ def mapa(cidade, parque, apa, anel_500m, anel_3km, saboo_pt, saboo_1km, comum, r
 <rect x="215" y="616" width="16" height="16" fill="#f4ead4" stroke="#8a5a18" stroke-dasharray="3 2"/><text x="238" y="629">Anel 3 km (100% em SR)</text>
 <rect x="430" y="616" width="16" height="16" fill="#b8dce0" stroke="#296a71"/><text x="453" y="629">APA Itupararanga</text>
 <rect x="22" y="644" width="16" height="16" fill="#2b7a53"/><text x="45" y="657">Mata ligada ao parque</text>
-<rect x="215" y="644" width="16" height="16" fill="#5f8f2d"/><text x="238" y="657">Mata em 1 km do Saboó (0 ha ligados ao parque)</text>
+<rect x="215" y="644" width="16" height="16" fill="#5f8f2d"/><text x="238" y="657">Mata em 1 km do Saboó (sem contato de 0 m; trampolim 16,8 m)</text>
 <text x="22" y="695">CNUC 5060.35.3845 · SEMIL/SIAP 1910132 · Inventário 2020 · base municipal</text>
 <text x="22" y="720">EPSG:31983 (SIRGAS 2000 / UTM 23S) · leitura exploratória, sem limite cadastral</text>
 </g></svg>"""

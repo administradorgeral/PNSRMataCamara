@@ -136,7 +136,40 @@ relacoes:
   - id: ctx-morro-saboo-papel-polo-norte
     sujeito: morro-do-saboo
     predicado: exerce-papel-de
-    objeto: papel:polo-de-conservacao-norte-complementar-ao-pnmsr
-    base: a 7,33 km da Mata da Câmara e sem conexão florestal contínua nas duas bases de vegetação (0,00 ha em 1 km), o maciço atua como polo de conservação setentrional com dinâmica hídrica, fundiária e de gestão própria (AEIA 2 / ZPPB, sem UC formal no SNUC).
-    evidencia: publico/dados/entorno/d25.json; fontes_externas/estudos-pdm-2026/consolidacao-da-proposta.pdf, p.49; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-123
+    objeto: papel:polo-norte-do-mosaico-de-serras-e-trampolim-para-o-pnmsr
+    base: embora separado do cume à divisa do parque por 7,33 km e sem contato contínuo de 0 m em 1 km do cume, o Morro do Saboó é o polo norte da mesma ZPPB (LC 103/2020, art. 12, I), a 4,86 km de subzona a subzona, ligado à Mata da Câmara por trampolins florestais com gargalo máximo de 16,8 m (4 saltos) e hiato direto de 33,3 m no Inventário 2020 (15,6 m na base municipal PDA). Funciona como fonte e destino regional de biodiversidade e componente indissociável da paisagem de São Roque, embora exija proteção própria (AEIA 2) em complemento à ampliação da ZA do parque.
+    evidencia: publico/dados/entorno/d25.json; publico/dados/entorno/rede-serras.json; relatorio-tecnico [[p.102]], [[p.139]], [[p.157]]; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, pp.10-13; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-123
     confianca: alta
+
+  - id: ctx-pnmsr-integra-mosaico-serras-zppb
+    sujeito: pnmsr-mata-da-camara
+    predicado: integra-sistema
+    objeto: mosaico-serras-zppb
+    base: a LC 103/2020 (arts. 11 a 13) e o PDA 2019 reúnem a Mata da Câmara, o Morro do Saboó, o Alto da Serra e São João Novo como subzonas da mesma ZPPB/ZPBIO (~3.100 ha) com diretriz de conservação genética e corredores ecológicos. O relatório técnico do plano de manejo descreve São Roque como região de serras e morros e aponta que a fragmentação reduz dispersão e variabilidade genética, tornando a matriz paisagística decisiva para a fauna do parque.
+    evidencia: relatorio-tecnico [[p.10]], [[p.102]], [[p.139]], [[p.157]]; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, pp.10-13; publico/dados/entorno/rede-serras.json
+    confianca: alta
+
+  - id: ctx-alto-da-serra-integra-mosaico-serras
+    sujeito: serra-alto-da-serra
+    predicado: integra-sistema
+    objeto: mosaico-serras-zppb
+    base: principal maciço sul da ZPPB (1.926 ha, AEIA 1, parcialmente na APA Itupararanga), ligado à rede da Mata da Câmara por trampolins ecológicos com gargalo de 37,1 m em 3 saltos no Inventário 2020 (15,5 m na base municipal PDA 2019). Reforça a conectividade sul/sudeste onde uma ZA de 500 m deixaria fragmentos de fora.
+    evidencia: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, p.14; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; publico/dados/entorno/rede-serras.json
+    confianca: alta
+
+  - id: ctx-sao-joao-novo-integra-mosaico-serras
+    sujeito: serra-sao-joao-novo
+    predicado: integra-sistema
+    objeto: mosaico-serras-zppb
+    base: maciço oriental da ZPPB (366 ha, a 6,84 km do parque), ligado à Mata da Câmara por trampolins florestais com gargalo máximo de 8,4 m em 6 saltos na vegetação arbórea municipal do PDA 2019, compondo o arco leste de dispersão de fauna e avifauna da região.
+    evidencia: fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; publico/dados/entorno/rede-serras.json
+    confianca: alta
+
+  - id: ctx-mosaico-serras-significa-para-pnmsr
+    sujeito: mosaico-serras-zppb
+    predicado: significa-para
+    objeto: pnmsr-mata-da-camara
+    base: para a Mata da Câmara (120,05 ha), o mosaico de serras (Saboó, Alto da Serra e São João Novo) impede o isolamento genético e sustenta a dispersão regional da fauna pela matriz paisagística. Portanto, ampliar a ZA além de 500 m de forma assimétrica nos vetores de ligação (sudoeste, sudeste e estreitamentos noroeste) é condição para manter o parque conectado à paisagem de serras do município sem invadir zonas urbanas já consolidadas.
+    evidencia: relatorio-tecnico [[p.102]], [[p.139]], [[p.157]], [[p.225]], [[p.236]]; publico/dados/entorno/rede-serras.json; publico/dados/entorno/alcance.json
+    confianca: alta
+

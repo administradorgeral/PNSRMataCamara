@@ -270,10 +270,10 @@ lacunas:
     status: fechada
     desfecho: parcial
     sintese: >-
-      Há fundamento para ampliar a proteção a sudoeste e sudeste e conservar ligações frágeis no noroeste, perto da APTA. A largura ideal e o limite legal seguem indeterminados.
-    fechada_em: 2026-12-13
+      Há fundamento técnico e jurídico para ampliar a proteção além dos 500 m (vetores a sudoeste, sudeste e estreitamentos a noroeste), protegendo os trampolins florestais que conectam a Mata da Câmara ao mosaico regional de serras (Morro do Saboó, Alto da Serra e São João Novo na ZPPB). A largura ótima e o ato legal delimitador seguem em aberto.
+    fechada_em: 2026-12-14
     fechada_com: >-
-      Relatório técnico [[p.225]] e [[p.236]], Lei 9.985/2000, arts. 25 e 27, publico/dados/entorno/alcance.json e patrimonio.json. Além de 500 m, 134,18 ha ligados no desenho inicial e 65,42 ha com trajeto comum nos 33 alinhamentos. Sem traçado oficial da oficina, ato final confirmado ou comprovação de trânsito de fauna. O art. 279, I e IV, da Lei Orgânica identifica o manancial, adjacências até as estradas públicas e a Estação Experimental. A Emenda 51/2025, DO 785, p. 19, aponta quatro matrículas e cerca de 44 ha, sem geometria. A via comum tem pontos de aproximação distintos. O art. 272 da Constituição paulista não fixa a zona. Nenhuma ligação hídrica do Carmo ao parque foi demonstrada. Ver territorio/fontes-aguas.json e publico/dados/entorno/aguas.json.
+      Relatório técnico [[p.102]], [[p.139]], [[p.157]], [[p.225]] e [[p.236]], Lei 9.985/2000, arts. 25 e 27, LC 103/2020 arts. 11–13, publico/dados/entorno/alcance.json, patrimonio.json e rede-serras.json. Além de 500 m, 134,18 ha ligados no desenho inicial e 65,42 ha com trajeto comum nos 33 alinhamentos. Na escala da paisagem municipal, o parque integra a mesma ZPPB de Morro do Saboó (gargalo de trampolins 16,8 m / hiato direto 33,3 m no Inventário 2020), Alto da Serra (gargalo 37,1 m) e São João Novo (gargalo 8,4 m na base municipal PDA). Sem traçado oficial da oficina, ato final confirmado ou comprovação de trânsito individual de fauna. O art. 279, I e IV, da Lei Orgânica identifica o manancial, adjacências até as estradas públicas e a Estação Experimental. A Emenda 51/2025, DO 785, p. 19, aponta quatro matrículas e cerca de 44 ha, sem geometria. O art. 272 da Constituição paulista não fixa a zona. Nenhuma ligação hídrica do Carmo ao parque foi demonstrada. Ver territorio/fontes-aguas.json, publico/dados/entorno/aguas.json e d25.json.
     criterio_anterior: >-
       Confrontar os trechos próximos de vias com as cartas de relevo e
       uso do solo do acervo. As faces do IBGE localizam proximidade, sem

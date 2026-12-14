@@ -47,6 +47,11 @@
       "nome": "Morro do Saboó (AEIA 2 / Subzona ZPPB)"
     },
     {
+      "id": "mosaico-serras-zppb",
+      "tipo": "area-especial-ambiental",
+      "nome": "Rede de Serras e Subzonas ZPPB de São Roque (Mata da Câmara, Saboó, Alto da Serra e São João Novo)"
+    },
+    {
       "id": "pnmsr-mata-da-camara",
       "tipo": "unidade-conservacao",
       "nome": "Parque Natural Municipal de São Roque \"Mata da Câmara\""
@@ -60,6 +65,16 @@
       "id": "sao-roque-municipio",
       "tipo": "territorio-municipal",
       "nome": "Estância Turística de São Roque (SP)"
+    },
+    {
+      "id": "serra-alto-da-serra",
+      "tipo": "area-especial-ambiental",
+      "nome": "Alto da Serra / Serra de Taxaquara (AEIA 1 / Subzona ZPPB Sul)"
+    },
+    {
+      "id": "serra-sao-joao-novo",
+      "tipo": "area-especial-ambiental",
+      "nome": "Serras de São João Novo / Morro do Leste (Subzona ZPPB Leste)"
     },
     {
       "id": "sistema-produtor-aracai",
@@ -2258,11 +2273,17 @@
   },
   "contexto": [
     {
+      "id": "ctx-alto-da-serra-integra-mosaico-serras",
+      "sujeito": "serra-alto-da-serra",
+      "predicado": "integra-sistema",
+      "objeto": "mosaico-serras-zppb",
+      "confianca": "alta"
+    },
+    {
       "id": "ctx-apa-significa-para-sao-roque",
       "sujeito": "apa-itupararanga",
       "predicado": "significa-para",
       "objeto": "sao-roque-municipio",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2270,7 +2291,6 @@
       "sujeito": "apa-itupararanga",
       "predicado": "sobreposto-a",
       "objeto": "sao-roque-municipio",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2278,7 +2298,6 @@
       "sujeito": "estrutura-verde-municipal-proposta",
       "predicado": "exerce-papel-de",
       "objeto": "papel:ampliacao-da-conectividade-do-pnmsr",
-      "eixos": null,
       "confianca": "media"
     },
     {
@@ -2286,7 +2305,6 @@
       "sujeito": "macrozona-urbanizacao-especifica",
       "predicado": "exerce-papel-de",
       "objeto": "papel:amortecimento-do-pnmsr",
-      "eixos": null,
       "confianca": "media"
     },
     {
@@ -2294,7 +2312,6 @@
       "sujeito": "microbacia-corrego-boa-vista",
       "predicado": "contido-em",
       "objeto": "bacia-corrego-aracai",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2302,7 +2319,6 @@
       "sujeito": "morro-do-saboo",
       "predicado": "contido-em",
       "objeto": "sao-roque-municipio",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2310,7 +2326,6 @@
       "sujeito": "morro-do-saboo",
       "predicado": "contido-em",
       "objeto": "ugrhi-10",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2318,15 +2333,20 @@
       "sujeito": "morro-do-saboo",
       "predicado": "fora-de",
       "objeto": "apa-itupararanga",
-      "eixos": null,
       "confianca": "alta"
     },
     {
       "id": "ctx-morro-saboo-papel-polo-norte",
       "sujeito": "morro-do-saboo",
       "predicado": "exerce-papel-de",
-      "objeto": "papel:polo-de-conservacao-norte-complementar-ao-pnmsr",
-      "eixos": null,
+      "objeto": "papel:polo-norte-do-mosaico-de-serras-e-trampolim-para-o-pnmsr",
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-mosaico-serras-significa-para-pnmsr",
+      "sujeito": "mosaico-serras-zppb",
+      "predicado": "significa-para",
+      "objeto": "pnmsr-mata-da-camara",
       "confianca": "alta"
     },
     {
@@ -2334,7 +2354,6 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "contido-em",
       "objeto": "bioma-mata-atlantica",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2342,7 +2361,6 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "contido-em",
       "objeto": "ugrhi-10",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2350,7 +2368,13 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "fora-de",
       "objeto": "apa-itupararanga",
-      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-pnmsr-integra-mosaico-serras-zppb",
+      "sujeito": "pnmsr-mata-da-camara",
+      "predicado": "integra-sistema",
+      "objeto": "mosaico-serras-zppb",
       "confianca": "alta"
     },
     {
@@ -2358,7 +2382,6 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "integra-sistema",
       "objeto": "rbcv-unesco",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2366,7 +2389,6 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "significa-para",
       "objeto": "sao-roque-municipio",
-      "eixos": null,
       "confianca": "alta"
     },
     {
@@ -2374,7 +2396,13 @@
       "sujeito": "pnmsr-mata-da-camara",
       "predicado": "sobreposto-a",
       "objeto": "microbacia-corrego-boa-vista",
-      "eixos": null,
+      "confianca": "alta"
+    },
+    {
+      "id": "ctx-sao-joao-novo-integra-mosaico-serras",
+      "sujeito": "serra-sao-joao-novo",
+      "predicado": "integra-sistema",
+      "objeto": "mosaico-serras-zppb",
       "confianca": "alta"
     },
     {
@@ -2382,7 +2410,6 @@
       "sujeito": "sao-roque-municipio",
       "predicado": "significa-para",
       "objeto": "pnmsr-mata-da-camara",
-      "eixos": null,
       "confianca": "media"
     }
   ],

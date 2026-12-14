@@ -18,6 +18,9 @@ indiceEstudos.then(estudos => {
     if (!achado && ["apa-itupararanga", "anexo-3-3-5-1planialtimetrico-e-rede-de-drenagem"].includes(parametrosPortal.get("camada")) && id === "zona-de-amortecimento-e-revisao-rejeitada") {
       volta.href += "#agua-e-clima";
     }
+    else if (!achado && parametrosPortal.get("serras") === "1" && id === "zona-de-amortecimento-e-revisao-rejeitada") {
+      volta.href += "#morro-do-saboo";
+    }
     else if (!achado && (parametrosPortal.get("camada")?.startsWith("pda-") || parametrosPortal.get("matas") === "1") && id === "zona-de-amortecimento-e-revisao-rejeitada") {
       if (parametrosPortal.get("matas") !== "1") volta.href += "#mapas-ambientais-de-sao-roque";
       else if (parametrosPortal.get("patrimonio") === "apta") volta.href += "#apta-regional-de-sao-roque";

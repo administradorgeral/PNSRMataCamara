@@ -1,0 +1,25 @@
+<figure id="grafico-setores" class="modulo-conceito" aria-label="Gráfico analítico interativo de faixas, setores e zoneamento vigente">
+  <header class="mc-cabecalho">
+    <div>
+      <p class="mc-kicker">Painel analítico interativo · Evidência quantitativa e restrição urbana</p>
+      <h3>Alcance da mata contínua (500 m → 3 km), setores e zoneamento vigente</h3>
+    </div>
+    <p class="mc-estado" id="gs-resumo-visao" aria-live="polite">Saturação plena da conexão contínua de 0 m ocorre em 1,5 km (134,18 ha).</p>
+  </header>
+  <div class="mc-controles" role="group" aria-label="Modos de visualização quantitativa">
+    <button type="button" data-visao="curva" aria-pressed="true">Curva 500 m → 3 km</button>
+    <button type="button" data-visao="setores" aria-pressed="false">Setores e drenagens (15 m)</button>
+    <button type="button" data-visao="zonas" aria-pressed="false">Anel 3 km × LC 40/2006</button>
+  </div>
+  <div class="mc-palco">
+    <svg id="gs-svg" viewBox="0 0 820 350" role="img" aria-labelledby="gs-svg-titulo" xmlns="http://www.w3.org/2000/svg">
+      <title id="gs-svg-titulo">Gráfico comparativo das faixas de entorno, resistência setorial e zonas da LC 40/2006</title>
+    </svg>
+  </div>
+  <div class="mc-painel mc-painel-unico" id="gs-detalhe" aria-live="polite">
+    <h4 id="gs-detalhe-titulo">Passe o ponteiro ou selecione uma barra para inspecionar os dados e o enquadramento legal</h4>
+    <p id="gs-detalhe-texto">Na simulação cumulativa, 1,5 km captura 100% da vegetação com ligação contínua de 0 m (134,18 ha e 4,67 km de drenagens), enquanto avançar até 3 km acrescenta 3.036,78 ha de território sem acrescentar mata contínua por esse critério.</p>
+  </div>
+  <figcaption>Dados reproduzíveis de <a href="../dados/entorno/alcance.json">alcance.json</a>, <a href="../dados/entorno/continuidade-drenagens.json">continuidade-drenagens.json</a> e <a href="../dados/entorno/d25.json">d25.json</a> (CNUC 5060.35.3845 · LC 40/2006 · SIRGAS 2000 / UTM 23S).</figcaption>
+</figure>
+<script src="../conceitos.js?v=20261214.1" defer></script>

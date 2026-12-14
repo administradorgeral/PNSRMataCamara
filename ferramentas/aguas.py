@@ -183,31 +183,43 @@ def mapa(cidade,parque,apa,recortes,via):
     distancia = f"{parque.distance(apa)/1000:.2f}".replace(".",",")
     x,y=xy(parque.centroid.x,parque.centroid.y)
     barra=round(5000*escala,1)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 764" font-family="Arial,sans-serif" fill="#103c33">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 818" font-family="system-ui, -apple-system, 'Segoe UI', Arial, sans-serif" fill="#103c33">
 <title>São Roque, a Mata da Câmara e a APA Itupararanga</title>
-<rect width="600" height="764" fill="#f8f7ee"/>
-<text x="22" y="35" font-size="24" font-weight="bold">São Roque · parque, bacias e APA</text>
+<rect width="600" height="818" fill="#faf9f3"/>
+<text x="20" y="32" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="bold" fill="#193a2d">São Roque · parque, bacias e APA Itupararanga</text>
+<text x="20" y="51" font-size="12" fill="#4d6053">Distância à APA (4,78 km), divisões hidrográficas (UGRHI 06/10) e Estrada do Carmo</text>
+<line x1="20" y1="60" x2="580" y2="60" stroke="#c7d0bd" stroke-width="1"/>
+<g transform="translate(0, 14)">
 {forma(cidade,"#e1eadf","#446357",2)}
 {forma(cidade & apa,"#8bc7cc","#296a71",1.6)}
 {forma(recortes["sb"],"#efcc92")}
 {forma(recortes["ug"],"#913d67")}
-{forma(parque,"#00513a","#004432",2)}
+{forma(parque,"#00513a","#003929",2)}
 {forma(via,"none","#382552",4)}
 <path d="M{x1},{y1} L{x2},{y2}" stroke="#9b3720" stroke-width="3.5" stroke-dasharray="6 3"/>
-<g font-size="20" font-weight="bold" fill="#103c33">
-<text x="{x+20}" y="{y-10}">Mata da Câmara</text>
-<text x="{x1+15}" y="{(y1+y2)/2+7}" fill="#8b301f">{distancia} km</text>
-<text x="140" y="495">APA Itupararanga</text>
+<g font-size="16" font-weight="bold" fill="#103c33" paint-order="stroke" stroke="#faf9f3" stroke-width="4" stroke-linejoin="round">
+<text x="{x+18}" y="{y-8}">Mata da Câmara</text>
+<text x="{x1+14}" y="{(y1+y2)/2+6}" fill="#8b301f">{distancia} km</text>
+<text x="132" y="492" fill="#184a50">APA Itupararanga</text>
 <path d="M391,538L425,582H441" stroke="#382552" stroke-width="2" fill="none"/>
-<text x="403" y="605" font-size="18" fill="#382552">Estrada do Carmo</text>
+<text x="403" y="603" font-size="14.5" fill="#382552">Estrada do Carmo</text>
 </g>
-<path stroke="#163a32" stroke-width="3" d="M24,591v9h{barra}v-9 M39 114v-38l-7 15m7-15l7 15"/>
-<g font-size="19"><text x="32" y="69">N</text><text x="23" y="582">5 km</text>
-<text x="22" y="651" font-weight="bold">Trechos atribuídos à UGRHI 06</text>
-<rect x="22" y="667" width="18" height="18" fill="#efcc92"/><text x="50" y="682">Sub-bacias de 2013</text>
-<rect x="294" y="667" width="18" height="18" fill="#913d67"/><text x="322" y="682">LimiteUGRHI (acima)</text>
-<text x="22" y="720">CNUC · SEMIL · DataGEO · IBGE · base municipal</text>
-<text x="22" y="745">SIRGAS 2000 / UTM 23S · uso regional</text></g></svg>"""
+<path stroke="#163a32" stroke-width="2.6" fill="none" d="M24,588v8h{barra}v-8 M39 112v-36l-7 14m7-14l7 14"/>
+<text x="33" y="68" font-size="14" font-weight="bold">N</text><text x="23" y="579" font-size="13.5" font-weight="bold">5 km</text>
+</g>
+<rect x="16" y="622" width="568" height="182" rx="6" fill="#fffefa" stroke="#c7d0bd" stroke-width="1"/>
+<g font-size="13.2" fill="#283e33">
+<rect x="28" y="636" width="14" height="14" rx="2" fill="#00513a"/><text x="49" y="648">PNMSR Mata da Câmara (120,05 ha · UGRHI 10)</text>
+<rect x="334" y="636" width="14" height="14" rx="2" fill="#8bc7cc" stroke="#296a71"/><text x="355" y="648">APA Itupararanga (4,78 km ao sul)</text>
+<line x1="28" y1="670" x2="42" y2="670" stroke="#382552" stroke-width="3.5"/><text x="49" y="674">Estrada do Carmo (5 cruzamentos na APA)</text>
+<line x1="334" y1="670" x2="348" y2="670" stroke="#9b3720" stroke-width="2.8" stroke-dasharray="4 2"/><text x="355" y="674">Menor distância parque–APA</text>
+<text x="28" y="704" font-weight="bold" fill="#193a2d">Trechos municipais atribuídos à UGRHI 06 (divergência entre bases):</text>
+<rect x="28" y="714" width="14" height="14" rx="2" fill="#efcc92"/><text x="49" y="726">Sub-bacias 2013 (3.439,48 ha)</text>
+<rect x="304" y="714" width="14" height="14" rx="2" fill="#913d67"/><text x="325" y="726">Limite UGRHI (195,65 ha)</text>
+<line x1="28" y1="744" x2="572" y2="744" stroke="#e2e6da" stroke-width="1"/>
+<text x="28" y="764" font-size="11.5" fill="#4d6053">Fontes: CNUC 5060.35.3845 · SEMIL/SIAP 1910132 · DataGEO · IBGE 2022 · base municipal (EPSG:31983)</text>
+<text x="28" y="784" font-size="11.5" fill="#4d6053">Marco legal: Lei Est. 11.579/2003 (APA) · Lei Est. 9.866/1997 (APM) · Lei Est. 16.568/2017 (Alto Cotia)</text>
+</g></svg>"""
 
 
 def gerar():

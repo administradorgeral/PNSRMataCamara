@@ -77,28 +77,36 @@ def mapa_sudeste(parque, corte, comum, rede, rios):
 
     cx, cy = parque.representative_point().coords[0]
     barra = 500*esc
-    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{altura+144}" '
-           f'viewBox="0 0 780 {altura+144}" font-family="Segoe UI, sans-serif" font-size="22" fill="#173c34">',
+    cab = 72
+    rod = 176
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" width="780" height="{altura+cab+rod}" '
+           f'viewBox="0 {-cab} 780 {altura+cab+rod}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="19" fill="#173c34">',
            '<title>Hipótese de ligação a sudeste pela drenagem. Ensaio com 15 m de cada lado.</title>',
-           '<rect width="100%" height="100%" fill="#f6f5ed"/>',
+           f'<rect x="0" y="{-cab}" width="780" height="{altura+cab+rod}" fill="#faf9f3"/>',
+           f'<rect x="0" y="0" width="780" height="{altura}" fill="#f6f5ed"/>',
+           '<text x="18" y="-44" font-family="Georgia, \'Times New Roman\', serif" font-size="22" font-weight="bold" fill="#193a2d">Continuidade a sudeste pela drenagem (ensaio de 15 m)</text>',
+           '<text x="18" y="-22" font-size="14" fill="#4d6053">134,18 ha diretos + 37,54 ha adicionais a sudeste · 37,39 ha em ZUE-Desenvolvimento Turístico</text>',
+           '<line x1="18" y1="-10" x2="762" y2="-10" stroke="#c7d0bd" stroke-width="1"/>',
            caminho(comum, "#d1dfce"), caminho(direta, "#31836e"),
            caminho(acrescimo, "#df8929", "#87450a", 1.2),
            caminho(rede - comum, "#993b73", "#993b73", 1),
            caminho(rios, "none", "#447db2", 1.15),
            caminho(corte.boundary, "none", "#4b4d3f", 2.2, "9 6"),
            caminho(parque, "#153e35", "white", 1.8),
-           f'<text x="{(cx-x0)*esc:.1f}" y="{(y1-cy)*esc:.1f}" fill="#fff" text-anchor="middle">Parque</text>',
-           '<path d="M740 32l-10 36 10-6 10 6Z" fill="#173c34"/><text x="732" y="26">N</text>',
-           f'<g transform="translate(22 {altura-22})"><rect x="-6" y="-36" width="{barra+15}" height="46" fill="#fff" opacity=".9"/>'
-           f'<text y="-12">500 m</text><path d="M0 -6v6h{barra}v-6" fill="none" stroke="#173c34" stroke-width="4"/></g>',
-           f'<g transform="translate(0 {altura})"><rect width="780" height="144" fill="#ffffff"/>']
-    for i, (cor, nome) in enumerate([("#31836e","Mata ligada nos dois mapas"), ("#df8929","Mata ligada só no ensaio¹"),
+           f'<text x="{(cx-x0)*esc:.1f}" y="{(y1-cy)*esc:.1f}" fill="#fff" font-weight="bold" font-size="20" paint-order="stroke" stroke="#153e35" stroke-width="4" text-anchor="middle">Parque</text>',
+           '<path d="M740 34l-10 34 10-6 10 6Z" fill="#173c34"/><text x="733" y="28" font-size="18" font-weight="bold">N</text>',
+           f'<g transform="translate(22 {altura-22})"><rect x="-8" y="-36" width="{barra+16}" height="46" rx="4" fill="#fffefa" stroke="#c7d0bd" stroke-width="1" opacity=".95"/>'
+           f'<text y="-13" font-size="17" font-weight="bold">500 m</text><path d="M0 -6v6h{barra}v-6" fill="none" stroke="#173c34" stroke-width="3.5"/></g>',
+           f'<g transform="translate(0 {altura})"><rect x="12" y="10" width="756" height="{rod-20}" rx="6" fill="#fffefa" stroke="#c7d0bd" stroke-width="1"/>']
+    for i, (cor, nome) in enumerate([("#31836e","Mata ligada nos dois mapas"), ("#df8929","Mata ligada só no ensaio¹ (+37,54 ha)"),
                                     ("#d1dfce","Demais matas em comum"), ("#993b73","Trechos de ligação simulada"),
                                     ("#447db2","Drenagem municipal"), ("#4b4d3f","Tracejado a 500 m do parque")]):
-        x, y = 18 + (i % 2)*390, 14 + (i//2)*34
-        svg.append(f'<rect x="{x}" y="{y}" width="20" height="20" rx="3" fill="{cor}"/>'
-                   f'<text x="{x+30}" y="{y+18}">{nome}</text>')
-    svg.append('<text x="18" y="131" font-size="19">¹ Somente a parcela além dos 500 m. Triagem cartográfica, sem efeito cadastral.</text></g></svg>')
+        x, y = 26 + (i % 2)*382, 22 + (i//2)*30
+        svg.append(f'<rect x="{x}" y="{y}" width="16" height="16" rx="3" fill="{cor}"/>'
+                   f'<text x="{x+24}" y="{y+14}" font-size="16">{nome}</text>')
+    svg.append('<line x1="26" y1="115" x2="754" y2="115" stroke="#e2e6da" stroke-width="1"/>')
+    svg.append('<text x="26" y="135" font-size="14" fill="#4d6053">¹ Parcela além de 500 m. Triagem EPSG:31983, sem efeito cadastral ou delimitação de APP.</text>')
+    svg.append('<text x="26" y="154" font-size="14" fill="#4d6053">Marco legal: LC 40/2006 arts. 88–91 (ZUE-IT) · LC 39/2006 arts. 73 e 78 · Lei 11.428/2006 art. 11</text></g></svg>')
     return "\n".join(svg), acrescimo
 
 

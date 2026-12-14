@@ -1,0 +1,140 @@
+<figure id="esquema-paisagem" class="modulo-conceito" aria-label="Simulador de conectividade da paisagem e amparo jurídico">
+  <header class="mc-cabecalho">
+    <div>
+      <p class="mc-kicker">Modelo conceitual interativo · Ecologia da paisagem e direito ambiental</p>
+      <h3>Efeito ilha vs. matriz paisagística e trampolins ecológicos</h3>
+    </div>
+    <p class="mc-estado" id="ep-resumo-cenario" aria-live="polite">Cenário ativo: Zona de amortecimento assimétrica articulada às serras e ZPPB.</p>
+  </header>
+  <div class="mc-controles" role="group" aria-label="Cenários espaciais da zona de amortecimento">
+    <button type="button" data-cenario="anel500" aria-pressed="false">A · Anel isolado (500 m)</button>
+    <button type="button" data-cenario="assimetrica" aria-pressed="true">B · ZA assimétrica + trampolins</button>
+    <button type="button" data-cenario="anel3km" aria-pressed="false">C · Anel rígido (3 km urbano)</button>
+    <button type="button" id="ep-toggle-fluxo" class="mc-btn-sec" aria-pressed="true">Animar dispersão</button>
+  </div>
+  <div class="mc-palco">
+    <svg id="ep-svg" viewBox="0 0 860 430" role="img" aria-labelledby="ep-svg-titulo ep-svg-desc" xmlns="http://www.w3.org/2000/svg">
+      <title id="ep-svg-titulo">Esquema interativo da matriz paisagística entre a Mata da Câmara e as serras de São Roque</title>
+      <desc id="ep-svg-desc">Diagrama espacial comparando a faixa de 500 m, os vetores assimétricos sudoeste, sudeste e noroeste, o anel urbano de 3 km e os trampolins florestais para o Morro do Saboó, Alto da Serra e São João Novo.</desc>
+      <defs>
+        <marker id="ep-seta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M1,1 L9,5 L1,9 z" fill="#176146"/>
+        </marker>
+        <marker id="ep-seta-alerta" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <path d="M1,1 L9,5 L1,9 z" fill="#a8391f"/>
+        </marker>
+      </defs>
+      <rect width="860" height="430" fill="#f5f3ea" rx="6"/>
+      <!-- Zonas urbanas consolidadas ao redor (anéis rígidos) -->
+      <g id="ep-camada-urbana" opacity="0.28">
+        <rect x="260" y="34" width="220" height="66" rx="8" fill="#d9cfc0" stroke="#7d6e5a" stroke-dasharray="4 3"/>
+        <text x="370" y="61" text-anchor="middle" font-size="11.5" font-weight="600" fill="#514537">Malha urbana consolidada (LC 40/2006)</text>
+        <text x="370" y="77" text-anchor="middle" font-size="10.5" fill="#685a4a">ZDB · ZDM · ZCU · ZC (1.297,41 ha em 3 km)</text>
+      </g>
+      <!-- Anel de 3 km -->
+      <ellipse id="ep-anel-3km" cx="425" cy="215" rx="260" ry="178" fill="#f0e4c8" fill-opacity="0.25" stroke="#8a5a18" stroke-width="1.6" stroke-dasharray="7 4"/>
+      <text x="580" y="54" font-size="11" font-weight="600" fill="#7c4e12">Raio uniforme de 3 km (4.721,43 ha)</text>
+      <!-- Faixa de 500 m -->
+      <ellipse id="ep-anel-500" cx="425" cy="215" rx="88" ry="62" fill="#fcfaf2" fill-opacity="0.82" stroke="#9c400d" stroke-width="2.2"/>
+      <text x="425" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#82340a">Faixa proposta: 500 m (430,32 ha)</text>
+      <!-- ZPPB Contorno -->
+      <path id="ep-zppb-no" d="M88,42 Q220,25 320,115 Q385,168 415,212 Q315,218 228,175 Q110,130 72,72 Z" fill="#ae145b" fill-opacity="0.09" stroke="#ae145b" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="200" y="88" font-size="10.5" font-weight="600" fill="#8c124a">Eixo ZPPB Noroeste (LC 103/2020 · 3.098,57 ha totais)</text>
+      <!-- Conexões / Trampolins -->
+      <g id="ep-rotas" fill="none" stroke-linecap="round">
+        <!-- Saboó 4 saltos -->
+        <path id="ep-rota-saboo" class="ep-fluxo" d="M385,204 C330,178 292,155 245,134 C198,112 162,96 116,80" stroke="#176146" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#ep-seta)"/>
+        <!-- APTA / NO -->
+        <path id="ep-rota-apta" class="ep-fluxo" d="M384,210 C328,204 282,198 232,190" stroke="#176146" stroke-width="2.6" stroke-dasharray="5 4" marker-end="url(#ep-seta)"/>
+        <!-- Sudoeste Vias/ZUE-IT -->
+        <path id="ep-rota-so" class="ep-fluxo" d="M388,236 C332,272 288,300 226,336" stroke="#176146" stroke-width="3.2" stroke-dasharray="6 5" marker-end="url(#ep-seta)"/>
+        <!-- Sudeste Drenagens -->
+        <path id="ep-rota-se" class="ep-fluxo" d="M464,234 C526,262 566,282 618,304" stroke="#176146" stroke-width="3.2" stroke-dasharray="6 5" marker-end="url(#ep-seta)"/>
+        <!-- Alto da Serra -->
+        <path id="ep-rota-alto" class="ep-fluxo" d="M618,308 C590,342 548,366 484,382" stroke="#1d6f50" stroke-width="2.6" stroke-dasharray="5 4" marker-end="url(#ep-seta)"/>
+        <!-- São João Novo -->
+        <path id="ep-rota-sjn" class="ep-fluxo" d="M466,216 C558,218 638,224 736,228" stroke="#1d6f50" stroke-width="2.6" stroke-dasharray="5 4" marker-end="url(#ep-seta)"/>
+      </g>
+      <!-- Marcas de ruptura no Cenário A (500 m) -->
+      <g id="ep-cortes" opacity="0">
+        <g transform="translate(335,188)"><circle r="11" fill="#fffefa" stroke="#a8391f" stroke-width="2"/><path d="M-4,-4 L4,4 M4,-4 L-4,4" stroke="#a8391f" stroke-width="2.2"/></g>
+        <g transform="translate(345,258)"><circle r="11" fill="#fffefa" stroke="#a8391f" stroke-width="2"/><path d="M-4,-4 L4,4 M4,-4 L-4,4" stroke="#a8391f" stroke-width="2.2"/></g>
+        <g transform="translate(505,248)"><circle r="11" fill="#fffefa" stroke="#a8391f" stroke-width="2"/><path d="M-4,-4 L4,4 M4,-4 L-4,4" stroke="#a8391f" stroke-width="2.2"/></g>
+        <g transform="translate(515,216)"><circle r="11" fill="#fffefa" stroke="#a8391f" stroke-width="2"/><path d="M-4,-4 L4,4 M4,-4 L-4,4" stroke="#a8391f" stroke-width="2.2"/></g>
+      </g>
+      <!-- Nós clicáveis (sempre >= 44px de alvo visual/tátil) -->
+      <g class="ep-no ep-ativo" data-no="pnmsr" role="button" tabindex="0" aria-label="Núcleo PNMSR Mata da Câmara">
+        <circle cx="425" cy="215" r="36" fill="#0d523a" stroke="#fffefa" stroke-width="2.5"/>
+        <text x="425" y="211" text-anchor="middle" fill="#fffefa" font-size="12" font-weight="700">PNMSR</text>
+        <text x="425" y="226" text-anchor="middle" fill="#d9ece2" font-size="10.5">120,05 ha</text>
+      </g>
+      <g class="ep-no" data-no="saboo" role="button" tabindex="0" aria-label="Morro do Saboó e trampolins ecológicos">
+        <rect x="24" y="42" width="154" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
+        <text x="36" y="63" font-size="12.5" font-weight="700" fill="#193a2d">Morro do Saboó</text>
+        <text x="36" y="79" font-size="10.5" fill="#3a524b">ZPPB 542,62 ha · AEIA 2</text>
+        <text x="36" y="93" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 16,8 m (4 saltos)</text>
+      </g>
+      <g class="ep-no" data-no="noroeste" role="button" tabindex="0" aria-label="Vetor Noroeste, APTA Regional e estreitamentos A a E">
+        <rect x="96" y="160" width="152" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
+        <text x="108" y="181" font-size="12.5" font-weight="700" fill="#193a2d">Vetor NO · APTA</text>
+        <text x="108" y="197" font-size="10.5" fill="#3a524b">43,03 ha orig. · 0,24 ha fixos</text>
+        <text x="108" y="211" font-size="10.5" font-weight="600" fill="#82340a">Estreitamentos A–E</text>
+      </g>
+      <g class="ep-no" data-no="sudoeste" role="button" tabindex="0" aria-label="Vetor Sudoeste, vias e ZUE-IT">
+        <rect x="78" y="320" width="166" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
+        <text x="90" y="341" font-size="12.5" font-weight="700" fill="#193a2d">Vetor Sudoeste</text>
+        <text x="90" y="357" font-size="10.5" fill="#3a524b">38,63 ha comuns · 1,97 km rio</text>
+        <text x="90" y="371" font-size="10.5" font-weight="600" fill="#0b4f38">ZUE-IT + Estr. Salvetti/Engenho</text>
+      </g>
+      <g class="ep-no" data-no="sudeste" role="button" tabindex="0" aria-label="Vetor Sudeste, drenagens 15 m, Alto da Serra e São João Novo">
+        <rect x="614" y="286" width="218" height="72" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
+        <text x="626" y="307" font-size="12.5" font-weight="700" fill="#193a2d">Sudeste · Drenagens &amp; Serras</text>
+        <text x="626" y="323" font-size="10.5" fill="#3a524b">26,55 ha diretos + 37,54 ha (15 m)</text>
+        <text x="626" y="338" font-size="10.5" font-weight="600" fill="#0b4f38">Alto da Serra (37,1 m) · S.J. Novo (8,4 m)</text>
+        <text x="626" y="351" font-size="10" fill="#4d6053">37,39 ha em ZUE-IT (LC 40 art. 91)</text>
+      </g>
+      <g class="ep-no" data-no="sjn" role="button" tabindex="0" aria-label="Serras de São João Novo e Alto da Serra">
+        <rect x="688" y="196" width="150" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
+        <text x="700" y="217" font-size="12.5" font-weight="700" fill="#193a2d">São João Novo</text>
+        <text x="700" y="233" font-size="10.5" fill="#3a524b">ZPPB 366,32 ha (Leste)</text>
+        <text x="700" y="247" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 8,4 m (PDA)</text>
+      </g>
+      <g class="ep-no" data-no="altoserra" role="button" tabindex="0" aria-label="Alto da Serra e APA Itupararanga">
+        <rect x="336" y="358" width="194" height="56" rx="8" fill="#e6f2f3" stroke="#296a71" stroke-width="1.8"/>
+        <text x="348" y="378" font-size="12.5" font-weight="700" fill="#184a50">Alto da Serra · APA</text>
+        <text x="348" y="394" font-size="10.5" fill="#2c595e">ZPPB 1.926,10 ha · AEIA 1 · 4,78 km</text>
+        <text x="348" y="407" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 37,1 m (INV) / 15,5 m (PDA)</text>
+      </g>
+      <!-- Micro etiquetas de saltos -->
+      <g font-size="10" font-weight="700" fill="#0b4f38" paint-order="stroke" stroke="#f5f3ea" stroke-width="3">
+        <text x="275" y="148">4,6 → 14,6 → 16,8 m</text>
+        <text x="580" y="212">6 saltos · 8,4 m</text>
+        <text x="546" y="366">3 saltos · 37,1 m</text>
+      </g>
+    </svg>
+  </div>
+  <div class="mc-seletor-nos" role="group" aria-label="Inspecionar nó ou vetor territorial">
+    <button type="button" data-no="pnmsr" aria-pressed="true">Núcleo PNMSR</button>
+    <button type="button" data-no="saboo" aria-pressed="false">Morro do Saboó</button>
+    <button type="button" data-no="noroeste" aria-pressed="false">Vetor Noroeste (APTA)</button>
+    <button type="button" data-no="sudoeste" aria-pressed="false">Vetor Sudoeste (ZUE-IT)</button>
+    <button type="button" data-no="sudeste" aria-pressed="false">Vetor Sudeste (Drenagens)</button>
+    <button type="button" data-no="altoserra" aria-pressed="false">Alto da Serra &amp; APA</button>
+    <button type="button" data-no="sjn" aria-pressed="false">São João Novo</button>
+    <button type="button" data-no="urbano" aria-pressed="false">Anel 3 km × Urbano</button>
+  </div>
+  <div class="mc-painel" id="ep-painel" aria-live="polite">
+    <h4 id="ep-titulo-no">Núcleo PNMSR · Mata da Câmara (120,05 ha · maciço de 2.249,65 ha)</h4>
+    <div class="mc-colunas">
+      <section class="mc-card">
+        <h5>Amarração científica</h5>
+        <p id="ep-ciencia">Unidade de proteção integral cujo relatório técnico aponta vulnerabilidade ao isolamento e efeito de borda (pp. 102, 139 e 157). Um anel uniforme de 500 m deixa de fora 134,18 ha de mata contínua imediata e corta a saída para os trampolins que articulam o maciço do parque (2.249,65 ha no Inventário SP 2020) às serras do município. Distingue-se registro de campo (Brachycephalus ephippium, p. 127) de citações bibliográficas de felinos (Santos et al., 2020, p. 142).</p>
+      </section>
+      <section class="mc-card">
+        <h5>Amarração legal</h5>
+        <p id="ep-lei">Lei nº 9.985/2000 (SNUC, arts. 2º, XVIII, 11, 25, 27 e 28): a zona de amortecimento é obrigatória para parque e pode ser definida ou revista no plano de manejo; suas normas vinculam o entorno. A Lei nº 15.190/2025 (arts. 43–44) restringiu a consulta ao gestor à faixa formalmente instituída, tornando essencial definir limites tecnicamente justificados.</p>
+      </section>
+    </div>
+  </div>
+  <figcaption>Leitura didática baseada em <a href="../dados/entorno/rede-serras.json">rede-serras.json</a>, <a href="../dados/entorno/alcance.json">alcance.json</a> e <a href="../dados/entorno/d25.json">d25.json</a> (EPSG:31983). Proximidade estrutural por copas não comprova fluxo individual sem telemetria ou armadilhamento, nem demarca imóveis.</figcaption>
+</figure>

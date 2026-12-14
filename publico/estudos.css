@@ -445,3 +445,196 @@ h3 {
 .no-detalhe .no-quadrados rect { stroke-width: 1.4; }
 .no-detalhe .no-quadrados rect:first-child { stroke-width: 3; }
 .no-detalhe .no-limites path { vector-effect: non-scaling-stroke; }
+
+/* Alinhamento editorial para imagens, mapas, gráficos e tabelas nos estudos. */
+.texto table {
+  width: 100%;
+  margin: 1.25rem 0;
+  font-variant-numeric: tabular-nums;
+}
+.texto th {
+  background: #eff3e8;
+  color: var(--tinta);
+  font-weight: 650;
+}
+.texto p:has(> img),
+.texto p:has(> a > img) {
+  margin: 1.5rem 0;
+  padding: clamp(0.6rem, 1.8vw, 0.95rem);
+  background: #fffefa;
+  border: 1px solid var(--linha);
+  border-radius: 10px;
+}
+.texto p:has(> img) img,
+.texto p:has(> a > img) img {
+  margin: 0 auto;
+  border-radius: 6px;
+}
+
+/* Módulos interativos científicos e jurídicos (.modulo-conceito). */
+.modulo-conceito {
+  margin: 1.7rem 0;
+  padding: clamp(0.85rem, 2.2vw, 1.3rem);
+  background: #f3f5ec;
+  border: 1px solid var(--linha);
+  border-radius: 12px;
+  color: var(--tinta);
+  font: 1rem/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+.mc-cabecalho {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0.65rem 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--linha);
+  margin-bottom: 0.85rem;
+}
+.mc-kicker {
+  margin: 0 0 0.2rem;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 700;
+  color: var(--muted);
+}
+.modulo-conceito h3 {
+  margin: 0;
+  font: 700 clamp(1.18rem, 2.2vw, 1.42rem)/1.25 var(--serif);
+  color: var(--tinta);
+}
+.mc-estado {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--verde);
+  font-weight: 600;
+  max-width: 44ch;
+}
+.mc-controles,
+.mc-seletor-nos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+.mc-controles button,
+.mc-seletor-nos button {
+  min-height: 44px;
+  padding: 0.45rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #96ab9b;
+  background: #fffefa;
+  color: var(--tinta);
+  font: 600 0.9rem/1.25 system-ui, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.mc-controles button:hover,
+.mc-seletor-nos button:hover {
+  border-color: var(--verde);
+  background: #edf2e6;
+}
+.mc-controles button[aria-pressed="true"],
+.mc-seletor-nos button[aria-pressed="true"] {
+  background: #174838;
+  border-color: #174838;
+  color: #ffffff;
+}
+.mc-controles .mc-btn-sec {
+  margin-left: auto;
+  background: #faf9f3;
+}
+.mc-palco {
+  background: #fffefa;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  padding: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+.mc-palco svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.ep-no {
+  cursor: pointer;
+}
+.ep-no:focus-visible {
+  outline: 2px solid #174838;
+  outline-offset: 2px;
+}
+.ep-no.ep-ativo rect {
+  stroke: #174838;
+  stroke-width: 2.8;
+  fill: #edf6ef;
+}
+.ep-no.ep-ativo circle {
+  stroke: #ffba49;
+  stroke-width: 3.2;
+}
+.gs-item {
+  cursor: pointer;
+}
+.gs-item.gs-ativo > rect:first-child {
+  fill: #eef3e5;
+}
+.ep-animando .ep-fluxo {
+  animation: ep-pulsar 1.6s linear infinite;
+}
+@keyframes ep-pulsar {
+  from { stroke-dashoffset: 22; }
+  to { stroke-dashoffset: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ep-animando .ep-fluxo {
+    animation: none;
+  }
+}
+.mc-painel {
+  background: #fffefa;
+  border: 1px solid var(--linha);
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+}
+.mc-painel h4 {
+  margin: 0 0 0.65rem;
+  font: 700 1.05rem/1.3 var(--serif);
+  color: var(--tinta);
+}
+.mc-colunas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.85rem;
+}
+.mc-card {
+  padding: 0.7rem 0.85rem;
+  background: #faf9f3;
+  border: 1px solid #d5ddd0;
+  border-radius: 6px;
+}
+.mc-card h5 {
+  margin: 0 0 0.3rem;
+  font: 700 0.84rem/1.3 system-ui, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--verde);
+}
+.mc-card p,
+.mc-painel-unico p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.55;
+  color: var(--texto);
+}
+.modulo-conceito figcaption {
+  margin-top: 0.65rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  .mc-controles .mc-btn-sec {
+    margin-left: 0;
+  }
+}
+

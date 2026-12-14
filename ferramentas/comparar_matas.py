@@ -178,13 +178,49 @@ def desenho(grupos, tabela):
     def xy(u, v):
         return round(u-a+195), round(d-v+190)
     cx, cy = xy(x, y)
-    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
-           '<title>Subzona de biodiversidade do PDA e vegetação coincidente entre 500 e 1.000 m do parque. Simulação histórica.</title>',
-           '<rect width="100%" height="100%" fill="#f2f1e9"/>',
-           f'<path d="M0 {cy}h{w} M{cx} 0v{h}" stroke="#888a7a" stroke-dasharray="21 22" stroke-width="7"/>']
+    cab = 480
+    rod = 960
+    h_tot = h + cab + rod
     if maior == "1500":
-        svg[1] = ('<title>Vegetação ligada além de 500 m em ocre. Em verde escuro, a parte que '
-                  'mantém caminho comum nos 33 alinhamentos. Simulação histórica até 1.500 m.</title>')
+        titulo_doc = ("Vegetação ligada além de 500 m em ocre. Em verde escuro, a parte que "
+                      "mantém caminho comum nos 33 alinhamentos. Simulação histórica até 1.500 m.")
+        titulo_vis = "Alcance contínuo da mata além de 500 m (ensaio de 33 alinhamentos)"
+        sub_vis = "134,18 ha ligados no original · 65,42 ha com caminho comum · saturação plena em 1,5 km"
+        leg = [
+            ("#d4e2ca", "#254931", "Parque (120,05 ha)"),
+            ("#006647", "none", "Caminho comum nos 33 (65,42 ha)"),
+            ("#db9227", "none", "Ligada além de 500 m (134,18 ha)"),
+            ("#6eb39b", "none", "Mata ligada até 500 m (187,00 ha)"),
+            ("#2482b2", "none", "Drenagem municipal (4,67 km)"),
+            ("#9c400d", "none", "Faixa de 500 m (proposta atual)"),
+            ("#47365d", "none", "Raio 1,5 km (saturação 0 m)"),
+            ("#ae145b", "none", "Subzona ZPPB 2019 (40,09 ha)"),
+        ]
+        marco = "SIRGAS 2000 / UTM 23S · INV SP 2020 + PDA 2019 · SNUC arts. 25, 27 e 28 · sem efeito cadastral"
+    else:
+        titulo_doc = "Subzona de biodiversidade do PDA e vegetação coincidente entre 500 e 1.000 m do parque. Simulação histórica."
+        titulo_vis = "Subzona ZPPB do PDA 2019 e mata comum entre 500 m e 1 km"
+        sub_vis = "214,08 ha em comum (500–1.000 m) · 101,31 ha ligados no recorte · 51,15 ha da ZPPB além de 500 m a noroeste"
+        leg = [
+            ("#d4e2ca", "#254931", "Parque (120,05 ha)"),
+            ("#6eb39b", "none", "Mata até 500 m (187,00 ha)"),
+            ("#006647", "none", "Ligada 500–1.000 m (101,31 ha)"),
+            ("#a0c88a", "#476c34", "Demais matas em comum"),
+            ("#2482b2", "none", "Drenagem municipal"),
+            ("#9c400d", "none", "Faixa de 500 m"),
+            ("#47365d", "none", "Raio de 1.000 m (1 km)"),
+            ("#ae145b", "none", "Subzona ZPPB PDA 2019"),
+        ]
+        marco = "SIRGAS 2000 / UTM 23S · INV SP 2020 + PDA 2019 · LC 103/2020 arts. 11–13 · sem efeito cadastral"
+
+    svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 {-cab} {w} {h_tot}" width="1200" height="{round(1200*h_tot/w)}">',
+           f'<title>{titulo_doc}</title>',
+           f'<rect x="0" y="{-cab}" width="{w}" height="{h_tot}" fill="#faf9f3"/>',
+           f'<rect x="0" y="0" width="{w}" height="{h}" fill="#f2f1e9"/>',
+           f'<text x="110" y="{-cab+190}" font-family="Georgia, \'Times New Roman\', serif" font-size="178" font-weight="bold" fill="#193a2d">{titulo_vis}</text>',
+           f'<text x="110" y="{-cab+350}" font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="112" fill="#4d6053">{sub_vis}</text>',
+           f'<line x1="110" y1="{-cab+415}" x2="{w-110}" y2="{-cab+415}" stroke="#c7d0bd" stroke-width="8"/>',
+           f'<path d="M0 {cy}h{w} M{cx} 0v{h}" stroke="#888a7a" stroke-dasharray="21 22" stroke-width="7"/>']
     estilos = {"parque": 'fill="#d4e2ca" stroke="#254931" stroke-width="17"',
                "interior": 'fill="#6eb39b"',
                "ligada": 'fill="#006647"', "outra": 'fill="#a0c88a" stroke="#476c34" stroke-width="4"',
@@ -201,14 +237,27 @@ def desenho(grupos, tabela):
             paths = ["M"+" ".join("%d,%d" % xy(*p) for p in anel.coords)+("Z" if pol else "")
                      for anel in aneis]
             svg.append(f'<path fill-rule="evenodd" {estilos[chave]} d="{" ".join(paths)}"/>')
-    svg.append('<g font-family="sans-serif" font-size="156" font-weight="bold" fill="#1d3023" '
-               'stroke="#f2f1e9" stroke-width="26" paint-order="stroke">')
-    for nome, u, v in [("NO", 75, 192), ("NE", w-302, 192), ("SO", 75, h-70),
-                       ("SE", w-302, h-70), ("Parque", cx-380, cy+80)]:
+    svg.append('<g font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="152" font-weight="bold" fill="#1d3023" '
+               'stroke="#f2f1e9" stroke-width="28" paint-order="stroke" stroke-linejoin="round">')
+    for nome, u, v in [("NO", 90, 210), ("NE", w-320, 210), ("SO", 90, h-85),
+                       ("SE", w-320, h-85), ("Parque", cx-340, cy+70)]:
         svg.append(f'<text x="{u}" y="{v}">{nome}</text>')
-    svg += [f'<text x="{w-1095}" y="{h-210}" font-size="130">500 m</text></g>',
-            f'<path d="M{w-1120} {h-203}v70h500v-70" fill="none" stroke="#172f28" stroke-width="22"/>',
-            '</svg>']
+    svg += [f'<text x="{w-1120}" y="{h-220}" font-size="126">500 m</text>',
+            f'<text x="{w-310}" y="410" font-size="120" text-anchor="middle">N</text></g>',
+            f'<path d="M{w-310} 230v-130l-34 60m34-60l34 60" fill="none" stroke="#172f28" stroke-width="18" stroke-linecap="round"/>',
+            f'<path d="M{w-1145} {h-203}v70h500v-70" fill="none" stroke="#172f28" stroke-width="22"/>',
+            f'<rect x="90" y="{h+50}" width="{w-180}" height="{rod-100}" rx="34" fill="#fffefa" stroke="#c7d0bd" stroke-width="8"/>',
+            '<g font-family="system-ui, -apple-system, \'Segoe UI\', sans-serif" font-size="104" fill="#283e33">']
+    col_w = (w - 320) // 2
+    for idx, (cor, borda, rot) in enumerate(leg):
+        lx = 160 + (idx % 2) * col_w
+        ly = h + 135 + (idx // 2) * 145
+        st = f' stroke="{borda}" stroke-width="8"' if borda != "none" else ""
+        svg.append(f'<rect x="{lx}" y="{ly}" width="80" height="80" rx="14" fill="{cor}"{st}/>'
+                   f'<text x="{lx+112}" y="{ly+68}">{rot}</text>')
+    svg.append(f'<line x1="160" y1="{h+720}" x2="{w-160}" y2="{h+720}" stroke="#e2e6da" stroke-width="6"/>')
+    svg.append(f'<text x="160" y="{h+815}" font-size="94" fill="#4d6053">{marco}</text>')
+    svg.append('</g></svg>')
     return "\n".join(svg)
 
 

@@ -86,5 +86,27 @@ entidades:
     tipo: area-especial-ambiental
     nome: Morro do Saboó (AEIA 2 / Subzona ZPPB)
     base: >-
-      maciço quartzítico no setor norte de São Roque (referência 23°28'29"S, 47°09'45"O, 7,33 km da divisa da Mata da Câmara). Enquadrado como AEIA 2 na LC 39/2006 (arts. 69, II, 71 e 100, III) e Subzona ZPPB na LC 103/2020 (art. 12, I). Sem enquadramento formal no SNUC ou tombamento confirmado.
-    evidencia: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, pp.14-15, 20; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-123; publico/dados/entorno/d25.json
+      maciço quartzítico no setor norte de São Roque (cume de referência 23°28'29"S, 47°09'45"O, 7,33 km da divisa do PNMSR; subzona ZPPB a 4,86 km da ZPPB Mata da Câmara). Enquadrado como AEIA 2 na LC 39/2006 (arts. 69, II, 71 e 100, III) e Subzona ZPPB na LC 103/2020 (art. 12, I). Sem contato contínuo de 0 m em 1 km do cume, mas conectado à rede florestal da Mata da Câmara por trampolins ecológicos com hiatos máximos de 16,8 m em 4 saltos (hiato direto entre maciços de 33,3 m no Inventário 2020 e gargalo de 15,6 m na base municipal PDA). Sem UC formal no SNUC ou tombamento confirmado.
+    evidencia: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, pp.14-15, 20; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-123; publico/dados/entorno/d25.json; publico/dados/entorno/rede-serras.json
+
+  - id: serra-alto-da-serra
+    tipo: area-especial-ambiental
+    nome: Alto da Serra / Serra de Taxaquara (AEIA 1 / Subzona ZPPB Sul)
+    base: >-
+      principal maciço florestal e crista sul de São Roque (1.926 ha na ZPPB Alto da Serra, subzona a 4,95 km da divisa do PNMSR; parcialmente sobreposto à APA Itupararanga), enquadrado como AEIA 1 na LC 39/2006 (art. 69, I) e Subzona ZPPB na LC 103/2020 (art. 12, I). Conecta-se à rede florestal da Mata da Câmara por trampolins ecológicos com gargalo de 37,1 m em 3 saltos no Inventário 2020 (hiato direto 1.343 m) e 15,5 m na base municipal do PDA 2019.
+    evidencia: fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, p.14; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-122; publico/dados/entorno/rede-serras.json
+
+  - id: serra-sao-joao-novo
+    tipo: area-especial-ambiental
+    nome: Serras de São João Novo / Morro do Leste (Subzona ZPPB Leste)
+    base: >-
+      conjunto de cristas e maciços florestados do setor leste municipal (366 ha na subzona ZPPB, a 6,84 km do PNMSR), integrante da ZPPB na LC 103/2020 (art. 12, I) e ligado ao maciço da Mata da Câmara por trampolins florestais com gargalo máximo de 8,4 m em 6 saltos na vegetação arbórea municipal do PDA 2019.
+    evidencia: fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, p.10; fontes_externas/pda-2019/pda-2019-texto-integral.pdf, pp.119-122; publico/dados/entorno/rede-serras.json
+
+  - id: mosaico-serras-zppb
+    tipo: area-especial-ambiental
+    nome: Rede de Serras e Subzonas ZPPB de São Roque (Mata da Câmara, Saboó, Alto da Serra e São João Novo)
+    base: >-
+      sistema ecológico e paisagístico de serras e morros de São Roque reunido na Zona Prioritária de Proteção à Biodiversidade (ZPPB/ZPBIO, ~3.100 ha em quatro subzonas) pela LC 103/2020 (arts. 11 a 13) e PDA 2019 com diretriz explícita de conservação genética e corredores ecológicos, articulado às AEIAs 1, 2, 4, 5, 6 e 9 (LC 39/2006, art. 69) e à compensação verde da ZUE-IT (LC 40/2006, arts. 88–91). Explica por que a fauna da Mata da Câmara depende da matriz paisagística e dos trampolins ecológicos além dos 500 m.
+    evidencia: relatorio-tecnico [[p.10]], [[p.102]], [[p.139]], [[p.157]]; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, pp.10-13; fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, pp.14-16; fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf, p.26; publico/dados/entorno/rede-serras.json
+

@@ -1,0 +1,543 @@
+{
+  "referencia": "Sistema regional de serras de São Roque (ZPPB / LC 103/2020) e trampolins florestais",
+  "bases": {
+    "inventario_sp_2020": {
+      "cobertura": "Recorte entorno (cobre Mata da Câmara, Morro do Saboó e Alto da Serra; não alcança São João Novo)",
+      "filtro_classe": "IBGE = D (Floresta Ombrófila Densa), fragmentos >= 10 ha",
+      "mata_da_camara_macico_ha": 2249.65,
+      "saboo": {
+        "macico_ha": 2269.11,
+        "hiato_direto_macicos_m": 33.3,
+        "trampolins": {
+          "bottleneck_m": 16.8,
+          "saltos": 4,
+          "passos": [
+            {
+              "ha": 2249.65,
+              "centro": [
+                -23.51711,
+                -47.09855
+              ],
+              "salto_m": 0,
+              "pA": null,
+              "pB": null
+            },
+            {
+              "ha": 1092.36,
+              "centro": [
+                -23.47514,
+                -47.09409
+              ],
+              "salto_m": 4.6,
+              "pA": [
+                -47.121026,
+                -23.492678
+              ],
+              "pB": [
+                -47.121047,
+                -23.492641
+              ]
+            },
+            {
+              "ha": 95.96,
+              "centro": [
+                -23.45018,
+                -47.10875
+              ],
+              "salto_m": 14.6,
+              "pA": [
+                -47.107022,
+                -23.45871
+              ],
+              "pB": [
+                -47.107089,
+                -23.458593
+              ]
+            },
+            {
+              "ha": 143.17,
+              "centro": [
+                -23.44509,
+                -47.12292
+              ],
+              "salto_m": 16.8,
+              "pA": [
+                -47.114787,
+                -23.449247
+              ],
+              "pB": [
+                -47.114907,
+                -23.449144
+              ]
+            },
+            {
+              "ha": 2269.11,
+              "centro": [
+                -23.48049,
+                -47.16873
+              ],
+              "salto_m": 14,
+              "pA": [
+                -47.126761,
+                -23.45314
+              ],
+              "pB": [
+                -47.126738,
+                -23.453265
+              ]
+            }
+          ]
+        }
+      },
+      "alto_da_serra": {
+        "macico_ha": 5396.32,
+        "hiato_direto_macicos_m": 1343,
+        "trampolins": {
+          "bottleneck_m": 37.1,
+          "saltos": 3,
+          "passos": [
+            {
+              "ha": 2249.65,
+              "centro": [
+                -23.51711,
+                -47.09855
+              ],
+              "salto_m": 0,
+              "pA": null,
+              "pB": null
+            },
+            {
+              "ha": 32.2,
+              "centro": [
+                -23.53356,
+                -47.06541
+              ],
+              "salto_m": 37.1,
+              "pA": [
+                -47.063026,
+                -23.529251
+              ],
+              "pB": [
+                -47.062896,
+                -23.529565
+              ]
+            },
+            {
+              "ha": 79.86,
+              "centro": [
+                -23.5361,
+                -47.05294
+              ],
+              "salto_m": 9.6,
+              "pA": [
+                -47.061674,
+                -23.535332
+              ],
+              "pB": [
+                -47.061588,
+                -23.535366
+              ]
+            },
+            {
+              "ha": 5396.32,
+              "centro": [
+                -23.5827,
+                -47.04896
+              ],
+              "salto_m": 31.9,
+              "pA": [
+                -47.048578,
+                -23.542468
+              ],
+              "pB": [
+                -47.048421,
+                -23.542717
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "vegetacao_municipal_pda_2019": {
+      "cobertura": "Todo o município de São Roque (Anexo 5.3.2.1-1 PDA 2019, fragmentos >= 5 ha)",
+      "mata_da_camara_macico_ha": 947.93,
+      "saboo": {
+        "macico_ha": 1832.15,
+        "trampolins": {
+          "bottleneck_m": 15.6,
+          "saltos": 4,
+          "passos": [
+            {
+              "ha": 947.93,
+              "centro": [
+                -23.53597,
+                -47.09383
+              ],
+              "salto_m": 0,
+              "pA": null,
+              "pB": null
+            },
+            {
+              "ha": 10.76,
+              "centro": [
+                -23.52128,
+                -47.0968
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.096239,
+                -23.523777
+              ],
+              "pB": [
+                -47.096239,
+                -23.523777
+              ]
+            },
+            {
+              "ha": 1768.37,
+              "centro": [
+                -23.50037,
+                -47.09866
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.095556,
+                -23.519104
+              ],
+              "pB": [
+                -47.095556,
+                -23.519104
+              ]
+            },
+            {
+              "ha": 42.08,
+              "centro": [
+                -23.50216,
+                -47.14626
+              ],
+              "salto_m": 15.6,
+              "pA": [
+                -47.142288,
+                -23.506758
+              ],
+              "pB": [
+                -47.14244,
+                -23.506749
+              ]
+            },
+            {
+              "ha": 1832.15,
+              "centro": [
+                -23.48331,
+                -47.15778
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.146704,
+                -23.49599
+              ],
+              "pB": [
+                -47.147252,
+                -23.495768
+              ]
+            }
+          ]
+        }
+      },
+      "alto_da_serra": {
+        "macico_ha": 4332.45,
+        "trampolins": {
+          "bottleneck_m": 15.5,
+          "saltos": 7,
+          "passos": [
+            {
+              "ha": 947.93,
+              "centro": [
+                -23.53597,
+                -47.09383
+              ],
+              "salto_m": 0,
+              "pA": null,
+              "pB": null
+            },
+            {
+              "ha": 10.76,
+              "centro": [
+                -23.52128,
+                -47.0968
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.096239,
+                -23.523777
+              ],
+              "pB": [
+                -47.096239,
+                -23.523777
+              ]
+            },
+            {
+              "ha": 1768.37,
+              "centro": [
+                -23.50037,
+                -47.09866
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.095556,
+                -23.519104
+              ],
+              "pB": [
+                -47.095556,
+                -23.519104
+              ]
+            },
+            {
+              "ha": 9.17,
+              "centro": [
+                -23.52276,
+                -47.07087
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.070778,
+                -23.518954
+              ],
+              "pB": [
+                -47.070722,
+                -23.519089
+              ]
+            },
+            {
+              "ha": 29.31,
+              "centro": [
+                -23.52777,
+                -47.07103
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.069751,
+                -23.525629
+              ],
+              "pB": [
+                -47.069751,
+                -23.525629
+              ]
+            },
+            {
+              "ha": 18.24,
+              "centro": [
+                -23.53196,
+                -47.06379
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.064854,
+                -23.527915
+              ],
+              "pB": [
+                -47.065088,
+                -23.527992
+              ]
+            },
+            {
+              "ha": 1789.81,
+              "centro": [
+                -23.55341,
+                -47.02993
+              ],
+              "salto_m": 8.4,
+              "pA": [
+                -47.061488,
+                -23.535289
+              ],
+              "pB": [
+                -47.061431,
+                -23.535344
+              ]
+            },
+            {
+              "ha": 4332.45,
+              "centro": [
+                -23.59847,
+                -47.1236
+              ],
+              "salto_m": 15.5,
+              "pA": [
+                -47.059733,
+                -23.58516
+              ],
+              "pB": [
+                -47.059801,
+                -23.585285
+              ]
+            }
+          ]
+        }
+      },
+      "sao_joao_novo": {
+        "macico_ha": 1789.81,
+        "trampolins": {
+          "bottleneck_m": 8.4,
+          "saltos": 6,
+          "passos": [
+            {
+              "ha": 947.93,
+              "centro": [
+                -23.53597,
+                -47.09383
+              ],
+              "salto_m": 0,
+              "pA": null,
+              "pB": null
+            },
+            {
+              "ha": 10.76,
+              "centro": [
+                -23.52128,
+                -47.0968
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.096239,
+                -23.523777
+              ],
+              "pB": [
+                -47.096239,
+                -23.523777
+              ]
+            },
+            {
+              "ha": 1768.37,
+              "centro": [
+                -23.50037,
+                -47.09866
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.095556,
+                -23.519104
+              ],
+              "pB": [
+                -47.095556,
+                -23.519104
+              ]
+            },
+            {
+              "ha": 9.17,
+              "centro": [
+                -23.52276,
+                -47.07087
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.070778,
+                -23.518954
+              ],
+              "pB": [
+                -47.070722,
+                -23.519089
+              ]
+            },
+            {
+              "ha": 29.31,
+              "centro": [
+                -23.52777,
+                -47.07103
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.069751,
+                -23.525629
+              ],
+              "pB": [
+                -47.069751,
+                -23.525629
+              ]
+            },
+            {
+              "ha": 18.24,
+              "centro": [
+                -23.53196,
+                -47.06379
+              ],
+              "salto_m": 0,
+              "pA": [
+                -47.064854,
+                -23.527915
+              ],
+              "pB": [
+                -47.065088,
+                -23.527992
+              ]
+            },
+            {
+              "ha": 1789.81,
+              "centro": [
+                -23.55341,
+                -47.02993
+              ],
+              "salto_m": 8.4,
+              "pA": [
+                -47.061488,
+                -23.535289
+              ],
+              "pB": [
+                -47.061431,
+                -23.535344
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "subzonas_zppbio": [
+    {
+      "id": "alto-da-serra",
+      "nome": "ZPPB Alto da Serra",
+      "area_ha": 1926.1,
+      "centro_latlon": [
+        -23.60111,
+        -47.11409
+      ],
+      "distancia_parque_m": 4947.1,
+      "distancia_zppb_mata_m": 5074.9
+    },
+    {
+      "id": "sao-joao-novo",
+      "nome": "ZPPB São João Novo",
+      "area_ha": 366.32,
+      "centro_latlon": [
+        -23.52972,
+        -47.01203
+      ],
+      "distancia_parque_m": 6843.3,
+      "distancia_zppb_mata_m": 6842
+    },
+    {
+      "id": "mata-da-camara",
+      "nome": "ZPPB Mata da Câmara",
+      "area_ha": 263.53,
+      "centro_latlon": [
+        -23.52688,
+        -47.11229
+      ],
+      "distancia_parque_m": 0,
+      "distancia_zppb_mata_m": 0
+    },
+    {
+      "id": "morro-do-saboo",
+      "nome": "ZPPB Morro do Saboó",
+      "area_ha": 542.62,
+      "centro_latlon": [
+        -23.48613,
+        -47.17226
+      ],
+      "distancia_parque_m": 5703.6,
+      "distancia_zppb_mata_m": 4863.8
+    }
+  ],
+  "total_zppbio_ha": 3098.57,
+  "nota_metodologica": "Gargalos calculados por distância borda-a-borda entre polígonos florestais em duas bases independentes (Inventário Florestal SP 2020 e Vegetação Arbórea Municipal/PDA 2019). Demonstram proximidade estrutural por trampolins ecológicos além dos hiatos de 0 m contínuo; não comprovam fluxo individual sem telemetria ou armadilhamento."
+}

@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <title>PNMSR — Mapas do Plano de Manejo</title>
 <link rel="stylesheet" href="leaflet/leaflet.css">
-  <link rel="stylesheet" href="estilo.css?v=20261213.26">
+  <link rel="stylesheet" href="estilo.css?v=20261214.1">
 </head>
 <body>
 <header id="barra">
@@ -42,6 +42,22 @@
     <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#matas-alem-dos-500-metros" id="estudo-matas">Medidas, fontes e limites</a><br>
     <a id="trocar-matas" href="?matas=1&amp;alcance=1500&amp;estudo=zona-de-amortecimento-e-revisao-rejeitada">Comparar ligações até 1,5 km →</a>
     <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#onde-conferir-as-passagens">Comparar imagens de 2026</a>
+  </details>
+  <details id="legenda-serras" hidden>
+    <summary>Rede de serras e trampolins · legenda</summary>
+    <div><i class="nucleo"></i>Mata da Câmara (120,05 ha · CNUC)</div>
+    <div><i class="zppb-serra"></i>Subzonas ZPPB (LC 103/2020 · 3.099 ha)</div>
+    <div><i class="macico-serra"></i>Maciços serranos (Saboó · Alto da Serra · São João Novo)</div>
+    <div><i class="trampolim-serra"></i>Trampolins ecológicos (INV SP 2020)</div>
+    <div><i class="salto-serra"></i>Gargalos por trampolins: Saboó 16,8 m · Alto da Serra 37,1 m</div>
+    <div><i class="hiato-serra"></i>Hiato direto entre maciços (Saboó 33,3 m)</div>
+    <div><i class="salto-mun"></i>Gargalo municipal PDA 2019 (São João Novo 8,4 m)</div>
+    <div><i class="limite500"></i>500 m propostos <i class="limite1000"></i>3 km referência</div>
+    <button id="foco-serras-todos" type="button">Ver todo o mosaico</button>
+    <button id="foco-serras-saboo" type="button">Focar Saboó (16,8–33,3 m)</button>
+    <button id="foco-serras-alto" type="button">Focar Alto da Serra (37,1 m)</button>
+    <p>Mostra como a Mata da Câmara integra a paisagem de serras e morros de São Roque além dos hiatos de 0 m contínuo. Não delimita zona legal nem substitui vistorias.</p>
+    <a href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#morro-do-saboo">Saboó, serras e justificativa da ampliação →</a>
   </details>
 </div>
 
@@ -96,6 +112,10 @@
     <div id="controle-matas">
       <label class="toggle"><input id="ver-matas" type="checkbox"> <span id="nome-simulacao">Matas além dos 500 m · simulação</span></label>
       <small id="estado-matas" role="status">Compare com as cartas e use a legenda no mapa.</small>
+    </div>
+    <div id="controle-serras">
+      <label class="toggle"><input id="ver-serras" type="checkbox"> <span>Rede de serras, Saboó e trampolins</span></label>
+      <small id="estado-serras" role="status">Mostra ZPPB, maciços serranos e gargalos de dispersão.</small>
     </div>
     <div id="comparar">
       <strong>Comparar A/B</strong>
@@ -157,11 +177,12 @@
 </section>
 
 <script src="leaflet/leaflet.js"></script>
-<script src="navegacao.js?v=20261213.7"></script>
+<script src="navegacao.js?v=20261214.1"></script>
 <script src="app.js?v=20261213.7"></script>
 <script src="patrimonio.js?v=20261213.7"></script>
 <script src="matas.js?v=20261213.6"></script>
-<script src="qa.js?v=20261213.26"></script>
+<script src="serras.js?v=20261214.1"></script>
+<script src="qa.js?v=20261214.1"></script>
 <script src="qa-ia.js?v=20261213.26"></script>
 </body>
 </html>

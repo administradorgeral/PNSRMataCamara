@@ -243,11 +243,11 @@ function qaInterpretar(consulta) {
   const toks = new Set(qaTokenizar(consulta));
   const tem = (...palavras) => palavras.some((w) => q.includes(w));
   const forcar = [];
-  if (tem("posso", "pode", "permitido", "permitida", "construir", "constru", "desmatar", "supress", "licen", "lote", "edificar", "ocupar", "15.190", "lgla", "cetesb", "conama", "street view", "panoramax", "lgpd")) forcar.push("juridico-territorial");
+  if (tem("posso", "pode", "permitido", "permitida", "construir", "constru", "desmatar", "supress", "licen", "lote", "edificar", "ocupar", "15.190", "lgla", "cetesb", "conama", "street view", "panoramax", "lgpd", "zppb", "zpbio", "zue", "aeia", "amplia")) forcar.push("juridico-territorial");
   if (tem("população", "populacao", "espera", "deseja", "morador", "vizinho", "visita", "participa")) forcar.push("social");
   if (tem("água", "agua", "nascente", "córrego", "corrego", "bacia", "drenagem", "abastecimento", "inunda", "chuva", "clima", "manancia")) forcar.push("fisico");
-  if (tem("fauna", "flora", "espécie", "especie", "ave", "vegeta", "mata", "conserva", "saboó", "saboo")) forcar.push("ambiental");
-  if (tem("trilha", "uso público", "uso publico", "infraestrutura", "gestão", "gestao", "programa", "amortecimento", "zoneamento", "icms", "saboó", "saboo")) forcar.push("gestao");
+  if (tem("fauna", "flora", "espécie", "especie", "ave", "vegeta", "mata", "conserva", "saboó", "saboo", "serra", "morro", "trampol", "paisagem", "matriz", "dispers", "corredor", "alto da serra", "sao joao novo", "zppb", "zpbio")) forcar.push("ambiental");
+  if (tem("trilha", "uso público", "uso publico", "infraestrutura", "gestão", "gestao", "programa", "amortecimento", "zoneamento", "icms", "saboó", "saboo", "serra", "trampol", "amplia")) forcar.push("gestao");
   const hits = new Map();
   for (const e of QA.pack.eixos || []) {
     let s = 0;
@@ -500,8 +500,12 @@ function qaGeoVetores() {
   const tarefas = vetores.map((c) =>
     fetch(c.cfg.arquivo).then((r) => r.json()).then((gj) => [c.cfg.id, gj])
   );
-  return Promise.all(tarefas).then((pares) => {
+  const serrasPromessa = QA.redeSerras
+    ? Promise.resolve(QA.redeSerras)
+    : fetch("dados/entorno/rede-serras.json").then((r) => r.ok ? r.json() : null).catch(() => null);
+  return Promise.all([Promise.all(tarefas), serrasPromessa]).then(([pares, serras]) => {
     QA.vetores = Object.fromEntries(pares);
+    if (serras) QA.redeSerras = serras;
     return QA.vetores;
   });
 }
@@ -653,6 +657,14 @@ function qaDossie(latlng) {
 
     html += linha("Zona de amortecimento da Mata da Câmara", `A incidência neste ponto depende de ato e cartografia validados. A equipe propôs 500 m. <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&amp;p=236">Ler a proposta técnica</a> · <a class="qa-md" href="fontes/ver.html?doc=relatorio-tecnico&amp;p=225">Ver a alternativa da oficina</a> · <a class="qa-md" href="fontes/ver.html?doc=anexo-iii&amp;p=7">Ver a prancha</a>`);
 
+    const subzonasSerras = QA.redeSerras?.subzonas_zppbio || [];
+    const subzTexto = subzonasSerras.length
+      ? subzonasSerras.map(s => `${esc(s.nome)} (centro a ${(qaDistMetros(lat, lon, s.centro_latlon[0], s.centro_latlon[1]) / 1000).toFixed(1)} km)`).join(" · ")
+      : "Mata da Câmara, Saboó, Alto da Serra e São João Novo";
+    html += linha("Rede de serras e trampolins (ZPPB / LC 103/2020):", (pda?.codigo_classe === "ZPBIO"
+      ? "<strong>Ponto dentro de subzona ZPPB</strong> · "
+      : "") + `Saboó a 16,8 m (hiato direto 33,3 m), Alto da Serra a 37,1 m e São João Novo a 8,4 m por trampolins ecológicos. Centros ZPPB: ${subzTexto}. <a class="qa-md" href="mapa.html?serras=1&amp;estudo=zona-de-amortecimento-e-revisao-rejeitada">Abrir rede no mapa</a> · <a class="qa-md" href="estudos/zona-de-amortecimento-e-revisao-rejeitada.html#morro-do-saboo">Ler análise completa</a>`);
+
     const apa = (achados["apa-itupararanga"] || [])[0];
     html += linha("APA Itupararanga:", apa
       ? `Dentro no mapa · ${esc(apa.descricao || "")} ${apa.implicacao_juridica ? `<small>${esc(apa.implicacao_juridica)}</small>` : ""}`
@@ -742,7 +754,7 @@ el("qa-input").addEventListener("keydown", (ev) => {
   if (ev.key === "Enter") el("qa-btn").onclick();
 });
 
-["Posso construir no entorno do parque?", "Quais os conflitos entre uso urbano e conservação?", "Para onde vai a água do parque?", "O que a população espera do parque?", "O que falta ao plano de manejo?"].forEach((q) => {
+["Posso construir no entorno do parque?", "Como a Mata da Câmara se conecta ao Saboó e às serras?", "Quais os conflitos entre uso urbano e conservação?", "Para onde vai a água do parque?", "O que a população espera do parque?", "O que falta ao plano de manejo?"].forEach((q) => {
   const b = document.createElement("button");
   b.className = "acao qa-chip";
   b.textContent = q;

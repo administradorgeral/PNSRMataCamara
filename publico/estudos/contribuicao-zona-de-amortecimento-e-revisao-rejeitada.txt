@@ -4,11 +4,11 @@ Referência da contratação municipal — processo 511/2026, contrato FEPAF 074
 
 Peço que esta contribuição conste da ata e do processo do plano de manejo da Mata da Câmara. Antes de aprovar o plano, solicito que a Prefeitura compare os 500 metros propostos com a alternativa da oficina, que pode alcançar 3 km em alguns trechos, e amplie a zona onde a avaliação demonstrar necessidade de proteção.
 
-Duas bases históricas indicam cerca de 214 hectares de vegetação em comum entre 500 metros e 1 km do parque. Peço que a equipe verifique em campo as passagens a sudoeste, noroeste e sudeste, as divergências dos mapas a nordeste e as áreas que drenam para o parque. Para cada trecho, solicito um mapa que mostre o que fica de fora, os riscos, as regras propostas, os efeitos para os moradores e a justificativa de inclusão ou exclusão.
+Duas bases históricas indicam cerca de 214 hectares de vegetação em comum entre 500 metros e 1 km do parque, além de gargalos florestais muito estreitos (8,4 m a 37,1 m) que articulam a Mata da Câmara por trampolins ecológicos às demais serras de São Roque — Morro do Saboó, Alto da Serra e São João Novo —, correspondentes às quatro subzonas ZPPB da LC 103/2020 e às AEIAs da LC 39/2006. Peço que a equipe verifique em campo as passagens a sudoeste, noroeste e sudeste, as divergências dos mapas a nordeste, os gargalos da rede de serras e as áreas que drenam para o parque. Para cada trecho, solicito um mapa que mostre o que fica de fora, os riscos de isolamento para a fauna na matriz paisagística, as regras propostas, os efeitos para os moradores e a justificativa de inclusão ou exclusão.
 
-A noroeste, o desenho da subzona de biodiversidade de 2019 avança cerca de 51 hectares além dos 500 metros simulados. Peço o mapa que acompanha a LC 103/2020. Solicito que a equipe compare em campo os trechos externos A e B com os internos C, D e E, incluindo o espaço entre eles, e explique quais conexões, drenagens e usos seriam afetados por cada limite.
+A noroeste, o desenho da subzona de biodiversidade de 2019 avança cerca de 51 hectares além dos 500 metros simulados e inicia o eixo de conexão rumo ao Morro do Saboó. Peço o mapa que acompanha a LC 103/2020. Solicito que a equipe compare em campo os trechos externos A e B com os internos C, D e E, incluindo o espaço entre eles, e explique quais conexões, drenagens e usos seriam afetados por cada limite, bem como a destinação de áreas verdes da ZUE-IT (art. 91 da LC 40/2006) se articula às AEIAs Mata da Câmara, Morro do Cruzeiro e Monjolinho.
 
-Solicito que o Conselho Gestor nomeado pelo Decreto 10.804/2026 examine a proposta em reunião pública e encaminhe sua recomendação em ata. Peço o mapa anexo à Lei 1.300/1982 e a explicação da diferença entre os 127,89 ha das leis e os 120,05 ha do relatório. Peço que o Município publique a resposta às contribuições das duas audiências e identifique o ato, o mapa e as regras que definirão a zona.
+Solicito que o Conselho Gestor nomeado pelo Decreto 10.804/2026 examine a proposta de ampliação em reunião pública e encaminhe sua recomendação em ata. Peço o mapa anexo à Lei 1.300/1982 e a explicação da diferença entre os 127,89 ha das leis e os 120,05 ha do relatório. Peço que o Município publique a resposta às contribuições das duas audiências e identifique o ato, o mapa e as regras que definirão a zona.
 
 Fundamentos legais
 Lei 9.985/2000, arts. 2º, XVIII, 25 e 27. Lei municipal 5.053/2019, arts. 1º e 2º.
@@ -18,7 +18,7 @@ Decreto municipal 10.804/2026, Diário Oficial 1003 de 13/11/2026, pp. 6–7.
 Portaria 891/2026, Diário Oficial 1007 de 19/11/2026, pp. 11–12.
 Relatório técnico, pp. 63, 155, 225 e 235–236.
 Estudo e fontes em https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#como-propor-a-ampliacao
-Localização dos quadrados de vistoria e imagens de 2026 em https://administradorgeral.github.io/PNSRMataCamara/estudos/zona-de-amortecimento-e-revisao-rejeitada.html#onde-conferir-as-passagens
+Localização dos quadrados de vistoria e imagens de 2026 em $estudo#onde-conferir-as-passagens
 Mapa e ficha de campo em https://administradorgeral.github.io/PNSRMataCamara/dados/entorno/ficha-noroeste.pdf
 
 Local, data e observações de campo (opcional)

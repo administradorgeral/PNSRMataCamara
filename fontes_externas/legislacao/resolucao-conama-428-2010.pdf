@@ -9,7 +9,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 <meta name=ProgId content=Word.Document>
 <meta name=Generator content="Microsoft Word 12">
 <meta name=Originator content="Microsoft Word 12">
-<link rel=File-List href="Resolução%20CONAMA%20nº%20428_arquivos/filelist.xml">
+<link rel=File-List href="Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/filelist.xml">
 <!--[if gte mso 9]><xml>
  <o:DocumentProperties>
   <o:Author>x365145890</o:Author>
@@ -30,11 +30,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
  </o:DocumentProperties>
 </xml><![endif]-->
 <link rel=dataStoreItem
-href="Resolução%20CONAMA%20nº%20428_arquivos/item0001.xml"
-target="Resolução%20CONAMA%20nº%20428_arquivos/props0002.xml">
-<link rel=themeData href="Resolução%20CONAMA%20nº%20428_arquivos/themedata.thmx">
+href="Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/item0001.xml"
+target="Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/props0002.xml">
+<link rel=themeData href="Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/themedata.thmx">
 <link rel=colorSchemeMapping
-href="Resolução%20CONAMA%20nº%20428_arquivos/colorschememapping.xml">
+href="Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/colorschememapping.xml">
 <!--[if gte mso 9]><xml>
  <w:WordDocument>
   <w:SpellingState>Clean</w:SpellingState>
@@ -375,7 +375,7 @@ href="Resolução%20CONAMA%20nº%20428_arquivos/colorschememapping.xml">
 p.MsoFootnoteText, li.MsoFootnoteText, div.MsoFootnoteText
 	{mso-style-noshow:yes;
 	mso-style-priority:99;
-	mso-style-link:"Texto de nota de rodapé Char";
+	mso-style-link:"Texto de nota de rodapï¿½ Char";
 	margin:0cm;
 	margin-bottom:.0001pt;
 	mso-pagination:widow-orphan;
@@ -410,12 +410,12 @@ span.textoinicial
 	{mso-style-name:textoinicial;
 	mso-style-unhide:no;}
 span.TextodenotaderodapChar
-	{mso-style-name:"Texto de nota de rodapé Char";
+	{mso-style-name:"Texto de nota de rodapï¿½ Char";
 	mso-style-noshow:yes;
 	mso-style-priority:99;
 	mso-style-unhide:no;
 	mso-style-locked:yes;
-	mso-style-link:"Texto de nota de rodapé";
+	mso-style-link:"Texto de nota de rodapï¿½";
 	mso-ansi-font-size:10.0pt;
 	mso-bidi-font-size:10.0pt;
 	font-family:"Times New Roman","serif";
@@ -446,10 +446,10 @@ span.GramE
 	line-height:115%;}
  /* Page Definitions */
  @page
-	{mso-footnote-separator:url("Resolução%20CONAMA%20nº%20428_arquivos/header.htm") fs;
-	mso-footnote-continuation-separator:url("Resolução%20CONAMA%20nº%20428_arquivos/header.htm") fcs;
-	mso-endnote-separator:url("Resolução%20CONAMA%20nº%20428_arquivos/header.htm") es;
-	mso-endnote-continuation-separator:url("Resolução%20CONAMA%20nº%20428_arquivos/header.htm") ecs;}
+	{mso-footnote-separator:url("Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/header.htm") fs;
+	mso-footnote-continuation-separator:url("Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/header.htm") fcs;
+	mso-endnote-separator:url("Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/header.htm") es;
+	mso-endnote-continuation-separator:url("Resoluï¿½ï¿½o%20CONAMA%20nï¿½%20428_arquivos/header.htm") ecs;}
 @page WordSection1
 	{size:595.3pt 841.9pt;
 	margin:70.85pt 3.0cm 70.85pt 3.0cm;
@@ -503,7 +503,7 @@ div.WordSection1
 <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
 text-align:center;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><b><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:#282526'>Resolução CONAMA nº 428, de 17 de Dezembro de 2010.<o:p></o:p></span></b></p>
+color:#282526'>Resoluï¿½ï¿½o CONAMA nï¿½ 428, de 17 de Dezembro de 2010.<o:p></o:p></span></b></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -513,12 +513,12 @@ color:#282526'><o:p>&nbsp;</o:p></span></b></p>
 <p class=MsoNormal style='margin-top:0cm;margin-right:0cm;margin-bottom:0cm;
 margin-left:7.0cm;margin-bottom:.0001pt;text-align:justify;line-height:normal;
 mso-pagination:none;mso-layout-grid-align:none;text-autospace:none'><span
-style='font-size:12.0pt;font-family:"Arial","sans-serif";color:#2E2C2D'>Dispõe,
-no âmbito do licenciamento ambiental, sobre a autorização do órgão responsável pela
-administração da Unidade de Conservação (UC), de que trata o artigo 36, § 3o,
-da Lei no 9.985, de 18 de julho de 2000, bem como sobre a ciência do órgão responsável
-pela administração da UC no caso de licenciamento ambiental de empreendimentos não
-sujeitos a EIA-RIMA e dá outras providências.</span><a style='mso-footnote-id:
+style='font-size:12.0pt;font-family:"Arial","sans-serif";color:#2E2C2D'>Dispï¿½e,
+no ï¿½mbito do licenciamento ambiental, sobre a autorizaï¿½ï¿½o do ï¿½rgï¿½o responsï¿½vel pela
+administraï¿½ï¿½o da Unidade de Conservaï¿½ï¿½o (UC), de que trata o artigo 36, ï¿½ 3o,
+da Lei no 9.985, de 18 de julho de 2000, bem como sobre a ciï¿½ncia do ï¿½rgï¿½o responsï¿½vel
+pela administraï¿½ï¿½o da UC no caso de licenciamento ambiental de empreendimentos nï¿½o
+sujeitos a EIA-RIMA e dï¿½ outras providï¿½ncias.</span><a style='mso-footnote-id:
 ftn1' href="#_ftn1" name="_ftnref1" title=""><span class=MsoFootnoteReference><span
 style='font-size:12.0pt;font-family:"Arial","sans-serif";color:red'><span
 style='mso-special-character:footnote'><![if !supportFootnotes]><span
@@ -536,8 +536,8 @@ style='font-size:12.0pt;font-family:"Arial","sans-serif";color:#2E2C2D'><o:p>&nb
 <p class=MsoNormal align=center style='text-align:center'><span
 class=textoinicial><b style='mso-bidi-font-weight:normal'><span
 style='font-size:12.0pt;line-height:115%;font-family:"Arial","sans-serif";
-mso-fareast-font-family:"Times New Roman"'>(<span class=GramE>Publicação –
-Diário Oficial da União</span> – </span></b></span><span class=textoinicial><b
+mso-fareast-font-family:"Times New Roman"'>(<span class=GramE>Publicaï¿½ï¿½o ï¿½
+Diï¿½rio Oficial da Uniï¿½o</span> ï¿½ </span></b></span><span class=textoinicial><b
 style='mso-bidi-font-weight:normal'><span style='font-size:12.0pt;line-height:
 115%;font-family:"Arial","sans-serif"'>20/12/2010</span></b></span><span
 class=textoinicial><b style='mso-bidi-font-weight:normal'><span
@@ -551,10 +551,10 @@ justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-gri
 none;text-autospace:none'><b style='mso-bidi-font-weight:normal'><span
 style='font-size:12.0pt;font-family:"Arial","sans-serif";color:black'>O
 CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA</span></b><span style='font-size:
-12.0pt;font-family:"Arial","sans-serif";color:black'>, no uso das atribuições e
-competências que lhe são conferidas pelo art. 8º da Lei no 6.938, de 31 de
+12.0pt;font-family:"Arial","sans-serif";color:black'>, no uso das atribuiï¿½ï¿½es e
+competï¿½ncias que lhe sï¿½o conferidas pelo art. 8ï¿½ da Lei no 6.938, de 31 de
 agosto de 1981, regulamentado pelo Decreto no 99.274, de <span class=GramE>6</span>
-de julho de 1990 e tendo em vista o disposto em seu Regimento Interno, Anexo à
+de julho de 1990 e tendo em vista o disposto em seu Regimento Interno, Anexo ï¿½
 Portaria MMA no 168, de 13 de junho de 2005, e:</span><a style='mso-footnote-id:
 ftn2' href="#_ftn2" name="_ftnref2" title=""><span class=MsoFootnoteReference><span
 style='font-size:12.0pt;font-family:"Arial","sans-serif";color:red'><span
@@ -583,7 +583,7 @@ justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-gri
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
 color:black'>Considerando a necessidade de regulamentar os procedimentos de
 licenciamento ambiental de empreendimentos de significativo impacto ambiental
-que afetem as Unidades de Conservação específicas ou suas zonas de
+que afetem as Unidades de Conservaï¿½ï¿½o especï¿½ficas ou suas zonas de
 amortecimento, <o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -604,14 +604,14 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 1º - O licenciamento de empreendimentos de significativo impacto
-ambiental que possam afetar Unidade de Conservação (UC) específica ou sua zona
-de amortecimento (ZA), assim considerado pelo órgão ambiental <span
+color:black'>Art. 1ï¿½ - O licenciamento de empreendimentos de significativo impacto
+ambiental que possam afetar Unidade de Conservaï¿½ï¿½o (UC) especï¿½fica ou sua zona
+de amortecimento (ZA), assim considerado pelo ï¿½rgï¿½o ambiental <span
 class=SpellE>licenciador</span>, com fundamento em Estudo de Impacto Ambiental
-e respectivo Relatório de Impacto Ambiental (EIA/RIMA), só poderá ser concedido
-após autorização do órgão responsável pela administração da UC ou, no caso das
-Reservas Particulares de Patrimônio Natural (RPPN), pelo órgão responsável pela
-sua criação. <o:p></o:p></span></p>
+e respectivo Relatï¿½rio de Impacto Ambiental (EIA/RIMA), sï¿½ poderï¿½ ser concedido
+apï¿½s autorizaï¿½ï¿½o do ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC ou, no caso das
+Reservas Particulares de Patrimï¿½nio Natural (RPPN), pelo ï¿½rgï¿½o responsï¿½vel pela
+sua criaï¿½ï¿½o. <o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -621,9 +621,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 1º - Para efeitos desta Resolução, entende-se por órgão
-responsável pela administração da UC, os órgãos executores do Sistema Nacional
-de Unidade de <span class=SpellE>Conservação-SNUC</span>, conforme definido no inciso
+color:black'>ï¿½ 1ï¿½ - Para efeitos desta Resoluï¿½ï¿½o, entende-se por ï¿½rgï¿½o
+responsï¿½vel pela administraï¿½ï¿½o da UC, os ï¿½rgï¿½os executores do Sistema Nacional
+de Unidade de <span class=SpellE>Conservaï¿½ï¿½o-SNUC</span>, conforme definido no inciso
 III, art. 6o da Lei no 9.985, de 18 de julho de 2000.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -634,12 +634,12 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 2 º - Durante o prazo de <span class=GramE>5</span> anos,
-contados a partir da publicação desta Resolução, o licenciamento de
+color:black'>ï¿½ 2 ï¿½ - Durante o prazo de <span class=GramE>5</span> anos,
+contados a partir da publicaï¿½ï¿½o desta Resoluï¿½ï¿½o, o licenciamento de
 empreendimentos de significativo impacto ambiental, localizados numa faixa de 3
-mil metros a partir do limite da UC, cuja ZA não esteja estabelecida, sujeitar-se-á
-ao procedimento previsto no caput, com exceção de <span class=SpellE>RPPNs</span>,
-Áreas de Proteção Ambiental (<span class=SpellE>APAs</span>) e Áreas Urbanas
+mil metros a partir do limite da UC, cuja ZA nï¿½o esteja estabelecida, sujeitar-se-ï¿½
+ao procedimento previsto no caput, com exceï¿½ï¿½o de <span class=SpellE>RPPNs</span>,
+ï¿½reas de Proteï¿½ï¿½o Ambiental (<span class=SpellE>APAs</span>) e ï¿½reas Urbanas
 Consolidadas. <o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -650,12 +650,12 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 2º - A autorização de que trata esta Resolução deverá ser solicitada
-pelo órgão ambiental <span class=SpellE>licenciador</span>, antes da emissão da
-primeira licença prevista, ao órgão responsável pela administração da UC que se
-manifestará conclusivamente após avaliação dos estudos ambientais exigidos
-dentro do procedimento de licenciamento ambiental, no prazo de até 60 dias, a
-partir do recebimento da solicitação. <o:p></o:p></span></p>
+color:black'>Art. 2ï¿½ - A autorizaï¿½ï¿½o de que trata esta Resoluï¿½ï¿½o deverï¿½ ser solicitada
+pelo ï¿½rgï¿½o ambiental <span class=SpellE>licenciador</span>, antes da emissï¿½o da
+primeira licenï¿½a prevista, ao ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC que se
+manifestarï¿½ conclusivamente apï¿½s avaliaï¿½ï¿½o dos estudos ambientais exigidos
+dentro do procedimento de licenciamento ambiental, no prazo de atï¿½ 60 dias, a
+partir do recebimento da solicitaï¿½ï¿½o. <o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -665,8 +665,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 1º - A autorização deverá ser solicitada pelo órgão ambiental <span
-class=SpellE>licenciador</span>, no prazo máximo de 15 dias, após o aceite do
+color:black'>ï¿½ 1ï¿½ - A autorizaï¿½ï¿½o deverï¿½ ser solicitada pelo ï¿½rgï¿½o ambiental <span
+class=SpellE>licenciador</span>, no prazo mï¿½ximo de 15 dias, apï¿½s o aceite do
 EIA/RIMA. <o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -677,12 +677,12 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 2º - O órgão ambiental <span class=SpellE>licenciador</span>
-deverá, antes de emitir os Termos de Referência do EIA/RIMA, consultar
-formalmente o órgão responsável pela administração da UC quanto à necessidade e
-ao conteúdo exigido de estudos específicos relativos <span class=GramE>a
+color:black'>ï¿½ 2ï¿½ - O ï¿½rgï¿½o ambiental <span class=SpellE>licenciador</span>
+deverï¿½, antes de emitir os Termos de Referï¿½ncia do EIA/RIMA, consultar
+formalmente o ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC quanto ï¿½ necessidade e
+ao conteï¿½do exigido de estudos especï¿½ficos relativos <span class=GramE>a
 impacto</span> do empreendimento na UC e na respectiva ZA, o qual se
-manifestará no prazo máximo de 15 dias úteis, contados do recebimento da
+manifestarï¿½ no prazo mï¿½ximo de 15 dias ï¿½teis, contados do recebimento da
 consulta. <o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -693,9 +693,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 3º - Os estudos específicos a serem solicitados deverão ser restritos
-à avaliação dos impactos do empreendimento na UC ou sua ZA e aos objetivos de
-sua criação.<o:p></o:p></span></p>
+color:black'>ï¿½ 3ï¿½ - Os estudos especï¿½ficos a serem solicitados deverï¿½o ser restritos
+ï¿½ avaliaï¿½ï¿½o dos impactos do empreendimento na UC ou sua ZA e aos objetivos de
+sua criaï¿½ï¿½o.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -705,8 +705,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 4º - O órgão responsável pela administração da UC facilitará o
-acesso às informações pelo interessado.<o:p></o:p></span></p>
+color:black'>ï¿½ 4ï¿½ - O ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC facilitarï¿½ o
+acesso ï¿½s informaï¿½ï¿½es pelo interessado.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -716,9 +716,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 5º - Na existência de Plano de Manejo da UC, devidamente publicado,
-este deverá ser observado para orientar a avaliação dos impactos na UC
-específica ou sua ZA.<o:p></o:p></span></p>
+color:black'>ï¿½ 5ï¿½ - Na existï¿½ncia de Plano de Manejo da UC, devidamente publicado,
+este deverï¿½ ser observado para orientar a avaliaï¿½ï¿½o dos impactos na UC
+especï¿½fica ou sua ZA.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -728,9 +728,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 6º - Na hipótese de inobservância do prazo previsto no caput, o
-órgão responsável pela administração da UC deverá <span class=GramE>encaminhar,</span>
-ao órgão <span class=SpellE>licenciador</span> e ao órgão central do SNUC, a
+color:black'>ï¿½ 6ï¿½ - Na hipï¿½tese de inobservï¿½ncia do prazo previsto no caput, o
+ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC deverï¿½ <span class=GramE>encaminhar,</span>
+ao ï¿½rgï¿½o <span class=SpellE>licenciador</span> e ao ï¿½rgï¿½o central do SNUC, a
 justificativa para o descumprimento.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -741,7 +741,7 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 3º - O órgão responsável pela administração da UC decidirá, de
+color:black'>Art. 3ï¿½ - O ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC decidirï¿½, de
 forma motivada:<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -752,7 +752,7 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>I - pela emissão da autorização;<o:p></o:p></span></p>
+color:black'>I - pela emissï¿½o da autorizaï¿½ï¿½o;<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -762,8 +762,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>II - pela exigência de estudos complementares, desde que previstos
-no termo de referência;<o:p></o:p></span></p>
+color:black'>II - pela exigï¿½ncia de estudos complementares, desde que previstos
+no termo de referï¿½ncia;<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -784,7 +784,7 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>IV - pelo indeferimento da solicitação.<o:p></o:p></span></p>
+color:black'>IV - pelo indeferimento da solicitaï¿½ï¿½o.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -794,9 +794,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 1º - A autorização integra o processo de licenciamento ambiental
-e especificará, caso necessário, as condições técnicas que deverão ser
-consideradas nas licenças.<o:p></o:p></span></p>
+color:black'>ï¿½ 1ï¿½ - A autorizaï¿½ï¿½o integra o processo de licenciamento ambiental
+e especificarï¿½, caso necessï¿½rio, as condiï¿½ï¿½es tï¿½cnicas que deverï¿½o ser
+consideradas nas licenï¿½as.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -806,9 +806,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 2º - Os estudos complementares deverão ter todo seu escopo definido
-uma única vez, sendo vedada, após essa oportunidade, a solicitação de novas
-demandas, salvo quando decorrerem das complementações solicitadas.<o:p></o:p></span></p>
+color:black'>ï¿½ 2ï¿½ - Os estudos complementares deverï¿½o ter todo seu escopo definido
+uma ï¿½nica vez, sendo vedada, apï¿½s essa oportunidade, a solicitaï¿½ï¿½o de novas
+demandas, salvo quando decorrerem das complementaï¿½ï¿½es solicitadas.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -818,9 +818,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 3º - A não apresentação dos estudos complementares específicos, no
-prazo acordado com o empreendedor para resposta, quando não justificada,
-ensejará o arquivamento da solicitação de autorização.<o:p></o:p></span></p>
+color:black'>ï¿½ 3ï¿½ - A nï¿½o apresentaï¿½ï¿½o dos estudos complementares especï¿½ficos, no
+prazo acordado com o empreendedor para resposta, quando nï¿½o justificada,
+ensejarï¿½ o arquivamento da solicitaï¿½ï¿½o de autorizaï¿½ï¿½o.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -830,10 +830,10 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 4º - A contagem do prazo para manifestação do órgão responsável pela
-administração da UC será interrompida durante a elaboração dos estudos
-complementares específicos ou preparação de esclarecimentos, sendo retomada,
-acrescido de mais 30 dias, em relação ao prazo original, se necessário.<o:p></o:p></span></p>
+color:black'>ï¿½ 4ï¿½ - A contagem do prazo para manifestaï¿½ï¿½o do ï¿½rgï¿½o responsï¿½vel pela
+administraï¿½ï¿½o da UC serï¿½ interrompida durante a elaboraï¿½ï¿½o dos estudos
+complementares especï¿½ficos ou preparaï¿½ï¿½o de esclarecimentos, sendo retomada,
+acrescido de mais 30 dias, em relaï¿½ï¿½o ao prazo original, se necessï¿½rio.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -843,9 +843,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 5º - Em caso de indeferimento da autorização, o empreendedor será
-comunicado pelo órgão ambiental <span class=SpellE>licenciador</span> e poderá requerer
-a revisão da decisão.<o:p></o:p></span></p>
+color:black'>ï¿½ 5ï¿½ - Em caso de indeferimento da autorizaï¿½ï¿½o, o empreendedor serï¿½
+comunicado pelo ï¿½rgï¿½o ambiental <span class=SpellE>licenciador</span> e poderï¿½ requerer
+a revisï¿½o da decisï¿½o.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -855,8 +855,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 6º - Na hipótese do inciso III do caput deste artigo poderão ser
-apresentadas, pelo empreendedor, alternativas ao projeto em análise, que
+color:black'>ï¿½ 6ï¿½ - Na hipï¿½tese do inciso III do caput deste artigo poderï¿½o ser
+apresentadas, pelo empreendedor, alternativas ao projeto em anï¿½lise, que
 busquem compatibilizar o empreendimento com a UC e sua ZA.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -867,10 +867,10 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 4º - Caso o empreendimento de significativo impacto ambiental
-afete duas ou mais <span class=SpellE>UCs</span> de domínios distintos, caberá
-ao órgão <span class=SpellE>licenciador</span> consolidar as manifestações dos
-órgãos responsáveis pela administração das respectivas <span class=SpellE>UCs</span>.<o:p></o:p></span></p>
+color:black'>Art. 4ï¿½ - Caso o empreendimento de significativo impacto ambiental
+afete duas ou mais <span class=SpellE>UCs</span> de domï¿½nios distintos, caberï¿½
+ao ï¿½rgï¿½o <span class=SpellE>licenciador</span> consolidar as manifestaï¿½ï¿½es dos
+ï¿½rgï¿½os responsï¿½veis pela administraï¿½ï¿½o das respectivas <span class=SpellE>UCs</span>.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -880,9 +880,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 5º - Nos processos de licenciamento ambiental de
-empreendimentos não sujeitos a EIA/RIMA, o órgão ambiental <span class=SpellE>licenciador</span>
-deverá dar ciência ao órgão responsável pela administração da UC, quando o
+color:black'>Art. 5ï¿½ - Nos processos de licenciamento ambiental de
+empreendimentos nï¿½o sujeitos a EIA/RIMA, o ï¿½rgï¿½o ambiental <span class=SpellE>licenciador</span>
+deverï¿½ dar ciï¿½ncia ao ï¿½rgï¿½o responsï¿½vel pela administraï¿½ï¿½o da UC, quando o
 empreendimento:<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -913,9 +913,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>III - estiver localizado no limite de até <span class=GramE>2</span>
-mil metros da UC, cuja ZA não tenha sido estabelecida no prazo de até 5 anos a
-partir da data da publicação desta Resolução.<o:p></o:p></span></p>
+color:black'>III - estiver localizado no limite de atï¿½ <span class=GramE>2</span>
+mil metros da UC, cuja ZA nï¿½o tenha sido estabelecida no prazo de atï¿½ 5 anos a
+partir da data da publicaï¿½ï¿½o desta Resoluï¿½ï¿½o.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -925,8 +925,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 1º - Os órgãos <span class=SpellE>licenciadores</span> deverão
-disponibilizar na rede mundial de computadores as informações sobre os
+color:black'>ï¿½ 1ï¿½ - Os ï¿½rgï¿½os <span class=SpellE>licenciadores</span> deverï¿½o
+disponibilizar na rede mundial de computadores as informaï¿½ï¿½es sobre os
 processos de licenciamento em curso.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -937,8 +937,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 2º - Em se tratando de Áreas Urbanas Consolidadas, das <span
-class=SpellE>APAs</span> e <span class=SpellE>RPPNs</span>, não se aplicará o
+color:black'>ï¿½ 2ï¿½ - Em se tratando de ï¿½reas Urbanas Consolidadas, das <span
+class=SpellE>APAs</span> e <span class=SpellE>RPPNs</span>, nï¿½o se aplicarï¿½ o
 disposto no inciso III.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -949,8 +949,8 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>§ 3º - Nos casos de RPPN, o órgão <span class=SpellE>licenciador</span>
-deverá dar ciência ao órgão responsável pela sua criação e ao proprietário da mesma.<o:p></o:p></span></p>
+color:black'>ï¿½ 3ï¿½ - Nos casos de RPPN, o ï¿½rgï¿½o <span class=SpellE>licenciador</span>
+deverï¿½ dar ciï¿½ncia ao ï¿½rgï¿½o responsï¿½vel pela sua criaï¿½ï¿½o e ao proprietï¿½rio da mesma.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -960,9 +960,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 6º - Os órgãos ambientais <span class=SpellE>licenciadores</span>
-estaduais e municipais poderão adotar normas complementares, observadas as
-regras gerais desta Resolução.<o:p></o:p></span></p>
+color:black'>Art. 6ï¿½ - Os ï¿½rgï¿½os ambientais <span class=SpellE>licenciadores</span>
+estaduais e municipais poderï¿½o adotar normas complementares, observadas as
+regras gerais desta Resoluï¿½ï¿½o.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -972,9 +972,9 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 7º - Os procedimentos e autorizações previstos nesta
-Resolução se aplicam às <span class=SpellE>UCs</span> criadas até a data de
-requerimento da licença ambiental.<o:p></o:p></span></p>
+color:black'>Art. 7ï¿½ - Os procedimentos e autorizaï¿½ï¿½es previstos nesta
+Resoluï¿½ï¿½o se aplicam ï¿½s <span class=SpellE>UCs</span> criadas atï¿½ a data de
+requerimento da licenï¿½a ambiental.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;line-height:normal;mso-pagination:none;mso-layout-grid-align:none;
@@ -984,12 +984,12 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 8º - Ficam revogadas as Resoluções <span class=SpellE>Conama</span>
+color:black'>Art. 8ï¿½ - Ficam revogadas as Resoluï¿½ï¿½es <span class=SpellE>Conama</span>
 nos 10, de 14 de dezembro de 1988, 11, de <span class=GramE>3</span> de
 dezembro de 1987, 12, de 14 de dezembro de 1988, 13, de 6 de dezembro de 1990;
-bem como o inciso II, do art. 2o e § 1o do art. 4o da Resolução <span
-class=SpellE>Conama</span> no 347, de 10 de setembro de 2004, e o parágrafo
-único do art. 3o da Resolução <span class=SpellE>Conama</span> no 378, de 19 de
+bem como o inciso II, do art. 2o e ï¿½ 1o do art. 4o da Resoluï¿½ï¿½o <span
+class=SpellE>Conama</span> no 347, de 10 de setembro de 2004, e o parï¿½grafo
+ï¿½nico do art. 3o da Resoluï¿½ï¿½o <span class=SpellE>Conama</span> no 378, de 19 de
 outubro de 2006.<o:p></o:p></span></p>
 
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
@@ -1000,7 +1000,7 @@ color:black'><o:p>&nbsp;</o:p></span></p>
 <p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-align:
 justify;text-indent:36.0pt;line-height:normal;mso-pagination:none;mso-layout-grid-align:
 none;text-autospace:none'><span style='font-size:12.0pt;font-family:"Arial","sans-serif";
-color:black'>Art. 9º - Esta Resolução entra em vigor na data de sua publicação.
+color:black'>Art. 9ï¿½ - Esta Resoluï¿½ï¿½o entra em vigor na data de sua publicaï¿½ï¿½o.
 <o:p></o:p></span></p>
 
 <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
@@ -1042,13 +1042,13 @@ mso-fareast-language:PT-BR;mso-bidi-language:AR-SA'>[1]</span></span><![endif]><
 style='font-size:10.0pt;line-height:115%;font-family:"Arial","sans-serif";
 color:black;mso-themecolor:text1'>A</span><span style='font-size:10.0pt;
 line-height:115%;font-family:"Arial","sans-serif";color:red'> </span><a
-href="../../../Leis%20Federais/2000/Arquivo%20HTML/Lei%20nº%2009.985.htm"><span
+href="../../../Leis%20Federais/2000/Arquivo%20HTML/Lei%20nï¿½%2009.985.htm"><span
 style='font-size:10.0pt;line-height:115%;font-family:"Arial","sans-serif"'>Lei
-nº 9.985, de 18 de julho de 2000</span></a><span style='font-size:10.0pt;
-line-height:115%;font-family:"Arial","sans-serif"'> (Publicação - Diário
-Oficial da União - 19/07/2000), regulamenta o art. 225, § 1º, incisos I, II,
-III e VII da Constituição Federal, institui o Sistema Nacional de Unidades de
-Conservação da Natureza e dá outras providências.<span style='color:red'><o:p></o:p></span></span></p>
+nï¿½ 9.985, de 18 de julho de 2000</span></a><span style='font-size:10.0pt;
+line-height:115%;font-family:"Arial","sans-serif"'> (Publicaï¿½ï¿½o - Diï¿½rio
+Oficial da Uniï¿½o - 19/07/2000), regulamenta o art. 225, ï¿½ 1ï¿½, incisos I, II,
+III e VII da Constituiï¿½ï¿½o Federal, institui o Sistema Nacional de Unidades de
+Conservaï¿½ï¿½o da Natureza e dï¿½ outras providï¿½ncias.<span style='color:red'><o:p></o:p></span></span></p>
 
 </div>
 
@@ -1064,12 +1064,12 @@ color:red;mso-ansi-language:PT-BR;mso-fareast-language:PT-BR;mso-bidi-language:
 AR-SA'>[2]</span></span><![endif]></span></span></span></a><span
 style='font-family:"Arial","sans-serif";color:red'> </span><span
 style='font-family:"Arial","sans-serif";color:black;mso-themecolor:text1'>A </span><a
-href="../../../Leis%20Federais/1981/Arquivo%20HTML/Lei%20nº%206.938,%20de%2031%20de%20agosto%20de%201981.htm"><span
-style='font-family:"Arial","sans-serif"'>Lei nº 6.938, de 31 de agosto de 1981</span></a><span
+href="../../../Leis%20Federais/1981/Arquivo%20HTML/Lei%20nï¿½%206.938,%20de%2031%20de%20agosto%20de%201981.htm"><span
+style='font-family:"Arial","sans-serif"'>Lei nï¿½ 6.938, de 31 de agosto de 1981</span></a><span
 style='font-family:"Arial","sans-serif";color:black;mso-themecolor:text1'>
-(Publicação - Diário Oficial da União – 02/09/1981), dispõe sobre a Política
-Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e
-dá outras providências.</span><span style='font-family:"Arial","sans-serif";
+(Publicaï¿½ï¿½o - Diï¿½rio Oficial da Uniï¿½o ï¿½ 02/09/1981), dispï¿½e sobre a Polï¿½tica
+Nacional do Meio Ambiente, seus fins e mecanismos de formulaï¿½ï¿½o e aplicaï¿½ï¿½o, e
+dï¿½ outras providï¿½ncias.</span><span style='font-family:"Arial","sans-serif";
 color:red'><o:p></o:p></span></p>
 
 </div>
@@ -1087,14 +1087,14 @@ font-family:"Arial","sans-serif";mso-fareast-font-family:"Times New Roman";
 mso-fareast-theme-font:minor-fareast;color:red;mso-ansi-language:PT-BR;
 mso-fareast-language:PT-BR;mso-bidi-language:AR-SA'>[3]</span></span><![endif]></span></span></span><span
 style='font-size:10.0pt;line-height:115%;font-family:"Arial","sans-serif"'>O </span><a
-href="../../../Decretos%20Federais/1990/HTML/Decreto%20nº%2099.274.htm"><span
+href="../../../Decretos%20Federais/1990/HTML/Decreto%20nï¿½%2099.274.htm"><span
 style='font-size:10.0pt;line-height:115%;font-family:"Arial","sans-serif"'>Decreto
-nº 99.274, de 06 de junho de 1990</span></a><span style='font-size:10.0pt;
-line-height:115%;font-family:"Arial","sans-serif"'> (Publicação - Diário
-Oficial da União - 07/06/1990), regulamenta a Lei nº 6.902, de 27 de abril de
-1981, e a Lei nº 6.938, de 31 de agosto de 1981, que dispõem, respectivamente,
-sobre a criação de Estações Ecológicas e Áreas de Proteção Ambiental e sobre a
-Política Nacional do Meio Ambiente, e dá outras providências.</span></p>
+nï¿½ 99.274, de 06 de junho de 1990</span></a><span style='font-size:10.0pt;
+line-height:115%;font-family:"Arial","sans-serif"'> (Publicaï¿½ï¿½o - Diï¿½rio
+Oficial da Uniï¿½o - 07/06/1990), regulamenta a Lei nï¿½ 6.902, de 27 de abril de
+1981, e a Lei nï¿½ 6.938, de 31 de agosto de 1981, que dispï¿½em, respectivamente,
+sobre a criaï¿½ï¿½o de Estaï¿½ï¿½es Ecolï¿½gicas e ï¿½reas de Proteï¿½ï¿½o Ambiental e sobre a
+Polï¿½tica Nacional do Meio Ambiente, e dï¿½ outras providï¿½ncias.</span></p>
 
 </div>
 

@@ -9,7 +9,7 @@
     "500": {
       "total_ha": 430.32,
       "em_sao_roque_ha": 430.32,
-      "fora_sao_roque_ha": 0.0,
+      "fora_sao_roque_ha": 0,
       "zonas_lc40_ha": {
         "ZUE-DT": 406.47,
         "ZDB": 23.85
@@ -18,7 +18,7 @@
     "1000": {
       "total_ha": 981.86,
       "em_sao_roque_ha": 981.86,
-      "fora_sao_roque_ha": 0.0,
+      "fora_sao_roque_ha": 0,
       "zonas_lc40_ha": {
         "ZUE-DT": 847.45,
         "ZDB": 96.44,
@@ -30,7 +30,7 @@
     "1500": {
       "total_ha": 1684.65,
       "em_sao_roque_ha": 1684.65,
-      "fora_sao_roque_ha": 0.0,
+      "fora_sao_roque_ha": 0,
       "zonas_lc40_ha": {
         "ZUE-DT": 1322.92,
         "ZDB": 184.5,
@@ -42,7 +42,7 @@
     "2000": {
       "total_ha": 2541.4,
       "em_sao_roque_ha": 2541.4,
-      "fora_sao_roque_ha": 0.0,
+      "fora_sao_roque_ha": 0,
       "zonas_lc40_ha": {
         "ZUE-DT": 1836.24,
         "ZDB": 347.63,
@@ -56,7 +56,7 @@
     "3000": {
       "total_ha": 4721.43,
       "em_sao_roque_ha": 4721.43,
-      "fora_sao_roque_ha": 0.0,
+      "fora_sao_roque_ha": 0,
       "zonas_lc40_ha": {
         "ZUE-DT": 2822.33,
         "ZDB": 543.53,
@@ -66,7 +66,7 @@
         "ZCU": 142.75,
         "ZC": 79.26,
         "ZDA": 50.06,
-        "ZI": 46.0
+        "ZI": 46
       }
     },
     "5000": {
@@ -104,9 +104,9 @@
     "janelas_m": {
       "250": {
         "area_ha": 19.63,
-        "municipal_ha": 0.0,
+        "municipal_ha": 0,
         "estadual_ha": 0.84,
-        "comum_ha": 0.0
+        "comum_ha": 0
       },
       "500": {
         "area_ha": 78.54,
@@ -118,25 +118,33 @@
         "area_ha": 314.16,
         "municipal_ha": 166.48,
         "estadual_ha": 165.58,
-        "comum_ha": 150.0
+        "comum_ha": 150
       }
     },
     "conectividade_parque": {
       "municipal": {
         "rede_ligada_parque_ha": 3160.8,
         "distancia_ate_cume_m": 2827.6,
-        "intersecao_1km_ha": 0.0
+        "intersecao_1km_ha": 0
       },
       "estadual": {
         "rede_ligada_parque_ha": 2256.19,
         "distancia_ate_cume_m": 2822.4,
-        "intersecao_1km_ha": 0.0
+        "intersecao_1km_ha": 0
       },
       "comum": {
         "rede_ligada_parque_ha": 443.91,
         "distancia_ate_cume_m": 6129.6,
-        "intersecao_1km_ha": 0.0
+        "intersecao_1km_ha": 0
       }
+    },
+    "trampolins_ecologicos": {
+      "hiato_direto_macicos_inv2020_m": 33.3,
+      "gargalo_trampolins_inv2020_m": 16.8,
+      "saltos_inv2020": 4,
+      "gargalo_trampolins_municipal_m": 15.6,
+      "saltos_municipal": 4,
+      "nota": "Embora a interseção contínua de 0 m no raio de 1 km do cume seja 0,00 ha, os maciços ligam-se por trampolins florestais separados por hiatos de 15,6 a 33,3 m e integram a mesma ZPPB (LC 103/2020)."
     }
   },
   "panoramax": {
@@ -148,5 +156,57 @@
       -23.43
     ],
     "imagens": 0
+  },
+  "rede_serras_zppbio": {
+    "total_ha": 3098.57,
+    "subzonas": [
+      {
+        "id": "alto-da-serra",
+        "nome": "ZPPB Alto da Serra",
+        "area_ha": 1926.1,
+        "centro_latlon": [
+          -23.60111,
+          -47.11409
+        ],
+        "distancia_parque_m": 4947.1,
+        "distancia_zppb_mata_m": 5074.9
+      },
+      {
+        "id": "sao-joao-novo",
+        "nome": "ZPPB São João Novo",
+        "area_ha": 366.32,
+        "centro_latlon": [
+          -23.52972,
+          -47.01203
+        ],
+        "distancia_parque_m": 6843.3,
+        "distancia_zppb_mata_m": 6842
+      },
+      {
+        "id": "mata-da-camara",
+        "nome": "ZPPB Mata da Câmara",
+        "area_ha": 263.53,
+        "centro_latlon": [
+          -23.52688,
+          -47.11229
+        ],
+        "distancia_parque_m": 0,
+        "distancia_zppb_mata_m": 0
+      },
+      {
+        "id": "morro-do-saboo",
+        "nome": "ZPPB Morro do Saboó",
+        "area_ha": 542.62,
+        "centro_latlon": [
+          -23.48613,
+          -47.17226
+        ],
+        "distancia_parque_m": 5703.6,
+        "distancia_zppb_mata_m": 4863.8
+      }
+    ],
+    "alto_da_serra_gargalo_inv2020_m": 37.1,
+    "alto_da_serra_gargalo_municipal_m": 15.5,
+    "sao_joao_novo_gargalo_municipal_m": 8.4
   }
 }
