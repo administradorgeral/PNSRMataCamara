@@ -380,3 +380,48 @@ Regra de leitura reforçada: afirmações de zoneamento citam o conjunto vigente
 pranchas 8 e 9 do Anexo III e o `zoneamentos-pl-2026-rejeitado.geojson`
 (removido do portal em 09/12/2026) permanecem como registro do processo
 rejeitado.
+
+### Carta I orientada ao norte (derivado de leitura) em 2026-12-14
+
+A folha da Carta I (`fontes_externas/cartas_vigente_2006/carta I.pdf, p.1`;
+2384×1684 pt, `/Rotate 0`) tem o **bloco do mapa desenhado girado 90° horário
+dentro da folha**, com carimbo e legenda horizontais. Prova por três vias
+independentes:
+
+1. Grade UTM impressa: os eastings `E = 274.000…298.000` crescem para baixo da
+   folha e os northings `N = 7.384.000…7.410.000` crescem para a direita — o
+   norte aponta para a direita da folha. Regressão rótulo↔linha vermelha:
+   17,638 m/pt nos dois eixos (resíduo ≤ 2,2 m) — escala 1:50.000, como no
+   carimbo.
+2. Rótulos de divisa caem nos quadrantes reais quando a folha é girada 90°
+   anti-horário: Ibiúna a S/SO, Mairinque a O, Araçariguama a N, Itu a NO,
+   Itapevi a L/NE, Vargem Grande Paulista a SE — o conjunto confere com a
+   caracterização oficial da Prefeitura (limítrofes: Mairinque, Itu,
+   Araçariguama, Itapevi, Vargem Grande Paulista, Cotia e Ibiúna).
+3. O contorno municipal oficial (SIRGAS 2000, EPSG:31983,
+   `fontes_externas/geodados/geojson/territorio-municipal.geojson`, bounds
+   E 274.627–296.740 / N 7.382.542–7.409.302) sobreposto à folha girada coincide
+   com o desenho da prancha em todo o perímetro; o polígono federal do parque
+   (CNUC 5060.35.3845) cai exatamente na gleba desenhada.
+
+Derivado de leitura, regenerável, **não substitui o original** (fontes intocadas):
+`documentos_processados/mapas/carta-I-macrozoneamento-ambiental-norte-up.pdf` —
+bloco do mapa girado 90° anti-horário (norte para cima, leste à direita) +
+carimbo/legenda mantidos horizontais + seta "N.M." recolocada girada no mesmo
+lugar (ela fora desenhada junto com o bloco do mapa e ficaria apontando para a
+direita após o corte). Geração por pymupdf `show_pdf_page` (vetor e texto
+preservados: 448 palavras do original + 1 do rótulo recolocado), metadata
+declara a derivação. Conferências: `carta-I-macrozoneamento-ambiental-norte-up-conferencia-territorio.png`
+(contorno oficial + parque sobre a prancha girada) e
+`carta-I-macrozoneamento-ambiental-norte-up-leitura-parque.png` (cartão da
+gleba com a legenda).
+
+Leitura territorial que o giro escondia: no macrozoneamento ambiental de
+2005/2006 (Carta I), a gleba da Mata da Câmara está classificada na classe
+**"Área com Severas Restrições a Ocupação"** — a mais restritiva da prancha —
+na borda leste da mancha "Área Urbana" (sede). Coerente com a UC criada em 1999
+(Lei 2.499/1999) e útil na defesa contra propostas de expansão urbana sobre a
+gleba; o contraste com o ZUE — Desenvolvimento Turístico da LC 40 (que não
+designa a gleba como preservação) permanece o registrado na seção acima. A
+leitura de classe é visual (camada de texto CAD parcialmente ilegível) e o
+cartão de leitura é o registro.
