@@ -326,3 +326,57 @@ Executar `aguas.py` no ambiente do projeto para gerar [dados](../publico/dados/e
 O [catálogo D25](../territorio/fontes-d25.json) preserva os hashes dos três DOCX de pesquisa (`Proteção Jurídica_ Mata da Câmara.docx`, `Proteção do Morro do Saboó.docx` e `Street View na Conservação Urbana.docx`) e organiza as referências extraídas sem copiar os textos Word para o projeto. As fontes primárias verificadas sem dados pessoais privados ficam versionadas em `fontes_externas/d25/` (10 arquivos no manifesto: Lei 15.190/2025, Resolução CETESB 017/2026/P, voto na AP 618/STF, Leis Estaduais 17.348/2021 e 17.892/2024, estudo florístico do IFSP sobre São Roque e Área III Guaçu-Saboó, LDA 9.610/1998, LGPD 13.709/2018, políticas do Google Street View e sondagem ao vivo da API Panoramax em 2026-12-13). Quatro arquivos auxiliares com dados de terceiros ou grande porte ficam locais em `fontes_externas/apoio-za/d25/` (fora do Git, conforme D21).
 
 Usar `fontes_za.py --catalogo d25` para validar assinaturas e páginas, e `entorno_d25.py` (`--testar`) para reproduzir [d25.json](../publico/dados/entorno/d25.json) e [saboo.svg](../publico/dados/entorno/saboo.svg). Ver [estudo técnico D25](d25-juridico-saboo-streetview.md).
+
+## Cartas vigentes do PMD 2006 em 2026-12-14
+
+O titular do projeto trouxe a pasta original `cartas_vigente_2006/` (13 arquivos,
+hashes no [manifesto](../fontes_externas/MANIFESTO.json)): 11 pranchas PDF e 2
+KMZ. São as cartas do processo de revisão do Plano Diretor de 1998 — datadas de
+2006, desenhadas pela consultoria Ambiente Urbano para a Prefeitura da Estância
+Turística de São Roque — cujo resultado normativo são as LCs 39/40/41 de 2006.
+A Carta XI se intitula "Revisão do Plano Diretor de São Roque de 1998" (escala
+1:10.000, base IGC 1979 + vistoria de campo 1998). O texto das pranchas tem
+codificação de fonte CAD parcialmente ilegível na camada de texto; a leitura
+fiel exige a PNG/PDF, não o texto extraído.
+
+| Carta | Conteúdo declarado na prancha |
+|---|---|
+| I | Convenções e legenda das macrozonas (área de ocupação controlada, severas restrições) |
+| II | Macrozona Ambiental — Sede |
+| III | Macrozonas — mosaico geral com grade UTM |
+| IV | Macrozonas — Sede (modificada) |
+| V | Macrozonas — Mailasqui |
+| VI | Macrozonas — São João Novo (Emenda 30) |
+| VII | Macrozonas — Canguera (REV) |
+| VIII | AEIAs — Áreas de Especial Interesse Ambiental (AIEA 1 Alto da Serra, AEIA 2…) |
+| IX | Sistema viário — vias arteriais (existente, duplicada, proposta) |
+| X | Sistema viário — Mailasqui |
+| XI | Sistema viário — Canguera (2006; revisão do Plano Diretor de 1998) |
+
+Conferências feitas: `cartaVIII.pdf` é byte-idêntica à cópia já arquivada em
+`patrimonio/carta-viii-2006-lakehouse.pdf` (SHA-256); a edição de Emenda 09
+baixada do site da Prefeitura (`patrimonio/carta-viii-2006-emenda-09.pdf`)
+permanece registro distinto. Os dois KMZ da pasta têm conteúdo KML idêntico aos
+originais rastreados em `geodados/kmz/` (`PMD2006 - Zoneamento.kmz` ≡
+`zoneamento-pmd2006-vigente.kmz`, geometria e nomes dos 14 polígonos iguais —
+diferem só pela regravação no Google Earth Pro 7.3.7.1327; setores CD2022
+≡ `setores-censitarios-ibge-cd2022.kmz`, 188 placemarks). Não exigem conversão
+nova; os GeoJSON derivados permanecem válidos.
+
+Confronto espacial (EPSG:31983, polígono federal CNUC 5060.35.3845 = 120,05 ha):
+o parque está **integralmente contido** na feição ZUE — Desenvolvimento
+Turístico do zoneamento do PMD 2006, nas duas representações do acervo (camada
+curada `zoneamento-pmd2006-vigente.geojson`, 31 feições, e conversão do KMZ,
+30 feições; interseção 120,05/120,05 ha, `contains` verdadeiro). Isso
+quantifica o que o estudo da zona de amortecimento já registrava pela lei
+(o art. 91 da LC 40/2006 inclui a Mata da Câmara entre os destinos do ZUE de
+interesse turístico): o zoneamento municipal vigente **não** designa a área do
+parque como preservação — a proteção decorre do ato de criação (Lei 2.499/1999),
+do regime SNUC e do regime do bioma. O confronto não certifica divisas
+cadastrais.
+
+Regra de leitura reforçada: afirmações de zoneamento citam o conjunto vigente
+(PMD 2006/LC 40/2006 + estas cartas), nunca os mapas da revisão rejeitada — as
+pranchas 8 e 9 do Anexo III e o `zoneamentos-pl-2026-rejeitado.geojson`
+(removido do portal em 09/12/2026) permanecem como registro do processo
+rejeitado.

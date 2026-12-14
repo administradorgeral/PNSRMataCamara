@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-13",
+ "gerado_em": "2026-12-14",
  "origem": "Acervo municipal de apoio e fontes complementares identificadas por arquivo. Os relatórios nominais da 42ª sessão da Câmara registram a rejeição dos PLCs 03 e 04 em 08/12/2026.",
  "regra": "fontes externas entram com procedência declarada; leis rejeitadas são registradas como PROPOSTA, nunca como norma vigente (ver eixos/normas.yaml)",
  "conversoes_kmz": {
@@ -502,6 +502,121 @@
    "url": "https://datageo.ambiente.sp.gov.br/geoserver/datageo/ows?service=WFS&request=GetFeature&version=1.0.0&outputFormat=application%2Fjson&srsName=EPSG:4326&typeName=datageo:LimiteUGRHI&bbox=-47.30,-23.72,-46.98,-23.34,EPSG:4326",
    "feicoes": 2,
    "crs": "urn:ogc:def:crs:EPSG::4326"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/carta I.pdf",
+   "bytes": 770992,
+   "sha256_12": "a2fd1e04d4cc",
+   "sha256": "a2fd1e04d4cc7bccf319503da2e3d7c473c68c5781d4870c59170691e11964b7",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "N.M. 0m 1000m 2000m 5000m ESCALA GRÁFICA CONVENÇÕES CARTOGRÁFICAS Rios, Açudes Arruamento Ferrovia Rodovias Curvas de Nível Divisão de Municípios 500m LEGENDA Área de Ocupação Controlada com Medidas d"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta II (P_MacrozAmb Sede)-Layout1.pdf",
+   "bytes": 1315310,
+   "sha256_12": "aa6e045a6c2f",
+   "sha256": "aa6e045a6c2f60b972578ed03721265fbeb3aa8ca1356a74b87b36e9bab45602",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "0m 1000m 2000m 5000m (6&$/$\u0003\u0003*5È),&$ &219(1d®(6\u0003&$572*5È),&$6 5LRV\u000f\u0003$oXGHV Arruamento Ferrovia 800 Rodovias &XUYDV\u0003GH\u00031tYHO 500m LEGENDA ÈUHD\u0003DGHTXDGD\u0003D\u0003RFXSDomR\u00038UEDQD\u0003FRP\u0003 ÈUHD\u0003DGHTXDGD\u0003D\u0003RFXSDomR\u00038"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta III (P_Macrozonas).dwg alterado-Layout1.pdf",
+   "bytes": 915205,
+   "sha256_12": "9cb017976c22",
+   "sha256": "9cb017976c22146fa674397a8d02fff75ab00dba768fb4b9f6bea89b62945817",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "N= 7.384.000 N= 7.386.000 N= 7.388.000 N= 7.390.000 N= 7.392.000 N= 7.394.000 N= 7.396.000 N= 7.398.000 N= 7.400.000 N= 7.402.000 N= 7.404.000 N= 7.406.000 N= 7.408.000 N= 7.410.000 N= 7 412 000 5,%\u0011\u0003"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta IV (P_Macrozonas Sede) mod-Layout1.pdf",
+   "bytes": 1099130,
+   "sha256_12": "9a204713f6d3",
+   "sha256": "9a204713f6d3ac8582321709e4ab61dcfad66e6853d569537b7e07407f9087c1",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "; ?3ODQRV?6mR\u00035RTXH?\u0015\u0013\u0013\u0018\u00030DSDV?0DSDV?&$57$6?VU\u0015F\u0003EL\u0011WLI JD. RENE N=7.393.000 N=7.392.000 N=7.394.000 N=7.395.000 N=7.396.000 N=7.398.000 N=7.399.000 N=7.397.000 E=280.000 GABRIEL PIZA 7$%2®2 V. AMARAL"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta V (P_Macrozonas Mailasqui)-Layout1 (1).pdf",
+   "bytes": 104027,
+   "sha256_12": "089b7a88efbc",
+   "sha256": "089b7a88efbc63c7adead9f58d6436bcdf9ae8552351b21c0afe3861acf8ffb9",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "RUA A RUA A 5\u0011\u00036®2 FELIPE R APARECIDO NUNES DE MORAES 5\u0011\u0003-26e ROSA $9\u0011\u0003*(7Ó/,2 RIB. SANTOS R BENEDITO 5\u0011\u0003352)\u0011\u0003&e/,$ ASSE 5\u0011\u0003\u0003$17Ñ1,2 SARTORI JACOB R. JORGE '(\u0003$5$Ó-2 5\u0003/(Ñ1&,2\u0003'( TOLEDO R. INOC. CAPA"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta VI (P_Macrozonas SJoÆoNovo) Emenda 30-Layout1.pdf",
+   "bytes": 194136,
+   "sha256_12": "99a1c6fad3d4",
+   "sha256": "99a1c6fad3d453ebc483793b7148b80541075c9c2d81e7c8710a20085389fada",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "RUA $17Ñ1,2 DE OLIVEIRA PINTO RUA PARTICULAR R. SILVA E RUA EBOLI 5\u0011\u0003\u0003\u0003\u00030É5&,$ RUA UA RENATA R. ANIZ GEBARA 5\u0011\u0003-26e\u0003'(\u0003 5\u0011\u0003-(5Ñ1,02 DE CARVALHO FORNATO ERNESTO R. 5\u0011\u0003-Ó/,$ D'AFFONSO R. BENEDITO ANDRAD"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta VII (P_Macrozonas Canguera) REV-Layout1.pdf",
+   "bytes": 73740,
+   "sha256_12": "cc7e8c24db09",
+   "sha256": "cc7e8c24db0906c5e58ae8854cf2a876ea13a5b7d9f679260ae26c38501905a4",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "ESTRADA DO VINHO EST. DO VINHO RODOVIA QUINTINO DE LIMA R. SIL VERIO F. LEITE R BRA SIL R. SOROCABANA R. BENEDITO DE MORAES RUA JOAQUIM M. GODINHO R. BELMIRO A. MORAES R. LUIZ X. OLIVEIRA RUA BENE DIT"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/Carta X (P_SistemaViário Mailasqui)-Layout1.pdf",
+   "bytes": 96115,
+   "sha256_12": "c6508aa8f9b7",
+   "sha256": "c6508aa8f9b72ab7ad096b606b0ec0c82c3fc72b615fe6796b5957bc7a728d11",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "RUA A RUA A 5\u0011\u00036®2 FELIPE R APARECIDO NUNES DE MORAES 5\u0011\u0003-26e ROSA $9\u0011\u0003*(7Ó/,2 RIB. SANTOS R BENEDITO 5\u0011\u0003352)\u0011\u0003&e/,$ ASSE 5\u0011\u0003\u0003$17Ñ1,2 SARTORI JACOB R. JORGE '(\u0003$5$Ó-2 5\u0003/(Ñ1&,2\u0003'( TOLEDO R. INOC. CAPA"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/carta_xi_(p_sistemaviario_canguera)_21102030.pdf",
+   "bytes": 295752,
+   "sha256_12": "e193e35814db",
+   "sha256": "e193e35814db5e9b566af72da82d96d9be3a4d4e8a8fa5378d8f5ca4aedc4212",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "(6&$/$\u0003\u0003*5É),&$ &219(1d¯(6\u0003&$572*5É),&$6 5LRV\u000f\u0003$oXGHV Arruamento Ferrovia Rodovias &XUYDV\u0003GH\u00031tYHO LEGENDA $PSOLDomR\u00033URSRVWD $GHTXDomR\u00033URSRVWD ,QWHUVHo}HV\u00033URSRVWDV\u0003 2006 Data Escala Desenhista Font"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/cartaIX.pdf",
+   "bytes": 643245,
+   "sha256_12": "4acc1b3ace28",
+   "sha256": "4acc1b3ace28401849aa3af53f56aa5322cbfdd69354949e0d22b9bb94e2dba5",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "800 N.M. 0m 1000m 2000m 5000m ESCALA GRÁFICA CONVENÇÕES CARTOGRÁFICAS Rios, Açudes Arruamento Ferrovia Rodovias Curvas de Nível 500m LEGENDA Divisão de Municípios VIAS ARTERIAIS Existente Duplicada Ex"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/cartaVIII.pdf",
+   "bytes": 794949,
+   "sha256_12": "5d760c3fbb8c",
+   "sha256": "5d760c3fbb8ccf37ca71c77c794a73518c724cc07587b165dbd6c5eb151ca192",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "paginas": 1,
+   "abertura": "N.M. 0m 1000m 2000m 5000m ESCALA GRÁFICA CONVENÇÕES CARTOGRÁFICAS Rios, Açudes Arruamento Ferrovia 800 Rodovias Curvas de Nível Divisão de Municípios 500m LEGENDA AEIAs - Áreas de Especial Interesse A"
+  },
+  {
+   "arquivo": "cartas_vigente_2006/PMD2006 - Zoneamento.kmz",
+   "bytes": 220516,
+   "sha256_12": "72d5f6e57c69",
+   "sha256": "72d5f6e57c69e4283175063dc199caa0a95259eddbb656bcb5766db25402fd02",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "nota": "cópia de conferência; geometria e nomes dos 14 polígonos idênticos ao rastreado geodados/kmz/zoneamento-pmd2006-vigente.kmz — difere só pela regravação no Google Earth Pro 7.3.7.1327 (estilos/atom:link). Conversão vigente permanece a existente."
+  },
+  {
+   "arquivo": "cartas_vigente_2006/sao_roque_3550605_setores_CD2022.kmz",
+   "bytes": 360835,
+   "sha256_12": "5975cb08de5e",
+   "sha256": "5975cb08de5ee9424466d1fae23828e23eff210373e838aa7d437346b3f6a30c",
+   "proveniencia": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
+   "nota": "cópia de conferência; KML idêntico ao rastreado geodados/kmz/setores-censitarios-ibge-cd2022.kmz (188 placemarks, conferido em 2026-12-14)."
   },
   {
    "arquivo": "cnuc/cnuc_2026_07.csv",

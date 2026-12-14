@@ -121,6 +121,7 @@ ORIGINAIS["d25/panoramax-sao-roque-2026-12-13.json"] = (
 )
 
 PROVENIENCIA = {
+    "cartas_vigente_2006": "Cartas do processo de revisão do Plano Diretor de 1998 que resultou nas LCs 39/40/41 de 2006 (PMD 2006), datadas de 2006 e desenhadas pela consultoria Ambiente Urbano para a Prefeitura. Pasta original fornecida pelo titular do projeto (origem lakehouse/bronze/cartas_vigente_2006); cópias de conferência — a edição promulgada segue a conferir com a Câmara/Prefeitura.",
     "pda-2019": "Plano Diretor Ambiental de São Roque, acervo municipal de 2019 (cópia conferida em lakehouse/bronze/temas_ambientais_pda2019)",
     "legislacao": "Câmara Municipal / Prefeitura de São Roque (acervo pd2)",
     "estudos-pdm-2026": "Consulta pública do PDM 2026 — Prefeitura de São Roque (acervo pd2)",
@@ -262,6 +263,16 @@ CONVERSOES_KMZ = [
     ("geodados/kmz/zoneamento-pmd2006-vigente.kmz", "geodados/geojson/zoneamento-pmd2006-do-kmz.geojson"),
 ]
 
+NOTAS_KMZ = {
+    "cartas_vigente_2006/PMD2006 - Zoneamento.kmz":
+        "cópia de conferência; geometria e nomes dos 14 polígonos idênticos ao rastreado "
+        "geodados/kmz/zoneamento-pmd2006-vigente.kmz — difere só pela regravação no Google "
+        "Earth Pro 7.3.7.1327 (estilos/atom:link). Conversão vigente permanece a existente.",
+    "cartas_vigente_2006/sao_roque_3550605_setores_CD2022.kmz":
+        "cópia de conferência; KML idêntico ao rastreado geodados/kmz/"
+        "setores-censitarios-ibge-cd2022.kmz (188 placemarks, conferido em 2026-12-14).",
+}
+
 
 def main():
     if not FONTE.exists():
@@ -385,7 +396,12 @@ def main():
         elif arquivo.suffix.lower() == ".geojson":
             item.update(info_geojson(arquivo))
         elif arquivo.suffix.lower() == ".kmz":
-            item["nota"] = "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
+            # Cópias de conferência da pasta cartas_vigente_2006 duplicam conteúdo
+            # já rastreado (KML idêntico, conferido por coordenadas em 2026-12-14);
+            # não exigem conversão nova — os GeoJSON derivados permanecem válidos.
+            item["nota"] = NOTAS_KMZ.get(
+                rel, "original oficial (KMZ); conversões regeneráveis por 07_fontes_externas.py"
+            )
         entradas.append(item)
 
     manifesto = {
