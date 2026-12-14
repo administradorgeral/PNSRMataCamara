@@ -1,0 +1,110 @@
+{
+  "titulo": "Contexto regional, intermunicipal e metropolitano do PNMSR Mata da Câmara",
+  "municipio_sede": {
+    "nome": "Estância Turística de São Roque (SP)",
+    "ibge": "3550605",
+    "area_ha": 30701.47,
+    "regiao_metropolitana": "Região Metropolitana de Sorocaba (RMS — LC Estadual nº 1.241/2014)",
+    "fronteira_metropolitana": "Divisa direta a leste/sudeste com a Região Metropolitana de São Paulo (RMSP — Itapevi, Vargem Grande Paulista e Cotia)",
+    "limitrofes": [
+      {
+        "municipio": "Itu",
+        "quadrante": "NO",
+        "regiao": "RMS"
+      },
+      {
+        "municipio": "Araçariguama",
+        "quadrante": "N / NE",
+        "regiao": "RMS"
+      },
+      {
+        "municipio": "Itapevi",
+        "quadrante": "L",
+        "regiao": "RMSP"
+      },
+      {
+        "municipio": "Vargem Grande Paulista",
+        "quadrante": "SE",
+        "regiao": "RMSP"
+      },
+      {
+        "municipio": "Cotia",
+        "quadrante": "SE / S",
+        "regiao": "RMSP"
+      },
+      {
+        "municipio": "Ibiúna",
+        "quadrante": "S",
+        "regiao": "RMS"
+      },
+      {
+        "municipio": "Mairinque",
+        "quadrante": "O / SO",
+        "regiao": "RMS"
+      }
+    ]
+  },
+  "inventario_florestal_2020_transfronteirico": {
+    "fonte": "Inventário Florestal do Estado de São Paulo 2020 (recorte entorno de São Roque)",
+    "total_poligonos": 407,
+    "total_ha": 19658.59,
+    "exclusivos_sao_roque": {
+      "poligonos": 239,
+      "ha": 5183.08,
+      "pct_area": 26.4
+    },
+    "atravessam_divisa_municipal": {
+      "poligonos": 21,
+      "ha": 11199.59,
+      "pct_area": 57.0
+    },
+    "exclusivos_municipios_vizinhos": {
+      "poligonos": 147,
+      "ha": 3275.92,
+      "pct_area": 16.7
+    },
+    "achado_corredor_saboo": "Na rota de trampolins do Inventário SP 2020 entre a Mata da Câmara (2.249,65 ha) e o Morro do Saboó (2.269,11 ha), o trampolim de 1.092,36 ha atravessa a divisa norte e dois trampolins intermediários (95,96 ha e 143,17 ha) localizam-se integralmente fora de São Roque (Araçariguama), reentrando no maciço do Saboó pelo norte.",
+    "achado_alto_da_serra": "O maciço florestal do Alto da Serra (5.396,32 ha no recorte) cruza a divisa sul/sudeste de São Roque para Ibiúna, Cotia e Vargem Grande Paulista, inserindo-se na APA Estadual da Represa de Itupararanga."
+  },
+  "sistemas_regionais": {
+    "rbcv_unesco": {
+      "nome": "Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO / MaB)",
+      "base_legal": "Lei nº 9.985/2000 (SNUC, art. 41), Decreto nº 4.340/2002, Decreto Estadual nº 47.094/2002, Resolução 28 C/2.4 UNESCO",
+      "papel": "Integra São Roque e o PNMSR (relatório técnico, p. 11) ao cinturão florestal e de mananciais que envolve a RMSP e a RMS, conectando a paisagem de serras às zonas-núcleo estaduais da RBCV (Jurupará/Paranapiacaba ao sul, Serra da Cantareira e Serra do Japi a norte/nordeste)."
+    },
+    "apa_itupararanga": {
+      "nome": "APA Estadual da Represa de Itupararanga",
+      "base_legal": "Lei Estadual nº 10.100/1998 e nº 11.579/2003; Deliberação CONSEMA 16/2010",
+      "municipios": [
+        "Alumínio",
+        "Cotia",
+        "Ibiúna",
+        "Mairinque",
+        "Piedade",
+        "São Roque",
+        "Vargem Grande Paulista",
+        "Votorantim"
+      ],
+      "area_aprox_ha": 93505,
+      "area_em_sao_roque_ha": 10829.54,
+      "distancia_pnmsr_km": 4.78,
+      "abastecimento_regional": {
+        "sao_roque_pct": 32,
+        "sorocaba_pct": 74,
+        "votorantim_pct": 92,
+        "ibiuna_pct": 100
+      }
+    },
+    "bacias_ugrhi": {
+      "ugrhi_10": "Sorocaba e Médio Tietê (contém 100% do PNMSR e a maior parte de São Roque)",
+      "ugrhi_06": "Alto Tietê (borda leste de São Roque na divisa com a RMSP: 195,65 ha a 3.439,48 ha conforme a base estadual)"
+    }
+  },
+  "amparo_juridico_regional": [
+    "CF/1988, art. 225, § 1º, III e § 4º (Mata Atlântica como patrimônio nacional indivisível por fronteira municipal)",
+    "Lei nº 9.985/2000 (SNUC), arts. 25 (ZA e corredores), 26 (mosaicos de UCs) e 41 (Reservas da Biosfera)",
+    "Lei nº 11.428/2006 (Lei da Mata Atlântica, art. 11) e STF ADPF 747 (proteção por bioma)",
+    "Lei nº 13.089/2015 (Estatuto da Metrópole) e LC Estadual nº 1.241/2014 (Região Metropolitana de Sorocaba — funções públicas de interesse comum)",
+    "Lei Estadual nº 11.579/2003 (APA Itupararanga em 8 municípios) e Decreto Estadual nº 47.094/2002 (RBCV)"
+  ]
+}

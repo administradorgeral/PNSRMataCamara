@@ -173,3 +173,34 @@ relacoes:
     evidencia: relatorio-tecnico [[p.102]], [[p.139]], [[p.157]], [[p.225]], [[p.236]]; publico/dados/entorno/rede-serras.json; publico/dados/entorno/alcance.json
     confianca: alta
 
+  - id: ctx-sao-roque-integra-corredor-intermunicipal
+    sujeito: sao-roque-municipio
+    predicado: integra-sistema
+    objeto: corredor-intermunicipal-rmsp-rms
+    base: São Roque (RMS, LC Est. 1.241/2014) faz fronteira direta com sete municípios — Itu, Araçariguama, Ibiúna e Mairinque (RMS) e Itapevi, Vargem Grande Paulista e Cotia (RMSP) — sobre o divisor UGRHI 10 / UGRHI 06, não podendo ser planejado como unidade ambiental isolada.
+    evidencia: publico/dados/entorno/contexto-regional.json; fontes_externas/geodados/geojson/territorio-municipal.geojson; fontes_externas/aguas/ugrhi.geojson
+    confianca: alta
+
+  - id: ctx-mosaico-serras-integra-corredor-intermunicipal
+    sujeito: mosaico-serras-zppb
+    predicado: integra-sistema
+    objeto: corredor-intermunicipal-rmsp-rms
+    base: no Inventário Florestal SP 2020 (19.658,59 ha), 21 maciços (11.199,59 ha · 57,0%) cruzam a divisa municipal de São Roque; dois trampolins da rota Mata da Câmara–Morro do Saboó (95,96 ha e 143,17 ha) localizam-se integralmente em Araçariguama e o maciço do Alto da Serra (5.396,32 ha) segue por Ibiúna, Cotia e Vargem Grande Paulista dentro da APA Itupararanga.
+    evidencia: publico/dados/entorno/contexto-regional.json; publico/dados/entorno/rede-serras.json; fontes_externas/inventario-sp/inventario-florestal-2020-entorno.geojson
+    confianca: alta
+
+  - id: ctx-corredor-intermunicipal-integra-rbcv
+    sujeito: corredor-intermunicipal-rmsp-rms
+    predicado: integra-sistema
+    objeto: rbcv-unesco
+    base: o corredor intermunicipal de serras e mananciais de São Roque integra a Reserva da Biosfera do Cinturão Verde da Cidade de São Paulo (UNESCO/MaB — SNUC art. 41 e Dec. Est. 47.094/2002), articulando as zonas-núcleo estaduais de Jurupará/Paranapiacaba, Morro Grande, Cantareira e Japi.
+    evidencia: relatorio-tecnico [[p.11]]; publico/dados/entorno/contexto-regional.json; fontes_externas/geodados/geojson/rbcv-cinturao-verde.geojson
+    confianca: alta
+
+  - id: ctx-corredor-intermunicipal-significa-para-pnmsr
+    sujeito: corredor-intermunicipal-rmsp-rms
+    predicado: significa-para
+    objeto: pnmsr-mata-da-camara
+    base: a escala intermunicipal e intermetropolitana demonstra que restringir a ZA do PNMSR a 500 m rompe o ponto de conexão local de um corredor florestal e hídrico supramunicipal amparado pela CF/1988 (art. 225, § 4º), SNUC (arts. 25, 26 e 41), Estatuto da Metrópole (Lei 13.089/2015), Lei Est. 11.579/2003 (APA) e Dec. Est. 47.094/2002 (RBCV).
+    evidencia: relatorio-tecnico [[p.11]], [[p.102]], [[p.139]], [[p.157]]; publico/dados/entorno/contexto-regional.json
+    confianca: alta

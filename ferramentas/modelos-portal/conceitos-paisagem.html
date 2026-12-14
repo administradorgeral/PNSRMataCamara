@@ -27,19 +27,19 @@
       <rect width="860" height="430" fill="#f5f3ea" rx="6"/>
       <!-- Zonas urbanas consolidadas ao redor (anéis rígidos) -->
       <g id="ep-camada-urbana" opacity="0.28">
-        <rect x="260" y="34" width="220" height="66" rx="8" fill="#d9cfc0" stroke="#7d6e5a" stroke-dasharray="4 3"/>
-        <text x="370" y="61" text-anchor="middle" font-size="11.5" font-weight="600" fill="#514537">Malha urbana consolidada (LC 40/2006)</text>
-        <text x="370" y="77" text-anchor="middle" font-size="10.5" fill="#685a4a">ZDB · ZDM · ZCU · ZC (1.297,41 ha em 3 km)</text>
+        <rect x="318" y="16" width="224" height="58" rx="8" fill="#d9cfc0" stroke="#7d6e5a" stroke-dasharray="4 3"/>
+        <text x="430" y="40" text-anchor="middle" font-size="11.5" font-weight="600" fill="#514537">Malha urbana consolidada (LC 40/2006)</text>
+        <text x="430" y="56" text-anchor="middle" font-size="10.5" fill="#685a4a">ZDB · ZDM · ZCU · ZC (1.297,41 ha em 3 km)</text>
       </g>
       <!-- Anel de 3 km -->
       <ellipse id="ep-anel-3km" cx="425" cy="215" rx="260" ry="178" fill="#f0e4c8" fill-opacity="0.25" stroke="#8a5a18" stroke-width="1.6" stroke-dasharray="7 4"/>
-      <text x="580" y="54" font-size="11" font-weight="600" fill="#7c4e12">Raio uniforme de 3 km (4.721,43 ha)</text>
+      <text x="425" y="92" text-anchor="middle" font-size="10.5" font-weight="600" fill="#7c4e12" paint-order="stroke" stroke="#f5f3ea" stroke-width="3">Raio uniforme de 3 km (4.721,43 ha)</text>
       <!-- Faixa de 500 m -->
       <ellipse id="ep-anel-500" cx="425" cy="215" rx="88" ry="62" fill="#fcfaf2" fill-opacity="0.82" stroke="#9c400d" stroke-width="2.2"/>
-      <text x="425" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#82340a">Faixa proposta: 500 m (430,32 ha)</text>
+      <text x="425" y="166" text-anchor="middle" font-size="11" font-weight="700" fill="#82340a" paint-order="stroke" stroke="#fcfaf2" stroke-width="3">Faixa proposta: 500 m (430,32 ha)</text>
       <!-- ZPPB Contorno -->
       <path id="ep-zppb-no" d="M88,42 Q220,25 320,115 Q385,168 415,212 Q315,218 228,175 Q110,130 72,72 Z" fill="#ae145b" fill-opacity="0.09" stroke="#ae145b" stroke-width="1.5" stroke-dasharray="4 3"/>
-      <text x="200" y="88" font-size="10.5" font-weight="600" fill="#8c124a">Eixo ZPPB Noroeste (LC 103/2020 · 3.098,57 ha totais)</text>
+      <text x="192" y="114" font-size="10.5" font-weight="600" fill="#8c124a" paint-order="stroke" stroke="#f5f3ea" stroke-width="3">Eixo ZPPB Noroeste (LC 103/2020 · 3.098,57 ha)</text>
       <!-- Conexões / Trampolins -->
       <g id="ep-rotas" fill="none" stroke-linecap="round">
         <!-- Saboó 4 saltos -->
@@ -68,11 +68,17 @@
         <text x="425" y="211" text-anchor="middle" fill="#fffefa" font-size="12" font-weight="700">PNMSR</text>
         <text x="425" y="226" text-anchor="middle" fill="#d9ece2" font-size="10.5">120,05 ha</text>
       </g>
-      <g class="ep-no" data-no="saboo" role="button" tabindex="0" aria-label="Morro do Saboó e trampolins ecológicos">
-        <rect x="24" y="42" width="154" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
+      <g class="ep-no" data-no="saboo" role="button" tabindex="0" aria-label="Morro do Saboó e trampolins ecológicos via Araçariguama">
+        <rect x="24" y="42" width="168" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
         <text x="36" y="63" font-size="12.5" font-weight="700" fill="#193a2d">Morro do Saboó</text>
         <text x="36" y="79" font-size="10.5" fill="#3a524b">ZPPB 542,62 ha · AEIA 2</text>
-        <text x="36" y="93" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 16,8 m (4 saltos)</text>
+        <text x="36" y="93" font-size="10" font-weight="600" fill="#0b4f38">16,8 m · rota via Araçariguama</text>
+      </g>
+      <g class="ep-no" data-no="regional" role="button" tabindex="0" aria-label="Contexto regional, 7 municípios limítrofes, RMS, RMSP e RBCV UNESCO">
+        <rect x="634" y="16" width="208" height="62" rx="8" fill="#ebf3ee" stroke="#184a50" stroke-width="1.8" stroke-dasharray="5 2"/>
+        <text x="646" y="36" font-size="12" font-weight="700" fill="#184a50">Contexto Regional · RBCV</text>
+        <text x="646" y="52" font-size="10.2" fill="#2c595e">RMS ↔ RMSP · 7 municípios vizinhos</text>
+        <text x="646" y="67" font-size="10.2" font-weight="600" fill="#0b4f38">57% das matas cruzam divisas</text>
       </g>
       <g class="ep-no" data-no="noroeste" role="button" tabindex="0" aria-label="Vetor Noroeste, APTA Regional e estreitamentos A a E">
         <rect x="96" y="160" width="152" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
@@ -93,23 +99,23 @@
         <text x="626" y="338" font-size="10.5" font-weight="600" fill="#0b4f38">Alto da Serra (37,1 m) · S.J. Novo (8,4 m)</text>
         <text x="626" y="351" font-size="10" fill="#4d6053">37,39 ha em ZUE-IT (LC 40 art. 91)</text>
       </g>
-      <g class="ep-no" data-no="sjn" role="button" tabindex="0" aria-label="Serras de São João Novo e Alto da Serra">
+      <g class="ep-no" data-no="sjn" role="button" tabindex="0" aria-label="Serras de São João Novo e fronteira RMSP">
         <rect x="688" y="196" width="150" height="58" rx="8" fill="#fffefa" stroke="#29553d" stroke-width="1.8"/>
         <text x="700" y="217" font-size="12.5" font-weight="700" fill="#193a2d">São João Novo</text>
         <text x="700" y="233" font-size="10.5" fill="#3a524b">ZPPB 366,32 ha (Leste)</text>
-        <text x="700" y="247" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 8,4 m (PDA)</text>
+        <text x="700" y="247" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 8,4 m · RMSP</text>
       </g>
       <g class="ep-no" data-no="altoserra" role="button" tabindex="0" aria-label="Alto da Serra e APA Itupararanga">
-        <rect x="336" y="358" width="194" height="56" rx="8" fill="#e6f2f3" stroke="#296a71" stroke-width="1.8"/>
-        <text x="348" y="378" font-size="12.5" font-weight="700" fill="#184a50">Alto da Serra · APA</text>
-        <text x="348" y="394" font-size="10.5" fill="#2c595e">ZPPB 1.926,10 ha · AEIA 1 · 4,78 km</text>
-        <text x="348" y="407" font-size="10.5" font-weight="600" fill="#0b4f38">Gargalo 37,1 m (INV) / 15,5 m (PDA)</text>
+        <rect x="328" y="358" width="208" height="56" rx="8" fill="#e6f2f3" stroke="#296a71" stroke-width="1.8"/>
+        <text x="340" y="378" font-size="12.5" font-weight="700" fill="#184a50">Alto da Serra · APA (8 mun.)</text>
+        <text x="340" y="394" font-size="10.2" fill="#2c595e">Ibiúna/Cotia · ZPPB 1.926 ha · 4,78 km</text>
+        <text x="340" y="407" font-size="10.2" font-weight="600" fill="#0b4f38">Gargalo 37,1 m (INV) / 15,5 m (PDA)</text>
       </g>
       <!-- Micro etiquetas de saltos -->
       <g font-size="10" font-weight="700" fill="#0b4f38" paint-order="stroke" stroke="#f5f3ea" stroke-width="3">
         <text x="275" y="148">4,6 → 14,6 → 16,8 m</text>
         <text x="580" y="212">6 saltos · 8,4 m</text>
-        <text x="546" y="366">3 saltos · 37,1 m</text>
+        <text x="550" y="382">3 saltos · 37,1 m</text>
       </g>
     </svg>
   </div>
@@ -121,6 +127,7 @@
     <button type="button" data-no="sudeste" aria-pressed="false">Vetor Sudeste (Drenagens)</button>
     <button type="button" data-no="altoserra" aria-pressed="false">Alto da Serra &amp; APA</button>
     <button type="button" data-no="sjn" aria-pressed="false">São João Novo</button>
+    <button type="button" data-no="regional" aria-pressed="false">Contexto Regional (RBCV · 7 vizinhos)</button>
     <button type="button" data-no="urbano" aria-pressed="false">Anel 3 km × Urbano</button>
   </div>
   <div class="mc-painel" id="ep-painel" aria-live="polite">
@@ -136,5 +143,44 @@
       </section>
     </div>
   </div>
-  <figcaption>Leitura didática baseada em <a href="../dados/entorno/rede-serras.json">rede-serras.json</a>, <a href="../dados/entorno/alcance.json">alcance.json</a> e <a href="../dados/entorno/d25.json">d25.json</a> (EPSG:31983). Proximidade estrutural por copas não comprova fluxo individual sem telemetria ou armadilhamento, nem demarca imóveis.</figcaption>
+  <div class="somente-impressao impressao-quadro">
+    <h4>Síntese para impressão · Por que 500 m são insuficientes na matriz paisagística e regional</h4>
+    <table>
+      <thead>
+        <tr>
+          <th>Eixo / Cenário</th>
+          <th>Evidência espacial e científica</th>
+          <th>Fundamento legal vinculante</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Anel de 500 m</strong></td>
+          <td>Exclui 134,18 ha de mata contínua imediata e rompe a saída aos trampolins (risco de ilha ecológica; relatório, pp. 102, 139, 157).</td>
+          <td>SNUC (arts. 25, 27–28) e Lei 15.190/2025 (arts. 43–44) / Res. CETESB 017/2026/P restringem oitiva do gestor à ZA formal.</td>
+        </tr>
+        <tr>
+          <td><strong>ZA assimétrica (recomendada)</strong></td>
+          <td>Protege vetores SO (38,63 ha fixos), SE (+37,54 ha em drenagens de 15 m), NO/APTA (gargalos A–E) e conexão com serras.</td>
+          <td>SNUC (art. 28) articulado a Lei Orgânica (art. 279, I e IV), ZPPB (LC 103/2020), AEIAs (LC 39/2006) e ZUE-IT (LC 40/2006, arts. 88–91).</td>
+        </tr>
+        <tr>
+          <td><strong>Morro do Saboó · Alto da Serra · São João Novo</strong></td>
+          <td>Gargalos por trampolins de 16,8 m / 15,6 m (Saboó, cruzando Araçariguama), 37,1 m / 15,5 m (Alto da Serra, entrando em Ibiúna/Cotia) e 8,4 m (São João Novo).</td>
+          <td>Quatro subzonas ZPPB (3.098,57 ha), AEIAs 1/2/4/5/6/9, Lei Est. 11.579/2003 (APA), Lei 11.428/2006 (art. 11) e Cód. Florestal (arts. 4º e 14).</td>
+        </tr>
+        <tr>
+          <td><strong>Contexto regional (RBCV · 7 limítrofes)</strong></td>
+          <td>57,0% da mata (11.199,59 ha em 21 maciços) cruza divisas municipais; São Roque liga RMS e RMSP, UGRHI 10/06, APA Itupararanga (8 mun.) e RBCV (UNESCO).</td>
+          <td>CF art. 225, § 4º; SNUC arts. 26 e 41; Estatuto da Metrópole (Lei 13.089/2015); LC Est. 1.241/2014 (RMS); Dec. Est. 47.094/2002 (RBCV).</td>
+        </tr>
+        <tr>
+          <td><strong>Anel rígido de 3 km</strong></td>
+          <td>Saturação de mata contínua de 0 m ocorre em 1,5 km; de 1,5 a 3 km (+3.036,78 ha) cobre 1.297,41 ha urbanos consolidados sem ganho contínuo.</td>
+          <td>CONAMA 428/2010 (3 km) expirou em 2020 (STF AP 618); CONAMA 508/2025 exclui urbana consolidada; SNUC art. 49, p.u., veda urbanizar ZA formal.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <figcaption>Leitura didática baseada em <a href="../dados/entorno/rede-serras.json">rede-serras.json</a>, <a href="../dados/entorno/contexto-regional.json">contexto-regional.json</a>, <a href="../dados/entorno/alcance.json">alcance.json</a> e <a href="../dados/entorno/d25.json">d25.json</a> (EPSG:31983). Proximidade estrutural por copas não comprova fluxo individual sem telemetria ou armadilhamento, nem demarca imóveis.</figcaption>
 </figure>

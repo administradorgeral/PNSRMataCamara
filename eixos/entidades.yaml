@@ -110,3 +110,9 @@ entidades:
       sistema ecológico e paisagístico de serras e morros de São Roque reunido na Zona Prioritária de Proteção à Biodiversidade (ZPPB/ZPBIO, ~3.100 ha em quatro subzonas) pela LC 103/2020 (arts. 11 a 13) e PDA 2019 com diretriz explícita de conservação genética e corredores ecológicos, articulado às AEIAs 1, 2, 4, 5, 6 e 9 (LC 39/2006, art. 69) e à compensação verde da ZUE-IT (LC 40/2006, arts. 88–91). Explica por que a fauna da Mata da Câmara depende da matriz paisagística e dos trampolins ecológicos além dos 500 m.
     evidencia: relatorio-tecnico [[p.10]], [[p.102]], [[p.139]], [[p.157]]; fontes_externas/legislacao/lc-103-2020-plano-diretor-ambiental.pdf, pp.10-13; fontes_externas/legislacao/lc-39-2006-plano-diretor-vigente.pdf, pp.14-16; fontes_externas/legislacao/lc-40-2006-uso-ocupacao-solo-vigente.pdf, p.26; publico/dados/entorno/rede-serras.json
 
+  - id: corredor-intermunicipal-rmsp-rms
+    tipo: macrozona
+    nome: Contexto Regional e Corredor Intermunicipal RMS ↔ RMSP (7 municípios limítrofes)
+    base: >-
+      escala supramunicipal que articula São Roque (307,01 km², RMS — LC Est. 1.241/2014) aos sete municípios limítrofes (Itu, Araçariguama, Ibiúna e Mairinque na RMS; Itapevi, Vargem Grande Paulista e Cotia na RMSP), sobre o divisor UGRHI 10 / UGRHI 06, a APA Itupararanga (8 municípios) e a RBCV/UNESCO. No Inventário Florestal SP 2020 do entorno (19.658,59 ha), 21 grandes maciços (11.199,59 ha · 57,0%) cruzam a divisa municipal — incluindo dois trampolins da rota ao Morro do Saboó situados 100% em Araçariguama e a continuidade do Alto da Serra (5.396,32 ha) em Ibiúna, Cotia e Vargem Grande Paulista.
+    evidencia: relatorio-tecnico [[p.11]]; publico/dados/entorno/contexto-regional.json; fontes_externas/inventario-sp/inventario-florestal-2020-entorno.geojson; fontes_externas/geodados/geojson/rbcv-cinturao-verde.geojson; fontes_externas/aguas/apa-itupararanga-semil.geojson

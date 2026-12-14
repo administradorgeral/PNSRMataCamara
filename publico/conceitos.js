@@ -29,11 +29,11 @@
           "Lei nº 9.985/2000 (SNUC, arts. 2º, XVIII, 11, 25, 27 e 28): a zona de amortecimento é obrigatória para parque e suas normas vinculam o entorno no plano de manejo. Sob a Lei nº 15.190/2025 (arts. 43–44) e a Resolução CETESB nº 017/2026/P, a oitiva do gestor restringe-se à faixa formalizada."
       },
       saboo: {
-        titulo: "Morro do Saboó · Trampolins ecológicos e paisagem regional (ZPPB 542,62 ha · AEIA 2)",
+        titulo: "Morro do Saboó · Trampolins intermunicipais (ZPPB 542,62 ha · AEIA 2 · via Araçariguama)",
         ciencia:
-          "Embora o cume fique a 7,33 km do parque sem polígono contínuo de 0 m dentro de 1 km do topo, o maciço florestal do Saboó (2.269,11 ha no INV SP 2020) articula-se à Mata da Câmara por 4 trampolins ecológicos (1.092 ha → 96 ha → 143 ha) com gargalo mínimo de 16,8 m entre copas (e hiato direto de 33,3 m entre maciços; 15,6 m na base municipal PDA 2019). Na matriz paisagística, hiatos estreitos permitem dispersão de fauna e recolonização entre manchas sem exigir contato contínuo de 0 m.",
+          "Embora o cume fique a 7,33 km do parque sem polígono contínuo de 0 m dentro de 1 km do topo, o maciço florestal do Saboó (2.269,11 ha no INV SP 2020) articula-se à Mata da Câmara por 4 trampolins ecológicos (1.092 ha → 96 ha → 143 ha) com gargalo mínimo de 16,8 m entre copas (15,6 m no PDA 2019). Evidência regional decisiva: o 1º salto cruza a divisa norte de São Roque e os saltos de 95,96 ha e 143,17 ha ficam integralmente em Araçariguama, provando que a fauna e a mata operam em escala supramunicipal.",
         lei:
-          "LC 103/2020 (PDA, arts. 11–13) integra Morro do Saboó e Mata da Câmara na mesma Zona Prioritária de Proteção à Biodiversidade (ZPPB: 3.098,57 ha totais). A LC 39/2006 (arts. 69 e 71) designa a AEIA 2 do Morro do Saboó, e o art. 225 da Constituição Federal fundamenta a proteção da conectividade serrana."
+          "LC 103/2020 (PDA, arts. 11–13) integra Morro do Saboó e Mata da Câmara na mesma Zona Prioritária de Proteção à Biodiversidade (ZPPB: 3.098,57 ha totais). Somam-se a AEIA 2 (LC 39/2006, arts. 69 e 71), o art. 225, § 4º, da Constituição Federal e o art. 26 do SNUC (mosaico e conectividade supramunicipal)."
       },
       noroeste: {
         titulo: "Vetor Noroeste · APTA Regional / CAVE, ZPPB e estreitamentos A–E",
@@ -57,18 +57,25 @@
           "LC 40/2006, art. 91: empreendimentos na ZUE-Interesse Turístico (37,39 dos 37,54 ha coincidem com a classe cartográfica de turismo) destinam áreas verdes públicas na AEIA 4 (Mata da Câmara) ou nas AEIAs Morro do Cruzeiro e Monjolinho. Somam-se Código Florestal (arts. 4º e 14 — APP e Reserva Legal em corredor), LC 39/2006 (arts. 73 e 78 — AEIA 9) e Lei 11.428/2006 (art. 11)."
       },
       altoserra: {
-        titulo: "Alto da Serra & APA Itupararanga · Mananciais e serra sul (ZPPB 1.926,10 ha · AEIA 1)",
+        titulo: "Alto da Serra & APA Itupararanga · Manancial regional em 8 municípios (ZPPB 1.926,10 ha)",
         ciencia:
-          "Maior subzona da ZPPB (1.926,10 ha), situada ao sul em contato com a APA Itupararanga (cuja divisa estadual SEMIL/SIAP 1910132 fica a 4,78 km do parque). Liga-se ao maciço da Mata da Câmara por 3 trampolins florestais com gargalo máximo de 37,1 m no Inventário SP 2020 (e 15,5 m em 7 saltos na vegetação municipal do PDA 2019). Mantém fluxo genético e integridade hídrica na borda da bacia formadora da represa.",
+          "Maior subzona da ZPPB (1.926,10 ha), cujo maciço florestal (5.396,32 ha no INV SP 2020) cruza a divisa sul/sudeste de São Roque para Ibiúna, Cotia e Vargem Grande Paulista dentro da APA Itupararanga (a 4,78 km do parque). A represa abastece 32% de São Roque, 74% de Sorocaba, 92% de Votorantim e 100% de Ibiúna. Liga-se à Mata da Câmara por 3 trampolins (gargalo de 37,1 m no INV SP 2020; 15,5 m na base municipal PDA 2019).",
         lei:
-          "Lei Estadual nº 11.579/2003 (Plano de Manejo da APA Itupararanga e Deliberação CONSEMA 16/2010), LC 39/2006 (art. 69, I — AEIA 1 Alto da Serra) e LC 103/2020 (ZPPB). O parque integra a UGRHI 10 (Sorocaba e Médio Tietê), sem inserção na APRM Alto Cotia (Lei Est. 16.568/2017)."
+          "Lei Estadual nº 10.100/1998 e nº 11.579/2003 (APA Itupararanga — 8 municípios e Deliberação CONSEMA 16/2010), LC 39/2006 (art. 69, I — AEIA 1 Alto da Serra) e LC 103/2020 (ZPPB). O parque integra a UGRHI 10 (Sorocaba e Médio Tietê), sem inserção na APRM Alto Cotia (Lei Est. 16.568/2017)."
       },
       sjn: {
         titulo: "Serras de São João Novo · Conectividade leste (ZPPB 366,32 ha · gargalo 8,4 m)",
         ciencia:
-          "Na vegetação arbórea municipal (Anexo 5.3.2.1-1 do PDA 2019, não coberta pelo recorte entorno do Inventário SP 2020 a leste), o maciço de São João Novo (1.789,81 ha) liga-se ao conjunto da Mata da Câmara em 6 saltos com gargalo máximo de apenas 8,4 m entre fragmentos >= 5 ha — evidência estrutural de que o corredor florestal leste permanece próximo e sensível à abertura de novas clareiras.",
+          "Na vegetação arbórea municipal (Anexo 5.3.2.1-1 do PDA 2019, não coberta pelo recorte entorno do Inventário SP 2020 a leste), o maciço de São João Novo (1.789,81 ha) liga-se ao conjunto da Mata da Câmara em 6 saltos com gargalo máximo de apenas 8,4 m entre fragmentos >= 5 ha — aproximando o corredor leste da fronteira com a RMSP (Itapevi e Vargem Grande Paulista).",
         lei:
           "LC 103/2020 (arts. 11–13 — Subzona ZPPB São João Novo) e Lei nº 11.428/2006 (art. 11 — vedação de supressão em vegetação média/avançada de Mata Atlântica quando essencial para formação de corredores e entorno de UCs)."
+      },
+      regional: {
+        titulo: "Contexto Regional · 7 limítrofes, RMS ↔ RMSP, APA Itupararanga e RBCV (UNESCO)",
+        ciencia:
+          "São Roque (307,01 km²) não opera como ilha municipal: no Inventário Florestal SP 2020 (19.658,59 ha no entorno), 21 grandes maciços que cruzam a divisa municipal respondem por 11.199,59 ha (57,0% da cobertura). A rota ao Morro do Saboó cruza para Araçariguama; o Alto da Serra segue por Ibiúna, Cotia e Vargem Grande Paulista (APA Itupararanga, 8 municípios). O município faz a dobradiça entre a RMS e a RMSP (divisor UGRHI 10 / UGRHI 06) e integra a Reserva da Biosfera do Cinturão Verde de São Paulo (RBCV/UNESCO, relatório técnico, p. 11).",
+        lei:
+          "CF/1988, art. 225, § 1º, III e § 4º (Mata Atlântica como patrimônio nacional indivisível por limite municipal); Lei nº 9.985/2000 (SNUC, arts. 25, 26 e 41 — ZA, mosaicos de UCs e Reservas da Biosfera); Lei nº 11.428/2006 (art. 11) e STF ADPF 747; Lei nº 13.089/2015 (Estatuto da Metrópole) e LC Estadual nº 1.241/2014 (RMS); Lei Estadual nº 11.579/2003 (APA) e Decreto Estadual nº 47.094/2002 (RBCV)."
       },
       urbano: {
         titulo: "Anel rígido de 3 km × Malha Urbana Consolidada (4.721,43 ha na LC 40/2006)",
