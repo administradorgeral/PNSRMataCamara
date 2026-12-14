@@ -11,6 +11,7 @@ O morador pode começar por uma pergunta investigada ou abrir diretamente a cons
 | `fontes/referencias/` | Cópias integrais dos PDFs externos citados nas análises. O gerador usa o manifesto do projeto e preserva os bytes originais. O fragmento `#page=N` indica a página ao leitor de PDF do aparelho. |
 | `mapa.html?camada=<id>&estudo=<nome>` | O Leaflet abre a camada existente no catálogo de publicação. Para um vetor municipal, a vista inicial conserva o entorno do parque. A legenda leva aos estudos relacionados. A consulta livre aceita `?painel=camadas` e `?painel=perguntar`. |
 | `dados/estudos.json` | Índice pequeno para os vínculos entre fonte, estudo e mapa. A cartografia e a leitura documental continuam disponíveis se a busca ou o índice editorial falharem. |
+| `favicon.svg` | Ícone vetorial local do portal, declarado nos estudos e páginas gerados; evita a requisição implícita a `/favicon.ico` na raiz do domínio, que retorna 404 no GitHub Pages com caminho de projeto. |
 
 O CIM usa capítulos com vistas configuradas em `scripts/gerar_mapas_3d_e_storymap.py`. Aqui cada capítulo aproveita um identificador de camada do PNMSR e acrescenta a volta à leitura. As pranchas da revisão rejeitada permanecem no leitor documental com a votação. O estudo social remete às fontes da escuta. A cartografia e a procedência das geometrias continuam sob responsabilidade de `05_gis.py`.
 

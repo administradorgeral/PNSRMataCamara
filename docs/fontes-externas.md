@@ -559,9 +559,11 @@ entorno](../eixos/analises/juridico-territorial/zoneamento-do-entorno-apos-rejei
 a designação AEIA não protege por si — a defesa do território decorre do ato de
 criação (Lei 2.499/1999), dos regimes SNUC/bioma e da destinação efetiva
 prevista nos dispositivos citados —, mas o PDM 2006 designou a gleba como AEIA 4
-e a prancha preserva esse desenho. A imagem da Carta VIII embutida na análise
-(`carta-viii-emenda-09.png`, norte à direita) pode ser substituída pelo derivado
-norte-up em decisão própria do portal.
+e a prancha preserva esse desenho. A análise pública passou a usar
+`publico/dados/entorno/carta-viii-pmd2006-norte-up.png`, renderização derivada da
+prancha integral `cartaVIII.pdf` (e não da cópia “Emenda 09”). O derivado está
+identificado na leitura, preserva o original como fonte e não deve ser usado para
+delimitação cadastral; as duas cópias de confronto continuam ligadas em separado.
 ### Carta IV orientada ao norte (derivado de leitura) em 2026-12-14
 
 Mesmo tratamento aplicado à Carta IV — "CARTA IV / PERÍMETRO SÃO ROQUE -

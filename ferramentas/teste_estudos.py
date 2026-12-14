@@ -89,7 +89,8 @@ def verificar(browser, base, largura, captura):
     page.goto(base)
     page.get_by_role("link", name="Brasital e Sítio Santo Antônio").click()
     expect(page.locator("#patrimonio-e-mata")).to_be_in_viewport()
-    assert page.locator('img[src$="carta-viii-emenda-09.png"]').evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
+    assert page.locator('img[src$="carta-viii-pmd2006-norte-up.png"]').evaluate("async i=>{await i.decode(); return i.naturalHeight > 1000}")
+    assert page.get_by_text("O derivado não substitui a fonte", exact=False).count() == 1
     page.get_by_role("link", name="Abrir a Brasital no mapa").click()
     legenda = page.locator("#legenda-matas summary")
     expect(legenda).to_contain_text("Brasital", timeout=20000)

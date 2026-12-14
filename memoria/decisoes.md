@@ -212,3 +212,12 @@ Aplicar o art. 279 com a Emenda 51/2025. Manter separados o interesse ambiental 
 ## D25 [2026-12-13] Licenciamento 2025–2026, Morro do Saboó e imagens ao nível do solo
 
 Os três novos documentos Word entram exclusivamente como índice de descoberta em `territorio/fontes-d25.json`; fontes primárias LGPD-limpas ficam versionadas em `fontes_externas/d25/` e peças com dados pessoais ou grande porte em `fontes_externas/apoio-za/d25/` (D21). Adota-se a tese de ZA assimétrica por vetores com subzoneamento gradual sob o art. 28 do SNUC (frente à Lei nº 15.190/2025, à Resolução CETESB nº 017/2026/P e à caducidade dos 3 km da CONAMA nº 428/473), com distinção explícita entre fauna registrada na campanha do plano (`[[p.127]]`) e registros de 2015 não reobservados (`[[p.142]]`). O Morro do Saboó entra como entidade territorial própria (`morro-do-saboo`, tipo `area-especial-ambiental`), polo setentrional a 7,33 km sem conexão florestal contínua com o parque. O portal não armazena, imprime nem treina IA com capturas do Google Street View (§ 3.2.3); uso probatório e coleta aberta seguem LDA (arts. 46, VII, e 48), CPC/CPP e LGPD (art. 12). Ver `docs/d25-juridico-saboo-streetview.md` e `ferramentas/entorno_d25.py`.
+
+## D28 [2026-12-14] Publicação de derivados cartográficos de leitura
+
+Derivados norte-up das Cartas I, III, IV e VIII podem ser publicados junto à análise, desde que identificados como derivados regeneráveis, vinculados ao original por procedência e hash/manifesto, com geometria e legenda preservadas, advertência de que não substituem a fonte e sem emprego para incidência por imóvel. A orientação serve à compreensão cidadã e à comparação entre pranchas, não altera o mapa normativo nem fecha a confirmação da edição promulgada. Para a Carta VIII, a imagem pública deve ser o derivado da prancha integral `cartaVIII.pdf` (acervo PMD 2006), nunca renomeada como a cópia “Emenda 09”; as cópias municipais e lakehouse permanecem acessíveis como fontes distintas. Os originais externos são imutáveis; imagem pública derivada pode ser regenerada a partir do PDF de origem.
+
+
+## D29 [2026-12-14] Ícone explícito para o portal em subcaminho
+
+Declarar favicon vetorial local e relativo à raiz do portal nos documentos gerados. Isso evita o pedido implícito do navegador a `/favicon.ico` na raiz do domínio — fora do prefixo do GitHub Pages deste projeto — e elimina o 404 confirmado sem criar dependência externa. O SVG é identidade visual simples do parque, servido localmente; documentar em `docs/portal-gis.md`.
